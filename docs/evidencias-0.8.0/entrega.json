@@ -1,0 +1,50 @@
+{
+  "versionName": "0.8.0",
+  "versionCode": 8,
+  "package": "br.com.pausa",
+  "debuggable": false,
+  "apkSha256": "4ced51b1c50c934376cfeae71b35dd17379e1c69da80b96d286e5de31e6cd606",
+  "apkBytes": 25670140,
+  "previousVersion": "0.7.0",
+  "signatureMatches": true,
+  "certificateSha256": "efe1e98aff120a3c31f8beab838534c7fb5520c4e479d9e5c1162471680c1516",
+  "permissionsUnchanged": true,
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.RECORD_AUDIO",
+    "br.com.pausa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "storageRulesAndMonitorSourcesUnchanged": [
+    "app/src/main/java/br/com/pausa/data/CourseBank.kt",
+    "app/src/main/java/br/com/pausa/data/PausaDatabase.kt",
+    "app/src/main/java/br/com/pausa/data/PracticeStats.kt",
+    "app/src/main/java/br/com/pausa/data/QuestionBank.kt",
+    "app/src/main/java/br/com/pausa/data/SpanishCourse.kt",
+    "app/src/main/java/br/com/pausa/data/StudyCodec.kt",
+    "app/src/main/java/br/com/pausa/data/StudyRepository.kt",
+    "app/src/main/java/br/com/pausa/monitor/PausaAccessibilityService.kt",
+    "core/src/main/kotlin/br/com/pausa/core/FocusReviewRules.kt",
+    "core/src/main/kotlin/br/com/pausa/core/QuizRules.kt",
+    "core/src/main/kotlin/br/com/pausa/core/StudyRules.kt",
+    "core/src/main/kotlin/br/com/pausa/core/TimeRules.kt"
+  ],
+  "databaseSchemaVersion": 7,
+  "newMigration": false,
+  "tests": {
+    "core": {
+      "tests": 26,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "app": {
+      "tests": 103,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    }
+  },
+  "lintSummary": "0 errors, 14 warnings",
+  "physicalDeviceValidation": false,
+  "physicalDeviceReason": "No Android device connected; UI captures are Robolectric renderings."
+}

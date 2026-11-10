@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.pausa.data.StudyRepositoryTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-11-03T16:27:32.787Z" hostname="CIty-fedora" time="2.787">
+  <properties/>
+  <testcase name="paused or unselected use does not consume budget" classname="br.com.pausa.data.StudyRepositoryTest" time="0.131"/>
+  <testcase name="expired attempt and changed selection cannot return" classname="br.com.pausa.data.StudyRepositoryTest" time="0.304"/>
+  <testcase name="repeated concurrent final answer cannot award twice" classname="br.com.pausa.data.StudyRepositoryTest" time="0.199"/>
+  <testcase name="exhausted normal quota renews on monitor refresh and old lesson cannot earn time" classname="br.com.pausa.data.StudyRepositoryTest" time="0.174"/>
+  <testcase name="early practice teaches without minting time" classname="br.com.pausa.data.StudyRepositoryTest" time="0.135"/>
+  <testcase name="return uses exact origin only once and progress updates once" classname="br.com.pausa.data.StudyRepositoryTest" time="0.163"/>
+  <testcase name="demo reset does not alter normal progress and invalidates old attempts" classname="br.com.pausa.data.StudyRepositoryTest" time="0.145"/>
+  <testcase name="free practice cannot become an automatic return even with a supplied target" classname="br.com.pausa.data.StudyRepositoryTest" time="0.164"/>
+  <testcase name="failed attempt earns nothing and can be followed by a new quiz" classname="br.com.pausa.data.StudyRepositoryTest" time="0.121"/>
+  <testcase name="practice failure paused and invalid origins do not return" classname="br.com.pausa.data.StudyRepositoryTest" time="0.209"/>
+  <testcase name="unlock does not resume an ineligible practice attempt" classname="br.com.pausa.data.StudyRepositoryTest" time="0.082"/>
+  <testcase name="same day avoids last five while tomorrow selects due reviews" classname="br.com.pausa.data.StudyRepositoryTest" time="0.134"/>
+  <testcase name="bonus cap and uncompleted attempt cannot return" classname="br.com.pausa.data.StudyRepositoryTest" time="0.474"/>
+  <testcase name="positive balance and focus override return without spending quota" classname="br.com.pausa.data.StudyRepositoryTest" time="0.131"/>
+  <testcase name="bank has sixty valid questions and six topics" classname="br.com.pausa.data.StudyRepositoryTest" time="0.048"/>
+  <testcase name="configuration and budget persist but control pauses on process recovery" classname="br.com.pausa.data.StudyRepositoryTest" time="0.062"/>
+  <testcase name="focus and question progress are isolated by profile and survive recovery" classname="br.com.pausa.data.StudyRepositoryTest" time="0.109"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

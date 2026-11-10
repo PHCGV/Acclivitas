@@ -1,0 +1,1668 @@
+{
+  "run_id": "292011c219a44407897a8d62d2d3b704",
+  "report_id": "e58900c7f74b4b0fa2079a6f8eefab41",
+  "mode": "real",
+  "created": "2026-11-05T17:02:49.260798+00:00",
+  "python": "3.12.14",
+  "platform": "Linux x86_64",
+  "dependencies": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "config": {
+    "folds": 3,
+    "model": {
+      "C": 1,
+      "class_weight": "balanced",
+      "max_iter": 1000,
+      "penalty": "l2",
+      "solver": "lbfgs",
+      "tol": 0.0001
+    },
+    "normalization": "NFKC, casefold, curly apostrophe to ASCII, collapse whitespace; no contraction expansion",
+    "seed": 42,
+    "tfidf": {
+      "lowercase": true,
+      "max_features": 2000,
+      "min_df": 1,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true
+    },
+    "threads": 4,
+    "version": "pair-features-v1",
+    "vocabularies": {
+      "negation_suffix": "n't",
+      "negations": [
+        "no",
+        "not",
+        "never",
+        "none",
+        "nobody",
+        "nothing",
+        "neither",
+        "without",
+        "cannot"
+      ],
+      "numbers": [
+        "zero",
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+        "eleven",
+        "twelve",
+        "thirteen",
+        "fourteen",
+        "fifteen",
+        "sixteen",
+        "seventeen",
+        "eighteen",
+        "nineteen",
+        "twenty",
+        "thirty",
+        "forty",
+        "fifty",
+        "sixty",
+        "seventy",
+        "eighty",
+        "ninety",
+        "hundred",
+        "thousand"
+      ],
+      "pronouns": [
+        "i",
+        "you",
+        "he",
+        "she",
+        "it",
+        "we",
+        "they",
+        "me",
+        "him",
+        "her",
+        "us",
+        "them",
+        "my",
+        "your",
+        "his",
+        "its",
+        "our",
+        "their"
+      ],
+      "time": [
+        "yesterday",
+        "today",
+        "tomorrow",
+        "ago",
+        "last",
+        "next",
+        "now",
+        "will",
+        "would",
+        "was",
+        "were",
+        "did",
+        "had"
+      ]
+    }
+  },
+  "source_sha256": {
+    "supervised": "b457b2640177ad63aed4ff4963580db20906b9bbe04e1e6fccb6f3cec9dbe1d3",
+    "supervised_features": "09268d7934721893c388a994f56f2841aa399d6aa16b2f0da77d1b4fcfaf62ba",
+    "supervised_worker": "32d87b4f6ca1d735c4c8a0acf7cd3ae93ee9aa4d9ae901c78a1861cd55da8a70"
+  },
+  "baseline": {
+    "available": true,
+    "built_sha256": "531a171b63bfdbe8d5f34c1c38bd025aa52b5ecf1bccd9e36b5ed3c322e5ae47",
+    "course_normalization": true,
+    "item_kind": "TEXT",
+    "mapping": "true=equivalente; false=diferente",
+    "source_sha256": "531a171b63bfdbe8d5f34c1c38bd025aa52b5ecf1bccd9e36b5ed3c322e5ae47"
+  },
+  "cohort_sha256": "666da90a4058cea280698bdbc380e601294e04506f87bdc86855e9e172a8ba90",
+  "review_sha256": "85b377940e5bcfd80242c19485d5e0bfec1b0623b283a3bbf1488ee02691bf1a",
+  "eligible": 73,
+  "classes": {
+    "equivalente": 23,
+    "diferente": 41,
+    "parcial": 9
+  },
+  "families": 39,
+  "exclusions": {
+    "criteria_pending": 4,
+    "unreviewed": 23
+  },
+  "folds": [
+    {
+      "fold_id": 1,
+      "train": 45,
+      "test": 28,
+      "train_classes": {
+        "equivalente": 14,
+        "diferente": 26,
+        "parcial": 5
+      }
+    },
+    {
+      "fold_id": 2,
+      "train": 51,
+      "test": 22,
+      "train_classes": {
+        "equivalente": 14,
+        "diferente": 29,
+        "parcial": 8
+      }
+    },
+    {
+      "fold_id": 3,
+      "train": 50,
+      "test": 23,
+      "train_classes": {
+        "diferente": 27,
+        "equivalente": 18,
+        "parcial": 5
+      }
+    }
+  ],
+  "sources": {
+    "gemma_v3": {
+      "run_id": "541ea916fc2c494e8a9bacf51f865d7f",
+      "model_sha256": "1325ae366d31950f137c9c357b9fa89448b176d76998180c08ceaca78bba98be",
+      "prompt_sha256": "343cc18b4aa99610c50da14594cb111ee933db2b982c287a76713a9c47cba995"
+    },
+    "gemma_v6": {
+      "run_id": "afeb6076a7e84eecbfcf403547a48601",
+      "model_sha256": "1325ae366d31950f137c9c357b9fa89448b176d76998180c08ceaca78bba98be",
+      "prompt_sha256": "57d7796dd6b38258835d86d7cbbe7ac1ecc3a4c66067830b3bd85fc7902e947e"
+    }
+  },
+  "summary": {
+    "rules": {
+      "total": 73,
+      "ok": 73,
+      "comparable": 73,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.6301369863013698,
+      "agree_count": 46,
+      "false_accepts": 0,
+      "false_rejects": 18,
+      "uncertain": 0,
+      "valid_expected": 23,
+      "non_equivalent_expected": 50,
+      "median_s": 0.0002992769987031352,
+      "p95_s": 0.0007417550004902296,
+      "explanations_reviewed": 0,
+      "explanations_pending": 73,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 5,
+          "parcial": 0,
+          "diferente": 18,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 9,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 41,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 73,
+      "coverage": 1.0,
+      "cohort_accuracy": 0.6301369863013698,
+      "cohort_correct": 46,
+      "abstained": 0,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 41,
+          "predicted": 68,
+          "true_positive": 41,
+          "precision": 0.6029411764705882,
+          "recall": 1.0,
+          "f1": 0.7522935779816514
+        },
+        "equivalente": {
+          "support": 23,
+          "predicted": 5,
+          "true_positive": 5,
+          "precision": 1.0,
+          "recall": 0.21739130434782608,
+          "f1": 0.35714285714285715
+        },
+        "parcial": {
+          "support": 9,
+          "predicted": 0,
+          "true_positive": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.36981214504150284,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 41,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 5,
+          "parcial": 0,
+          "diferente": 18,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 9,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    },
+    "gemma_v3": {
+      "total": 73,
+      "ok": 67,
+      "comparable": 67,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 6,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.5671641791044776,
+      "agree_count": 38,
+      "false_accepts": 23,
+      "false_rejects": 2,
+      "uncertain": 0,
+      "valid_expected": 20,
+      "non_equivalent_expected": 47,
+      "median_s": 1.7351574790000086,
+      "p95_s": 1.9084157859997504,
+      "explanations_reviewed": 0,
+      "explanations_pending": 67,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 18,
+          "parcial": 0,
+          "diferente": 2,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 5,
+          "parcial": 0,
+          "diferente": 3,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 18,
+          "parcial": 1,
+          "diferente": 20,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 73,
+      "coverage": 0.9178082191780822,
+      "cohort_accuracy": 0.5205479452054794,
+      "cohort_correct": 38,
+      "abstained": 0,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 41,
+          "predicted": 25,
+          "true_positive": 20,
+          "precision": 0.8,
+          "recall": 0.4878048780487805,
+          "f1": 0.6060606060606061
+        },
+        "equivalente": {
+          "support": 23,
+          "predicted": 41,
+          "true_positive": 18,
+          "precision": 0.43902439024390244,
+          "recall": 0.782608695652174,
+          "f1": 0.5625
+        },
+        "parcial": {
+          "support": 9,
+          "predicted": 1,
+          "true_positive": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.389520202020202,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 18,
+          "parcial": 1,
+          "diferente": 20,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 2,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 18,
+          "parcial": 0,
+          "diferente": 2,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 3,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 5,
+          "parcial": 0,
+          "diferente": 3,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 1,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    },
+    "gemma_v6": {
+      "total": 73,
+      "ok": 69,
+      "comparable": 69,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 4,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.6231884057971014,
+      "agree_count": 43,
+      "false_accepts": 4,
+      "false_rejects": 18,
+      "uncertain": 0,
+      "valid_expected": 23,
+      "non_equivalent_expected": 46,
+      "median_s": 3.702548338998895,
+      "p95_s": 4.094957348001117,
+      "explanations_reviewed": 0,
+      "explanations_pending": 69,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 5,
+          "parcial": 0,
+          "diferente": 18,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 3,
+          "parcial": 0,
+          "diferente": 4,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 1,
+          "parcial": 0,
+          "diferente": 38,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 73,
+      "coverage": 0.9452054794520548,
+      "cohort_accuracy": 0.589041095890411,
+      "cohort_correct": 43,
+      "abstained": 0,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 41,
+          "predicted": 60,
+          "true_positive": 38,
+          "precision": 0.6333333333333333,
+          "recall": 0.926829268292683,
+          "f1": 0.7524752475247525
+        },
+        "equivalente": {
+          "support": 23,
+          "predicted": 9,
+          "true_positive": 5,
+          "precision": 0.5555555555555556,
+          "recall": 0.21739130434782608,
+          "f1": 0.3125
+        },
+        "parcial": {
+          "support": 9,
+          "predicted": 0,
+          "true_positive": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.3549917491749175,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 1,
+          "parcial": 0,
+          "diferente": 38,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 2,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 5,
+          "parcial": 0,
+          "diferente": 18,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 3,
+          "parcial": 0,
+          "diferente": 4,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 2,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    },
+    "logistic": {
+      "total": 73,
+      "ok": 73,
+      "comparable": 73,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.6164383561643836,
+      "agree_count": 45,
+      "false_accepts": 12,
+      "false_rejects": 8,
+      "uncertain": 0,
+      "valid_expected": 23,
+      "non_equivalent_expected": 50,
+      "median_s": 0.002668176999577554,
+      "p95_s": 0.0036444940014916938,
+      "explanations_reviewed": 0,
+      "explanations_pending": 73,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 15,
+          "parcial": 0,
+          "diferente": 8,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 3,
+          "parcial": 2,
+          "diferente": 4,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 9,
+          "parcial": 4,
+          "diferente": 28,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 73,
+      "coverage": 1.0,
+      "cohort_accuracy": 0.6164383561643836,
+      "cohort_correct": 45,
+      "abstained": 0,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 41,
+          "predicted": 40,
+          "true_positive": 28,
+          "precision": 0.7,
+          "recall": 0.6829268292682927,
+          "f1": 0.691358024691358
+        },
+        "equivalente": {
+          "support": 23,
+          "predicted": 27,
+          "true_positive": 15,
+          "precision": 0.5555555555555556,
+          "recall": 0.6521739130434783,
+          "f1": 0.6
+        },
+        "parcial": {
+          "support": 9,
+          "predicted": 6,
+          "true_positive": 2,
+          "precision": 0.3333333333333333,
+          "recall": 0.2222222222222222,
+          "f1": 0.26666666666666666
+        }
+      },
+      "macro_f1": 0.5193415637860083,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 9,
+          "parcial": 4,
+          "diferente": 28,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 15,
+          "parcial": 0,
+          "diferente": 8,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 3,
+          "parcial": 2,
+          "diferente": 4,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    },
+    "vote": {
+      "total": 73,
+      "ok": 71,
+      "comparable": 71,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.6338028169014085,
+      "agree_count": 45,
+      "false_accepts": 0,
+      "false_rejects": 19,
+      "uncertain": 0,
+      "valid_expected": 23,
+      "non_equivalent_expected": 48,
+      "median_s": 2.715001755859703e-06,
+      "p95_s": 4.280002031009644e-06,
+      "explanations_reviewed": 0,
+      "explanations_pending": 71,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 4,
+          "parcial": 0,
+          "diferente": 19,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 7,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 41,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 73,
+      "coverage": 0.9726027397260274,
+      "cohort_accuracy": 0.6164383561643836,
+      "cohort_correct": 45,
+      "abstained": 2,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 41,
+          "predicted": 67,
+          "true_positive": 41,
+          "precision": 0.6119402985074627,
+          "recall": 1.0,
+          "f1": 0.7592592592592593
+        },
+        "equivalente": {
+          "support": 23,
+          "predicted": 4,
+          "true_positive": 4,
+          "precision": 1.0,
+          "recall": 0.17391304347826086,
+          "f1": 0.2962962962962963
+        },
+        "parcial": {
+          "support": 9,
+          "predicted": 0,
+          "true_positive": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.35185185185185186,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 41,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 4,
+          "parcial": 0,
+          "diferente": 19,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 7,
+          "incerto": 0,
+          "abstained": 2,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    }
+  },
+  "common_summary": {
+    "rules": {
+      "total": 63,
+      "ok": 63,
+      "comparable": 63,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.6666666666666666,
+      "agree_count": 42,
+      "false_accepts": 0,
+      "false_rejects": 15,
+      "uncertain": 0,
+      "valid_expected": 20,
+      "non_equivalent_expected": 43,
+      "median_s": 0.0003046159981749952,
+      "p95_s": 0.0007417550004902296,
+      "explanations_reviewed": 0,
+      "explanations_pending": 63,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 5,
+          "parcial": 0,
+          "diferente": 15,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 6,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 37,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 63,
+      "coverage": 1.0,
+      "cohort_accuracy": 0.6666666666666666,
+      "cohort_correct": 42,
+      "abstained": 0,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 37,
+          "predicted": 58,
+          "true_positive": 37,
+          "precision": 0.6379310344827587,
+          "recall": 1.0,
+          "f1": 0.7789473684210526
+        },
+        "equivalente": {
+          "support": 20,
+          "predicted": 5,
+          "true_positive": 5,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4
+        },
+        "parcial": {
+          "support": 6,
+          "predicted": 0,
+          "true_positive": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.39298245614035093,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 37,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 5,
+          "parcial": 0,
+          "diferente": 15,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 6,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    },
+    "gemma_v3": {
+      "total": 63,
+      "ok": 63,
+      "comparable": 63,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.5714285714285714,
+      "agree_count": 36,
+      "false_accepts": 22,
+      "false_rejects": 2,
+      "uncertain": 0,
+      "valid_expected": 20,
+      "non_equivalent_expected": 43,
+      "median_s": 1.7351574790000086,
+      "p95_s": 1.9084157859997504,
+      "explanations_reviewed": 0,
+      "explanations_pending": 63,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 18,
+          "parcial": 0,
+          "diferente": 2,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 4,
+          "parcial": 0,
+          "diferente": 2,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 18,
+          "parcial": 1,
+          "diferente": 18,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 63,
+      "coverage": 1.0,
+      "cohort_accuracy": 0.5714285714285714,
+      "cohort_correct": 36,
+      "abstained": 0,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 37,
+          "predicted": 22,
+          "true_positive": 18,
+          "precision": 0.8181818181818182,
+          "recall": 0.4864864864864865,
+          "f1": 0.6101694915254238
+        },
+        "equivalente": {
+          "support": 20,
+          "predicted": 40,
+          "true_positive": 18,
+          "precision": 0.45,
+          "recall": 0.9,
+          "f1": 0.6
+        },
+        "parcial": {
+          "support": 6,
+          "predicted": 1,
+          "true_positive": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.4033898305084746,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 18,
+          "parcial": 1,
+          "diferente": 18,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 18,
+          "parcial": 0,
+          "diferente": 2,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 4,
+          "parcial": 0,
+          "diferente": 2,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    },
+    "gemma_v6": {
+      "total": 63,
+      "ok": 63,
+      "comparable": 63,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.6349206349206349,
+      "agree_count": 40,
+      "false_accepts": 3,
+      "false_rejects": 16,
+      "uncertain": 0,
+      "valid_expected": 20,
+      "non_equivalent_expected": 43,
+      "median_s": 3.7144405950002692,
+      "p95_s": 4.082824445998995,
+      "explanations_reviewed": 0,
+      "explanations_pending": 63,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 4,
+          "parcial": 0,
+          "diferente": 16,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 2,
+          "parcial": 0,
+          "diferente": 4,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 1,
+          "parcial": 0,
+          "diferente": 36,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 63,
+      "coverage": 1.0,
+      "cohort_accuracy": 0.6349206349206349,
+      "cohort_correct": 40,
+      "abstained": 0,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 37,
+          "predicted": 56,
+          "true_positive": 36,
+          "precision": 0.6428571428571429,
+          "recall": 0.972972972972973,
+          "f1": 0.7741935483870968
+        },
+        "equivalente": {
+          "support": 20,
+          "predicted": 7,
+          "true_positive": 4,
+          "precision": 0.5714285714285714,
+          "recall": 0.2,
+          "f1": 0.2962962962962963
+        },
+        "parcial": {
+          "support": 6,
+          "predicted": 0,
+          "true_positive": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.3568299482277977,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 1,
+          "parcial": 0,
+          "diferente": 36,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 4,
+          "parcial": 0,
+          "diferente": 16,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 2,
+          "parcial": 0,
+          "diferente": 4,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    },
+    "logistic": {
+      "total": 63,
+      "ok": 63,
+      "comparable": 63,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.6666666666666666,
+      "agree_count": 42,
+      "false_accepts": 11,
+      "false_rejects": 5,
+      "uncertain": 0,
+      "valid_expected": 20,
+      "non_equivalent_expected": 43,
+      "median_s": 0.0026726530013547745,
+      "p95_s": 0.0036444940014916938,
+      "explanations_reviewed": 0,
+      "explanations_pending": 63,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 15,
+          "parcial": 0,
+          "diferente": 5,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 2,
+          "parcial": 2,
+          "diferente": 2,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 9,
+          "parcial": 3,
+          "diferente": 25,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 63,
+      "coverage": 1.0,
+      "cohort_accuracy": 0.6666666666666666,
+      "cohort_correct": 42,
+      "abstained": 0,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 37,
+          "predicted": 32,
+          "true_positive": 25,
+          "precision": 0.78125,
+          "recall": 0.6756756756756757,
+          "f1": 0.7246376811594203
+        },
+        "equivalente": {
+          "support": 20,
+          "predicted": 26,
+          "true_positive": 15,
+          "precision": 0.5769230769230769,
+          "recall": 0.75,
+          "f1": 0.6521739130434783
+        },
+        "parcial": {
+          "support": 6,
+          "predicted": 5,
+          "true_positive": 2,
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "f1": 0.36363636363636365
+        }
+      },
+      "macro_f1": 0.5801493192797541,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 9,
+          "parcial": 3,
+          "diferente": 25,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 15,
+          "parcial": 0,
+          "diferente": 5,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 2,
+          "parcial": 2,
+          "diferente": 2,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    },
+    "vote": {
+      "total": 63,
+      "ok": 62,
+      "comparable": 62,
+      "unreviewed": 0,
+      "version_mismatch": 0,
+      "technical_failures": 0,
+      "cancelled": 0,
+      "pending": 0,
+      "agreement": 0.6612903225806451,
+      "agree_count": 41,
+      "false_accepts": 0,
+      "false_rejects": 16,
+      "uncertain": 0,
+      "valid_expected": 20,
+      "non_equivalent_expected": 42,
+      "median_s": 2.706501618376933e-06,
+      "p95_s": 4.280002031009644e-06,
+      "explanations_reviewed": 0,
+      "explanations_pending": 62,
+      "explanations_adequate": 0,
+      "explanations_inadequate": 0,
+      "confusion": {
+        "equivalente": {
+          "equivalente": 4,
+          "parcial": 0,
+          "diferente": 16,
+          "incerto": 0
+        },
+        "parcial": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 5,
+          "incerto": 0
+        },
+        "diferente": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 37,
+          "incerto": 0
+        },
+        "incerto": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 0,
+          "incerto": 0
+        }
+      },
+      "cohort_count": 63,
+      "coverage": 0.9841269841269841,
+      "cohort_accuracy": 0.6507936507936508,
+      "cohort_correct": 41,
+      "abstained": 1,
+      "unavailable": 0,
+      "per_class": {
+        "diferente": {
+          "support": 37,
+          "predicted": 58,
+          "true_positive": 37,
+          "precision": 0.6379310344827587,
+          "recall": 1.0,
+          "f1": 0.7789473684210526
+        },
+        "equivalente": {
+          "support": 20,
+          "predicted": 4,
+          "true_positive": 4,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333
+        },
+        "parcial": {
+          "support": 6,
+          "predicted": 0,
+          "true_positive": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.3707602339181286,
+      "decision_matrix": {
+        "diferente": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 37,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "equivalente": {
+          "equivalente": 4,
+          "parcial": 0,
+          "diferente": 16,
+          "incerto": 0,
+          "abstained": 0,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        },
+        "parcial": {
+          "equivalente": 0,
+          "parcial": 0,
+          "diferente": 5,
+          "incerto": 0,
+          "abstained": 1,
+          "unavailable": 0,
+          "technical_failure": 0,
+          "pending": 0,
+          "cancelled": 0
+        }
+      }
+    }
+  },
+  "common_cases": 63,
+  "advance": {
+    "logistic": {
+      "promising": false,
+      "checks": {
+        "fewer_false_rejects": true,
+        "no_more_false_accepts": false,
+        "no_lower_cohort_accuracy": true
+      },
+      "note": "Critério exploratório; não autoriza correção no APK."
+    },
+    "vote": {
+      "promising": false,
+      "checks": {
+        "fewer_false_rejects": false,
+        "no_more_false_accepts": true,
+        "no_lower_cohort_accuracy": true
+      },
+      "note": "Critério exploratório; não autoriza correção no APK."
+    }
+  },
+  "telemetry": {
+    "artifacts": [
+      {
+        "classes": [
+          "diferente",
+          "equivalente",
+          "parcial"
+        ],
+        "filename": "fold-1.joblib",
+        "fold_id": 1,
+        "sha256": "32175f390c5f2325de4705eebc9c85fa0cfe93395dbc2e2bcb24ac50b4fb2f99",
+        "test_ids": [
+          "AC-006",
+          "AC-007",
+          "AC-008",
+          "AC-009",
+          "AC-010",
+          "AC-011",
+          "AC-015",
+          "AC-019",
+          "AC-023",
+          "AC-024",
+          "AC-029",
+          "AC-030",
+          "AC-033",
+          "AC-034",
+          "AC-041",
+          "AC-042",
+          "AC-049",
+          "AC-050",
+          "AC-053",
+          "AC-054",
+          "AC-057",
+          "AC-058",
+          "AC-063",
+          "AC-064",
+          "AC-069",
+          "AC-070",
+          "AC-071",
+          "AC-072"
+        ],
+        "train_ids": [
+          "AC-001",
+          "AC-003",
+          "AC-004",
+          "AC-013",
+          "AC-014",
+          "AC-017",
+          "AC-018",
+          "AC-020",
+          "AC-021",
+          "AC-022",
+          "AC-025",
+          "AC-026",
+          "AC-027",
+          "AC-028",
+          "AC-031",
+          "AC-032",
+          "AC-035",
+          "AC-036",
+          "AC-037",
+          "AC-038",
+          "AC-039",
+          "AC-040",
+          "AC-043",
+          "AC-044",
+          "AC-045",
+          "AC-046",
+          "AC-047",
+          "AC-048",
+          "AC-051",
+          "AC-052",
+          "AC-055",
+          "AC-056",
+          "AC-059",
+          "AC-060",
+          "AC-061",
+          "AC-062",
+          "AC-065",
+          "AC-066",
+          "AC-067",
+          "AC-068",
+          "AC-073",
+          "AC-074",
+          "AC-075",
+          "AC-076",
+          "AC-077"
+        ],
+        "train_s": 0.03563304899944342,
+        "train_sha256": "f83e8507ac9f8f45527010bcaf88106595ee6339ed38f51e2b17d467b08bb5ab"
+      },
+      {
+        "classes": [
+          "diferente",
+          "equivalente",
+          "parcial"
+        ],
+        "filename": "fold-2.joblib",
+        "fold_id": 2,
+        "sha256": "5aff951b211c13eedea36a9dff479226abb46c0518dba0a1969ddd1d6588719e",
+        "test_ids": [
+          "AC-013",
+          "AC-014",
+          "AC-018",
+          "AC-021",
+          "AC-022",
+          "AC-025",
+          "AC-026",
+          "AC-031",
+          "AC-032",
+          "AC-037",
+          "AC-038",
+          "AC-039",
+          "AC-040",
+          "AC-047",
+          "AC-048",
+          "AC-051",
+          "AC-052",
+          "AC-059",
+          "AC-060",
+          "AC-065",
+          "AC-066",
+          "AC-077"
+        ],
+        "train_ids": [
+          "AC-001",
+          "AC-003",
+          "AC-004",
+          "AC-006",
+          "AC-007",
+          "AC-008",
+          "AC-009",
+          "AC-010",
+          "AC-011",
+          "AC-015",
+          "AC-017",
+          "AC-019",
+          "AC-020",
+          "AC-023",
+          "AC-024",
+          "AC-027",
+          "AC-028",
+          "AC-029",
+          "AC-030",
+          "AC-033",
+          "AC-034",
+          "AC-035",
+          "AC-036",
+          "AC-041",
+          "AC-042",
+          "AC-043",
+          "AC-044",
+          "AC-045",
+          "AC-046",
+          "AC-049",
+          "AC-050",
+          "AC-053",
+          "AC-054",
+          "AC-055",
+          "AC-056",
+          "AC-057",
+          "AC-058",
+          "AC-061",
+          "AC-062",
+          "AC-063",
+          "AC-064",
+          "AC-067",
+          "AC-068",
+          "AC-069",
+          "AC-070",
+          "AC-071",
+          "AC-072",
+          "AC-073",
+          "AC-074",
+          "AC-075",
+          "AC-076"
+        ],
+        "train_s": 0.013402198001131183,
+        "train_sha256": "e1ecfd4451b703a875d8599acf618ce1282cffa32153db74eff64920dd04c242"
+      },
+      {
+        "classes": [
+          "diferente",
+          "equivalente",
+          "parcial"
+        ],
+        "filename": "fold-3.joblib",
+        "fold_id": 3,
+        "sha256": "5ab996fe9117a48df95063330d1e44a94224a4da6a585db4462a9877df813521",
+        "test_ids": [
+          "AC-001",
+          "AC-003",
+          "AC-004",
+          "AC-017",
+          "AC-020",
+          "AC-027",
+          "AC-028",
+          "AC-035",
+          "AC-036",
+          "AC-043",
+          "AC-044",
+          "AC-045",
+          "AC-046",
+          "AC-055",
+          "AC-056",
+          "AC-061",
+          "AC-062",
+          "AC-067",
+          "AC-068",
+          "AC-073",
+          "AC-074",
+          "AC-075",
+          "AC-076"
+        ],
+        "train_ids": [
+          "AC-006",
+          "AC-007",
+          "AC-008",
+          "AC-009",
+          "AC-010",
+          "AC-011",
+          "AC-013",
+          "AC-014",
+          "AC-015",
+          "AC-018",
+          "AC-019",
+          "AC-021",
+          "AC-022",
+          "AC-023",
+          "AC-024",
+          "AC-025",
+          "AC-026",
+          "AC-029",
+          "AC-030",
+          "AC-031",
+          "AC-032",
+          "AC-033",
+          "AC-034",
+          "AC-037",
+          "AC-038",
+          "AC-039",
+          "AC-040",
+          "AC-041",
+          "AC-042",
+          "AC-047",
+          "AC-048",
+          "AC-049",
+          "AC-050",
+          "AC-051",
+          "AC-052",
+          "AC-053",
+          "AC-054",
+          "AC-057",
+          "AC-058",
+          "AC-059",
+          "AC-060",
+          "AC-063",
+          "AC-064",
+          "AC-065",
+          "AC-066",
+          "AC-069",
+          "AC-070",
+          "AC-071",
+          "AC-072",
+          "AC-077"
+        ],
+        "train_s": 0.014258626000810182,
+        "train_sha256": "8889b2b65488e2011ebc0f46c244d087b66bc71a99dcbce37200fc06f3fb6bf2"
+      }
+    ],
+    "case_id": "AC-077",
+    "evaluator": "vote",
+    "load_s": {
+      "rules": 0.04157679599666153
+    },
+    "phase": "completed",
+    "prediction_s": 0.20813351901597343,
+    "rss_peak_mib": 137.65234375,
+    "training_s": 0.06329387300138478
+  },
+  "repeated_probabilities_identical": true,
+  "tests": 64
+}

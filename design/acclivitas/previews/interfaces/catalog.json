@@ -1,0 +1,463 @@
+[
+  {
+    "id": "boas-vindas",
+    "title": "Boas-vindas · proposta A",
+    "group": "Fluxo atualizado",
+    "src": "interfaces/boas-vindas.png",
+    "kind": "novo",
+    "description": "Recepção azul com Liva e entrada para estudar sem conta.",
+    "scene": "welcome"
+  },
+  {
+    "id": "idiomas-novo",
+    "title": "Idiomas · seu mundo, mais perto",
+    "group": "Idiomas",
+    "src": "learning/idiomas.png",
+    "kind": "novo",
+    "description": "Inglês e espanhol, escolha de nível, próximo passo e capítulos com identidade própria.",
+    "scene": "languages"
+  },
+  {
+    "id": "unidade-novo",
+    "title": "Unidade · uma conversa de cada vez",
+    "group": "Idiomas",
+    "src": "learning/unidade.png",
+    "kind": "novo",
+    "description": "Explicação recolhível, sequência de quatro lições e checkpoint. Progresso ilustrativo, sem alteração no APK.",
+    "scene": "unit"
+  },
+  {
+    "id": "pausa",
+    "title": "Pausa automática · painel inteiro",
+    "group": "Fluxo atualizado",
+    "src": "interfaces/pausa.png",
+    "kind": "novo",
+    "description": "A mão se expande e diminui. A mensagem aparece automaticamente; o painel branco alcança a borda inferior.",
+    "scene": "restriction"
+  },
+  {
+    "id": "atividade-direta",
+    "title": "Atividade · uma conversa começa",
+    "group": "Fluxo atualizado",
+    "src": "interfaces/atividade-direta.png",
+    "kind": "novo",
+    "description": "Cenário azul, diálogo com Liva, alternativas com relevo e ação fixa. A prévia executa uma lição de cinco atividades com correções e resultado calculado.",
+    "scene": "study"
+  },
+  {
+    "id": "escuta-novo",
+    "title": "Escuta · ouvir ou ler",
+    "group": "Atividades",
+    "src": "learning/escuta.png",
+    "kind": "novo",
+    "description": "Voz local quando disponível, com alternativa em texto que mantém a atividade acessível."
+  },
+  {
+    "id": "lacuna-novo",
+    "title": "Lacuna · complete a conversa",
+    "group": "Atividades",
+    "src": "learning/lacuna.png",
+    "kind": "novo",
+    "description": "Banco de expressões, frase em contexto e preenchimento digitado ou por seleção."
+  },
+  {
+    "id": "escrita-novo",
+    "title": "Escrita · suas próprias respostas",
+    "group": "Atividades",
+    "src": "learning/escrita.png",
+    "kind": "novo",
+    "description": "Resposta digitada com instrução, contexto e confirmação."
+  },
+  {
+    "id": "fala-digitada-novo",
+    "title": "Fala · alternativa digitada da prévia",
+    "group": "Atividades",
+    "src": "learning/fala-digitada.png",
+    "kind": "novo",
+    "description": "Composição para repetição de frases. Nesta prévia de navegador, a prática é digitada, sem gravação."
+  },
+  {
+    "id": "acerto-novo",
+    "title": "Acerto · conexão feita",
+    "group": "Atividades",
+    "src": "learning/acerto.png",
+    "kind": "novo",
+    "description": "Liva faz joinha; acerto explícito, resposta e explicação acessível."
+  },
+  {
+    "id": "revisao-resposta-novo",
+    "title": "Correção · um detalhe para lembrar",
+    "group": "Atividades",
+    "src": "learning/revisao-resposta.png",
+    "kind": "novo",
+    "description": "Gesto de revisão, comparação com a resposta correta e explicação, sem punição visual."
+  },
+  {
+    "id": "resultado-novo",
+    "title": "Resultado · mais um passo",
+    "group": "Atividades",
+    "src": "learning/resultado.png",
+    "kind": "novo",
+    "description": "Resultado calculado da sessão de demonstração, revisão das explicações e continuidade."
+  },
+  {
+    "id": "hoje",
+    "title": "Hoje · próxima lição e saldo",
+    "group": "Painel e controle",
+    "src": "../../../docs/evidencias-0.7.0/telas/hoje.png",
+    "kind": "atual",
+    "description": "Painel da versão atual, com saldo e aprendizado separados."
+  },
+  {
+    "id": "trilha",
+    "title": "Idiomas · visão da trilha",
+    "group": "Idiomas",
+    "src": "../../../docs/evidencias-0.7.0/telas/trilha.png",
+    "kind": "atual",
+    "description": "Escolha do curso e continuidade da aprendizagem."
+  },
+  {
+    "id": "unidades-recolhidas",
+    "title": "Unidades recolhidas",
+    "group": "Idiomas",
+    "src": "../../../docs/evidencias-0.7.0/telas/unidades-recolhidas.png",
+    "kind": "atual",
+    "description": "A trilha prioriza a próxima etapa sem abrir todas as unidades."
+  },
+  {
+    "id": "unidade-ampliada",
+    "title": "Unidade ampliada",
+    "group": "Idiomas",
+    "src": "../../../docs/evidencias-0.7.0/telas/unidade-ampliada.png",
+    "kind": "atual",
+    "description": "Explicação, lições e checkpoint da unidade selecionada."
+  },
+  {
+    "id": "ingles-b1",
+    "title": "Inglês · B1",
+    "group": "Idiomas",
+    "src": "../../../docs/evidencias-0.7.0/telas/ingles-b1.png",
+    "kind": "atual",
+    "description": "Curso intermediário com atividades no idioma estudado."
+  },
+  {
+    "id": "ingles-ajuda",
+    "title": "Ajuda contextual em português",
+    "group": "Idiomas",
+    "src": "../../../docs/evidencias-0.7.0/telas/ingles-ajuda.png",
+    "kind": "atual",
+    "description": "Apoio durante uma atividade de inglês."
+  },
+  {
+    "id": "ingles-b2-fontes",
+    "title": "Inglês · objetivos e fontes",
+    "group": "Idiomas",
+    "src": "../../../docs/evidencias-0.7.0/telas/ingles-b2-fontes.png",
+    "kind": "atual",
+    "description": "Objetivo comunicativo e referências do conteúdo."
+  },
+  {
+    "id": "ingles-b2-producao",
+    "title": "Inglês · produção aberta",
+    "group": "Atividades",
+    "src": "../../../docs/evidencias-0.7.0/telas/ingles-b2-producao.png",
+    "kind": "atual",
+    "description": "Produção opcional e autoavaliação, sem bônus por esta atividade."
+  },
+  {
+    "id": "ingles-anterior",
+    "title": "Curso anterior de inglês",
+    "group": "Idiomas",
+    "src": "../../../docs/evidencias-0.7.0/telas/ingles-anterior.png",
+    "kind": "atual",
+    "description": "Trilha anterior preservada junto com seu histórico."
+  },
+  {
+    "id": "espanhol-b2",
+    "title": "Espanhol · B2",
+    "group": "Idiomas",
+    "src": "../../../docs/evidencias-0.7.0/telas/espanhol-b2.png",
+    "kind": "atual",
+    "description": "Continuidade do curso de espanhol."
+  },
+  {
+    "id": "espanhol-producao",
+    "title": "Espanhol · produção aberta",
+    "group": "Atividades",
+    "src": "../../../docs/evidencias-0.7.0/telas/espanhol-producao.png",
+    "kind": "atual",
+    "description": "Proposta de produção e autoavaliação."
+  },
+  {
+    "id": "questao",
+    "title": "Atividade · alternativas",
+    "group": "Atividades",
+    "src": "../../../docs/evidencias-0.7.0/telas/questao.png",
+    "kind": "atual",
+    "description": "Seleção de resposta com confirmação."
+  },
+  {
+    "id": "correcao-acerto",
+    "title": "Correção · acerto",
+    "group": "Atividades",
+    "src": "../../../docs/evidencias-0.7.0/telas/correcao-acerto.png",
+    "kind": "atual",
+    "description": "Joinha da Liva e explicação da resposta."
+  },
+  {
+    "id": "correcao-erro",
+    "title": "Correção · aprender com o erro",
+    "group": "Atividades",
+    "src": "../../../docs/evidencias-0.7.0/telas/correcao-erro.png",
+    "kind": "atual",
+    "description": "Gesto e explicação, sem linguagem de culpa."
+  },
+  {
+    "id": "fala-substituida",
+    "title": "Alternativa à fala",
+    "group": "Atividades",
+    "src": "../../../docs/evidencias-0.7.0/telas/fala-substituida.png",
+    "kind": "atual",
+    "description": "Atividade equivalente quando não é possível falar."
+  },
+  {
+    "id": "escolha-de-sessao",
+    "title": "Opções de estudo manual",
+    "group": "Atividades",
+    "src": "../../../docs/evidencias-0.7.0/telas/escolha-de-sessao.png",
+    "kind": "atual",
+    "description": "Tela da versão atual para estudo iniciado manualmente; não é uma etapa do novo atalho de bloqueio."
+  },
+  {
+    "id": "resultado",
+    "title": "Resultado da sessão",
+    "group": "Atividades",
+    "src": "../../../docs/evidencias-0.7.0/telas/resultado.png",
+    "kind": "atual",
+    "description": "Resumo de aprendizagem e eventual bônus."
+  },
+  {
+    "id": "resultado-explicacoes",
+    "title": "Revisar respostas e explicações",
+    "group": "Atividades",
+    "src": "../../../docs/evidencias-0.7.0/telas/resultado-explicacoes.png",
+    "kind": "atual",
+    "description": "Histórico de conteúdo disponível após concluir."
+  },
+  {
+    "id": "baralhos",
+    "title": "Meus baralhos",
+    "group": "Anki",
+    "src": "../../../docs/evidencias-0.7.0/telas/baralhos.png",
+    "kind": "atual",
+    "description": "Biblioteca local de conteúdo importado."
+  },
+  {
+    "id": "previa-anki",
+    "title": "Prévia de importação Anki",
+    "group": "Anki",
+    "src": "../../../docs/evidencias-0.7.0/telas/previa-anki.png",
+    "kind": "atual",
+    "description": "Exemplos, quantidade e escolha do modo de avaliação."
+  },
+  {
+    "id": "perfil",
+    "title": "Perfil local",
+    "group": "Perfil",
+    "src": "../../../docs/evidencias-0.7.0/telas/perfil.png",
+    "kind": "atual",
+    "description": "Identidade e preferências, separadas do modo de tempo."
+  },
+  {
+    "id": "ativacao",
+    "title": "Ativação guiada",
+    "group": "Painel e controle",
+    "src": "../../../docs/evidencias-0.7.0/telas/ativacao.png",
+    "kind": "atual",
+    "description": "Configuração opcional da acessibilidade."
+  },
+  {
+    "id": "escuro-hoje",
+    "title": "Tema escuro · Hoje",
+    "group": "Aparência e acessibilidade",
+    "src": "../../../docs/evidencias-0.7.0/telas/escuro-hoje.png",
+    "kind": "atual",
+    "description": "Captura do tema escuro da versão atual."
+  },
+  {
+    "id": "escuro-trilha",
+    "title": "Tema escuro · trilha",
+    "group": "Aparência e acessibilidade",
+    "src": "../../../docs/evidencias-0.7.0/telas/escuro-trilha.png",
+    "kind": "atual",
+    "description": "Leitura da trilha em tema escuro."
+  },
+  {
+    "id": "texto200-hoje",
+    "title": "Texto ampliado · Hoje",
+    "group": "Aparência e acessibilidade",
+    "src": "../../../docs/evidencias-0.7.0/telas/texto200-hoje.png",
+    "kind": "atual",
+    "description": "Renderização da versão atual com texto ampliado."
+  },
+  {
+    "id": "texto200-perfil",
+    "title": "Texto ampliado · perfil",
+    "group": "Aparência e acessibilidade",
+    "src": "../../../docs/evidencias-0.7.0/telas/texto200-perfil.png",
+    "kind": "atual",
+    "description": "Adaptação do perfil ao texto ampliado."
+  },
+  {
+    "id": "texto200-questao",
+    "title": "Texto ampliado · atividade",
+    "group": "Aparência e acessibilidade",
+    "src": "../../../docs/evidencias-0.7.0/telas/texto200-questao.png",
+    "kind": "atual",
+    "description": "Enunciado e controles com texto ampliado."
+  },
+  {
+    "id": "personalizacao",
+    "title": "Personalizar nome e avatar",
+    "group": "Perfil",
+    "src": "interfaces/personalizacao.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "objetivos",
+    "title": "Objetivos de aprendizagem",
+    "group": "Perfil",
+    "src": "interfaces/objetivos.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "privacidade",
+    "title": "Privacidade e dados",
+    "group": "Perfil",
+    "src": "interfaces/privacidade.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "historico",
+    "title": "Histórico de estudos",
+    "group": "Perfil",
+    "src": "interfaces/historico.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "anki-detalhes",
+    "title": "Detalhes e respostas aceitas",
+    "group": "Anki",
+    "src": "interfaces/anki-detalhes.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "anki-download",
+    "title": "Download · estado em andamento",
+    "group": "Anki",
+    "src": "interfaces/anki-download.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "anki-falha",
+    "title": "Download · recuperação de falha",
+    "group": "Anki",
+    "src": "interfaces/anki-falha.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "selecionar-apps",
+    "title": "Selecionar aplicativos",
+    "group": "Painel e controle",
+    "src": "interfaces/selecionar-apps.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "consentimento",
+    "title": "Consentimento da acessibilidade",
+    "group": "Painel e controle",
+    "src": "interfaces/consentimento.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "ajuda-ativacao",
+    "title": "Ajuda para ativar o acesso",
+    "group": "Painel e controle",
+    "src": "interfaces/ajuda-ativacao.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "controle-normal",
+    "title": "Modo de tempo Normal",
+    "group": "Painel e controle",
+    "src": "interfaces/controle-normal.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "controle-demo",
+    "title": "Modo de tempo Demonstração",
+    "group": "Painel e controle",
+    "src": "interfaces/controle-demo.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "horario-foco",
+    "title": "Horário de foco",
+    "group": "Painel e controle",
+    "src": "interfaces/horario-foco.png",
+    "kind": "estudo",
+    "description": "Estudo visual complementar do painel de design. Dados ilustrativos; não é uma nova captura do APK."
+  },
+  {
+    "id": "login-futuro",
+    "title": "Login opcional",
+    "group": "Conceitos futuros",
+    "src": "interfaces/login-futuro.png",
+    "kind": "futuro",
+    "description": "Conceito de evolução: não existe login, sincronização de conta, amigos ou ranking no APK atual."
+  },
+  {
+    "id": "cadastro-futuro",
+    "title": "Criar conta",
+    "group": "Conceitos futuros",
+    "src": "interfaces/cadastro-futuro.png",
+    "kind": "futuro",
+    "description": "Conceito de evolução: não existe login, sincronização de conta, amigos ou ranking no APK atual."
+  },
+  {
+    "id": "recuperacao-futura",
+    "title": "Recuperar acesso",
+    "group": "Conceitos futuros",
+    "src": "interfaces/recuperacao-futura.png",
+    "kind": "futuro",
+    "description": "Conceito de evolução: não existe login, sincronização de conta, amigos ou ranking no APK atual."
+  },
+  {
+    "id": "ranking-futuro",
+    "title": "Ranking de amigos",
+    "group": "Conceitos futuros",
+    "src": "interfaces/ranking-futuro.png",
+    "kind": "futuro",
+    "description": "Conceito de evolução: não existe login, sincronização de conta, amigos ou ranking no APK atual."
+  },
+  {
+    "id": "convites-futuros",
+    "title": "Convites e solicitações",
+    "group": "Conceitos futuros",
+    "src": "interfaces/convites-futuros.png",
+    "kind": "futuro",
+    "description": "Conceito de evolução: não existe login, sincronização de conta, amigos ou ranking no APK atual."
+  }
+]

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.pausa.ui.LocalSpeechTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-06T11:37:33.232Z" hostname="CIty-fedora" time="0.093">
+  <properties/>
+  <testcase name="missing local English model offers typed fallback without a model download" classname="br.com.pausa.ui.LocalSpeechTest" time="0.033"/>
+  <testcase name="only final transcription is emitted once and old recognizer callbacks are ignored" classname="br.com.pausa.ui.LocalSpeechTest" time="0.027"/>
+  <testcase name="no local recognizer means typed fallback without a remote recognizer" classname="br.com.pausa.ui.LocalSpeechTest" time="0.016"/>
+  <testcase name="silence model and microphone errors do not emit an answer and allow retry" classname="br.com.pausa.ui.LocalSpeechTest" time="0.017"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

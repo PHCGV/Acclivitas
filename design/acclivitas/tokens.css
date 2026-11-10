@@ -1,0 +1,14 @@
+@font-face{font-family:Bricolage;src:url('assets/fonts/bricolagegrotesque.woff2') format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Source Sans;src:url('assets/fonts/sourcesans3.ttf') format('truetype');font-weight:200 900;font-display:swap}
+@font-face{font-family:Noto JP;src:url('assets/fonts/notosansjp.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{
+  --blue:#2074BA;--red:#EE1D23;--white:#FFFFFF;
+  --ink:#182B3A;--muted:#526778;--line:#C5D1DC;--control-line:#7B8B99;--blue-ink:#195F99;
+  --paper:#F4F7FA;--blue-soft:#EAF3FA;--red-soft:#FFF0EF;
+  --error:#A61B2B;--success:#156647;--success-soft:#E8F4ED;
+  --display:Bricolage,'Arial',sans-serif;--body:'Source Sans','Arial',sans-serif;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;
+  --space-5:20px;--space-6:24px;--space-8:32px;--space-12:48px;
+  --radius-control:14px;--radius-card:22px;--radius-large:32px;
+  --duration-fast:160ms;--duration-feedback:240ms;--ease:cubic-bezier(.2,0,0,1);
+}

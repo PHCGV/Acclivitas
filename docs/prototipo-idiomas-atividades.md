@@ -1,0 +1,62 @@
+# Acclivitas — idiomas e atividades na direção A
+
+07/11/2026. Entrega de preview visual e navegável. A proposta A da boas-vindas aprovada pelo usuário orienta a continuação do fluxo. Não modifica código Android, APK, banco, saldo ou permissões.
+
+## Referências e decisões
+
+- [Mimo — aplicativo oficial](https://mimo.org/mimo-coding-app): referência para exercícios curtos, currículo organizado e feedback imediato. Não foram reutilizados telas, personagens, cores ou assets do Mimo.
+- [Duolingo — explicação oficial da trilha](https://blog.duolingo.com/new-duolingo-home-screen-design/): referência para próximo passo inequívoco, unidades menores e revisão acessível. O caminho serpenteado, a cor verde, a coruja, vidas e moedas não foram reproduzidos.
+- [Vídeo de Breeje Anadkat enviado pelo usuário](https://x.com/BreejeAnadkat/status/2119040284088787421): composição já inspecionada na pesquisa anterior; cenários expressivos, foco central estável e entrada coordenada. Nesta consulta, o perfil e a publicação responderam 403. Nenhum vídeo adicional foi inspecionado nesta etapa. Não foram inferidas técnicas internas do autor a partir dos agregadores encontrados na pesquisa.
+
+**Sistema visual:** azul #2074BA como cenário, vermelho #EE1D23 em pequenos acentos e branco #FFFFFF nas superfícies de leitura e resposta. Tinta #182B3A, apoio #526778 e azul claro #EAF3FA completam os papéis. Bricolage Grotesque para títulos e expressões; Source Sans 3 para leitura, instruções e controles. Cores semânticas existentes continuam identificando acerto/revisão, acompanhadas por palavras e símbolos.
+
+**Assinatura própria:** janelas de conversa. A expressão Hello/Hola aparece em uma superfície inclinada junto à Liva no curso; durante a atividade, a janela se estabiliza e contém a conversa que precisa ser compreendida. A personagem permanece azul e sem faixa vermelha. Sua pose muda no acerto, na revisão, na escuta e na conclusão.
+
+```text
+Idiomas                         Atividade
+┌ Azul: título + Hello + Liva ┐ ┌ Azul: progresso + pergunta ┐
+└────────────────────────────┘ │ Liva + janela de conversa  │
+┌ Branco: idioma + nível      ┐ └────────────────────────────┘
+│ Unidade + próximas etapas  │ ┌ Branco: respostas + pista   ┐
+│ Continuar lição            │ │ Confirmação estável        │
+│ Revisão separada           │ │ Correção e explicação      │
+└────────────────────────────┘ └────────────────────────────┘
+```
+
+A composição de atividades foi revisada após a primeira captura: ampliou-se o cenário azul e criou-se a superfície branca contínua, aproximando o estudo da boas-vindas sem manter uma lista de campos neutros.
+
+## O que funciona na prévia
+
+Abra [a galeria](../design/acclivitas/previews/todas-as-interfaces.html) ou [o protótipo](../design/acclivitas/previews/welcome-motion-prototype.html) e use **Explorar idiomas** / **Experimentar atividades**.
+
+- Boas-vindas → idiomas, sem nova confirmação da escolha já feita. Pausa → primeira atividade em um toque.
+- Inglês e espanhol; seleção A1, A2, B1 e B2; unidade, explicação recolhível, quatro lições e checkpoint representados visualmente.
+- Lição demonstrativa com cinco atividades, conteúdo autoral já presente no projeto e explicações originais. Há uma amostra da primeira lição de cada nível/idioma; não é o curso inteiro no navegador.
+- Alternativas em duas colunas para respostas curtas e uma coluna para textos longos; lacunas com banco de expressões; escrita; escuta com texto equivalente; fala com alternativa digitada explicitamente identificada.
+- Conferência por alternativa ou texto normalizado; cada resposta é registrada uma vez em memória. Continuar mantém a explicação da questão anterior disponível antes do avanço. Resultado calculado a partir das cinco respostas, meta de quatro acertos, revisão das explicações e tentativa nova.
+- O avanço da trilha é ilustrativo (uma lição concluída), separado do resultado calculado da sessão. Não há persistência, revisão espaçada, bônus ou retorno real à rede nesta prévia.
+- A reprodução só usa uma voz local disponível no navegador, após toque. Sem voz ou em falha, mostra texto; não usa voz remota nem pede microfone. A fala é digitada, sem transcrição ou nota fonética. Isso não substitui os recursos Android já implementados.
+- Entrada breve das janelas, gesto único da Liva e reação na correção/conclusão. Sem movimentos contínuos durante a leitura. Respostas e navegação não aguardam callbacks de animação. Preferência de movimento reduzido e controle local continuam ativos.
+
+As APIs do navegador foram conferidas em [getVoices](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/getVoices) e [localService](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisVoice/localService). Sua disponibilidade depende do navegador e das vozes instaladas. Não há garantia de áudio em todos os computadores.
+
+## Materiais
+
+- [Visão geral](../design/acclivitas/previews/learning/visao-geral.png).
+- [Vídeo dos novos idiomas e atividades](../design/acclivitas/previews/learning/idiomas-e-atividades.mp4): montagem da navegação, com respostas abreviadas para exibição; não representa o tempo de uma lição.
+- [Galeria de 57 telas](../design/acclivitas/previews/todas-as-interfaces.html): 12 estados visuais atualizados (cinco interativos), 27 capturas renderizadas do APK, 13 estudos complementares e cinco conceitos futuros. Login, ranking e convites continuam identificados como futuros.
+- [Pacote completo](../design/acclivitas/preview-completo-proposta-A.zip): extraia antes de abrir a galeria; inclui fontes, imagens, scripts e vídeo.
+
+Arquivos de implementação da prévia: `welcome-motion-prototype.html`, `welcome-motion-prototype.js`, `learning-prototype.css` e `learning-content.js`. Conteúdo extraído dos cursos autorais existentes; não altera seus arquivos originais. A organização anterior A/B/C da abertura é mantida para consulta, mas o novo trabalho continua a direção A selecionada. As novas telas não introduzem outras propostas concorrentes.
+
+## Verificação e limites
+
+[Relatório das atividades](../design/acclivitas/previews/learning/verificacao.json) e [relatório da galeria](../design/acclivitas/previews/learning/verificacao-galeria.json). Inspeção com Chromium local e revisão visual das capturas:
+
+- Troca de idioma e dos quatro níveis; unidade, ajuda e início da lição.
+- Cinco formatos; acerto e erro; explicações; resultado real de 4/5; normalização de texto; resposta repetida ignorada.
+- Escuta sem voz local apresenta texto; falha técnica não registra erro de resposta.
+- Pausa mantém mensagem automática, ausência de botão de revelação, painel branco até a base e uma ação até a primeira atividade.
+- Layout em 320, 360 e 412 px; botões de confirmação/continuidade visíveis; redução de movimento do sistema; ampliação das 57 telas; busca/filtros; Escape com foco na prévia incorporada; ausência de erros JavaScript e falhas de arquivos nos percursos verificados.
+
+Não houve validação física no Android, medição de frames no aparelho, teste com TalkBack real ou certificação pedagógica nesta entrega. O APK permanece inalterado.
