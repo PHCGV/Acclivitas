@@ -189,7 +189,7 @@ test('attempts are isolated by language, level and session origin', async () => 
     await leaveWith(page, 'Descartar tentativa');
     await phone(page).locator('.resume-card [data-resume]').click();
     assert.deepEqual(await position(page), { activity: 2, answered: 1, feedback: false });
-    assert.match(await phone(page).locator('.lesson-context').textContent(), /Inglês · A1.*Uma conversa começa/);
+    assert.match(await phone(page).locator('.lesson-context').textContent(), /Inglês · A1.*Lição 1/); // rótulo fictício "Uma conversa começa" substituído pela etapa real
     assert.equal((await storedKeys(page)).filter(key => key.endsWith(':path')).length, 2);
     assert.deepEqual(errors, []);
   } finally { await context.close(); }
