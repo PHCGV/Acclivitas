@@ -196,12 +196,13 @@ test('progress is kept per language and level, survives reload, and tampered rec
     await reload(page);
     assert.deepEqual(await routeStates(page), states(1));
 
-    // Painel Hoje mostra a mesma próxima etapa, sem valores fixos.
-    await phone(page).locator('.learning-nav [data-open="dashboard"]').click();
+    // Painel Hoje mostra a mesma próxima etapa, sem valores fixos. (Incremento 3: a ação do Hoje abre a etapa
+    // diretamente — coberto em learning-navigation.cjs —, então a volta a Idiomas usa a navegação única.)
+    await phone(page).locator('#app-nav [data-nav="dashboard"]').click();
     assert.match(await phone(page).locator('.course-strip').textContent(), /INGLÊS · A1.*1 de 5 etapas/);
     assert.equal(await phone(page).locator('.progress-marks').getAttribute('aria-label'), '1 de cinco etapas concluídas');
-    assert.equal((await phone(page).locator('.next [data-start]').textContent()).trim(), 'Continuar com a Lição 2↗');
-    await phone(page).locator('.next [data-start]').click();
+    assert.equal((await phone(page).locator('.next [data-begin]').textContent()).trim(), 'Continuar com a Lição 2');
+    await phone(page).locator('#app-nav [data-nav="languages"]').click();
 
     for (const [lang, level] of [['es', 'A1'], ['en', 'B1'], ['en', 'B2'], ['es', 'B1']]) {
       await phone(page).locator(`[data-course-language="${lang}"]`).click();
