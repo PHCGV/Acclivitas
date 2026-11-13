@@ -15,3 +15,8 @@ core.*
 __pycache__/
 .pytest_cache/
 bench/.venv/
+
+# Native TTS dependencies and generated model bundles
+ios/LocalTTS/Vendor/
+ios/LocalTTS/Sources/AcclivitasTTS/Resources/tts/
+ios/LocalTTS/.build/

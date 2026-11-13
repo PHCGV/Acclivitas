@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "runtimeVersion": "1.12.32",
+  "runtime": {
+    "android": {
+      "name": "sherpa-onnx-1.12.32.aar",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.32/sherpa-onnx-1.12.32.aar",
+      "sha256": "43450d480eda70de929be82711851e8e91d82ea640f7d2296c1f6526fd792cad"
+    },
+    "ios": {
+      "name": "sherpa-onnx-v1.12.32-ios.tar.bz2",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.32/sherpa-onnx-v1.12.32-ios.tar.bz2",
+      "sha256": "ba140ea523ea8cd01fdddc53f18776a47383ba4114932d0347b6fca76fc08a16"
+    },
+    "macos": {
+      "name": "sherpa-onnx-v1.12.32-osx-arm64-shared.tar.bz2",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.32/sherpa-onnx-v1.12.32-osx-arm64-shared.tar.bz2",
+      "sha256": "f688ab769363f7e71a308c222dbac27e7ffc1f716e9dfa94b53242b70fdba08d"
+    }
+  },
+  "voices": [
+    {
+      "language": "en",
+      "locale": "en-US",
+      "id": "en_US-ljspeech-medium",
+      "directory": "vits-piper-en_US-ljspeech-medium",
+      "model": "en_US-ljspeech-medium.onnx",
+      "speaker": 0,
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-ljspeech-medium.tar.bz2",
+      "sha256": "3dfb4b759d8be032a4903a9538d128b0fda2a06ab1de6cbc2d93a97e2dd83dba"
+    },
+    {
+      "language": "es",
+      "locale": "es-ES",
+      "id": "es_ES-carlfm-x_low",
+      "directory": "vits-piper-es_ES-carlfm-x_low",
+      "model": "es_ES-carlfm-x_low.onnx",
+      "speaker": 0,
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_ES-carlfm-x_low.tar.bz2",
+      "sha256": "15585c5add2ab1915ce69e8c966c7c9fb0b6afb21f9b92f18110fda5a4787f99"
+    }
+  ]
+}

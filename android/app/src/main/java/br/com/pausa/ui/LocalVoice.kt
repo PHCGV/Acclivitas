@@ -5,10 +5,8 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
-import android.os.Handler
-import android.os.Looper
 import android.speech.*
-import android.speech.tts.TextToSpeech
+import br.com.pausa.tts.PiperSpeech
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.material3.*
@@ -91,7 +89,8 @@ internal class LocalSpeech(private val context: android.content.Context, private
     var voiceReady by remember(language,localeTag) { mutableStateOf(false) }
     var voiceChecked by remember(language,localeTag) {mutableStateOf(false)}
     var voiceName by remember(language,localeTag) {mutableStateOf("")}
-    var tts by remember { mutableStateOf<TextToSpeech?>(null) }
+    var tts by remember { mutableStateOf<PiperSpeech?>(null) }
+    var audioBusy by remember(reference,language) { mutableStateOf(false) }
     val speech=remember(language,localeTag) { LocalSpeech(context,{currentTranscript(it)},{status=it},{currentState(it)},language,localeTag) }
     LaunchedEffect(voiceReady,voiceChecked) {if(voiceChecked) onAvailability(voiceReady)}
     val permission=rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
@@ -99,32 +98,33 @@ internal class LocalSpeech(private val context: android.content.Context, private
     }
     DisposableEffect(language,localeTag) {
         var active=true
-        val engine=TextToSpeech(context) { code -> Handler(Looper.getMainLooper()).post {
-            if(!active) return@post
-            if(code==TextToSpeech.SUCCESS) {
-                val voice=tts?.voices?.filter { it.locale.language==language && !it.isNetworkConnectionRequired }?.sortedWith(compareBy({if(it.locale.toLanguageTag().equals(preferredTag,true)) 0 else 1},{it.locale.toLanguageTag()}))?.firstOrNull()
-                if(voice!=null) { voiceReady=tts?.setVoice(voice)==TextToSpeech.SUCCESS;voiceName=voice.locale.getDisplayName(Locale.forLanguageTag("pt-BR")) }
-            }
-            voiceChecked=true
-            if(!voiceReady) currentState(VoiceState.UNAVAILABLE)
-        } }
+        val engine=PiperSpeech(context,language,preferredTag)
         tts=engine
-        engine.setOnUtteranceProgressListener(object: android.speech.tts.UtteranceProgressListener() {
-            override fun onStart(id: String?) {Handler(Looper.getMainLooper()).post {if(active) currentState(VoiceState.PLAYING)}}
-            override fun onDone(id: String?) {Handler(Looper.getMainLooper()).post {if(active) currentState(VoiceState.IDLE)}}
-            @Deprecated("Platform callback") override fun onError(id: String?) {Handler(Looper.getMainLooper()).post {if(active) {voiceReady=false;currentState(VoiceState.UNAVAILABLE)}}}
-        })
-        val observer=LifecycleEventObserver { _,event -> if(event==Lifecycle.Event.ON_STOP) {engine.stop();speech.close()} }
+        engine.prepare { ready,name ->
+            if(active) {
+                voiceReady=ready;voiceName=name;voiceChecked=true
+                if(!ready) currentState(VoiceState.UNAVAILABLE)
+            }
+        }
+        val observer=LifecycleEventObserver { _,event -> if(event==Lifecycle.Event.ON_STOP) {engine.stop();audioBusy=false;speech.close();currentState(VoiceState.IDLE)} }
         owner.lifecycle.addObserver(observer)
-        onDispose { active=false;owner.lifecycle.removeObserver(observer);speech.close();engine.stop();engine.shutdown();tts=null }
+        onDispose { active=false;owner.lifecycle.removeObserver(observer);speech.close();engine.close();tts=null }
     }
     DisposableEffect(reference,allowRecording,language,localeTag) { onDispose {speech.close();tts?.stop()} }
-    if(voiceReady) OutlinedButton(onClick={currentState(VoiceState.PLAYING);tts?.speak(reference,TextToSpeech.QUEUE_FLUSH,null,"pausa-reference")}) { Text("Ouvir referência offline") }
+    if(voiceReady) OutlinedButton(onClick={
+        if(audioBusy) {tts?.stop();audioBusy=false;currentState(VoiceState.IDLE)} else {
+        audioBusy=true;currentState(VoiceState.PROCESSING)
+        tts?.speak(reference,onStarted={currentState(VoiceState.PLAYING)},
+            onDone={audioBusy=false;currentState(VoiceState.IDLE)},
+            onError={audioBusy=false;voiceReady=false;currentState(VoiceState.UNAVAILABLE)})
+        }
+    }) { Text(if(audioBusy) "Parar áudio" else "Ouvir referência offline") }
     else Text(if(voiceChecked) "Voz offline de ${StudyLanguage.from(language).label.lowercase()} indisponível. Use a referência escrita." else "Preparando voz local…",color=Muted)
     if(voiceReady) Text("Voz local: $voiceName",color=Muted)
     if(allowRecording || voiceChecked && !voiceReady) Text(reference)
     if(allowRecording) {
         OutlinedButton(onClick={
+            tts?.stop();audioBusy=false
             if(ContextCompat.checkSelfPermission(context,Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED) {currentState(VoiceState.RECORDING);speech.start()}
             else permission.launch(Manifest.permission.RECORD_AUDIO)
         }) {Text("Gravar frase no aparelho")}

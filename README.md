@@ -1,5 +1,7 @@
 # Acclivitas 0.8.0 — protótipo Android
 
+Na branch `tts`, a base Piper offline substitui a voz do sistema nas atividades Android e fornece um pacote Swift para a futura interface iOS. Antes de compilar esta branch, prepare os modelos: `python3 tools/prepare-tts.py --platform android` (ou `ios`). Consulte [integração, testes e pendências móveis](docs/tts-offline.md). Os APKs anteriores em `artifacts/` não contêm essa mudança.
+
 Aplicativo de aprendizagem de idiomas e uso consciente de redes sociais, com cursos de inglês e espanhol A1–B2 e baralhos Anki. Kotlin, Compose, Room e regras locais de saldo/foco. Android 10 ou superior. A busca no AnkiWeb precisa de internet; curso, revisões e baralhos importados funcionam offline.
 
 ## Entrega e atualização

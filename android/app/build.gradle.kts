@@ -15,8 +15,20 @@ val unpackZstd by tasks.registering(Sync::class) {
 }
 tasks.named("preBuild").configure { dependsOn(unpackZstd) }
 
+val verifyOfflineTts by tasks.registering {
+    doLast {
+        check(rootProject.file("../.tooling/tts/runtime/android/sherpa-onnx-1.12.32.aar").isFile &&
+            rootProject.file("../.tooling/tts/android-assets/tts/catalog.json").isFile) {
+            "Prepare o TTS offline na raiz: python3 tools/prepare-tts.py --platform android"
+        }
+    }
+}
+tasks.named("preBuild").configure { dependsOn(verifyOfflineTts) }
+
 android {
     namespace = "br.com.pausa"
+    sourceSets.getByName("main").assets.srcDir(rootProject.file("../.tooling/tts/android-assets"))
+    androidResources { noCompress += "onnx" }
     sourceSets.getByName("main").jniLibs.srcDir(layout.buildDirectory.dir("generated/zstd/jni"))
     compileSdk = 36
     defaultConfig {
@@ -45,6 +57,7 @@ android {
 ksp { arg("room.schemaLocation", "$projectDir/schemas") }
 
 dependencies {
+    implementation(files(rootProject.file("../.tooling/tts/runtime/android/sherpa-onnx-1.12.32.aar")))
     implementation(project(":core"))
     zstdAndroid("com.github.luben:zstd-jni:1.5.7-25@aar")
     implementation(files(unpackZstd.map { it.destinationDir.resolve("classes.jar") }))
