@@ -6,7 +6,7 @@ import subprocess
 import sys
 import time
 from pathlib import Path
-from .domain import dumps, digest, parse_judgment
+from .domain import VERDICTS, dumps, digest, parse_judgment
 from .prompts import conversation_input
 
 PREFIX = "BENCH_EVENT "
@@ -14,6 +14,17 @@ PREFIX = "BENCH_EVENT "
 
 def emit(type, **values):
     print(PREFIX + dumps(dict(type=type, **values)), flush=True)
+
+
+def parse_output(raw, output_kind):
+    if output_kind != "verdict_only":
+        return parse_judgment(raw)
+    if len(raw) > 16000:
+        raise ValueError("Saída grande demais.")
+    label = json.loads(raw)
+    if label not in VERDICTS:
+        raise ValueError("Parecer fora dos quatro rótulos.")
+    return {"parecer": label}
 
 
 def rules(cases, command):
@@ -28,7 +39,7 @@ def rules(cases, command):
             emit("phase", phase="evaluating", evaluator="rules", case_id=case["id"], version=case["version"])
             encode = lambda value: base64.b64encode(value.encode()).decode()
             line = "\t".join([encode("course:bench:"+case["id"]), encode(case["reference"]), encode(case["answer"]),
-                              encode("TEXT"), ",".join(encode(v) for v in case["accepted"])])
+                              encode("TEXT"), ",".join(encode(v) for v in case["accepted"])]+([encode(case["language"])] if "language" in case else []))
             start = time.perf_counter()
             process.stdin.write(line+"\n")
             process.stdin.flush()
@@ -74,7 +85,7 @@ def gemma(cases, path, config, cache, prompt_spec, audit_path):
                     response = conversation.send_message(request["message"], response_format=litert_lm.ResponseFormat.json(schema) if schema else None)
                     raw = "".join(p.get("text", "") for p in response.get("content", []) if p.get("type") == "text")
                 try:
-                    output = parse_judgment(raw)
+                    output = parse_output(raw, prompt_spec.get("output_kind"))
                 except ValueError as error:
                     emit("result", case_id=case["id"], version=case["version"], evaluator="gemma", status="invalid_output",
                          output=None, raw=raw[:16000], elapsed_s=time.perf_counter()-start, error=str(error))

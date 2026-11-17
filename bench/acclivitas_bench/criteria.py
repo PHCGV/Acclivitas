@@ -2,6 +2,7 @@
 from .prompts import RUBRIC
 
 CHECKS = {
+    'AC-049': 'O objetivo permite conversa informal. Confira se gonna preserva o plano de aprender e salve novo parecer.',
     'AC-002': 'Conferir sentido versus preferência de registro: contrações e formas curtas são aceitas quando o objetivo permite.',
     'AC-005': 'Conferir se a forma completa é uma exigência do exercício ou apenas uma sugestão de escrita.',
     'AC-012': 'O objetivo pede forma por extenso; o parecer aceita a contração. Confirme o objetivo ou a revisão.',

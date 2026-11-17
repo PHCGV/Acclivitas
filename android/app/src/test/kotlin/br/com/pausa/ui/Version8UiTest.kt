@@ -43,7 +43,7 @@ class Version8UiTest {
         compose.onNodeWithText(item.options[item.correctIndex],substring=false).performScrollTo().performClick()
         compose.onNodeWithText("Conferir resposta").performClick()
         compose.waitUntil(10000){shadowOf(Looper.getMainLooper()).idle();!model.busy.value&&graph.repository.snapshot.value!!.attempts.first().answers.size==1}
-        compose.onNodeWithText("Você acertou!").assertExists()
+        compose.onNodeWithText("Correto").assertExists()
         compose.onNodeWithText("Próxima questão").assertIsDisplayed()
         compose.runOnIdle {captureNative(compose.activity,"v8-correcao")}
     }

@@ -77,7 +77,7 @@ class Store:
         if review is None:
             for key in ("proposed_verdict", "proposed_reason"):
                 result.pop(key, None)
-            result["provenance"] = {k: v for k, v in value["provenance"].items() if k not in ("modifications", "derived_answer", "raw")}
+            result["provenance"] = {k: v for k, v in value["provenance"].items() if k not in ("modifications", "derived_answer", "raw", "omitted_information")}
         result["criteria_check"] = check_for(result)
         from .training_store import target_at
         result['training_target'] = target_at(c,value,review) if review else None

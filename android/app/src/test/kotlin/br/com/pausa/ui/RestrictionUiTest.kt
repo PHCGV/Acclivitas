@@ -68,7 +68,7 @@ class RestrictionUiTest {
             compose.onNodeWithText(q.options[q.answerIndex], substring = false).performScrollTo().performClick()
             compose.onNodeWithText("Conferir resposta").performClick()
             waitFor { repo.snapshot.value!!.attempts.first().answers.size == index + 1 }
-            compose.onNodeWithText("Você acertou!").performScrollTo().assertIsDisplayed()
+            compose.onNodeWithText("Correto").performScrollTo().assertIsDisplayed()
             if (index < 4) compose.onNodeWithText("Próxima questão").performClick()
         }
         assertNull(shadowOf(compose.activity).peekNextStartedActivity())

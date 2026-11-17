@@ -11,10 +11,10 @@ fun main() {
     System.`in`.bufferedReader().lineSequence().forEach { line ->
         try {
             val fields = line.split('\t')
-            require(fields.size == 5)
+            require(fields.size in 5..6)
             val accepted = fields[4].split(',').map(::decode)
             val item = StudyItem(decode(fields[0]), ExerciseKind.TEXT, "Bancada", decode(fields[1]),
-                accepted, explanation = "Comparação explícita do core")
+                accepted, explanation = "Comparação explícita do core", language = fields.getOrNull(5)?.let(::decode))
             require(decode(fields[3]) == "TEXT")
             println(StudyRules.correct(item, StudyAnswer.Text(decode(fields[2]))))
         } catch (_: Exception) {

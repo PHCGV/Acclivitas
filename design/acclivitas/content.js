@@ -54,4 +54,5 @@
     ],'ranking:week','Explorar evolução social']
   ];
   document.querySelector('#flow-cards').innerHTML=flows.map(([title,steps,action,label])=>`<details><summary>${title}</summary><div class="flow-body"><ol>${steps.map(step=>`<li>${step}</li>`).join('')}</ol><button type="button" class="text-link" data-action="${action}">${label} ↗</button></div></details>`).join('');
+  localizePreview(document.querySelector('#flow-cards'));
 })();

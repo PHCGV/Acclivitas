@@ -75,7 +75,7 @@ class VisualScreensTest {
             compose.onNodeWithText("Conferir resposta").performClick()
             waitFor {repo.snapshot.value!!.attempts.first().answers.size==index+1 && !model.busy.value}
             if(index<=1) {
-                compose.onNodeWithText(if(index==0) "Você acertou!" else "Vamos aprender com esta resposta.").performScrollTo().assertIsDisplayed()
+                compose.onNodeWithText(if(index==0) "Correto" else "Incorreto").performScrollTo().assertIsDisplayed()
                 capture(if(index==0) "correcao-acerto" else "correcao-erro")
             }
             compose.onNodeWithText(if(index==4) "Ver resultado" else "Próxima questão").performClick()

@@ -1,5 +1,9 @@
 # Acclivitas — painel de identidade e interface
 
+[English](README.en.md)
+
+Use o seletor **Idioma principal** no cabeçalho para alternar entre português brasileiro e inglês. A primeira abertura segue o idioma do navegador quando compatível, com português como padrão para os demais idiomas.
+
 Abra **[index.html](index.html)** em um navegador. A apresentação principal, as fontes, vetores, capturas e mockups funcionam sem internet e sem instalar dependências. Os links para referências externas naturalmente exigem conexão.
 
 Alternativa opcional: nesta pasta, execute `python -m http.server 8765 --bind 127.0.0.1` e abra `http://127.0.0.1:8765`. O painel não precisa de servidor ou build para funcionar.

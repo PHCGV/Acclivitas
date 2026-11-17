@@ -26,8 +26,9 @@ data class StudySnapshot(
     val completions: List<LessonCompletionEntity> = emptyList(),
     val courseState: CourseStateEntity = CourseStateEntity(settings.profile),
     val applications: List<ApplicationRecordEntity> = emptyList(),
+    val mainLanguage: MainLanguage = MainLanguage.PORTUGUESE,
 ) {
-    val language: String get() = settings.studyLanguage
+    val language: String get() = mainLanguage.studyLanguage(settings.studyLanguage)
     val courseId: String get() = StudyCourse.selected(language,settings.englishCourse)
     val current: BudgetEntity get() = budgets.first { it.profile == settings.profile }
 }
@@ -39,9 +40,13 @@ class StudyRepository(
     private val now: () -> Long = System::currentTimeMillis,
     private val localNow: () -> LocalDateTime = LocalDateTime::now,
     val course: CourseBank? = null,
+    private val semanticCorrection: SemanticCorrection? = null,
+    initialMainLanguage: MainLanguage = MainLanguage.PORTUGUESE,
 ) {
+    private var mainLanguage = initialMainLanguage
     private val dao = database.dao()
     private val mutex = Mutex()
+    private val answerMutex = Mutex()
     private val ready = CompletableDeferred<Unit>()
     private val mutableSnapshot = MutableStateFlow<StudySnapshot?>(null)
     val snapshot = mutableSnapshot.asStateFlow()
@@ -119,7 +124,20 @@ class StudyRepository(
         val settings = requireNotNull(dao.settings())
         mutableSnapshot.value = StudySnapshot(settings, dao.budgets(), dao.attempts(settings.profile), dao.events(settings.profile),
             requireNotNull(dao.focus(settings.profile)), dao.progress(settings.profile),
-            dao.decks(settings.profile), dao.completions(settings.profile), requireNotNull(dao.courseState(settings.profile,StudyCourse.selected(settings.studyLanguage,settings.englishCourse))),dao.applications(settings.profile))
+            dao.decks(settings.profile), dao.completions(settings.profile), requireNotNull(dao.courseState(settings.profile,effectiveCourse(settings))),dao.applications(settings.profile), mainLanguage)
+    }
+
+    private fun effectiveCourse(settings: SettingsEntity): String =
+        StudyCourse.selected(mainLanguage.studyLanguage(settings.studyLanguage), settings.englishCourse)
+
+    suspend fun setMainLanguage(language: MainLanguage) {
+        ready.await()
+        mutex.withLock {
+            if (language != mainLanguage) {
+                mainLanguage = language
+                publish()
+            }
+        }
     }
 
     private suspend fun <T> update(block: suspend () -> T): T {
@@ -214,14 +232,14 @@ class StudyRepository(
 
     suspend fun setCourseLevel(level: String) = update {
         val settings=requireNotNull(dao.settings())
-        val track=StudyCourse.from(StudyCourse.selected(settings.studyLanguage,settings.englishCourse))
+        val track=StudyCourse.from(effectiveCourse(settings))
         require(level in track.levels)
         dao.saveCourseState(CourseStateEntity(current().profile, level, track.language,track.id))
     }
 
     suspend fun setCourseLanguage(language: String) = update {
         StudyLanguage.from(language)
-        dao.saveSettings(requireNotNull(dao.settings()).copy(studyLanguage=language))
+        dao.saveSettings(requireNotNull(dao.settings()).copy(studyLanguage=if (language == "es") "es" else "en"))
     }
 
     suspend fun setEnglishCourse(courseId: String) = update {
@@ -241,7 +259,7 @@ class StudyRepository(
 
     suspend fun startApplication(taskId: String): ApplicationRecordEntity = update {
         val row=current()
-        val task=checkNotNull(course?.applications?.firstOrNull {it.id==taskId}) { "Atividade indisponível." }
+        val task=checkNotNull(course?.localized(mainLanguage)?.applications?.firstOrNull {it.id==taskId}) { "Atividade indisponível." }
         check(dao.completions(row.profile).any {it.lessonId=="${task.unitId}:4"}) { "Conclua o checkpoint desta unidade." }
         dao.applications(row.profile).firstOrNull {it.taskId==taskId && it.completedAt==null} ?: run {
             val time=now()
@@ -306,8 +324,9 @@ class StudyRepository(
     suspend fun startStudy(source: StudySource, originPackage: String? = null, countForBalance: Boolean = true, allowSpeaking: Boolean = true, language: String? = null, courseId: String? = null): AttemptEntity = update {
         val row = current()
         require(originPackage == null || originPackage in row.selectedPackages) { "Origem de navegação inválida." }
-        val curriculum = requireNotNull(course) { "Curso indisponível." }
-        var studyLanguage: String? = language ?: requireNotNull(dao.settings()).studyLanguage
+        val curriculum = requireNotNull(course) { "Curso indisponível." }.localized(mainLanguage)
+        val settings = requireNotNull(dao.settings())
+        var studyLanguage: String? = language ?: mainLanguage.studyLanguage(settings.studyLanguage)
         StudyLanguage.from(requireNotNull(studyLanguage))
         var studyCourse: String? = courseId ?: StudyCourse.selected(requireNotNull(studyLanguage),requireNotNull(dao.settings()).englishCourse)
         require(StudyCourse.from(requireNotNull(studyCourse)).language==studyLanguage)
@@ -372,46 +391,74 @@ class StudyRepository(
         }
     }
 
-    suspend fun submitAnswer(attemptId: String, itemId: String, answer: StudyAnswer): AttemptEntity = update {
-        val saved=checkNotNull(dao.attempt(attemptId)) { "Estudo indisponível." }
-        val row=current()
-        check(saved.source!="LEGACY" && saved.profile==row.profile && saved.generation==row.generation) { "Esta lição expirou. Inicie outra." }
-        if(saved.completedAt!=null || itemId in saved.questionIds.take(saved.answers.size)) return@update saved
-        check(saved.questionIds[saved.answers.size]==itemId) { "Responda à atividade atual." }
-        require(answer !is StudyAnswer.Spoken || answer.final) { "Aguarde o reconhecimento final da frase." }
-        val items=StudyCodec.readItems(requireNotNull(saved.itemsJson))
-        val item=items[saved.answers.size]
-        require(when(answer) {
-            is StudyAnswer.Choice -> item.kind in setOf(ExerciseKind.CHOICE,ExerciseKind.LISTEN) && answer.index in item.options.indices
-            is StudyAnswer.Text -> item.kind in setOf(ExerciseKind.TEXT,ExerciseKind.GAP,ExerciseKind.SPEAK,ExerciseKind.LISTEN) && answer.value.isNotBlank() && answer.value.length<=10_000
-            is StudyAnswer.Spoken -> item.kind==ExerciseKind.SPEAK && answer.final && answer.transcript.isNotBlank() && answer.transcript.length<=10_000
-            is StudyAnswer.SelfRating -> item.kind==ExerciseKind.FLASHCARD
-        }) { "Resposta incompatível com esta atividade. Tente novamente." }
-        val right=StudyRules.correct(item,answer)
-        val prior=dao.progress(row.profile).firstOrNull { it.questionId==itemId }
-        val progress=(prior?.progress() ?: QuestionProgress(itemId)).answer(right,LocalDate.parse(today()),now())
-        val declared=answer is StudyAnswer.SelfRating
-        dao.saveProgress(QuestionProgressEntity.from(row.profile,progress).copy(
-            declaredSeen=(prior?.declaredSeen ?: 0)+if(declared) 1 else 0,
-            declaredCorrect=(prior?.declaredCorrect ?: 0)+if(declared && right) 1 else 0))
-        val typed=JSONArray(saved.typedAnswers).put(StudyCodec.answer(answer).put("correct",right).put("helpUsed",itemId in saved.helpedItemIds))
-        var result=saved.copy(answers=saved.answers+if(right) 1 else 0,typedAnswers=typed.toString())
-        if(result.answers.size==items.size) {
-            val correct=result.answers.sum()
-            val reward=if(result.rewardEligible && items.size==5) TimeRules.reward(row.budget(),correct) else Reward(row.budget(),0)
-            dao.saveBudget(row.withBudget(reward.budget))
-            result=result.copy(completedAt=now(),correct=correct,grantedMs=reward.grantedMs,bonusReason=when {
-                reward.grantedMs>0 -> null
-                result.bonusReason!=null -> result.bonusReason
-                correct<4 -> "São necessários pelo menos quatro resultados positivos em cinco."
-                row.rewardCount>=6 -> "O teto compartilhado de seis bônus foi atingido."
-                else -> "Esta sessão não tem elegibilidade para bônus."
-            })
-            if(result.source=="LESSON" && correct>=4 && dao.completions(row.profile).none {it.lessonId==result.sourceId}) dao.saveCompletion(LessonCompletionEntity(row.profile,requireNotNull(result.sourceId),now()))
-            event(row.profile,"Estudo concluído: $correct/${items.size}. Bônus: ${reward.grantedMs/1000} segundos.")
+    suspend fun submitAnswer(attemptId: String, itemId: String, answer: StudyAnswer): AttemptEntity = answerMutex.withLock {
+        ready.await()
+        val original = dao.attempt(attemptId)
+        val itemBefore = original?.itemsJson?.let(StudyCodec::readItems)?.getOrNull(original.answers.size)
+        val eligible = original?.source == "LESSON" && original.completedAt == null &&
+            itemBefore?.id == itemId && itemBefore.kind == ExerciseKind.TEXT && itemBefore.semanticCorrection &&
+            itemBefore.language in setOf("en", "es") && !itemBefore.objective.isNullOrBlank() &&
+            answer is StudyAnswer.Text && answer.value.isNotBlank() && answer.value.length <= 10_000 &&
+            !StudyRules.correct(itemBefore, answer)
+        val decision = if (eligible)
+            semanticCorrection?.evaluate(itemBefore, answer.value) else null
+
+        update {
+            val saved=checkNotNull(dao.attempt(attemptId)) { "Estudo indisponível." }
+            val row=current()
+            check(saved.source!="LEGACY" && saved.profile==row.profile && saved.generation==row.generation) { "Esta lição expirou. Inicie outra." }
+            if(saved.completedAt!=null || itemId in saved.questionIds.take(saved.answers.size)) return@update saved
+            check(saved.questionIds[saved.answers.size]==itemId) { "Responda à atividade atual." }
+            require(answer !is StudyAnswer.Spoken || answer.final) { "Aguarde o reconhecimento final da frase." }
+            val items=StudyCodec.readItems(requireNotNull(saved.itemsJson))
+            val item=items[saved.answers.size]
+            require(when(answer) {
+                is StudyAnswer.Choice -> item.kind in setOf(ExerciseKind.CHOICE,ExerciseKind.LISTEN) && answer.index in item.options.indices
+                is StudyAnswer.Text -> item.kind in setOf(ExerciseKind.TEXT,ExerciseKind.GAP,ExerciseKind.SPEAK,ExerciseKind.LISTEN) && answer.value.isNotBlank() && answer.value.length<=10_000
+                is StudyAnswer.Spoken -> item.kind==ExerciseKind.SPEAK && answer.final && answer.transcript.isNotBlank() && answer.transcript.length<=10_000
+                is StudyAnswer.SelfRating -> item.kind==ExerciseKind.FLASHCARD
+            }) { "Resposta incompatível com esta atividade. Tente novamente." }
+            val applicable = decision.takeIf { item == itemBefore && saved.generation == original?.generation }
+            val right = StudyRules.correct(item,answer) || (applicable?.experimental == false && applicable.verdict == "equivalente")
+            val prior=dao.progress(row.profile).firstOrNull { it.questionId==itemId }
+            val progress=(prior?.progress() ?: QuestionProgress(itemId)).answer(right,LocalDate.parse(today()),now())
+            val declared=answer is StudyAnswer.SelfRating
+            dao.saveProgress(QuestionProgressEntity.from(row.profile,progress).copy(
+                declaredSeen=(prior?.declaredSeen ?: 0)+if(declared) 1 else 0,
+                declaredCorrect=(prior?.declaredCorrect ?: 0)+if(declared && right) 1 else 0))
+            val typed=JSONArray(saved.typedAnswers).put(StudyCodec.answer(answer).put("correct",right).put("helpUsed",itemId in saved.helpedItemIds))
+            if (eligible && item == itemBefore) {
+                typed.getJSONObject(typed.length()-1).apply {
+                    put("correctionSource", when {
+                        applicable == null -> "rules_fallback"
+                        applicable.experimental -> "cascade_preview"
+                        else -> "local_model"
+                    })
+                    applicable?.let {
+                        put("modelVersion", it.model)
+                        put("modelVerdict", it.verdict)
+                        put("modelExplanation", it.explanation)
+                    }
+                }
+            }
+            var result=saved.copy(answers=saved.answers+if(right) 1 else 0,typedAnswers=typed.toString())
+            if(result.answers.size==items.size) {
+                val correct=result.answers.sum()
+                val reward=if(result.rewardEligible && items.size==5) TimeRules.reward(row.budget(),correct) else Reward(row.budget(),0)
+                dao.saveBudget(row.withBudget(reward.budget))
+                result=result.copy(completedAt=now(),correct=correct,grantedMs=reward.grantedMs,bonusReason=when {
+                    reward.grantedMs>0 -> null
+                    result.bonusReason!=null -> result.bonusReason
+                    correct<4 -> "São necessários pelo menos quatro resultados positivos em cinco."
+                    row.rewardCount>=6 -> "O teto compartilhado de seis bônus foi atingido."
+                    else -> "Esta sessão não tem elegibilidade para bônus."
+                })
+                if(result.source=="LESSON" && correct>=4 && dao.completions(row.profile).none {it.lessonId==result.sourceId}) dao.saveCompletion(LessonCompletionEntity(row.profile,requireNotNull(result.sourceId),now()))
+                event(row.profile,"Estudo concluído: $correct/${items.size}. Bônus: ${reward.grantedMs/1000} segundos.")
+            }
+            dao.saveAttempt(result)
+            result
         }
-        dao.saveAttempt(result)
-        result
     }
 
     suspend fun claimReturn(attemptId: String): ReturnResult = update {

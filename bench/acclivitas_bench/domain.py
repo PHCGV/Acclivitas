@@ -22,7 +22,7 @@ def digest(value):
 
 class Case(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
-    id: str = Field(pattern=r"^AC-[0-9]{3}$")
+    id: str = Field(pattern=r"^AC-[0-9]{3,4}$")
     group: str = Field(min_length=1, max_length=120)
     category: str = Field(min_length=1, max_length=120)
     objective: str = Field(min_length=1, max_length=2000)

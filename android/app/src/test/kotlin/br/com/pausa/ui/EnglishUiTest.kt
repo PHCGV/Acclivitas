@@ -55,7 +55,7 @@ class EnglishUiTest {
             else compose.onNodeWithText("Sua resposta",substring=false).performScrollTo().performTextInput(item.accepted.first())
             compose.onNodeWithText("Conferir resposta").performClick()
             waitFor {!model.busy.value && graph.repository.snapshot.value!!.attempts.first().answers.size==index+1}
-            compose.onNodeWithText("Você acertou!").performScrollTo().assertIsDisplayed()
+            compose.onNodeWithText("Correto").performScrollTo().assertIsDisplayed()
             compose.onNodeWithText(if(index==4) "Ver resultado" else "Próxima questão").performClick()
         }
         compose.onNodeWithText("5 de 5").assertIsDisplayed()

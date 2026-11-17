@@ -27,6 +27,7 @@ data class InstalledApp(val packageName: String, val label: String)
 
 class PausaViewModel(application: Application) : AndroidViewModel(application) {
     private val graph = (application as PausaApplication).graph
+    val hasBundledCorrection = graph.cascadeCorrection.hasBundledModel
     val course = graph.course
     val repository = graph.repository
     private val downloader = DeckDownloader()
@@ -34,6 +35,10 @@ class PausaViewModel(application: Application) : AndroidViewModel(application) {
     val importStatus = MutableStateFlow(ImportStatus())
     val deckCards = MutableStateFlow<List<ImportedCardEntity>>(emptyList())
     private var importProfile: String? = null
+    val mainLanguageSelection = graph.languagePreferences.selection
+    fun selectMainLanguage(tag: String?) = graph.languagePreferences.select(tag)
+    fun syncMainLanguage(language: MainLanguage) = viewModelScope.launch { repository.setMainLanguage(language) }
+
     val snapshot = repository.snapshot
     val monitor = MonitorRuntime.state
     val startupError = graph.startupError
@@ -169,6 +174,8 @@ class PausaViewModel(application: Application) : AndroidViewModel(application) {
     fun replaceListening(attemptId:String,itemId:String) = action {repository.replaceListening(attemptId,itemId)}
     fun replaceSpeech(attemptId: String, itemId: String) = action { repository.replaceSpeech(attemptId,itemId) }
     fun setExperience(themeMode: String, sounds: Boolean) = action { repository.setExperience(themeMode,sounds) }
+    fun importLocalModel(uri: android.net.Uri) = action { message.value = graph.cascadeCorrection.import(uri) }
+
     fun submitAnswer(id: String, itemId: String, answer: StudyAnswer) = action { repository.submitAnswer(id,itemId,answer) }
     fun setLevel(level: String) = action { repository.setCourseLevel(level) }
     fun loadDeck(id: String) = action { deckCards.value=repository.deckCards(id) }

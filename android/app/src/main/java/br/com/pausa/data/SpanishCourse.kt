@@ -27,7 +27,7 @@ object SpanishCourse {
 }
 
 object StructuredCourse {
-    fun load(value: String, course: StudyCourse): CourseBank {
+    fun load(value: String, course: StudyCourse, instructionLanguage: String = "pt-BR"): CourseBank {
         val root=JSONObject(value)
         require(root.getString("language")==course.language && root.getInt("version")==1)
         val version="${course.language}-${root.getInt("version")}"
@@ -60,7 +60,8 @@ object StructuredCourse {
                 if(course==StudyCourse.ENGLISH && level.startsWith("B")) require(!q.optString("helpPt").isBlank())
                 StudyItem("course:$id:$n",kind,q.getString("prompt"),q.getString("reference"),accepted,options,correct,
                     q.getString("explanation"),title,speakText=q.optString("speakText").takeIf { it.isNotBlank() && it!="null" },
-                    language=course.language,locale=q.getString("locale"),context=q.getString("context"),objective=objective,curriculumVersion=version,sourceRefs=refs,courseId=course.id,helpPt=q.optString("helpPt").takeIf {it.isNotBlank()},comprehension=true)
+                    language=course.language,locale=q.getString("locale"),context=q.getString("context"),objective=q.optString("answerObjective").ifBlank { objective },curriculumVersion=version,sourceRefs=refs,courseId=course.id,helpPt=q.optString("helpPt").takeIf {it.isNotBlank()},comprehension=true, instructionLanguage=instructionLanguage,
+                    semanticCorrection=level in listOf("A1","A2") && kind==ExerciseKind.TEXT && q.optBoolean("semanticCorrection"))
             }
             val a=j.getJSONObject("application")
             val rubric=StudyCodec.strings(a.getJSONArray("rubric"));require(rubric.size==4)

@@ -17,7 +17,7 @@ class Target(Input):
 class Dataset(Input):role:Literal['development','test']='development'
 class Spec(Input):
     snapshot_id:str|None=None
-    candidate:Literal['A','B']|None=None
+    candidate:Literal['A','B','joint','en','es']|None=None
     artifact_id:str|None=None
     role:Literal['validation','test']|None=None
 class Job(Input):
@@ -38,46 +38,81 @@ class Grade(Input):
     reviewer:str=Field(min_length=1,max_length=120)
 class Selection(Input):evaluation_id:str
 class Batch(Input):
-    role:Literal['train']='train'
+    role:Literal['train','validation','test']='train'
     records:list[dict]=Field(min_length=1,max_length=60)
 
 
 def register(app,store,runner):
-    training=TrainingStore(store);app.state.training=training
-    @app.get('/api/training/environment')
+    from .multilingual import CAMPAIGN_ID
+    register_campaign(app,store,runner,TrainingStore(store),'/api/training')
+    register_campaign(app,store,runner,TrainingStore(store,CAMPAIGN_ID),'/api/training/'+CAMPAIGN_ID)
+    register_four_languages(app,store)
+
+
+def register_campaign(app,store,runner,training,prefix):
+    if not training.multilingual:
+        app.state.training=training
+    @app.get(prefix+'/environment')
     def env():return environment()
-    @app.get('/api/training/campaign')
+    @app.get(prefix+'/campaign')
     def campaign():return training.campaign()
-    @app.post('/api/training/campaign')
+    @app.post(prefix+'/campaign')
     def create(body:Input):return training.create_campaign()
-    @app.get('/api/training/cases')
+    @app.get(prefix+'/cases')
     def cases(role:Literal['train','validation','test']):return training.campaign_cases(role)
-    @app.post('/api/training/batches')
-    def batch(body:Batch):return training.add_batch(body.role,body.records)
-    @app.post('/api/cases/{id}/training-targets')
+    @app.post(prefix+'/batches')
+    def batch(body:Batch):
+        if not training.multilingual and body.role!='train':
+            raise ValueError('A campanha original aceita ampliações apenas no treino.')
+        return training.add_batch(body.role,body.records)
+    @app.post(prefix+'/targets/{id}' if training.multilingual else '/api/cases/{id}/training-targets')
     def target(id:str,body:Target):return training.save_target(id,**body.model_dump())
-    @app.post('/api/training/datasets')
+    @app.post(prefix+'/datasets')
     def dataset(body:Dataset):return training.freeze_dataset(body.role)
-    @app.get('/api/training/jobs')
+    @app.get(prefix+'/jobs')
     def jobs():return training.jobs()
-    @app.post('/api/training/jobs')
-    def start(body:Job):return runner.start_training(body.kind,body.spec.model_dump(exclude_none=True))
-    @app.get('/api/training/jobs/{id}')
+    @app.post(prefix+'/jobs')
+    def start(body:Job):return runner.start_training(body.kind,body.spec.model_dump(exclude_none=True),campaign_id=training.campaign_id)
+    @app.get(prefix+'/jobs/{id}')
     def job(id:str):
         result=training.job(id);result.update(results=training.results(id),artifacts=training.artifacts(id))
         if result['kind']=='evaluate':result['evaluation']=build_report(training,id,intervals=False)
         return result
-    @app.post('/api/training/jobs/{id}/resume')
+    @app.post(prefix+'/jobs/{id}/resume')
     def resume(id:str,body:Input):
-        previous=training.job(id);return runner.start_training(previous['kind'],previous['spec'],resume_id=id)
-    @app.post('/api/training/jobs/{id}/cancel')
+        previous=training.job(id);return runner.start_training(previous['kind'],previous['spec'],resume_id=id,campaign_id=training.campaign_id)
+    @app.post(prefix+'/jobs/{id}/cancel')
     def cancel(id:str):
         training.job(id);runner.cancel(id);return dict(message='Cancelamento solicitado; revisão permanece disponível.')
-    @app.post('/api/training/jobs/{id}/grades')
+    @app.post(prefix+'/jobs/{id}/grades')
     def grade(id:str,body:Grade):return training.save_grade(id,**body.model_dump())
-    @app.post('/api/training/jobs/{id}/reports')
+    @app.post(prefix+'/jobs/{id}/reports')
     def report(id:str):return save_report(training,id)
-    @app.post('/api/training/selection')
+    @app.post(prefix+'/selection')
     def select(body:Selection):return training.select_artifact(body.evaluation_id)
-    @app.get('/api/training/artifacts')
-    def artifacts():return training.artifacts()
+    @app.get(prefix+'/artifacts')
+    def artifacts():return [a for j in training.jobs() for a in training.artifacts(j["id"])]
+
+
+def register_four_languages(app, store):
+    from .four_languages import CAMPAIGN, FourLanguages
+    campaign = FourLanguages(store)
+    prefix = '/api/training/' + CAMPAIGN
+
+    @app.get(prefix+'/campaign')
+    def get_campaign():
+        return campaign.campaign()
+
+    @app.post(prefix+'/campaign')
+    def create_campaign(body: Input):
+        return campaign.create_campaign()
+
+    @app.get(prefix+'/cases')
+    def cases(role: Literal['train', 'calibration', 'validation', 'test', 'ambiguity'],
+              language: Literal['en', 'es', 'fr', 'it']):
+        from .multilingual import language as case_language
+        return [row for row in campaign.campaign_cases(role) if case_language(row) == language]
+
+    @app.post(prefix+'/targets/{id}')
+    def target(id: str, body: Target):
+        return campaign.save_target(id, **body.model_dump())

@@ -28,12 +28,17 @@ Escreva parecer primeiro e uma explicação curta, específica e em português b
 PROMPT_SPEC=dict(version='teacher-sft-v1',instruction=PROMPT,sha256=digest(PROMPT))
 
 
-def render_input(case):
-    return PROMPT+'\n<exercicio>\n'+json.dumps(model_input(case),ensure_ascii=False,separators=(',',':'))+'\n</exercicio>\nJSON:'
+def render_input(case, prompt_spec=None):
+    instruction = (prompt_spec or PROMPT_SPEC)['instruction']
+    payload = model_input(case)
+    if prompt_spec and prompt_spec['version'] == 'teacher-multilingual-v2':
+        from .multilingual import input_v2
+        payload = input_v2(case)
+    return instruction+'\n<exercicio>\n'+json.dumps(payload,ensure_ascii=False,separators=(',',':'))+'\n</exercicio>\nJSON:'
 
 
-def encode_example(tokenizer,case,target,max_length=1024):
-    prompt=tokenizer.apply_chat_template([{'role':'user','content':render_input(case)}],tokenize=True,
+def encode_example(tokenizer,case,target,max_length=1024,prompt_spec=None):
+    prompt=tokenizer.apply_chat_template([{'role':'user','content':render_input(case,prompt_spec)}],tokenize=True,
                                          add_generation_prompt=True,return_dict=False)
     response=json.dumps({'parecer':target['parecer'],'explicacao_pt':target['explicacao_pt']},ensure_ascii=False,separators=(',',':'))
     completion=tokenizer(response,add_special_tokens=False)['input_ids']+[tokenizer.eos_token_id]

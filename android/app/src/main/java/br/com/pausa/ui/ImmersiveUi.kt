@@ -1,5 +1,7 @@
 package br.com.pausa.ui
 
+import br.com.pausa.R
+
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.keyframes
 import androidx.compose.foundation.BorderStroke
@@ -55,34 +57,34 @@ import androidx.compose.ui.unit.sp
         Surface(color=Color.White,shape=RoundedCornerShape(18.dp,18.dp,4.dp,18.dp),shadowElevation=5.dp,
             modifier=Modifier.align(if(welcome) Alignment.TopStart else Alignment.CenterStart).padding(top=if(welcome) 30.dp else 0.dp).rotate(-5f)) {
             Column(Modifier.padding(horizontal=17.dp,vertical=13.dp)) {
-                Text(if(language=="es") "¡Hola!" else "Hello!",fontFamily=DisplayFont,fontWeight=FontWeight.Bold,fontSize=if(welcome) 30.sp else 28.sp,color=Color(0xFF182B3A))
-                Text(if(welcome) if(language=="es") "ESPANHOL" else "INGLÊS" else "O começo de uma conversa.",color=Color(0xFF526778),fontSize=12.sp)
+                Text(when(language) { "es" -> "¡Hola!"; "pt" -> "Olá!"; else -> "Hello!" },fontFamily=DisplayFont,fontWeight=FontWeight.Bold,fontSize=if(welcome) 30.sp else 28.sp,color=Color(0xFF182B3A))
+                Text(if(welcome) studyLanguageName(language).uppercase() else appString(R.string.ui_the_start_of_a_conversation),color=Color(0xFF526778),fontSize=12.sp)
             }
         }
         if(welcome) {
             Box(Modifier.align(Alignment.TopCenter).padding(top=10.dp).rotate(-14f).size(33.dp,6.dp).background(Red,RoundedCornerShape(2.dp)))
             Surface(color=Color.White,shape=RoundedCornerShape(15.dp),shadowElevation=4.dp,
                 modifier=Modifier.align(Alignment.BottomStart).padding(bottom=32.dp).rotate(4f)) {
-                Column(Modifier.padding(14.dp)) {Text("One step",fontFamily=DisplayFont,fontWeight=FontWeight.Bold,color=Color(0xFF182B3A));Text("UM PASSO",fontSize=10.sp,color=Color(0xFF526778))}
+                Column(Modifier.padding(14.dp)) {Text(if (LocalMainLanguage.current == br.com.pausa.core.MainLanguage.ENGLISH) "Um passo" else "One step",fontFamily=DisplayFont,fontWeight=FontWeight.Bold,color=Color(0xFF182B3A));Text(appString(R.string.label_one_step),fontSize=10.sp,color=Color(0xFF526778))}
             }
             Surface(color=Color.White,shape=RoundedCornerShape(15.dp),shadowElevation=4.dp,
                 modifier=Modifier.align(Alignment.TopEnd).padding(top=4.dp).rotate(4f)) {
-                Column(Modifier.padding(13.dp)) {Text("Hola",fontFamily=DisplayFont,fontWeight=FontWeight.Bold,color=Color(0xFF182B3A));Text("ESPANHOL",fontSize=10.sp,color=Color(0xFF526778))}
+                Column(Modifier.padding(13.dp)) {Text("Hola",fontFamily=DisplayFont,fontWeight=FontWeight.Bold,color=Color(0xFF182B3A));Text(studyLanguageName("es").uppercase(),fontSize=10.sp,color=Color(0xFF526778))}
             }
             Surface(color=Color.White,shape=RoundedCornerShape(15.dp),shadowElevation=4.dp,
                 modifier=Modifier.align(Alignment.BottomEnd).padding(bottom=7.dp).rotate(-4f)) {
-                Column(Modifier.padding(13.dp)) {Text("Un paso",fontFamily=DisplayFont,fontWeight=FontWeight.Bold,color=Color(0xFF182B3A));Text("UM PASSO",fontSize=10.sp,color=Color(0xFF526778))}
+                Column(Modifier.padding(13.dp)) {Text("Un paso",fontFamily=DisplayFont,fontWeight=FontWeight.Bold,color=Color(0xFF182B3A));Text(appString(R.string.label_one_step),fontSize=10.sp,color=Color(0xFF526778))}
             }
         } else Surface(color=Color(0xFF182B3A),shape=RoundedCornerShape(14.dp,4.dp,14.dp,14.dp),modifier=Modifier.align(Alignment.BottomEnd).padding(end=35.dp,bottom=2.dp)) {
-            Text("Vamos nessa.  ↗",Modifier.padding(horizontal=14.dp,vertical=10.dp),color=Color.White,fontSize=14.sp)
+            Text(appString(R.string.course_lets_begin),Modifier.padding(horizontal=14.dp,vertical=10.dp),color=Color.White,fontSize=14.sp)
         }
     }
 }
 
 @Composable internal fun CourseHero(language:String) {
     Column(Modifier.fillMaxWidth().background(BrandBlue).padding(22.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
-        BrandLine("IDIOMAS")
-        Text("Seu mundo,\nmais perto.",fontFamily=DisplayFont,fontWeight=FontWeight.Bold,fontSize=36.sp,lineHeight=38.sp,color=Color.White)
+        BrandLine(appString(R.string.ui_languages).uppercase())
+        Text(appString(R.string.label_bring_your_world_ncloser),fontFamily=DisplayFont,fontWeight=FontWeight.Bold,fontSize=36.sp,lineHeight=38.sp,color=Color.White)
         ConversationArt(language,eventKey="course-hero:$language")
     }
 }
@@ -94,7 +96,7 @@ import androidx.compose.ui.unit.sp
         Surface(color=MaterialTheme.colorScheme.surface,shape=RoundedCornerShape(20.dp,20.dp,20.dp,4.dp),
             modifier=Modifier.padding(start=65.dp).fillMaxWidth(),shadowElevation=3.dp) {
             Column(Modifier.padding(18.dp),verticalArrangement=Arrangement.spacedBy(9.dp)) {
-                Text("NA CONVERSA",fontSize=10.sp,letterSpacing=1.6.sp,fontWeight=FontWeight.Bold,color=Blue)
+                Text(appString(R.string.course_in_conversation),fontSize=10.sp,letterSpacing=1.6.sp,fontWeight=FontWeight.Bold,color=Blue)
                 Text(prompt,style=if(prompt.length>180) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.titleLarge,color=Ink)
             }
         }
@@ -105,7 +107,8 @@ import androidx.compose.ui.unit.sp
     footer:@Composable ColumnScope.()->Unit,content:@Composable ColumnScope.()->Unit) {
     Column(Modifier.fillMaxSize().background(BrandBlue)) {
         Row(Modifier.fillMaxWidth().padding(horizontal=18.dp,vertical=6.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(14.dp)) {
-            TextButton(onClick=onExit,modifier=Modifier.semantics {contentDescription="Sair da lição"}) {Text("×",fontSize=28.sp,color=Color.White)}
+            val exitLabel = appString(R.string.label_exit_lesson)
+            TextButton(onClick=onExit,modifier=Modifier.semantics {contentDescription=exitLabel}) {Text("×",fontSize=28.sp,color=Color.White)}
             Row(Modifier.weight(1f),horizontalArrangement=Arrangement.spacedBy(5.dp)) {
                 repeat(total) {position->Box(Modifier.weight(1f).height(7.dp).background(Color.White.copy(alpha=if(position<answered) 1f else if(position==index) .65f else .24f),RoundedCornerShape(3.dp)))}
             }
@@ -145,7 +148,7 @@ import androidx.compose.ui.unit.sp
     Column(Modifier.fillMaxWidth().heightIn(max=230.dp).verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(8.dp)) {
         Row(verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
             Liva(if(positive) LivaExpression.CORRECT else LivaExpression.ERROR,Modifier.size(52.dp),eventKey=eventKey)
-            Column {Text(if(positive) "CONEXÃO FEITA" else "VAMOS REVER",fontSize=10.sp,letterSpacing=1.sp,color=if(positive) Teal else ErrorInk);Text(title,style=MaterialTheme.typography.titleLarge)}
+            Column {Text(if(positive) appString(R.string.label_connection_made) else "VAMOS REVER",fontSize=10.sp,letterSpacing=1.sp,color=if(positive) Teal else ErrorInk);Text(title,style=MaterialTheme.typography.titleLarge)}
         }
         Text(reference,fontWeight=FontWeight.SemiBold)
         media()
@@ -175,7 +178,8 @@ import androidx.compose.ui.unit.sp
 
 @Composable internal fun CourseLanguages(language:String,busy:Boolean,onLanguage:(String)->Unit) {
     Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(10.dp)) {
-        listOf("en" to "Inglês","es" to "Espanhol").forEach {(code,label)->
+        listOf(LocalMainLanguage.current.pairedCourseLanguage, "es").forEach { code ->
+            val label = studyLanguageName(code)
             Surface(onClick={onLanguage(code)},enabled=!busy,color=if(language==code) BlueSoft else MaterialTheme.colorScheme.surface,
                 shape=RoundedCornerShape(14.dp),border=BorderStroke(if(language==code) 2.dp else 1.dp,if(language==code) Blue else MaterialTheme.colorScheme.outlineVariant),modifier=Modifier.weight(1f).semantics {selected=language==code;role=Role.RadioButton}) {
                 Row(Modifier.padding(13.dp),horizontalArrangement=Arrangement.spacedBy(9.dp),verticalAlignment=Alignment.CenterVertically) {

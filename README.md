@@ -1,6 +1,10 @@
 # Acclivitas 0.8.0 — protótipo Android
 
-Aplicativo de aprendizagem de idiomas e uso consciente de redes sociais, com cursos de inglês e espanhol A1–B2 e baralhos Anki. Kotlin, Compose, Room e regras locais de saldo/foco. Android 10 ou superior. A busca no AnkiWeb precisa de internet; curso, revisões e baralhos importados funcionam offline.
+[English](README.en.md)
+
+Em **Perfil → Preferências → Idioma principal** ou nas boas-vindas, escolha seguir o Android, usar português brasileiro ou usar inglês. Em português, os cursos disponíveis são inglês e espanhol. Em inglês, são português brasileiro e espanhol. Cada trilha mantém seu progresso.
+
+Aplicativo de aprendizagem de idiomas e uso consciente de redes sociais, com cursos de inglês, espanhol e português brasileiro A1–B2 e baralhos Anki. Kotlin, Compose, Room e regras locais de saldo/foco. Android 10 ou superior. A busca no AnkiWeb precisa de internet; curso, revisões e baralhos importados funcionam offline.
 
 ## Entrega e atualização
 
@@ -41,7 +45,7 @@ A versão anterior entra diretamente no painel, com seus dados preservados. Uma 
 
 ## Curso e revisões
 
-Em **Idiomas**, escolha **Inglês** ou **Espanhol**, também disponíveis na apresentação e nas preferências. A seleção é global; nível, respostas e etapas são separados entre os cursos e modos de tempo. Ao voltar a um idioma, o último nível é retomado. A revisão e os totais da trilha correspondem ao curso selecionado. O histórico geral identifica o idioma de cada sessão e mantém seus snapshots.
+Em **Idiomas**, escolha **Espanhol** ou a trilha que corresponde ao idioma principal. A escolha também aparece nas boas-vindas e nas preferências. Cada trilha e modo de tempo preserva seu próprio nível, respostas e etapas. Ao voltar a um idioma, o último nível é retomado. A revisão e os totais da trilha correspondem ao curso selecionado. O histórico geral identifica o idioma de cada sessão e mantém seus snapshots.
 
 **Inglês — Trilha por competências:** A1–B2, com 12 unidades A1, 12 A2, 24 B1 e 24 B2; 1.800 atividades e 72 produções abertas opcionais. Quatro lições e um checkpoint próprio por unidade, misturando contextos. B1/B2 apresentam atividades em inglês, ajuda em português sob demanda com uso registrado e explicações em português. Objetivos, fontes, localizadores e estado editorial estão no aplicativo e no [currículo](docs/curriculo-ingles-a1-b2.md). A revisão pedagógica independente permanece pendente.
 
@@ -117,4 +121,4 @@ Relatórios anteriores: [0.1.0](docs/verificacao-0.1.0.md), [0.2.0](docs/verific
 
 ## Bancada local de avaliação da LLM
 
-O experimento independente em [bench/](bench/README.md) executa Gemma 3 1B com LiteRT-LM na CPU e compara StudyRules, regressão logística e composições experimentais. Há 124 candidatos, revisão humana com sugestões inicialmente ocultas e relatórios CSV/JSON/HTML. O protocolo de pesos usa validação interna por famílias e conserva as rodadas anteriores. Inicie com `./bench/run.sh` e abra http://127.0.0.1:8765. Consulte os [resultados de pesos e variantes](bench/evidence/PESOS-V2-2026-11-05.md). Essa bancada não modifica o APK nem concede minutos.
+O experimento independente em [bench/](bench/README.md) executa Gemma 3 1B com LiteRT-LM na CPU e compara StudyRules, regressão logística e composições experimentais. Há 124 candidatos, revisão humana com sugestões inicialmente ocultas e relatórios CSV/JSON/HTML. O protocolo de pesos usa validação interna por famílias e conserva as rodadas anteriores. Inicie com `./bench/run.sh` e abra http://127.0.0.1:8765. Consulte os [resultados de pesos e variantes](bench/evidence/PESOS-V2-2026-11-05.md). Essa bancada não modifica o APK nem concede minutos. Para inglês e espanhol, a [estratégia oficial em avaliação](bench/README.md#gemma--random-forest-para-inglês-e-espanhol) combina Gemma com Random Forest.

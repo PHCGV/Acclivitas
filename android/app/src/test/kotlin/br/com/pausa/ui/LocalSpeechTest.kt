@@ -14,7 +14,7 @@ import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowSpeechRecognizer
 
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk=[34],application=android.app.Application::class)
+@Config(sdk=[34],qualifiers="pt-rBR",application=android.app.Application::class)
 class LocalSpeechTest {
     private val values=mutableListOf<String>()
     private val statuses=mutableListOf<String>()

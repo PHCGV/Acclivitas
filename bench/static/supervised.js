@@ -29,8 +29,8 @@ function supervisedReport(card,report){
     note('As revisões deste relatório são as do retrato de treinamento. Novas revisões entram somente em outro experimento. O conjunto continua sendo de desenvolvimento.'),
     note('A rejeição das regras significa ausência de correspondência binária, não comprovação de diferença semântica. Probabilidades da logística são estimativas não calibradas.'));
   if(report.run_status!=='completed')card.append(note('Relatório parcial: '+(statuses[report.run_status]||report.run_status)+'. A conclusão de avanço fica pendente.',true));
-  const scope=select([['all','Coorte inteira'],['common','Mesmo recorte compatível para todos']],'all');scope.setAttribute('aria-label','Recorte supervisionado');
-  const category=select([['all','Todas as categorias'],...Object.keys(report.by_category).map(v=>[v,v])],'all');category.setAttribute('aria-label','Categoria supervisionada');
+  const scope=select([['all','Coorte inteira'],['common','Mesmo recorte compatível para todos']],'all');scope.setAttribute('aria-label',benchText('Recorte supervisionado'));
+  const category=select([['all','Todas as categorias'],...Object.keys(report.by_category).map(v=>[v,v])],'all');category.setAttribute('aria-label',benchText('Categoria supervisionada'));
   const summary=n('div'),classes=n('div'),matrix=n('div');
   function draw(){
     summary.replaceChildren();classes.replaceChildren();matrix.replaceChildren();
@@ -57,8 +57,8 @@ function supervisedReport(card,report){
   const t=report.telemetry;
   if(t.weight_audits)card.append(detail('Pesos e previsões internas por divisão',n('pre',JSON.stringify(t.weight_audits,null,2))));
   add(card,n('p',`Treinamento total: ${num(t.training_s,3)} s · Previsões da logística: ${num(t.prediction_s,3)} s · Pico RSS observado: ${num(t.rss_peak_mib,1)} MiB.`,'muted'));
-  const filter=select([['all','Todos'],['different','Divergências'],['improved','Melhoras em relação ao Gemma v6'],['regressed','Regressões em relação ao Gemma v6'],['abstained','Abstenções']],'all');filter.setAttribute('aria-label','Resultados supervisionados');
-  const evaluator=select([['all','Todos os avaliadores'],...Object.entries(report.evaluator_names)],'all');evaluator.setAttribute('aria-label','Avaliador supervisionado');
+  const filter=select([['all','Todos'],['different','Divergências'],['improved','Melhoras em relação ao Gemma v6'],['regressed','Regressões em relação ao Gemma v6'],['abstained','Abstenções']],'all');filter.setAttribute('aria-label',benchText('Resultados supervisionados'));
+  const evaluator=select([['all','Todos os avaliadores'],...Object.entries(report.evaluator_names)],'all');evaluator.setAttribute('aria-label',benchText('Avaliador supervisionado'));
   const tableRows=table(['Caso','Avaliador','Estado','Humano','Obtido','Origem / modelo / votos']);
   function results(){tableRows.body.replaceChildren();for(const r of report.rows){
     if(scope.value==='common'&&!r.common_case)continue;

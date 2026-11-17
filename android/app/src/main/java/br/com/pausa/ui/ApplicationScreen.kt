@@ -1,5 +1,7 @@
 package br.com.pausa.ui
 
+import br.com.pausa.R
+
 import android.Manifest
 import android.content.pm.PackageManager
 import androidx.activity.compose.BackHandler
@@ -30,21 +32,21 @@ import org.json.JSONArray
     fun leave() {if(complete) onBack() else onSave(response,modality,ratings,false)}
     BackHandler {if(!busy) leave()}
     Page {
-        Eyebrow("${StudyLanguage.from(task.language).label} · ${task.level} · produção aberta",Blue)
+        Eyebrow("${studyLanguageName(task.language)} · ${task.level} · produção aberta",Blue)
         Text(task.title,style=MaterialTheme.typography.headlineLarge)
         Text(task.objective,color=Muted)
         Text(task.prompt,style=if(task.prompt.length>180) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.titleLarge)
-        Text("Prática opcional · autoavaliação · sem bônus. Sua resposta não recebe correção automática nem certifica proficiência.",color=Muted)
+        Text(appString(R.string.ui_optional_practice_self_assessment_no_bonus_responses),color=Muted)
         if(task.modality=="SPEECH" && !complete && settings.offerSpeaking) {
             OpenRecording(task.language,task.locale,busy,onText={response=it;modality="SPEECH"},onWritten={modality="TEXT"})
         }
         OutlinedTextField(value=response,onValueChange={response=it.take(10_000);modality="TEXT"},
-            enabled=!complete && !busy,label={Text(if(modality=="SPEECH") "Transcrição conferida" else "Sua produção escrita")},
+            enabled=!complete && !busy,label={Text(if(modality=="SPEECH") appString(R.string.ui_reviewed_transcription) else appString(R.string.ui_your_written_response))},
             modifier=Modifier.fillMaxWidth(),minLines=4)
-        Text(if(modality=="SPEECH") "Evidência: texto reconhecido e conferido; sem avaliação fonética." else "Evidência: produção escrita.",color=Muted)
+        Text(if(modality=="SPEECH") appString(R.string.ui_evidence_recognized_and_reviewed_text_pronunciation_is) else appString(R.string.ui_evidence_written_response),color=Muted)
         var showExample by rememberSaveable(record.id) {mutableStateOf(complete)}
-        TextButton(onClick={showExample=!showExample}) {Text("Ver exemplo e critérios")}
-        if(showExample) Panel {Text("Uma resposta possível");Text(task.example);Text("Compare sua resposta aos critérios. Há outras formulações possíveis.",color=Muted)}
+        TextButton(onClick={showExample=!showExample}) {Text(appString(R.string.ui_show_example_and_criteria))}
+        if(showExample) Panel {Text(appString(R.string.ui_one_possible_answer));Text(task.example);Text(appString(R.string.ui_compare_your_response_with_the_criteria_there),color=Muted)}
         val labels=listOf("A trabalhar","Parcial","Atendido")
         task.rubric.forEachIndexed { index,criterion ->
             Text(criterion,style=MaterialTheme.typography.titleMedium)
@@ -56,11 +58,11 @@ import org.json.JSONArray
             }
         }
         if(!complete) {
-            Button(onClick={onSave(response,modality,ratings,true)},enabled=!busy && response.isNotBlank() && ratings.all {it>=0},modifier=Modifier.fillMaxWidth()) {Text("Concluir autoavaliação")}
-            OutlinedButton(onClick={leave()},enabled=!busy,modifier=Modifier.fillMaxWidth()) {Text("Salvar rascunho e voltar")}
-        } else TextButton(onClick=onBack) {Text("Voltar à trilha")}
+            Button(onClick={onSave(response,modality,ratings,true)},enabled=!busy && response.isNotBlank() && ratings.all {it>=0},modifier=Modifier.fillMaxWidth()) {Text(appString(R.string.ui_finish_self_assessment))}
+            OutlinedButton(onClick={leave()},enabled=!busy,modifier=Modifier.fillMaxWidth()) {Text(appString(R.string.ui_save_draft_and_go_back))}
+        } else TextButton(onClick=onBack) {Text(appString(R.string.ui_back_to_the_course))}
         var showSources by rememberSaveable(record.id) {mutableStateOf(false)}
-        TextButton(onClick={showSources=!showSources}) {Text("Fontes e versão desta atividade")}
+        TextButton(onClick={showSources=!showSources}) {Text(appString(R.string.ui_sources_and_activity_version))}
         if(showSources) {Text(task.version,color=Muted);task.references.forEach {Text(it,color=Muted)}}
     }
 }
@@ -68,14 +70,16 @@ import org.json.JSONArray
 @Composable private fun OpenRecording(language:String,locale:String,busy:Boolean,onText:(String)->Unit,onWritten:()->Unit) {
     val context=LocalContext.current
     val owner=LocalLifecycleOwner.current
+    val resources = appResources()
+    val noMicrophone = appString(R.string.label_the_microphone_is_unavailable_you_can_write)
     val currentText by rememberUpdatedState(onText)
     val currentWritten by rememberUpdatedState(onWritten)
     var status by remember {mutableStateOf("")}
     var state by remember {mutableStateOf(VoiceState.IDLE)}
     val sounds=LocalUiSounds.current
-    val speech=remember(language,locale) {LocalSpeech(context,{currentText(it)},{status=it},{state=it},language,locale)}
+    val speech=remember(language,locale,resources) {LocalSpeech(context,{currentText(it)},{status=it},{state=it},language,locale,resources)}
     val permission=rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {granted ->
-        if(granted) speech.start() else {status="Sem microfone. Você pode escrever a resposta.";currentWritten()}
+        if(granted) speech.start() else {status=noMicrophone;currentWritten()}
     }
     LaunchedEffect(state) {if(state==VoiceState.UNAVAILABLE) currentWritten()}
     DisposableEffect(speech,owner) {
@@ -90,7 +94,7 @@ import org.json.JSONArray
     OutlinedButton(onClick={
         if(ContextCompat.checkSelfPermission(context,Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED) speech.start()
         else permission.launch(Manifest.permission.RECORD_AUDIO)
-    },enabled=!busy && state !in setOf(VoiceState.RECORDING,VoiceState.PROCESSING)) {Text("Falar e conferir transcrição local")}
-    if(state in setOf(VoiceState.RECORDING,VoiceState.PROCESSING)) TextButton(onClick={speech.close();state=VoiceState.IDLE;currentWritten()}) {Text("Parar e escrever")}
+    },enabled=!busy && state !in setOf(VoiceState.RECORDING,VoiceState.PROCESSING)) {Text(appString(R.string.ui_speak_and_review_the_on_device_transcription))}
+    if(state in setOf(VoiceState.RECORDING,VoiceState.PROCESSING)) TextButton(onClick={speech.close();state=VoiceState.IDLE;currentWritten()}) {Text(appString(R.string.ui_stop_and_write))}
     if(status.isNotBlank()) Text(status,color=Muted)
 }

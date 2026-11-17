@@ -1,5 +1,9 @@
 # Acclivitas · bancada local de avaliação
 
+[English](README.en.md)
+
+Use o seletor **Idioma principal** no cabeçalho para alternar entre português brasileiro e inglês. A primeira abertura segue o idioma do navegador quando compatível, com português como padrão para os demais idiomas.
+
 Aplicação independente para revisar candidatos A1/A2 e comparar Gemma 3 1B, `StudyRules`, regressão logística e votação experimental, sem alterar o Android. A revisão humana funciona durante o processamento. Sugestões, saídas e explicações ficam ocultas até salvar o primeiro parecer da mesma versão do caso.
 
 ## Abrir neste computador
@@ -265,3 +269,60 @@ PYTHONPATH=bench OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 .tooling/llm-train-ven
 ```
 
 O segundo comando usa uma arquitetura Gemma pequena com pesos aleatórios, criada temporariamente. Verifica NF4, perda na conclusão, atualização/recarga do adaptador, checkpoint e retomada; não é inferência do Gemma oficial nem evidência de acurácia. A validação real depende dos alvos humanos e recursos livres. Consulte [o protocolo](../tasks/llm-qlora.md), [a decisão](../docs/decisions/007-qlora-e-familias-reservadas.md) e [as evidências da entrega](evidence/QLORA-2026-11-06.md).
+
+### Gemma + Random Forest para inglês e espanhol
+
+A estratégia oficial de correção em avaliação é `gemma-random-forest-v1`. O Gemma emite o parecer e a explicação. A floresta usa o parecer como sinal junto com características textuais da referência, das variantes e da resposta. Na política inicial, os dois precisam concordar sobre a classe. Divergências viram abstenções e falhas do Gemma permanecem falhas técnicas. Esta política é conservadora e pode reduzir a recuperação de respostas equivalentes. A aprovação no Android exige avaliação reservada por idioma e medição em aparelho.
+
+- [PolyIdiom](https://huggingface.co/datasets/Justarandomperson/PolyIdiom) fornece referências para 18 candidatos de treino em inglês e espanhol, `AC-857` a `AC-874`. O rótulo literal/idiomático da fonte descreve o uso da expressão. O parecer sobre cada resposta contrastiva exige revisão própria.
+- [Helsinki-NLP/tatoeba](https://huggingface.co/datasets/Helsinki-NLP/tatoeba) fornece 21 candidatos novos de treino em espanhol, `AC-875` a `AC-895`. A seleção usa o pacote inglês–espanhol publicado pelo OPUS e confirma o texto, o titular informado pela API e a licença de cada sentença espanhola. A referência espanhola compartilha a família da sentença inglesa já cadastrada.
+- [FLORES+](https://huggingface.co/datasets/openlanguagedata/flores_plus) fornece 18 casos externos com contrastes autorais, reservados exclusivamente à avaliação. As traduções inglês–espanhol com o mesmo ID pertencem à mesma família. A amostra pública e seus pareceres propostos servem ao diagnóstico exploratório. O teste reservado do Acclivitas continua separado.
+
+Os candidatos de treino foram inseridos como pendentes de parecer e explicação. A revisão está em **Treinamento → Campanha de inglês e espanhol → Revisar treinamento**. A receita registra revisão dos datasets, licença, autoria e hashes. Os arquivos externos e os relatórios locais ficam em `.tooling/hf-rf/`.
+
+Para reproduzir a preparação na raiz do repositório, use a sessão local autorizada do Hugging Face para o FLORES+.
+
+```bash
+mkdir -p .tooling/hf-rf
+curl -fL 'https://huggingface.co/datasets/Justarandomperson/PolyIdiom/resolve/7dfa514/train.jsonl' -o .tooling/hf-rf/poly.jsonl
+curl -fL 'https://object.pouta.csc.fi/OPUS-Tatoeba/v2021-07-22/moses/en-es.txt.zip' -o .tooling/hf-rf/tatoeba.zip
+for id in 2517 2753029 942405 1023611 2609 1881025 959903; do
+  curl -fL "https://api.tatoeba.org/v1/sentences/$id" -o ".tooling/hf-rf/tatoeba-$id.json"
+done
+.tooling/llm-train-venv/bin/hf download openlanguagedata/flores_plus --repo-type dataset \
+  --revision 1147e2dc59f37fbb5c22fd8478770de02cd399f9 \
+  --local-dir .tooling/hf-rf/flores devtest/eng_Latn.jsonl devtest/spa_Latn.jsonl
+PYTHONPATH=bench .tooling/bench-venv/bin/python bench/train/hf_candidates.py .tooling/hf-rf \
+  --database .tooling/llm-bench/bench.sqlite3
+```
+
+Execute a comparação em CPU com a bancada livre de outros processamentos do Gemma. O modo de desenvolvimento recebe um retrato de treino e validação com pareceres e explicações aprovados. O modo diagnóstico usa os pareceres humanos já disponíveis no treino, com a avaliação externa proposta, e não produz um modelo distribuível. Cada execução escreve em uma pasta nova.
+
+```bash
+PYTHONPATH=bench .tooling/bench-venv/bin/python bench/train/gemma_random_forest.py \
+  .tooling/llm-bench/bench.sqlite3 \
+  .tooling/llm-bench/models/1325ae366d31950f137c9c357b9fa89448b176d76998180c08ceaca78bba98be.litertlm \
+  .tooling/hf-rf/diagnostic-v1 --diagnostic --flores .tooling/hf-rf/flores-challenge.json
+```
+
+Para executar o modo de desenvolvimento, substitua `--diagnostic` por `--snapshot ID_DO_RETRATO`. O relatório traz as duas previsões por caso, as matrizes, o recall, os aceites indevidos e os intervalos por famílias. A avaliação humana das explicações, a exportação da floresta para o runtime Android e a verificação em aparelho são etapas de liberação do pacote.
+
+Acrescente `--resume` para concluir apenas casos sem resultado após uma interrupção, usando a mesma pasta e os mesmos argumentos. Use `--replay` para recalcular o relatório sem nova inferência. A bancada confere os hashes do modelo, do prompt e do retrato antes das duas operações. Para comparar o prompt com exemplos de resposta, use `--prompt multilingual-examples-v2` em outra pasta.
+
+### Piloto de omissão dependente do objetivo
+
+O piloto compara três contratos de saída sobre os mesmos 12 casos de inglês revisados. O modo de rótulo usa uma string JSON restrita aos quatro pareceres e registra o resultado sem explicação. É um diagnóstico de desenvolvimento. A avaliação da explicação e a validação em espanhol exigem coortes revisadas próprias.
+
+```bash
+PYTHONPATH=bench .tooling/bench-venv/bin/python bench/train/omission_pilot.py \
+  .tooling/hf-rf/diagnostic-v1 .tooling/hf-rf/prompt-examples-smoke-v2 \
+  .tooling/llm-bench/models/1325ae366d31950f137c9c357b9fa89448b176d76998180c08ceaca78bba98be.litertlm \
+  .tooling/hf-rf/omission-pilot-v1
+```
+
+Os casos AC-896 a AC-907 são pares autorais derivados de referências Tatoeba já cadastradas. Em cada par, a mesma resposta é avaliada contra um objetivo restrito e um objetivo que exige a informação omitida. O importador conserva a proveniência e a família e recusa vínculos com validação ou teste. Use `--import-cases` para adicionar os candidatos à partição de treino como pendentes de revisão.
+
+```bash
+PYTHONPATH=bench .tooling/bench-venv/bin/python bench/train/build_omission_candidates.py \
+  .tooling/llm-bench/bench.sqlite3 .tooling/hf-rf/omission-candidates.json --import-cases
+```

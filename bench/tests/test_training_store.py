@@ -36,6 +36,15 @@ def test_reserved_cases_are_not_available_to_native_or_supervised_runs(training)
     assert 'proposed_verdict' not in t.campaign_cases('test')[0]
 
 
+def test_flores_cannot_enter_campaign(training):
+    _, t = training
+    row = candidate('AC-125', 'train')
+    row['provenance']['dataset'] = 'openlanguagedata/flores_plus'
+    with pytest.raises(ValueError, match='avaliação externa'):
+        t.add_batch('train', [row])
+    assert [c['id'] for c in t.campaign_cases('train')] == ['AC-001']
+
+
 def test_lineage_conflict_is_detected_before_snapshot(training):
     s,t=training
     row=candidate('AC-125');row['provenance']['source_base_id']='AC-001'

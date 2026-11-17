@@ -15,7 +15,12 @@ val unpackZstd by tasks.registering(Sync::class) {
 }
 tasks.named("preBuild").configure { dependsOn(unpackZstd) }
 
+val benchmarkModelAssets = providers.gradleProperty("benchmarkModelAssets")
+
 android {
+    if (benchmarkModelAssets.isPresent) {
+        sourceSets.getByName("debug").assets.srcDir(benchmarkModelAssets.get())
+    }
     namespace = "br.com.pausa"
     sourceSets.getByName("main").jniLibs.srcDir(layout.buildDirectory.dir("generated/zstd/jni"))
     compileSdk = 36
@@ -46,6 +51,9 @@ ksp { arg("room.schemaLocation", "$projectDir/schemas") }
 
 dependencies {
     implementation(project(":core"))
+    implementation("com.google.ai.edge.litertlm:litertlm-android:0.11.0")
+    implementation("com.microsoft.onnxruntime:onnxruntime-android:1.23.2")
+    implementation("com.microsoft.onnxruntime:onnxruntime-extensions-android:0.13.0")
     zstdAndroid("com.github.luben:zstd-jni:1.5.7-25@aar")
     implementation(files(unpackZstd.map { it.destinationDir.resolve("classes.jar") }))
     testImplementation("com.github.luben:zstd-jni:1.5.7-25")

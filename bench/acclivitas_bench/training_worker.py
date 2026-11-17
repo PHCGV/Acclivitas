@@ -46,7 +46,7 @@ def load_base(base):
     return model,tokenizer,dtype
 
 
-def evaluate(model,tokenizer,cases,evaluator,stage,torch,previous=None):
+def evaluate(model,tokenizer,cases,evaluator,stage,torch,previous=None,prompt_spec=None):
     model.eval();rows=[]
     for case in cases:
         resource_check(torch)
@@ -54,7 +54,7 @@ def evaluate(model,tokenizer,cases,evaluator,stage,torch,previous=None):
         if cached:
             rows.append(dict(cached,case_id=case['id'],family_id=case['family_id'],expected=case['target']['parecer'],predicted=(cached.get('output') or {}).get('parecer')));continue
         start=time.monotonic();raw='';output=None;error='';status='ok'
-        ids=tokenizer.apply_chat_template([dict(role='user',content=render_input(case))],tokenize=True,add_generation_prompt=True,return_dict=False)
+        ids=tokenizer.apply_chat_template([dict(role='user',content=render_input(case,prompt_spec))],tokenize=True,add_generation_prompt=True,return_dict=False)
         if len(ids)+CONFIG['max_new_tokens']>CONFIG['max_length']:raise ValueError('Entrada de avaliação excede contexto; nenhuma truncagem foi aplicada.')
         try:
             tensor=torch.tensor([ids],device=model.device)
@@ -81,8 +81,15 @@ def train(job,base,model,tokenizer,dtype,torch):
     from transformers import Trainer,TrainingArguments,TrainerCallback
     from datasets import Dataset
     cases=job['snapshot']['cases'];candidate=job['spec']['candidate'];folder=Path(job['folder']);attempt=job.get('attempt',0)
-    encoded={partition:[encode_example(tokenizer,c,c['target'],CONFIG['max_length']) for c in cases[partition]] for partition in ('train','validation')}
-    model=add_adapter(model,candidate)
+    prompt_spec = job.get('prompt', PROMPT_SPEC)
+    multilingual = candidate in ('joint', 'en', 'es')
+    if multilingual:
+        from .multilingual import training_cases
+        cases = dict(cases, train=training_cases(cases['train'], candidate),
+                     validation=[c for c in cases['validation'] if candidate == 'joint' or c['language'] == candidate])
+        emit('telemetry', values={'training_case_ids': [c['id'] for c in cases['train']]})
+    encoded={partition:[encode_example(tokenizer,c,c['target'],CONFIG['max_length'],prompt_spec) for c in cases[partition]] for partition in ('train','validation')}
+    model=add_adapter(model,'A' if multilingual else candidate)
     class Collator:
         def __call__(self,examples):return {k:torch.tensor(v) for k,v in padded_examples(examples,tokenizer.pad_token_id).items()}
     class Progress(TrainerCallback):
@@ -96,8 +103,14 @@ def train(job,base,model,tokenizer,dtype,torch):
         def on_log(self,args,state,control,logs=None,**kwargs):emit('telemetry',values=dict(phase='training',step=state.global_step,log=logs or {}))
         def on_epoch_end(self,args,state,control,**kwargs):
             epoch=round(state.epoch);start=time.monotonic()
-            rows=evaluate(model,tokenizer,cases['validation'],'finetuned',f'epoch{epoch}_validation',torch)
+            rows=evaluate(model,tokenizer,cases['validation'],'finetuned',f'epoch{epoch}_validation',torch,prompt_spec=prompt_spec)
             gate=quality_gate(rows,role='validation')
+            if multilingual:
+                by_id = {c['id']: c['language'] for c in cases['validation']}
+                gates = {lang: quality_gate([r for r in rows if by_id[r['case_id']] == lang], role='validation')
+                         for lang in sorted(set(by_id.values()))}
+                gate.update(by_language=gates, accuracy=min(g['accuracy'] for g in gates.values()),
+                            classification_passed=all(g['classification_passed'] for g in gates.values()))
             f1=[]
             for label in ('equivalente','parcial','diferente'):
                 tp=sum(r['expected']==label and r['predicted']==label for r in rows)
@@ -105,7 +118,7 @@ def train(job,base,model,tokenizer,dtype,torch):
                 f1.append(2*tp/(support+pred) if support+pred else 0.)
             path=folder/(f'adapter-epoch-{epoch}'+(f'-attempt-{attempt}' if attempt else ''));model.save_pretrained(path,safe_serialization=True);tokenizer.save_pretrained(path)
             metadata=dict(training_job_id=job['id'],attempt=attempt,snapshot_id=job['snapshot']['id'],snapshot_sha256=job['snapshot']['sha256'],candidate=candidate,epoch=epoch,
-                base={k:v for k,v in base.items() if k!='path'},config=CONFIG,prompt=PROMPT_SPEC,validation_gate=gate,macro_f1=sum(f1)/3)
+                base={k:v for k,v in base.items() if k!='path'},config=job.get('config',CONFIG),prompt=prompt_spec,validation_gate=gate,macro_f1=sum(f1)/3)
             (path/'experiment.json').write_text(dumps(metadata))
             files=artifact_files(path);value=dict(metadata,path=str(path),files=files,id=digest(dict(files=files,metadata=metadata)))
             emit('artifact',value=value)
@@ -121,7 +134,14 @@ def train(job,base,model,tokenizer,dtype,torch):
         bf16=dtype==torch.bfloat16,fp16=dtype==torch.float16,gradient_checkpointing=True,seed=42,data_seed=42,
         save_strategy='epoch',save_total_limit=2,eval_strategy='epoch',prediction_loss_only=True,logging_steps=1,
         report_to=[],push_to_hub=False,dataloader_num_workers=0,remove_unused_columns=True)
-    trainer=Trainer(model=model,args=args,train_dataset=Dataset.from_list(encoded['train']),eval_dataset=Dataset.from_list(encoded['validation']),data_collator=Collator(),callbacks=[Progress()])
+    validation = Dataset.from_list(encoded['validation'])
+    if multilingual:
+        validation = {
+            lang: Dataset.from_list([row for row, case in zip(encoded['validation'], cases['validation'])
+                                     if case['language'] == lang])
+            for lang in sorted({case['language'] for case in cases['validation']})
+        }
+    trainer=Trainer(model=model,args=args,train_dataset=Dataset.from_list(encoded['train']),eval_dataset=validation,data_collator=Collator(),callbacks=[Progress()])
     started=time.monotonic()
     try:trainer.train(resume_from_checkpoint=job.get('resume_checkpoint'))
     except InterruptedError:
@@ -154,10 +174,13 @@ def evaluation(job,base,model,tokenizer,torch):
     from peft import PeftModel
     import subprocess
     cases=job['snapshot']['cases'][job['spec']['role']]
+    candidate = job['artifact']['candidate']
+    if candidate in ('en', 'es'):
+        cases = [c for c in cases if c['language'] == candidate]
     previous={(r['stage'],r['case_id'],r['evaluator']):r for r in job.get('previous_results',[])}
-    evaluate(model,tokenizer,cases,'base','evaluation',torch,previous)
+    evaluate(model,tokenizer,cases,'base','evaluation',torch,previous,job.get('prompt'))
     model=PeftModel.from_pretrained(model,job['artifact']['path'],is_trainable=False)
-    rows=evaluate(model,tokenizer,cases,'finetuned','evaluation',torch,previous)
+    rows=evaluate(model,tokenizer,cases,'finetuned','evaluation',torch,previous,job.get('prompt'))
     # This protocol is identical to the existing JVM worker; no Python copy of StudyRules.
     from .worker import rules
     captured=[]
@@ -187,7 +210,8 @@ def main():
         value=environment();value['versions']={p:importlib.metadata.version(p) for p in ('torch','transformers','peft','trl','bitsandbytes','accelerate','datasets')}
         print(dumps(value));return
     job=json.loads(sys.stdin.readline());base=verified_model()
-    if job['config']!=CONFIG or job['prompt']!=PROMPT_SPEC:raise ValueError('O contrato do worker mudou; esta execução não é reproduzível.')
+    from .multilingual import CONFIG_V2, PROMPT_V2
+    if (job['config'], job['prompt']) not in ((CONFIG, PROMPT_SPEC), (CONFIG_V2, PROMPT_V2)):raise ValueError('O contrato do worker mudou; esta execução não é reproduzível.')
     if job['kind']=='evaluate' and job['artifact']['base']!={k:v for k,v in base.items() if k!='path'}:raise ValueError('O adaptador pertence a outra revisão ou conteúdo da base.')
     info=environment()
     if not info['ready']:raise ValueError('Pré-verificação recusada: GPU, pesos, 5 GiB livres de VRAM e 6 GiB disponíveis de RAM são obrigatórios.')

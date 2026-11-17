@@ -11,16 +11,16 @@ from .training_worker import PREFIX,artifact_files
 
 def fingerprint():
     from .runner import ROOT,baseline_metadata
-    files=['bench/train/requirements.lock.txt','bench/acclivitas_bench/training_contract.py','bench/acclivitas_bench/training_worker.py']
+    files=['bench/acclivitas_bench/multilingual.py','bench/train/requirements.lock.txt','bench/acclivitas_bench/training_contract.py','bench/acclivitas_bench/training_worker.py']
     return dict(files={f:hashlib.sha256((ROOT/f).read_bytes()).hexdigest() for f in files},baseline=baseline_metadata())
 
 
-def start(runner,kind,spec,resume_id=None):
+def start(runner,kind,spec,resume_id=None,campaign_id=None):
     with runner.lock:
         if runner.thread and runner.thread.is_alive():raise Conflict('Já existe um processamento em andamento.')
         info=environment()
         if not runner.test_worker and not info['ready']:raise ValueError('Pré-verificação recusada. Confira pesos oficiais, GPU e pelo menos 6 GiB de RAM/5 GiB de VRAM disponíveis no painel.')
-        training=TrainingStore(runner.store)
+        training=TrainingStore(runner.store,campaign_id) if campaign_id else TrainingStore(runner.store)
         if resume_id:
             original=training.job(resume_id)
             old_fingerprint=original['telemetry'].get('runtime_manifest')
@@ -44,6 +44,9 @@ def execute(runner,training,job):
     try:
         if job['kind'] in ('train','evaluate'):payload['snapshot']=training.snapshot(job['spec']['snapshot_id'],allow_test=job['kind']=='evaluate')
         if job['kind']=='evaluate':payload['artifact']=training.artifact(job['spec']['artifact_id'])
+        if job['kind']=='evaluate' and payload['artifact']['candidate'] in ('en','es'):
+            role=job['spec']['role']
+            payload['snapshot']['cases'][role]=[c for c in payload['snapshot']['cases'][role] if c['language']==payload['artifact']['candidate']]
         payload['previous_results']=training.results(job['id']);payload['previous_artifacts']=training.artifacts(job['id']);payload['attempt']=len(telemetry.get('attempts',[]))
         training.telemetry(job['id'],telemetry)
         if job['kind']=='train' and telemetry.get('checkpoint'):

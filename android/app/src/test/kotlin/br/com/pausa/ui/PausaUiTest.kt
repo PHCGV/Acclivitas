@@ -65,7 +65,7 @@ class PausaUiTest {
             compose.onNodeWithText(question.options[question.answerIndex], substring = false).performScrollTo().performClick()
             compose.onNodeWithText("Conferir resposta").performClick()
             waitFor { repo.snapshot.value!!.attempts.first().answers.size == index + 1 }
-            compose.onNodeWithText("Você acertou!").performScrollTo().assertIsDisplayed()
+            compose.onNodeWithText("Correto").performScrollTo().assertIsDisplayed()
             compose.onNodeWithText(if (index == 4) "Ver resultado" else "Próxima questão").performClick()
         }
         compose.onNodeWithText("5 de 5").assertIsDisplayed()

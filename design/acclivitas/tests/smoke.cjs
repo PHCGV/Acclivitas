@@ -9,7 +9,7 @@ before(async () => { browser = await chromium.launch({ headless: true }); });
 after(async () => { await browser?.close(); });
 const url = pathToFileURL(path.resolve(__dirname, '../index.html')).href;
 async function open(viewport = { width: 1440, height: 1100 }) {
-  const page = await browser.newPage({ viewport });
+  const page = await browser.newPage({ viewport, locale: 'pt-BR' });
   page.setDefaultTimeout(5000);
   await page.goto(url);
   await page.locator('#phone .app-content').waitFor();
@@ -161,5 +161,22 @@ test('all eight views render offline and narrow layouts do not overflow', async 
   await page.locator('#phone').getByRole('button', { name: /Continuar lição/ }).click();
   await page.locator('#phone h2').getByText('Como você diria?').waitFor();
   assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('language follows the browser, and explicit choices survive reloads', async () => {
+  const page = await browser.newPage({ locale: 'en-GB', viewport: { width: 390, height: 844 } });
+  await page.goto(url);
+  assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+  await page.locator('#phone').getByRole('button', { name: /Continue lesson/ }).waitFor();
+  const picker = page.getByLabel('Main language');
+  await picker.focus();
+  await picker.press('Home');
+  await page.waitForFunction(() => document.documentElement.lang === 'pt-BR');
+  await page.reload();
+  assert.equal(await page.locator('html').getAttribute('lang'), 'pt-BR');
+  await page.getByLabel('Idioma principal').selectOption('en');
+  await page.waitForFunction(() => document.documentElement.lang === 'en');
+  assert.equal(await page.getByLabel('Main language').inputValue(), 'en');
   await page.close();
 });

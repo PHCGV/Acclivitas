@@ -9,8 +9,8 @@ object StudyCodec {
         put("id", item.id); put("kind", item.kind.name); put("prompt", item.prompt); put("reference", item.reference)
         put("accepted", JSONArray(item.accepted)); put("options", JSONArray(item.options)); put("correctIndex", item.correctIndex)
         put("explanation", item.explanation); put("topic", item.topic); put("speakText", item.speakText)
-        put("courseId",item.courseId);put("helpPt",item.helpPt);put("comprehension",item.comprehension)
-        put("language",item.language);put("locale",item.locale);put("context",item.context)
+        put("semanticCorrection",item.semanticCorrection);put("courseId",item.courseId);put("helpPt",item.helpPt);put("comprehension",item.comprehension)
+        put("instructionLanguage",item.instructionLanguage);put("language",item.language);put("locale",item.locale);put("context",item.context)
         put("objective",item.objective);put("curriculumVersion",item.curriculumVersion);put("sourceRefs",JSONArray(item.sourceRefs))
         put("media", JSONArray(item.media.map { JSONObject().put("path", it.path).put("kind", it.kind).put("side", it.side) }))
     } }).toString()
@@ -22,7 +22,7 @@ object StudyCodec {
                 media.getJSONObject(k).let { StudyMedia(it.getString("path"), it.getString("kind"), it.getString("side")) }
             } }, j.optional("speakText"),j.optional("language") ?: "en".takeIf { j.getString("id").startsWith("course:") },
             j.optional("locale"),j.optional("context"),j.optional("objective"),j.optional("curriculumVersion"),
-            j.optJSONArray("sourceRefs")?.let(::strings).orEmpty(),j.optional("courseId"),j.optional("helpPt"),j.optBoolean("comprehension",false))
+            j.optJSONArray("sourceRefs")?.let(::strings).orEmpty(),j.optional("courseId"),j.optional("helpPt"),j.optBoolean("comprehension",false), j.optBoolean("semanticCorrection",false), j.optString("instructionLanguage", "pt-BR"))
     } }
     private fun JSONObject.optional(name: String) = optString(name).takeIf { it.isNotBlank() && it!="null" }
     fun strings(a: JSONArray): List<String> = List(a.length()) { a.getString(it) }

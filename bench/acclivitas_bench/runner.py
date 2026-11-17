@@ -98,9 +98,9 @@ class Runner:
             self.thread.start()
             return run
 
-    def start_training(self, kind, spec, resume_id=None):
+    def start_training(self, kind, spec, resume_id=None, campaign_id=None):
         from .training_runner import start
-        return start(self, kind, spec, resume_id)
+        return start(self, kind, spec, resume_id, campaign_id)
 
     def _execute(self, run, model):
         id = run["id"]

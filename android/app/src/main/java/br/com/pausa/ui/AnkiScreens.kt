@@ -1,5 +1,7 @@
 package br.com.pausa.ui
 
+import br.com.pausa.R
+
 import android.content.Intent
 import android.graphics.BitmapFactory
 import android.media.MediaPlayer
@@ -31,33 +33,33 @@ import kotlinx.coroutines.withContext
 
 @Composable internal fun DeckLibrary(state: StudySnapshot, onFile: (android.net.Uri)->Unit,onSearch: ()->Unit,onDeck: (String)->Unit) = Page {
     val picker=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> uri?.let(onFile) }
-    Eyebrow("Seu material de estudo",Teal)
-    Text("Meus baralhos",style=MaterialTheme.typography.headlineLarge)
-    Text("Importe um pacote .apkg do Anki ou escolha um baralho público. Depois de importados, os cards funcionam offline.",color=Muted)
-    Button(onClick={picker.launch(arrayOf("*/*"))},modifier=Modifier.fillMaxWidth()) { Text("Importar arquivo Anki (.apkg)") }
-    OutlinedButton(onClick=onSearch,modifier=Modifier.fillMaxWidth()) { Text("Buscar no AnkiWeb") }
-    Text("Os baralhos ficam separados por modo de tempo. O Acclivitas não sincroniza contas AnkiWeb nem importa intervalos do autor.",color=Muted)
-    if(state.decks.isEmpty()) EmptyMessage("Seu primeiro baralho começa aqui.","Importe um arquivo ou explore o catálogo para começar.")
+    Eyebrow(appString(R.string.label_your_study_materials),Teal)
+    Text(appString(R.string.label_my_decks),style=MaterialTheme.typography.headlineLarge)
+    Text(appString(R.string.label_import_an_anki_apkg_package_or_choose),color=Muted)
+    Button(onClick={picker.launch(arrayOf("*/*"))},modifier=Modifier.fillMaxWidth()) { Text(appString(R.string.label_import_anki_file_apkg)) }
+    OutlinedButton(onClick=onSearch,modifier=Modifier.fillMaxWidth()) { Text(appString(R.string.label_search_ankiweb)) }
+    Text(appString(R.string.label_decks_belong_to_the_current_time_mode),color=Muted)
+    if(state.decks.isEmpty()) EmptyMessage(appString(R.string.label_add_your_first_deck),appString(R.string.label_import_a_file_or_browse_the_catalog))
     state.decks.forEach { deck -> Panel {
         Text(deck.name,style=MaterialTheme.typography.titleLarge)
         Text("${deck.cardCount} cards • ${deck.verifiedCount} com resposta verificável")
-        Text(if(deck.evaluation=="SELF") "Autoavaliação • resultado declarado" else "Resposta verificável",color=Teal)
-        Button(onClick={onDeck(deck.id)}) { Text("Abrir baralho") }
+        Text(if(deck.evaluation=="SELF") appString(R.string.label_self_assessment_self_reported_result) else appString(R.string.label_verifiable_answer),color=Teal)
+        Button(onClick={onDeck(deck.id)}) { Text(appString(R.string.label_open_deck)) }
     } }
 }
 
 @Composable internal fun ImportScreen(status: ImportStatus,busy: Boolean,onConfirm: (EvaluationMode,String?,String?)->Unit,onCancel: ()->Unit,onBrowser: ()->Unit) = Page {
     Liva(if(status.preview!=null) LivaExpression.GUIDE else LivaExpression.THINK,eventKey="import:${status.preview?.sourceKey}:${status.running}:${status.error}")
-    Text("Importar baralho",style=MaterialTheme.typography.headlineLarge)
+    Text(appString(R.string.label_import_deck),style=MaterialTheme.typography.headlineLarge)
     if(status.running) {
-        Text(status.stage)
-        if(status.total!=null && status.total>0) LinearProgressIndicator(progress={(status.bytes.toFloat()/status.total).coerceIn(0f,1f)},modifier=Modifier.fillMaxWidth()) else if(LocalReducedMotion.current) Text("Em andamento…",color=Muted) else LinearProgressIndicator(modifier=Modifier.fillMaxWidth())
+        Text(appNotice(status.stage))
+        if(status.total!=null && status.total>0) LinearProgressIndicator(progress={(status.bytes.toFloat()/status.total).coerceIn(0f,1f)},modifier=Modifier.fillMaxWidth()) else if(LocalReducedMotion.current) Text(appString(R.string.label_in_progress),color=Muted) else LinearProgressIndicator(modifier=Modifier.fillMaxWidth())
         Text("${status.bytes/1024} KiB${status.total?.let { " de ${it/1024} KiB" }.orEmpty()}")
     }
     status.error?.let {
-        Text(it,color=MaterialTheme.colorScheme.error)
-        Text("Você pode tentar novamente ou baixar pelo navegador e importar o arquivo.")
-        OutlinedButton(onClick=onBrowser) { Text("Abrir AnkiWeb no navegador") }
+        Text(appNotice(it),color=MaterialTheme.colorScheme.error)
+        Text(appString(R.string.label_try_again_or_download_the_file_in))
+        OutlinedButton(onClick=onBrowser) { Text(appString(R.string.label_open_ankiweb_in_browser)) }
     }
     val preview=status.preview
     if(preview!=null) {
@@ -67,16 +69,16 @@ import kotlinx.coroutines.withContext
         val fields=remember(preview) { preview.cards.flatMap { it.fields.keys }.distinct() }
         Text(preview.name,style=MaterialTheme.typography.titleLarge)
         Text("${preview.cards.size} cards • ${preview.media.size} arquivos de mídia encontrados")
-        Text("Após importar, este baralho funciona offline.",color=Teal)
+        Text(appString(R.string.label_this_deck_works_offline_after_import),color=Teal)
         preview.warnings.forEach { Text("• $it",color=MaterialTheme.colorScheme.error) }
-        Text("Escolha como estudar antes de confirmar:")
+        Text(appString(R.string.label_choose_how_to_study_before_confirming))
         EvaluationMode.entries.forEach { value ->
-            FilterChip(selected=mode==value.name,onClick={mode=value.name},enabled=!busy,label={Text(if(value==EvaluationMode.VERIFIED) "Resposta verificável" else "Autoavaliação")})
+            FilterChip(selected=mode==value.name,onClick={mode=value.name},enabled=!busy,label={Text(if(value==EvaluationMode.VERIFIED) appString(R.string.label_verifiable_answer) else appString(R.string.label_self_assessment))})
         }
         if(mode=="VERIFIED") {
-            FieldPicker("Campo da frente",fields,frontField,!busy) {frontField=it}
-            FieldPicker("Campo da resposta",fields,answerField,!busy) {answerField=it}
-            Text("Cards sem resposta compatível ficam fora da sessão verificável. Edite variantes depois em Abrir baralho.",color=Muted)
+            FieldPicker(appString(R.string.label_front_field),fields,frontField,!busy) {frontField=it}
+            FieldPicker(appString(R.string.label_answer_field),fields,answerField,!busy) {answerField=it}
+            Text(appString(R.string.label_sessions_with_verified_answers_skip_cards_that),color=Muted)
         }
         val examples by key(preview,mode,answerField,frontField) {
             produceState<List<StudyItem>?>(null) {
@@ -86,12 +88,12 @@ import kotlinx.coroutines.withContext
         examples?.let { items ->
             Text("Prévia: ${items.count { it.accepted.isNotEmpty() }} de ${items.size} exemplos com resposta verificável")
             items.take(3).forEach { item -> Panel { Text(item.prompt);HorizontalDivider();Text(item.reference);LocalMedia(item.media,preview.folder) } }
-        } ?: Text("Preparando exemplos…",color=Muted)
-        Text("JavaScript nunca é executado nos cards. Modelos avançados podem perder formatação. O histórico e os intervalos do autor não serão importados.",color=Muted)
-        Button(onClick={onConfirm(EvaluationMode.valueOf(requireNotNull(mode)),answerField,frontField)},enabled=mode!=null && examples!=null && !busy,modifier=Modifier.fillMaxWidth()) { Text(if(busy) "Salvando…" else "Confirmar importação") }
+        } ?: Text(appString(R.string.label_preparing_examples),color=Muted)
+        Text(appString(R.string.label_cards_cannot_run_javascript_advanced_templates_may),color=Muted)
+        Button(onClick={onConfirm(EvaluationMode.valueOf(requireNotNull(mode)),answerField,frontField)},enabled=mode!=null && examples!=null && !busy,modifier=Modifier.fillMaxWidth()) { Text(if(busy) "Salvando…" else appString(R.string.label_confirm_import)) }
     }
-    if(!status.running && preview==null && status.error==null) Text(status.stage.ifBlank { "Escolha um arquivo .apkg na área Meus baralhos." })
-    TextButton(onClick=onCancel,enabled=!busy) { Text(if(status.running || preview!=null) "Cancelar importação" else "Voltar aos baralhos") }
+    if(!status.running && preview==null && status.error==null) Text(status.stage.ifBlank { appString(R.string.label_choose_an_apkg_file_from_my_decks) })
+    TextButton(onClick=onCancel,enabled=!busy) { Text(if(status.running || preview!=null) appString(R.string.label_cancel_import) else appString(R.string.label_back_to_decks)) }
 }
 
 @Composable private fun FieldPicker(label: String,fields: List<String>,value: String?,enabled: Boolean,onValue: (String?)->Unit) {
@@ -99,7 +101,7 @@ import kotlinx.coroutines.withContext
     Box {
         OutlinedButton(onClick={expanded=true},enabled=enabled) {Text("$label: ${value ?: "Modelo do card"}")}
         DropdownMenu(expanded=expanded,onDismissRequest={expanded=false}) {
-            DropdownMenuItem(text={Text("Modelo do card")},onClick={onValue(null);expanded=false})
+            DropdownMenuItem(text={Text(appString(R.string.label_card_template))},onClick={onValue(null);expanded=false})
             fields.forEach { field -> DropdownMenuItem(text={Text(field)},onClick={onValue(field);expanded=false}) }
         }
     }
@@ -114,14 +116,14 @@ import kotlinx.coroutines.withContext
         item {
             Text(deck.name,style=MaterialTheme.typography.headlineLarge)
             Text("${deck.cardCount} cards • ${deck.verifiedCount} verificáveis",color=Muted)
-            EvaluationMode.entries.forEach { mode -> FilterChip(selected=deck.evaluation==mode.name,onClick={onMode(mode)},enabled=!busy,label={Text(if(mode==EvaluationMode.SELF) "Autoavaliação" else "Resposta verificável")}) }
-            Text("Sessões já iniciadas mantêm o modo e o conteúdo originais.",color=Muted)
+            EvaluationMode.entries.forEach { mode -> FilterChip(selected=deck.evaluation==mode.name,onClick={onMode(mode)},enabled=!busy,label={Text(if(mode==EvaluationMode.SELF) appString(R.string.label_self_assessment) else appString(R.string.label_verifiable_answer))}) }
+            Text(appString(R.string.label_existing_sessions_retain_their_original_mode_and),color=Muted)
             val p=state.progress.filter { it.questionId.startsWith("deck:${deck.id}:") }
             Text("${p.sumOf { it.declaredCorrect }}/${p.sumOf { it.declaredSeen }} lembrei declarados • ${p.sumOf { it.correct-it.declaredCorrect }}/${p.sumOf { it.seen-it.declaredSeen }} respostas verificadas")
-            Button(onClick=onStudy,enabled=!busy) {Text("Estudar este baralho")}
+            Button(onClick=onStudy,enabled=!busy) {Text(appString(R.string.label_study_this_deck))}
             val count=if(deck.evaluation=="SELF") deck.cardCount else deck.verifiedCount
-            if(count<5) Text("Menos de cinco cards utilizáveis: estudo livre, sem bônus.",color=Muted)
-            OutlinedTextField(value=search,onValueChange={search=it},label={Text("Buscar card")},modifier=Modifier.fillMaxWidth())
+            if(count<5) Text(appString(R.string.label_fewer_than_five_usable_cards_free_practice),color=Muted)
+            OutlinedTextField(value=search,onValueChange={search=it},label={Text(appString(R.string.label_search_cards))},modifier=Modifier.fillMaxWidth())
         }
         items(cards.filter {search.isBlank() || it.itemJson.contains(search,true)},key={it.id}) { card ->
             val item=remember(card.itemJson) {StudyCodec.readItems(card.itemJson).first()}
@@ -130,17 +132,17 @@ import kotlinx.coroutines.withContext
                 LocalMedia(item.media.filter {it.side=="front"})
                 Text("Verso: ${item.reference}")
                 LocalMedia(item.media.filter {it.side=="back"})
-                TextButton(onClick={edit=card.id;variants=item.accepted.joinToString("\n")},enabled=!busy) {Text("Editar respostas aceitas")}
+                TextButton(onClick={edit=card.id;variants=item.accepted.joinToString("\n")},enabled=!busy) {Text(appString(R.string.label_edit_accepted_answers))}
             }
         }
         item {Spacer(Modifier.height(20.dp))}
     }
-    if(edit!=null) AlertDialog(onDismissRequest={edit=null},title={Text("Respostas verificáveis")},text={
+    if(edit!=null) AlertDialog(onDismissRequest={edit=null},title={Text(appString(R.string.label_verifiable_answers))},text={
         Column {
-            Text("Uma variante por linha. Só as variantes cadastradas serão aceitas. Deixe vazio para usar apenas autoavaliação.")
-            OutlinedTextField(value=variants,onValueChange={variants=it.take(30_000)},label={Text("Variantes aceitas")})
+            Text(appString(R.string.label_enter_one_accepted_variant_per_line_leave))
+            OutlinedTextField(value=variants,onValueChange={variants=it.take(30_000)},label={Text(appString(R.string.label_accepted_variants))})
         }
-    },confirmButton={TextButton(onClick={onAnswers(requireNotNull(edit),variants.lines().map(String::trim).filter(String::isNotBlank));edit=null},enabled=!busy) {Text("Salvar respostas")}},dismissButton={TextButton(onClick={edit=null}) {Text("Cancelar")}})
+    },confirmButton={TextButton(onClick={onAnswers(requireNotNull(edit),variants.lines().map(String::trim).filter(String::isNotBlank));edit=null},enabled=!busy) {Text(appString(R.string.label_save_answers))}},dismissButton={TextButton(onClick={edit=null}) {Text(appString(R.string.ui_cancel))}})
 }
 
 @Composable internal fun AnkiBrowser(onDownload: (String,String,String?)->Unit) {
@@ -149,10 +151,10 @@ import kotlinx.coroutines.withContext
     var error by remember {mutableStateOf<String?>(null)}
     fun external() {runCatching {context.startActivity(Intent(Intent.ACTION_VIEW,page.toUri()))}}
     Column(Modifier.fillMaxSize().padding(horizontal=12.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
-        Text("Catálogo público AnkiWeb",style=MaterialTheme.typography.titleLarge)
-        Text("Escolha um baralho e toque em Download. O conteúdo público é de terceiros.",color=Muted)
-        error?.let {Text(it,color=MaterialTheme.colorScheme.error)}
-        TextButton(onClick={external()}) {Text("Abrir no navegador")}
+        Text(appString(R.string.label_ankiweb_public_catalog),style=MaterialTheme.typography.titleLarge)
+        Text(appString(R.string.label_choose_a_deck_and_tap_download_public),color=Muted)
+        error?.let {Text(appNotice(it),color=MaterialTheme.colorScheme.error)}
+        TextButton(onClick={external()}) {Text(appString(R.string.label_open_in_browser))}
         AndroidView(modifier=Modifier.weight(1f),factory={ctx ->
             WebView(ctx).apply {
                 settings.javaScriptEnabled=true
@@ -192,6 +194,8 @@ internal fun localPreviewAsset(root: File,path: String): File? = runCatching {
 
 @Composable internal fun LocalMedia(media: List<StudyMedia>, root: File? = null) {
     val context=LocalContext.current
+    val unsupportedAudio = appString(R.string.label_unsupported_audio)
+    val playbackError = appString(R.string.label_could_not_play_local_audio)
     val owner=LocalLifecycleOwner.current
     var player by remember {mutableStateOf<MediaPlayer?>(null)}
     var error by remember(media) {mutableStateOf<String?>(null)}
@@ -202,7 +206,7 @@ internal fun localPreviewAsset(root: File,path: String): File? = runCatching {
     }
     media.forEach { asset ->
         val file=remember(asset.path,root) {if(root==null) localAsset(context.filesDir,asset.path) else localPreviewAsset(root,asset.path)}
-        if(file==null) Text("Mídia local indisponível.",color=Muted)
+        if(file==null) Text(appString(R.string.label_local_media_unavailable),color=Muted)
         else if(asset.kind=="image") {
             val bitmap by produceState<android.graphics.Bitmap?>(null,file) {
                 value=withContext(Dispatchers.IO) {runCatching {
@@ -211,7 +215,7 @@ internal fun localPreviewAsset(root: File,path: String): File? = runCatching {
                     BitmapFactory.decodeFile(file.path,BitmapFactory.Options().apply {inSampleSize=Integer.highestOneBit(scale)})
                 }.getOrNull()}
             }
-            bitmap?.let {Image(it.asImageBitmap(),contentDescription="Imagem do card",modifier=Modifier.fillMaxWidth().heightIn(max=260.dp))}
+            bitmap?.let {Image(it.asImageBitmap(),contentDescription=appString(R.string.label_card_image),modifier=Modifier.fillMaxWidth().heightIn(max=260.dp))}
         } else OutlinedButton(onClick={
             player?.release();player=null
             try {
@@ -219,11 +223,11 @@ internal fun localPreviewAsset(root: File,path: String): File? = runCatching {
                 audio.setDataSource(file.path)
                 audio.setOnPreparedListener {it.start()}
                 audio.setOnCompletionListener {it.release();if(player===it) player=null}
-                audio.setOnErrorListener {p,_,_ -> p.release();if(player===p) player=null;error="Áudio incompatível.";true}
+                audio.setOnErrorListener {p,_,_ -> p.release();if(player===p) player=null;error=unsupportedAudio;true}
                 audio.prepareAsync()
-            } catch(_: Exception) {player?.release();player=null;error="Não foi possível reproduzir o áudio local."}
-        }) {Text("Reproduzir áudio do card")}
+            } catch(_: Exception) {player?.release();player=null;error=playbackError}
+        }) {Text(appString(R.string.label_play_card_audio))}
     }
-    if(player!=null) TextButton(onClick={player?.release();player=null}) {Text("Parar áudio")}
+    if(player!=null) TextButton(onClick={player?.release();player=null}) {Text(appString(R.string.label_stop_audio))}
     error?.let {Text(it,color=Muted)}
 }

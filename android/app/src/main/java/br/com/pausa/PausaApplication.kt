@@ -9,6 +9,7 @@ import br.com.pausa.data.MIGRATION_3_4
 import br.com.pausa.data.MIGRATION_2_3
 import br.com.pausa.data.MIGRATION_1_2
 import br.com.pausa.data.PausaDatabase
+import br.com.pausa.core.MainLanguage
 import br.com.pausa.data.CourseBank
 import br.com.pausa.data.QuestionBank
 import br.com.pausa.data.StudyRepository
@@ -28,9 +29,12 @@ class AppGraph(application: Application) {
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     val startupError = MutableStateFlow<String?>(null)
     val database = Room.databaseBuilder(application, PausaDatabase::class.java, "pausa.db").addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7).build()
+    internal val languagePreferences = AppLanguagePreferences(application)
     val bank = QuestionBank.load(application)
     val course = CourseBank.load(application, bank)
-    val repository = StudyRepository(database, bank, course = course)
+    val cascadeCorrection = br.com.pausa.data.CascadeCorrection(application)
+    val repository = StudyRepository(database, bank, course = course, semanticCorrection = cascadeCorrection,
+        initialMainLanguage = MainLanguage.resolve(languagePreferences.selection.value, application.resources.configuration.locales[0].toLanguageTag()))
 
     init {
         scope.launch(Dispatchers.IO) {

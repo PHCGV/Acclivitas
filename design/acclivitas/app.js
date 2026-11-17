@@ -79,7 +79,7 @@
   const defaults={home:'active',login:'idle',trail:'started',exercise:'initial',profile:'local',ranking:'week',restriction:'exhausted',import:'preview',onboarding:'welcome',control:'normal'};
   const state={screen:'home',variant:'active',version:'current',format:'choice',selection:null,answer:'',transcript:false,revealed:false,deckMode:null,level:'A1',origin:null,focus:false,reward:'balance',avatar:'liva',reduced:false,large:false,step:2};
   let toastTimer;
-  const toast=text=>{ $('#toast').textContent=text;$('#toast').classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('visible'),4500); };
+  const toast=text=>{ $('#toast').textContent=previewText(text);$('#toast').classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('visible'),4500); };
   function nav(active) {
     const items=[['home','home','Hoje'],['trail','book','Inglês'],['import','decks','Baralhos'],...(state.version==='future'?[['ranking','friends','Amigos']]:[]),['profile','user','Perfil']];
     return `<nav class="app-nav" aria-label="Navegação principal do aplicativo">${items.map(([key,ico,label])=>`<button type="button" data-action="nav:${key}" ${key===active?'aria-current="page"':''}><span class="nav-icon">${icon(ico)}</span>${label}</button>`).join('')}</nav>`;
@@ -246,6 +246,7 @@
     $('#note-index').textContent=index>=0?`${String(index+1).padStart(2,'0')} / 08`:'FLUXO COMPLEMENTAR';
     $('#note-title').textContent=details[2];
     $('#screen-notes').innerHTML=`<p>${details[3]}</p><p class="note-label">COMPORTAMENTO E LIMITES</p><p>${details[4]}</p><p class="note-label">ESTADO EM EXIBIÇÃO</p><p>${escapeHtml((options[state.screen]||[]).find(o=>o[0]===state.variant)?.[1]||'')}</p>`;
+    for(const id of ['phone','view-state','note-index','note-title','screen-notes']) localizePreview($('#'+id));
     if(moveFocus)$('#phone .app-content').focus({preventScroll:true});
     else{
       $('#phone .app-content').scrollTop=previousScroll;
@@ -338,6 +339,7 @@
     const replayFocused=Boolean(document.activeElement?.closest('#expression-stage'));
     const [,,,label,description]=expressions[key];
     $('#expression-stage').innerHTML=`${character(key)}<h4>${label}</h4><p>${description}</p><button type="button" class="text-link" data-expression="${key}" aria-label="Repetir gesto de ${label.toLowerCase()}">Repetir gesto ↺</button>`;
+    localizePreview($('#expression-stage'));
     $('#expression-picker').querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.expression===key)));
     if(replayFocused)$('#expression-stage button').focus({preventScroll:true});
   }
@@ -347,4 +349,6 @@
   $('#hero-preview').innerHTML=dashboard();
   // Gallery images are local exports of these same components, not fabricated app screenshots.
   $('#screen-gallery').innerHTML=screens.map(([key,label],i)=>`<button type="button" class="gallery-card" data-screen="${key}" aria-label="Abrir prancha ${label}"><div class="gallery-image"><img src="previews/${key}.png" alt="Mockup autoral: ${label}" width="412" height="915" loading="lazy"></div><b>${String(i+1).padStart(2,'0')} / ${label}</b><small>${['login','ranking'].includes(key)?'Evolução futura':'Proposta de interface local'}</small></button>`).join('');
+  document.title=previewText(document.title);
+  localizePreview(document.body);
 })();

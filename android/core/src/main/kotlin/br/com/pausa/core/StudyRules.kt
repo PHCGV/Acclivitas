@@ -7,19 +7,25 @@ enum class ExerciseKind { CHOICE, TEXT, GAP, LISTEN, SPEAK, FLASHCARD }
 enum class EvaluationMode { VERIFIED, SELF }
 enum class StudyLanguage(val code: String, val label: String, val levels: List<String>) {
     ENGLISH("en", "Inglês", listOf("A1", "A2", "B1", "B2")),
-    SPANISH("es", "Espanhol", listOf("A1", "A2", "B1", "B2"));
+    SPANISH("es", "Espanhol", listOf("A1", "A2", "B1", "B2")),
+    PORTUGUESE("pt", "Português", listOf("A1", "A2", "B1", "B2"));
     companion object {
         fun from(code: String) = entries.firstOrNull { it.code == code }
-            ?: throw IllegalArgumentException("Escolha inglês ou espanhol.")
+            ?: throw IllegalArgumentException("Idioma de estudo desconhecido.")
     }
 }
 enum class StudyCourse(val id: String, val language: String, val label: String, val levels: List<String>) {
     ENGLISH("english-cefr-1", "en", "Trilha por competências", listOf("A1","A2","B1","B2")),
     ENGLISH_LEGACY("english-legacy", "en", "Curso anterior — A1/A2", listOf("A1","A2")),
-    SPANISH("spanish-cefr-1", "es", "Trilha por competências", listOf("A1","A2","B1","B2"));
+    SPANISH("spanish-cefr-1", "es", "Trilha por competências", listOf("A1","A2","B1","B2")),
+    PORTUGUESE("portuguese-cefr-1", "pt", "Trilha por competências", StudyLanguage.PORTUGUESE.levels);
     companion object {
         fun from(id: String) = entries.first { it.id == id }
-        fun selected(language: String, englishCourse: String = ENGLISH.id) = if(language == "es") SPANISH.id else englishCourse
+        fun selected(language: String, englishCourse: String = ENGLISH.id) = when (language) {
+            "es" -> SPANISH.id
+            "pt" -> PORTUGUESE.id
+            else -> englishCourse
+        }
     }
 }
 data class StudyMedia(val path: String, val kind: String, val side: String = "front")
@@ -33,6 +39,8 @@ data class StudyItem(
     val sourceRefs: List<String> = emptyList(),
     val courseId: String? = null, val helpPt: String? = null,
     val comprehension: Boolean = false,
+    val semanticCorrection: Boolean = false,
+    val instructionLanguage: String = "pt-BR",
 )
 sealed interface StudySource {
     data class Lesson(val id: String) : StudySource
@@ -50,17 +58,19 @@ object StudyRules {
         if (item.kind != ExerciseKind.SPEAK) return item
         val phrase = item.speakText ?: item.reference
         val word = Regex("[\\p{L}\\p{M}]+(?:'[\\p{L}\\p{M}]+)?").findAll(phrase).lastOrNull()
+        val english = item.instructionLanguage == "en"
         return if (word != null) item.copy(kind = ExerciseKind.GAP,
-            prompt = "Complete a frase sem microfone: " + phrase.replaceRange(word.range, "____") +
+            prompt = (if (english) "Complete the sentence without a microphone: " else "Complete a frase sem microfone: ") + phrase.replaceRange(word.range, "____") +
                 if(item.courseId==StudyCourse.ENGLISH.id) "\nUse a palavra: ${word.value}" else "",
             reference = phrase, accepted = listOf(word.value), speakText = null)
-        else item.copy(kind = ExerciseKind.TEXT, prompt = "Escreva a expressão de referência: $phrase", speakText = null)
+        else item.copy(kind = ExerciseKind.TEXT, prompt = if (english) "Write the reference phrase: $phrase" else "Escreva a expressão de referência: $phrase", speakText = null)
     }
 
     fun withoutListening(item: StudyItem): StudyItem {
         if (item.kind != ExerciseKind.LISTEN) return item
+        val english = item.instructionLanguage == "en"
         return if (item.comprehension || item.language == "es") item.copy(kind=ExerciseKind.CHOICE,
-            prompt="Leitura · alternativa sem áudio\n${item.reference}\n\n${item.prompt}", speakText=null)
+            prompt=if (english) "Read this sentence and choose the meaning.\n${item.reference}" else "Leitura · alternativa sem áudio\n${item.reference}\n\n${item.prompt}", speakText=null)
         else item.copy(kind=ExerciseKind.TEXT, prompt="Traduza a referência escrita: ${item.reference}", speakText=null)
     }
 
@@ -79,7 +89,7 @@ object StudyRules {
     private fun matches(item: StudyItem, answer: String): Boolean = item.accepted.any {
         normalize(it) == normalize(answer) || when {
             item.language=="es" -> normalize(it).replace(Regex("[¿¡]"), "").trim() == normalize(answer).replace(Regex("[¿¡]"), "").trim()
-            item.id.startsWith("course:") -> courseForm(it) == courseForm(answer)
+            item.language != "pt" && item.id.startsWith("course:") -> courseForm(it) == courseForm(answer)
             else -> false
         }
     }

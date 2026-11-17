@@ -1,8 +1,16 @@
 import json
-from acclivitas_bench.worker import gemma,PREFIX
+import pytest
+from acclivitas_bench.worker import gemma,PREFIX,parse_output
 from acclivitas_bench.prompts import get_prompt
 from acclivitas_bench.runner import DEFAULT_CONFIG
 from test_store import example
+
+
+def test_label_only_requires_a_json_string_from_the_enum():
+    assert parse_output('"parcial"', 'verdict_only') == {'parecer': 'parcial'}
+    for raw in ('parcial', '"outro"', '{"parecer":"parcial"}', '"parcial" explicação'):
+        with pytest.raises(ValueError):
+            parse_output(raw, 'verdict_only')
 
 
 def test_json_constraints_use_the_required_native_provider(tmp_path,monkeypatch,capsys):
