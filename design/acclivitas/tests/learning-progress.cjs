@@ -47,6 +47,13 @@ const outcome = page => phone(page).locator('.study-result').getAttribute('data-
 const stored = (page, key) => page.evaluate(k => localStorage.getItem(k), key);
 const backToTrail = page => phone(page).locator('.study-result [data-open="languages"]').click();
 const openUnit = page => phone(page).locator('.course-heading [data-open="unit"]').click();
+// Troca de curso pelo catálogo (substitui os antigos botões fixos EN/ES); o nível, quando pedido, é escolhido em Idiomas.
+async function chooseCourse(page, lang, level) {
+  await phone(page).locator('[data-open-catalog]').click();
+  await phone(page).locator(`[data-catalog-course="${lang}"]`).click();
+  await phone(page).locator('.languages-screen').waitFor();
+  if (level) await phone(page).locator(`[data-level="${level}"]`).click();
+}
 async function position(page) {
   await phone(page).locator('.lesson-screen').waitFor();
   return page.evaluate(() => ({
@@ -205,13 +212,11 @@ test('progress is kept per language and level, survives reload, and tampered rec
     await phone(page).locator('#app-nav [data-nav="languages"]').click();
 
     for (const [lang, level] of [['es', 'A1'], ['en', 'B1'], ['en', 'B2'], ['es', 'B1']]) {
-      await phone(page).locator(`[data-course-language="${lang}"]`).click();
-      await phone(page).locator(`[data-level="${level}"]`).click();
+      await chooseCourse(page, lang, level);
       assert.deepEqual(await routeStates(page), states(0), `${lang} ${level}`);
       assert.equal(await stored(page, `${PROGRESS}:${lang}:${level}`), null, `${lang} ${level} removido`);
     }
-    await phone(page).locator('[data-course-language="es"]').click();
-    await phone(page).locator('[data-level="A2"]').click();
+    await chooseCourse(page, 'es', 'A2');
     assert.deepEqual(await routeStates(page), states(4));
     const begin = phone(page).locator('.chapter-card [data-begin]');
     assert.equal((await begin.textContent()).trim(), 'Fazer o checkpoint');
@@ -293,13 +298,11 @@ test('v1 attempts migrate to the first step without losing answers; locked or un
       { v: 2, step: UNITS.en.A1.steps[0].id, typed: "I'm", savedAt: 5, answers: [{ index: 0, answer: 'Maya' }, { index: 1, answer: 'Leo' }] });
 
     for (const [lang, level] of [['en', 'A2'], ['es', 'A1']]) {
-      await phone(page).locator(`[data-course-language="${lang}"]`).click();
-      await phone(page).locator(`[data-level="${level}"]`).click();
+      await chooseCourse(page, lang, level);
       assert.equal(await phone(page).locator('.resume-card').count(), 0, `${lang} ${level}`);
       assert.equal(await stored(page, `${PREFIX}:${lang}:${level}:path`), null);
     }
-    await phone(page).locator('[data-course-language="en"]').click();
-    await phone(page).locator('[data-level="A1"]').click();
+    await chooseCourse(page, 'en', 'A1');
     await phone(page).locator('.resume-card [data-resume]').click();
     assert.deepEqual(await position(page), { activity: 3, answered: 2, feedback: false });
     assert.equal(await phone(page).locator('#study-text').inputValue(), "I'm");

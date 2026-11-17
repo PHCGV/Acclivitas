@@ -53,6 +53,11 @@
 <style>
 html.embed body{padding:0;background:white}html.embed .intro,html.embed .switcher{display:none}html.embed .layout{display:block;max-width:none}html.embed .phone{width:100%;height:100dvh;min-height:100vh;border:0;border-radius:0;box-shadow:none}
 </style><link rel="stylesheet" href="learning-prototype.css">
+<style>
+/* Unidades do nível (só aparece quando o nível tem mais de uma unidade). */
+.unit-picker{margin:20px 0 6px}.unit-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}.unit-choice{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:10px 12px;border-radius:14px;background:var(--paper);color:var(--ink);text-align:left;border:2px solid transparent}.unit-choice[aria-pressed="true"]{background:var(--blue-soft);border-color:var(--blue);color:var(--blue-ink)}.unit-choice strong{display:block;font-size:15px}.unit-choice small{display:block;font-size:13px;color:var(--muted);overflow-wrap:anywhere}.unit-num{display:grid;place-items:center;flex:0 0 32px;height:32px;border-radius:10px;background:white;font-size:12px;font-weight:650}.unit-num svg{width:18px;height:18px}.unit-choice.is-locked{color:var(--muted);background:white;border:1px dashed var(--line)}
+</style>
+<style>.result-course-context{margin:12px 0 2px;max-width:100%;font-size:13px;line-height:1.45;color:white;overflow-wrap:anywhere}</style>
 </head><body>
 <main class="layout"><section class="intro">
 <span class="tag">ESTUDO VISUAL · 07 NOV 2026</span>
@@ -64,7 +69,7 @@ html.embed body{padding:0;background:white}html.embed .intro,html.embed .switche
 <button class="soft-button" id="completion">Simular lição concluída</button>
 <p class="state" id="state" aria-live="polite"></p>
 <p class="source">Referência: <a href="https://x.com/BreejeAnadkat/status/2119040284088787421" target="_blank" rel="noopener noreferrer">vídeo de Breeje Anadkat</a>. Reaproveitamos a ideia de entrada em camadas; a Liva e os desenhos são do projeto Acclivitas.</p>
-<p class="source"><strong>Protótipo descartável.</strong> Os dados são fictícios. Não altera o aplicativo, não concede minutos e não cria contas. Funciona offline. A escuta usa apenas voz local disponível no navegador, com alternativa em texto.</p>
+<p class="source"><strong>Protótipo descartável.</strong> Os dados são fictícios. Não altera o aplicativo, não concede minutos e não cria contas. Aberta pelo serviço local de áudio, a escuta usa voz neural gerada por IA; fora dele, ou se a voz neural falhar, usa uma voz do navegador no idioma da frase, quando houver. O texto da frase fica sempre disponível.</p>
 </section>
 <section class="phone" id="phone" data-variant="A" data-view="welcome" aria-label="Prévia do Acclivitas">
 <div class="status" aria-hidden="true"><span>9:41</span><i></i><span>▴ ▰</span></div><div class="scene" id="scene"></div>
@@ -74,5 +79,16 @@ html.embed body{padding:0;background:white}html.embed .intro,html.embed .switche
 <div class="switcher" aria-label="Comparar propostas"><button id="previous" aria-label="Proposta anterior">‹</button><div class="variant-label"><small>PROTÓTIPO · ALTERNAR PROPOSTA</small><span id="variant-label">A · Imersão azul</span></div><button id="next" aria-label="Próxima proposta">›</button></div>
 <script src="learning-content.js"></script>
 <script src="learning-unit-content.js"></script>
+<script src="learning-course-library.js"></script>
+<!-- Fontes autorais de cursos (../content/*.js, registerCourse) entram aqui, antes de learning-courses.js. Ver docs/curso-multiplas-unidades.md. -->
+<script src="../content/course-authoring.js"></script>
+<script src="../content/french-a1-b2-data.js"></script>
+<script src="../content/french-a1-b2.js"></script>
+<script src="../content/italian-a1-b2-data.js"></script>
+<script src="../content/italian-a1-b2.js"></script>
+<script src="../content/german-a1-b2-data.js"></script>
+<script src="../content/german-a1-b2.js"></script>
+<script src="learning-courses.js"></script>
 <script src="learning-progress.js"></script>
+<script src="learning-audio.js"></script>
 <script src="welcome-motion-prototype.js"></script></body></html>
