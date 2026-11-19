@@ -1,6 +1,8 @@
 # Continuidade da beta — frente iOS
 
-Atualizado em 11/11/2026. Branch de trabalho: `feat/ios-beta`.
+Atualizado em 17/11/2026. Branch de trabalho: `feat/ios-beta`.
+
+Estado atual da ampliação FR/IT/DE: cinco cursos na prévia, **224 unidades, 1.120 etapas e 5.600 atividades**. Alemão/Deutsch acrescenta 72 unidades novas; as seções abaixo preservam o histórico de cada etapa. Revisão humana de idioma permanece pendente. Os resultados dos testes são registrados pelo runner e pelo líder, sem certificação de nível.
 
 ## Estado entregue
 
@@ -18,7 +20,46 @@ Já funciona:
 - Navegação Hoje / Idiomas / Revisar, seleção de curso preservada, Hoje abrindo a próxima etapa ou retomando a tentativa.
 - Dicas de apoio quando o item em espanhol não traz dica própria. Saldo explicitamente demonstrativo, sem monitorar aplicativos ou liberar tempo real.
 
-O armazenamento é deste navegador e endereço, sem conta ou sincronização entre aparelhos. Quando indisponível, a cópia em memória dura enquanto a página permanece aberta. Só a primeira unidade de cada idioma/nível foi disponibilizada, não o curso completo.
+### Catálogo de idiomas e pilotos FR/IT (branch local de expansão, ainda sem envio)
+
+- **Catálogo** como subvista de Idiomas, aberto por "Trocar idioma" em Idiomas e no acolhimento. Mostra Inglês/English, Espanhol/Español, Francês/Français e Italiano/Italiano, com busca por nome em português, endônimo ou código, sem acento nem caixa. Lista vazia explica o que existe; Escape limpa a busca e depois volta à tela de origem.
+- **Meus cursos** reúne idiomas com atividade já aberta, ou com progresso/tentativa salvos (inclusive registros EN/ES anteriores). Apenas conhecer ou selecionar não inicia um curso. **Explorar** mostra os demais com "Conhecer".
+- Cada curso lembra o próprio nível; escolher FR/IT depois de ES B2 abre A1 e voltar ao espanhol mantém B2. Só níveis com conteúdo aparecem; níveis forjados são recusados.
+- **Francês e italiano: uma unidade piloto A1 cada**, quatro lições e checkpoint, 25 atividades por idioma (50 no total). Conteúdo original, com proveniência e estado editorial por item; **revisão humana de idioma pendente**. Detalhes, objetivos e checklist em [piloto-frances-italiano-a1.md](piloto-frances-italiano-a1.md).
+- Exportação total: 10 unidades, 50 etapas, 250 atividades. As 200 EN/ES continuam iguais às fontes Android.
+- Hoje / Idiomas / Revisar, regra 4/5, checkpoint após quatro lições, revisão sem avanço e tentativas por idioma/nível/origem foram mantidos.
+
+### Infraestrutura de várias unidades por nível (etapa 1/4 da ampliação FR/IT/DE A1–B2, ainda sem envio)
+
+- **Somente infraestrutura; nenhum curso novo.** `learning-course-library.js` mantém trilhas de unidades por idioma/nível e expõe `registerCourse` para as fontes autorais das próximas tarefas (FR, IT e DE, referência 12/12/24/24 unidades). Contrato, ordem dos scripts, chaves e limites estão em [curso-multiplas-unidades.md](curso-multiplas-unidades.md).
+- O progresso libera unidades em sequência dentro do nível (4/5 por etapa, checkpoint após quatro lições, unidade seguinte após o checkpoint). Hoje, Idiomas, Revisar e o catálogo mostram a unidade escolhida. A revisão de outra unidade não muda a trilha.
+- As chaves anteriores continuam válidas para a primeira unidade, e as demais unidades usam chaves com `unitId`. O catálogo, as 250 atividades e todos os IDs permanecem iguais. O gerador `--check` também valida a cadeia biblioteca + fontes autorais.
+- Testes: `design/acclivitas/tests/learning-units.cjs`, com fixture de teste de três unidades no francês A1 injetada por `registerCourse`. A execução fica a cargo do runner de QA.
+
+### Curso de francês A1–B2 (etapa 2/4 da ampliação, prévia local)
+
+- **Francês completo na prévia: 12 unidades no A1, 12 no A2, 24 no B1 e 24 no B2, totalizando 72 unidades e 1.800 atividades.** O piloto `fr-a1-p01` continua sendo a primeira unidade, intacto, e há 71 unidades/1.775 atividades novas. Total da prévia: 81 unidades, 405 etapas e 2.025 atividades. EN/ES (200), o piloto IT (25) e a semente de 250 atividades não mudaram.
+- Fonte estática só de dados `content/french-a1-b2-data.js`, compilador compartilhado `content/course-authoring.js` (determinístico, offline, ordem das opções/banco por ID) e carregador `content/french-a1-b2.js`, com as três tags no HTML antes de `learning-courses.js`. Esquema, edição e limites estão em [curso-frances-a1-b2.md](curso-frances-a1-b2.md).
+- Conteúdo original assistido por IA, com dados fictícios; **revisão humana de idioma pendente**. A quantidade não certifica nível do QECR. O QA linguístico foi por amostragem, com correções editoriais aplicadas. A fala é digitada e não há avaliação de pronúncia.
+- Testes: nova suíte `learning-full-courses.cjs` (estrutura integral + navegador com HTML real). `learning-units.cjs` isola a fixture de navegador sem as fontes `../content/*.js`. `learning-catalog.cjs` só ajusta as expectativas que mudaram (FR além do A1; nível inválido = C1). O resultado fica a cargo do runner de QA.
+- Próxima etapa depois do francês: italiano (abaixo) e, em seguida, alemão A1–B2 com o mesmo compilador.
+
+### Curso de italiano A1–B2 (etapa 3/4 da ampliação, prévia local)
+
+- **Italiano completo na prévia: 12/12/24/24 unidades, 72 unidades e 1.800 atividades.** O piloto `it-a1-p01` continua sendo a primeira unidade do A1, intacto; há 71 unidades/1.775 atividades novas (`it-a1-u02`…`it-b2-u24`), todas no esquema de 5 cenas × 5 formatos (355 cenários, não 1.800 situações). Total da prévia: **152 unidades, 760 etapas e 3.800 atividades**. Francês aceito, EN/ES (200) e a semente de 250 atividades não mudaram.
+- Fonte só de dados `content/italian-a1-b2-data.js` (locale `it-IT`) e carregador `content/italian-a1-b2.js`, com as tags no HTML depois do francês e antes de `learning-courses.js`; compilador compartilhado sem alteração. Detalhes em [curso-italiano-a1-b2.md](curso-italiano-a1-b2.md).
+- Conteúdo original assistido por IA, dados fictícios, `externalTextSources` vazio; **revisão humana de idioma pendente** e sem certificação QECR. Correções editoriais de QA separado (não humano) foram aplicadas durante a autoria.
+- Testes: `learning-full-courses.cjs` escalado para FR + IT (estrutura integral e fluxos reais no navegador para os dois cursos); `learning-catalog.cjs` só ajusta as expectativas do italiano, que deixou de ser piloto só A1. O resultado fica a cargo do runner de QA.
+- Etapa seguinte: alemão A1–B2, descrito abaixo.
+
+### Curso de alemão A1–B2 (etapa 4/4 da ampliação, prévia local)
+
+- **Alemão/Deutsch completo nos dados da prévia: 12/12/24/24 unidades, 72 unidades e 1.800 atividades novas.** Não existe piloto alemão na semente: `de-a1-u01` é autoral e validada como as demais. A coleção total passa a **224 unidades, 1.120 etapas e 5.600 atividades**, com francês, italiano, EN/ES e as 250 atividades legadas preservados.
+- Fonte JSON literal `content/german-a1-b2-data.js`, locale `de-DE`, e carregador `content/german-a1-b2.js`, depois do italiano e antes do catálogo. Metadados incluem nome, endônimo, saudação e exemplo. Compilador e regras de progresso são os existentes. Detalhes em [curso-alemao-a1-b2.md](curso-alemao-a1-b2.md).
+- São 360 cenas autorais, cinco por unidade, trabalhadas em cinco formatos; 1.800 atividades não significam 1.800 situações. Textos e dados são fictícios, `externalTextSources` vazio, revisão humana de idioma pendente e sem certificação QECR. Revisão editorial automatizada separada cobriu guias/cenas autorais, com correções aplicadas; o QA final amostra as 72 unidades.
+- `learning-full-courses.cjs` cobre FR + IT + DE, com `hasPilot` explícito: DE valida todas as unidades, incluindo a primeira A1. Catálogo testa cinco idiomas e busca por Alemão/Deutsch/de; códigos inválidos e controles forjados continuam recusados. Fluxos de navegador usam HTML completo, progresso/recarga/troca de curso, repetição 3/5, avanço 4/5 e última B2 sem unidade 25, em 320/390 px. Resultados dependem do runner externo e do QA.
+
+O armazenamento é deste navegador e endereço, sem conta ou sincronização entre aparelhos. Quando indisponível, a cópia em memória dura enquanto a página permanece aberta. EN/ES oferecem a primeira unidade de cada nível; francês, italiano e alemão oferecem o curso A1–B2 completo.
 
 ## Arquivos principais
 
@@ -29,15 +70,27 @@ O armazenamento é deste navegador e endereço, sem conta ou sincronização ent
 | `design/acclivitas/previews/learning-prototype.css` | Estilos |
 | `design/acclivitas/previews/learning-progress.js` | Regras e validação do progresso |
 | `design/acclivitas/previews/learning-content.js` | Metadados e amostra anterior, mantida para compatibilidade |
+| `design/acclivitas/previews/learning-course-library.js` | Trilhas de unidades por idioma/nível e API `registerCourse` para fontes autorais |
+| `design/acclivitas/previews/learning-courses.js` | Registro central dos cursos: nomes, endônimos, saudação e níveis disponíveis |
 | `design/acclivitas/previews/learning-unit-content.js` | Conteúdo exportado; gerar pelo script, sem edição manual |
-| `tools/build-preview-course.cjs` | Exportação determinística dos JSONs autorais existentes |
+| `design/acclivitas/content/pilot-a1-fr-it.js` | Fonte editável das unidades piloto FR/IT A1 |
+| `design/acclivitas/content/course-authoring.js` | Compilador compartilhado das fontes autorais (FR e IT; depois DE) |
+| `design/acclivitas/content/french-a1-b2-data.js` | Fonte estática, só dados, do francês A1–B2 (71 unidades novas) |
+| `design/acclivitas/content/french-a1-b2.js` | Carregador: compila e chama `registerCourse('fr', …)` |
+| `design/acclivitas/content/italian-a1-b2-data.js` | Fonte estática, só dados, do italiano A1–B2 (71 unidades novas) |
+| `design/acclivitas/content/italian-a1-b2.js` | Carregador: compila e chama `registerCourse('it', …)` |
+| `tools/build-preview-course.cjs` | Exportação determinística e validação do conteúdo |
 | `design/acclivitas/tests/learning-*.cjs` | Testes da prévia |
 
-Os JSONs em `android/app/src/main/assets/course/` foram apenas fonte de leitura para a exportação. Mudanças futuras do formato devem considerar as tentativas já salvas e os identificadores estáveis das etapas.
+Os JSONs em `android/app/src/main/assets/course/` foram apenas fonte de leitura para a exportação. Mudanças futuras do formato devem considerar as tentativas já salvas e os identificadores estáveis das etapas e itens.
 
 ## Validação e reprodução
 
-Última execução conjunta após a integração e o ajuste visual final: **27 testes aprovados, zero falhas e zero ignorados** (11 de retomada, 7 de progresso e 9 de navegação). Também passaram a verificação do gerador, sintaxe e `git diff --check`. Houve auditoria visual e funcional em Edge/Chromium a 390×844 e 320×568.
+Infraestrutura multiunidade validada em 11/11/2026: **48 testes aprovados, zero falhas e zero ignorados**, incluindo os 36 cenários anteriores e 12 de unidades/resultado/layout. Gerador, sintaxe e diff passaram; as 250 atividades existentes e seus IDs foram preservados. Desenvolvimento principal Claude Opus high; após limite de uso, Codex Sol high concluiu a revisão em execuções separadas, com independência por provedor reduzida nessa parte. A auditoria adicional do líder percorreu avanço de unidade, retomada após recarga e revisão sem apagar outra tentativa em 320×568 e 390×844. Os cursos ampliados ainda são a próxima etapa desta base.
+
+Validação da expansão em 11/11/2026: **36 testes aprovados, zero falhas e zero ignorados** — 11 de retomada, 7 de progresso, 9 de navegação e 9 de catálogo. Os 27 cenários anteriores foram preservados; a troca de curso agora usa o catálogo. Também passaram o gerador `--check`, a verificação de sintaxe e `git diff --check`.
+
+Desenvolvimento por Claude Opus high e QA técnico por Codex Sol high em execuções separadas, com aceite do líder. A auditoria adicional em Edge/Chromium a 390×844 e 320×568 verificou catálogo, busca, foco e navegação; percorreu todas as etapas de francês e italiano, incluindo 3/5 sem avanço, 4/5 com avanço, retomada após recarga e revisão sem mudar o progresso. As 200 atividades EN/ES foram comparadas integralmente com a versão anterior. A revisão humana dos idiomas permanece pendente.
 
 Ambiente utilizado: Node.js 24.19.0 e Playwright 1.62.1. As dependências de teste podem ficar na pasta `.tooling/`, já ignorada pelo Git. Exemplo de preparação, sem instalar dependências na raiz do produto:
 
@@ -52,7 +105,9 @@ No PowerShell, a partir da raiz do repositório:
 $env:NODE_PATH = (Resolve-Path '.tooling/preview-qa/node_modules').Path
 node tools/build-preview-course.cjs --check
 node --check design/acclivitas/previews/welcome-motion-prototype.js
-node --test design/acclivitas/tests/learning-session.cjs design/acclivitas/tests/learning-progress.cjs design/acclivitas/tests/learning-navigation.cjs
+node --check design/acclivitas/previews/learning-courses.js
+node --check design/acclivitas/previews/learning-course-library.js
+node --test design/acclivitas/tests/learning-session.cjs design/acclivitas/tests/learning-progress.cjs design/acclivitas/tests/learning-navigation.cjs design/acclivitas/tests/learning-catalog.cjs design/acclivitas/tests/learning-units.cjs
 ```
 
 Em um shell macOS/Linux, defina `NODE_PATH` para o mesmo diretório de módulos antes de rodar os comandos Node:
@@ -61,7 +116,7 @@ Em um shell macOS/Linux, defina `NODE_PATH` para o mesmo diretório de módulos 
 export NODE_PATH="$PWD/.tooling/preview-qa/node_modules"
 ```
 
-`node tools/build-preview-course.cjs` atualiza o conteúdo exportado; `--check` apenas confere, sem escrever. Os testes precisam encontrar o módulo `playwright` e o Chromium instalado. A auditoria deste histórico usou Edge; os comandos acima preparam o Chromium do Playwright em outra máquina, ainda a validar nela.
+`node tools/build-preview-course.cjs` valida as fontes e atualiza o conteúdo exportado; `--check` apenas confere os dados exportados, sem escrever. Os testes precisam encontrar o módulo `playwright` e o Chromium instalado. A auditoria deste histórico usou Edge; os comandos acima preparam o Chromium do Playwright em outra máquina, ainda a validar nela.
 
 A suíte antiga `design/acclivitas/tests/smoke.cjs`, do painel `index.html`, apresentava uma falha preexistente antes das mudanças (10/11, timeout no botão Amigos do conceito futuro). Os 27 aprovados referem-se à prévia de idiomas, não a todo o repositório ou aos testes Android.
 
@@ -73,7 +128,7 @@ A suíte antiga `design/acclivitas/tests/smoke.cjs`, do painel `index.html`, apr
 4. Preservar a navegação Hoje / Idiomas / Revisar e o progresso, nível e tentativa independentes de cada idioma. Oferecer outros níveis somente quando houver conteúdo revisado.
 5. Japonês e mandarim ficam para uma fase posterior, com atividades próprias de escrita e pronúncia.
 
-**Esse próximo trabalho está planejado, ainda não implementado.** A ordem é uma recomendação de produto, não uma pesquisa quantitativa de demanda.
+**Itens 1 (francês e italiano), 2, 3 e 4 foram implementados na prévia** (ver "Catálogo de idiomas e pilotos FR/IT" acima), com revisão humana de idioma ainda pendente. Alemão, japonês e mandarim continuam fora; nenhum curso foi criado para eles. A ordem é uma recomendação de produto, não uma pesquisa quantitativa de demanda.
 
 Fontes pesquisadas em 11/11/2026:
 

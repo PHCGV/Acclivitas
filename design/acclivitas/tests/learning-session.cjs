@@ -67,6 +67,13 @@ const resumeDialog = page => page.getByRole('dialog', { name: 'Você tem uma li�
 const activeIs = (page, selector) => page.waitForFunction(sel => document.activeElement?.matches(sel), selector);
 const activeName = page => page.evaluate(() => document.activeElement?.textContent.trim());
 const storedKeys = page => page.evaluate(prefix => Object.keys(localStorage).filter(key => key.startsWith(prefix)), PREFIX);
+// Troca de curso pelo catálogo (substitui os antigos botões fixos EN/ES); o nível, quando pedido, é escolhido em Idiomas.
+async function chooseCourse(page, lang, level) {
+  await phone(page).locator('[data-open-catalog]').click();
+  await phone(page).locator(`[data-catalog-course="${lang}"]`).click();
+  await phone(page).locator('.languages-screen').waitFor();
+  if (level) await phone(page).locator(`[data-level="${level}"]`).click();
+}
 async function leaveWith(page, action) {
   await phone(page).getByRole('button', { name: 'Sair da lição', exact: true }).click();
   await leaveDialog(page).waitFor();
@@ -168,7 +175,8 @@ test('attempts are isolated by language, level and session origin', async () => 
 
     await phone(page).locator('[data-level="A2"]').click();
     assert.equal(await phone(page).locator('.resume-card').count(), 0);
-    await phone(page).locator('[data-course-language="es"]').click();
+    // Cada curso lembra o próprio nível: o espanhol é escolhido explicitamente em A2.
+    await chooseCourse(page, 'es', 'A2');
     assert.equal(await phone(page).locator('.resume-card').count(), 0);
     await startLesson(page);
     assert.equal(await resumeDialog(page).count(), 0);
@@ -178,8 +186,7 @@ test('attempts are isolated by language, level and session origin', async () => 
     await leaveWith(page, 'Salvar e sair');
     assert.match(await phone(page).locator('.resume-card').textContent(), /Atividade 1 de 5, com 1 resposta conferida\./);
 
-    await phone(page).locator('[data-course-language="en"]').click();
-    await phone(page).locator('[data-level="A1"]').click();
+    await chooseCourse(page, 'en', 'A1');
     assert.match(await phone(page).locator('.resume-card').textContent(), /Atividade 2 de 5, com 1 resposta conferida\./);
 
     // A revisão é outra origem: começa limpa e não substitui a lição guardada.
@@ -256,8 +263,7 @@ test('invalid or incompatible stored attempts are ignored and removed', async ()
   const { context, page, errors } = await open({ init: [[seedOnce, seeds]] });
   try {
     for (const [lang, level] of [['en', 'A1'], ['en', 'A2'], ['en', 'B2'], ['es', 'A1'], ['es', 'A2']]) {
-      await phone(page).locator(`[data-course-language="${lang}"]`).click();
-      await phone(page).locator(`[data-level="${level}"]`).click();
+      await chooseCourse(page, lang, level);
       assert.equal(await phone(page).locator('.resume-card').count(), 0, `${lang} ${level}`);
     }
     assert.deepEqual(await storedKeys(page), [`${PREFIX}:last`]);

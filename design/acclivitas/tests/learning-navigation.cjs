@@ -51,6 +51,13 @@ const stored = (page, key) => page.evaluate(k => localStorage.getItem(k), key);
 const text = async locator => (await locator.textContent()).trim();
 const cta = page => phone(page).locator('.next .primary');
 const outcome = page => phone(page).locator('.study-result').getAttribute('data-outcome');
+// Troca de curso pelo catálogo (substitui os antigos botões fixos EN/ES); o nível, quando pedido, é escolhido em Idiomas.
+async function chooseCourse(page, lang, level) {
+  await phone(page).locator('[data-open-catalog]').click();
+  await phone(page).locator(`[data-catalog-course="${lang}"]`).click();
+  await phone(page).locator('.languages-screen').waitFor();
+  if (level) await phone(page).locator(`[data-level="${level}"]`).click();
+}
 const seedOnce = seeds => {
   if (sessionStorage.getItem('seeded')) return;
   sessionStorage.setItem('seeded', '1');
@@ -176,8 +183,7 @@ test('Hoje opens the next real step directly and offers to resume without losing
 test('the chosen language and level follow Hoje, Idiomas and Revisar, survive reload, and an activity reload keeps its attempt', async () => {
   const { context, page, errors } = await open({ init: [[seedOnce, { [`${PROGRESS}:es:A2`]: progressRecord('es', 'A2', 2) }]] });
   try {
-    await phone(page).locator('[data-course-language="es"]').click();
-    await phone(page).locator('[data-level="A2"]').click();
+    await chooseCourse(page, 'es', 'A2');
     await activeIs(page, '[data-level="A2"]');
     assert.deepEqual(JSON.parse(await stored(page, SELECTION)), { v: 1, language: 'es', level: 'A2' });
     await navButton(page, 'Revisar').click();
@@ -192,7 +198,7 @@ test('the chosen language and level follow Hoje, Idiomas and Revisar, survive re
     assert.match(await phone(page).locator('.course-strip').textContent(), /ESPANHOL · A2.*2 de 5 etapas/);
     assert.equal(await text(cta(page)), 'Continuar com a Lição 3');
     await navButton(page, 'Idiomas').click();
-    assert.equal(await phone(page).locator('[data-course-language="es"]').getAttribute('aria-pressed'), 'true');
+    assert.match(await phone(page).locator('.course-current').textContent(), /Espanhol/);
     assert.equal(await phone(page).locator('[data-level="A2"]').getAttribute('aria-pressed'), 'true');
 
     await navButton(page, 'Hoje').click();
@@ -204,8 +210,9 @@ test('the chosen language and level follow Hoje, Idiomas and Revisar, survive re
     await reload(page);
     assert.deepEqual(await position(page), { activity: 1, answered: 1, feedback: true });
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Espanhol · A2.*Lição 3/);
-    // Seleção inválida é descartada: o hub abre no curso da última tentativa e regrava uma seleção válida.
-    await page.evaluate(k => localStorage.setItem(k, JSON.stringify({ v: 1, language: 'fr', level: 'A1' })), SELECTION);
+    // Seleção inválida (curso não habilitado nesta prévia) é descartada: o hub abre no curso da última tentativa e regrava uma seleção válida.
+    // (O alemão passou a ser curso real na etapa 4/4; o código inexistente zz representa o curso não habilitado.)
+    await page.evaluate(k => localStorage.setItem(k, JSON.stringify({ v: 1, language: 'zz', level: 'A1' })), SELECTION);
     await go(page, 'review');
     assert.match(await phone(page).locator('.review-hero').textContent(), /Espanhol · A2/);
     assert.deepEqual(JSON.parse(await stored(page, SELECTION)), { v: 1, language: 'es', level: 'A2' });
@@ -217,8 +224,7 @@ test('navigation and course choice keep working when storage is blocked', async 
   const block = () => { try { Object.defineProperty(window, 'localStorage', { configurable: true, get() { throw new DOMException('Storage blocked', 'SecurityError'); } }); } catch {} };
   const { context, page, errors } = await open({ init: [[block]] });
   try {
-    await phone(page).locator('[data-course-language="es"]').click();
-    await phone(page).locator('[data-level="B1"]').click();
+    await chooseCourse(page, 'es', 'B1');
     await navButton(page, 'Hoje').click();
     assert.match(await phone(page).locator('.course-strip').textContent(), /ESPANHOL · B1/);
     await navButton(page, 'Revisar').click();
@@ -342,7 +348,7 @@ test('Spanish activities show a short format hint and English keeps its authored
   assert.deepEqual([...kinds].filter(kind => !['CHOICE', 'LISTEN', 'GAP', 'TEXT', 'SPEAK'].includes(kind)), [], 'todo formato espanhol tem pista');
   const { context, page, errors } = await open();
   try {
-    await phone(page).locator('[data-course-language="es"]').click();
+    await chooseCourse(page, 'es');
     await phone(page).locator('.chapter-card [data-begin]').click();
     const items = UNITS.es.A1.steps[0].items;
     for (let i = 0; i < 5; i++) {
@@ -358,7 +364,7 @@ test('Spanish activities show a short format hint and English keeps its authored
     await phone(page).locator('.study-result').waitFor();
 
     await go(page, 'languages');
-    await phone(page).locator('[data-course-language="en"]').click();
+    await chooseCourse(page, 'en');
     await phone(page).locator('.chapter-card [data-begin]').click();
     await phone(page).getByRole('button', { name: 'Precisa de uma pista?', exact: true }).click();
     assert.equal(await text(phone(page).locator('#exercise-help')), UNITS.en.A1.steps[0].items[0].helpPt.trim());

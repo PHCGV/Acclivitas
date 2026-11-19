@@ -15,3 +15,9 @@ core.*
 __pycache__/
 .pytest_cache/
 bench/.venv/
+
+# Voz neural da prévia (credencial local e áudio gerado)
+.acclivitas-audio.env
+.acclivitas-audio-cache/
+.acclivitas-local-tts.json
+.acclivitas-tts-local/
