@@ -3,6 +3,7 @@
 'use strict';
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
+const { completeTeaching } = require('./pedagogy-test-helpers.cjs');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
@@ -231,13 +232,14 @@ test('setup PowerShell: parse offline, sem executar o instalador', () => {
 });
 
 async function firstListen(page, lang) {
-  await page.locator('#phone .chapter-card [data-begin]').click();
+  { await page.locator('#phone .chapter-card [data-begin]').click(); await completeTeaching(page); }
   const items = await page.evaluate(l => window.coursePreviewUnits[l].A1.steps[0].items.map(i => ({ kind: i.kind, answer: i.accepted[0], text: i.speakText || i.reference })), lang);
   const at = items.findIndex(i => i.kind === 'LISTEN'); assert.ok(at >= 0);
   for (let i = 0; i < at; i++) { await answer(page, items[i].answer); await page.locator('[data-confirm-study]').click(); await page.locator('[data-next-exercise]').click(); }
   return items[at];
 }
 async function answer(page, text) {
+  await completeTeaching(page);
   const options = page.locator('#phone [data-study-answer]');
   if (await options.count()) {
     const texts = await options.locator('span[lang]').allTextContents(); await options.nth(texts.indexOf(text)).click();

@@ -4,6 +4,7 @@
 // Cada teste usa um contexto novo do navegador: o armazenamento local começa vazio e nada é gravado no repositório.
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
+const { completeTeaching } = require('./pedagogy-test-helpers.cjs');
 const { chromium } = require('playwright');
 const { pathToFileURL } = require('node:url');
 const path = require('node:path');
@@ -39,8 +40,9 @@ async function reload(page) {
   await settle(page);
 }
 const phone = page => page.locator('#phone');
-const startLesson = page => phone(page).locator('.chapter-card [data-begin]').click();
+const startLesson = async page => { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); };
 async function position(page) {
+  await completeTeaching(page);
   await phone(page).locator('.lesson-screen').waitFor();
   return page.evaluate(() => ({
     activity: Number(document.querySelector('.question-count').firstChild.textContent),
@@ -190,7 +192,7 @@ test('attempts are isolated by language, level and session origin', async () => 
     assert.match(await phone(page).locator('.resume-card').textContent(), /Atividade 2 de 5, com 1 resposta conferida\./);
 
     // A revisão é outra origem: começa limpa e não substitui a lição guardada.
-    await phone(page).locator('.review-banner[data-review]').click();
+    { await phone(page).locator('.review-banner[data-review]').click(); await completeTeaching(page); }
     assert.deepEqual(await position(page), { activity: 1, answered: 0, feedback: false });
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Revisão/);
     await leaveWith(page, 'Descartar tentativa');
@@ -210,7 +212,7 @@ test('starting again asks explicitly; discarded and completed attempts do not co
     await leaveWith(page, 'Salvar e sair');
 
     const begin = phone(page).locator('.chapter-card [data-begin]');
-    await begin.click();
+    { await begin.click(); await completeTeaching(page); }
     const dialog = resumeDialog(page);
     await dialog.waitFor();
     for (const name of ['Retomar de onde parei', 'Descartar e recomeçar', 'Agora não'])
@@ -221,7 +223,7 @@ test('starting again asks explicitly; discarded and completed attempts do not co
     await activeIs(page, '.chapter-card [data-begin]');
     assert.equal(await phone(page).locator('.resume-card').count(), 1);
 
-    await begin.click();
+    { await begin.click(); await completeTeaching(page); }
     await dialog.getByRole('button', { name: 'Descartar e recomeçar', exact: true }).click();
     assert.deepEqual(await position(page), { activity: 1, answered: 0, feedback: false });
     await leaveWith(page, 'Descartar tentativa');
@@ -397,7 +399,7 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 320, height: 568 }
       assert.ok(await card.evaluate(el => el.scrollWidth <= el.clientWidth + 1));
       assert.ok(await noOverflow());
 
-      await phone(page).locator('.chapter-card [data-begin]').click();
+      { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
       await resumeDialog(page).waitFor();
       for (const name of ['Retomar de onde parei', 'Descartar e recomeçar', 'Agora não'])
         await fits(resumeDialog(page).getByRole('button', { name, exact: true }), name);

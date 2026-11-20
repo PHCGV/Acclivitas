@@ -4,6 +4,7 @@
 // Cada teste usa um contexto novo do navegador; as respostas certas/erradas vêm dos próprios dados exportados.
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
+const { completeTeaching } = require('./pedagogy-test-helpers.cjs');
 const { chromium } = require('playwright');
 const { pathToFileURL } = require('node:url');
 const path = require('node:path');
@@ -55,6 +56,7 @@ async function chooseCourse(page, lang, level) {
   if (level) await phone(page).locator(`[data-level="${level}"]`).click();
 }
 async function position(page) {
+  await completeTeaching(page);
   await phone(page).locator('.lesson-screen').waitFor();
   return page.evaluate(() => ({
     activity: Number(document.querySelector('.question-count').firstChild.textContent),
@@ -64,6 +66,7 @@ async function position(page) {
 }
 // Confere que a tela mostra exatamente o item desta etapa e responde certo ou errado conforme o gabarito exportado.
 async function answer(page, item, correct) {
+  await completeTeaching(page);
   assert.equal(await phone(page).locator('.context-caption').textContent(), item.context);
   const options = phone(page).locator('[data-study-answer]');
   if (item.options) {
@@ -116,7 +119,7 @@ test('four lessons then the checkpoint unlock in order with 4/5, each with its o
     await phone(page).locator('.unit-screen [data-open="languages"]').click();
 
     for (let step = 0; step < 4; step++) {
-      if (step < 3 || !(await phone(page).locator('.study-result').count())) await phone(page).locator('.chapter-card [data-begin]').click();
+      if (step < 3 || !(await phone(page).locator('.study-result').count())) { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
       await playStep(page, 'en', 'A1', step, 4);
       assert.equal(await outcome(page), 'advanced');
       if (step === 3) break;
@@ -127,7 +130,7 @@ test('four lessons then the checkpoint unlock in order with 4/5, each with its o
     // Do resultado da lição 4, o próximo passo é o checkpoint, agora liberado.
     const toCheckpoint = phone(page).locator('.study-result [data-begin][data-step="4"]');
     assert.equal((await toCheckpoint.textContent()).trim(), 'Fazer o checkpoint');
-    await toCheckpoint.click();
+    { await toCheckpoint.click(); await completeTeaching(page); }
     await playStep(page, 'en', 'A1', 4, 4);
     assert.equal(await outcome(page), 'unit-complete');
     assert.match(await phone(page).locator('.result-status').textContent(), /Unidade concluída/);
@@ -147,19 +150,19 @@ test('four lessons then the checkpoint unlock in order with 4/5, each with its o
 test('below 4/5 repeats without advancing; redoing or reviewing a completed step never counts twice', async () => {
   const { context, page, errors } = await open();
   try {
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await playStep(page, 'en', 'A1', 0, 3);
     assert.equal(await outcome(page), 'retry');
     assert.match(await phone(page).locator('.result-status').textContent(), /Lição 1 continua como próxima etapa/);
     assert.equal(await stored(page, `${PROGRESS}:en:A1`), null);
-    await phone(page).locator('.study-result [data-begin][data-step="0"]').click();
+    { await phone(page).locator('.study-result [data-begin][data-step="0"]').click(); await completeTeaching(page); }
     await playStep(page, 'en', 'A1', 0, 5);
     assert.equal(await outcome(page), 'advanced');
     await backToTrail(page);
     assert.deepEqual(await routeStates(page), states(1));
 
     await openUnit(page);
-    await phone(page).getByRole('button', { name: 'Rever Lição 1', exact: true }).click();
+    { await phone(page).getByRole('button', { name: 'Rever Lição 1', exact: true }).click(); await completeTeaching(page); }
     await playStep(page, 'en', 'A1', 0, 5);
     assert.equal(await outcome(page), 'passed');
     assert.match(await phone(page).locator('.result-status').textContent(), /já estava concluída/);
@@ -167,7 +170,7 @@ test('below 4/5 repeats without advancing; redoing or reviewing a completed step
     assert.deepEqual(await routeStates(page), states(1));
 
     // Revisão avulsa: pratica a última etapa concluída e não conclui a próxima.
-    await phone(page).locator('.review-banner[data-review]').click();
+    { await phone(page).locator('.review-banner[data-review]').click(); await completeTeaching(page); }
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Revisão · Lição 1/);
     await playStep(page, 'en', 'A1', 0, 5);
     assert.equal(await outcome(page), 'passed');
@@ -177,7 +180,7 @@ test('below 4/5 repeats without advancing; redoing or reviewing a completed step
 
     // Lição de desbloqueio: faz a próxima etapa real (Lição 2) e avança somente ela.
     await go(page, 'restriction');
-    await phone(page).locator('[data-study-choice]').click();
+    { await phone(page).locator('[data-study-choice]').click(); await completeTeaching(page); }
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Lição para mais tempo · Lição 2/);
     await playStep(page, 'en', 'A1', 1, 4);
     assert.equal(await outcome(page), 'advanced');
@@ -197,7 +200,7 @@ test('progress is kept per language and level, survives reload, and tampered rec
   };
   const { context, page, errors } = await open({ init: [[seedOnce, seeds]] });
   try {
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await playStep(page, 'en', 'A1', 0, 5);
     await backToTrail(page);
     await reload(page);
@@ -220,7 +223,7 @@ test('progress is kept per language and level, survives reload, and tampered rec
     assert.deepEqual(await routeStates(page), states(4));
     const begin = phone(page).locator('.chapter-card [data-begin]');
     assert.equal((await begin.textContent()).trim(), 'Fazer o checkpoint');
-    await begin.click();
+    { await begin.click(); await completeTeaching(page); }
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Espanhol · A2.*Checkpoint/);
     assert.equal(await phone(page).locator('.context-caption').textContent(), UNITS.es.A2.steps[4].items[0].context);
     assert.deepEqual(errors, []);
@@ -231,7 +234,7 @@ test('without storage, progress still advances within the page and says so', asy
   const block = () => { try { Object.defineProperty(window, 'localStorage', { configurable: true, get() { throw new DOMException('Storage blocked', 'SecurityError'); } }); } catch {} };
   const { context, page, errors } = await open({ init: [[block]] });
   try {
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await playStep(page, 'en', 'A1', 0, 4);
     await backToTrail(page);
     assert.deepEqual(await routeStates(page), states(1));
@@ -243,9 +246,9 @@ test('without storage, progress still advances within the page and says so', asy
 test('an interrupted attempt keeps its step across reloads and is never restored as another step', async () => {
   const { context, page, errors } = await open();
   try {
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await playStep(page, 'en', 'A1', 0, 5);
-    await phone(page).locator('.study-result [data-begin][data-step="1"]').click();
+    { await phone(page).locator('.study-result [data-begin][data-step="1"]').click(); await completeTeaching(page); }
     const items = UNITS.en.A1.steps[1].items;
     await answer(page, items[0], true); await phone(page).locator('[data-next-exercise]').click();
     await answer(page, items[1], true); await phone(page).locator('[data-next-exercise]').click();
@@ -271,7 +274,7 @@ test('an interrupted attempt keeps its step across reloads and is never restored
 
     // Pedir para rever a Lição 1 com a Lição 2 em andamento: pergunta antes; recomeçar abre a Lição 1, nunca a tentativa como Lição 1.
     await openUnit(page);
-    await phone(page).getByRole('button', { name: 'Rever Lição 1', exact: true }).click();
+    { await phone(page).getByRole('button', { name: 'Rever Lição 1', exact: true }).click(); await completeTeaching(page); }
     const dialog = page.getByRole('dialog', { name: 'Você tem uma lição em andamento.' });
     await dialog.waitFor();
     assert.match(await dialog.textContent(), /Lição 2: atividade 3 de 5/);

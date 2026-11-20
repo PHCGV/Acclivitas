@@ -101,13 +101,16 @@ assert.deepEqual(totals, { units: 10, steps: 50, items: 250 });
 // Biblioteca + fontes autorais: carrega em vm, na ordem da página, a amostra antiga, as unidades exportadas, a biblioteca,
 // as fontes ../content/*.js listadas no HTML e o registro de cursos; valida a coleção completa em memória (não grava nada).
 const SCRIPT_HEAD = ['learning-content.js', 'learning-unit-content.js', 'learning-course-library.js'];
-const SCRIPT_TAIL = ['learning-courses.js', 'learning-progress.js', 'learning-audio.js', 'welcome-motion-prototype.js'];
+const SCRIPT_TAIL = [
+  'learning-courses.js', 'learning-progress.js', 'learning-audio.js',
+  '../content/pedagogy-data.js', 'learning-pedagogy.js', 'welcome-motion-prototype.js',
+];
 function checkLibrary(exportedCode) {
   const html = fs.readFileSync(path.join(preview, 'welcome-motion-prototype.html'), 'utf8');
   const srcs = [...html.matchAll(/<script src="([^"]+)"><\/script>/g)].map(match => match[1]);
   const at = srcs.indexOf('learning-courses.js');
   assert.deepEqual(srcs.slice(0, 3), SCRIPT_HEAD, 'ordem dos scripts: conteúdo exportado e biblioteca primeiro');
-  assert.deepEqual(srcs.slice(at), SCRIPT_TAIL, 'ordem dos scripts: registro, progresso e prévia por último');
+  assert.deepEqual(srcs.slice(at), SCRIPT_TAIL, 'ordem dos scripts: registro, progresso, áudio, pedagogia e prévia');
   const authored = srcs.slice(3, at);
   for (const src of authored) assert.match(src, /^\.\.\/content\/[a-z0-9-]+\.js$/, `${src}: fontes autorais ficam em design/acclivitas/content/`);
   const scope = { window: {} };

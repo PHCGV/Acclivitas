@@ -4,6 +4,7 @@
 // Cada teste usa um contexto novo do navegador; respostas certas/erradas vêm dos próprios dados exportados.
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
+const { completeTeaching } = require('./pedagogy-test-helpers.cjs');
 const { chromium } = require('playwright');
 const { pathToFileURL } = require('node:url');
 const path = require('node:path');
@@ -65,6 +66,7 @@ const seedOnce = seeds => {
 };
 const progressRecord = (lang, level, n) => JSON.stringify({ v: 1, language: lang, level, unit: UNITS[lang][level].id, passed: UNITS[lang][level].steps.slice(0, n).map(s => s.id) });
 async function position(page) {
+  await completeTeaching(page);
   await phone(page).locator('.lesson-screen').waitFor();
   return page.evaluate(() => ({
     activity: Number(document.querySelector('.question-count').firstChild.textContent),
@@ -73,6 +75,7 @@ async function position(page) {
   }));
 }
 async function answer(page, item, correct) {
+  await completeTeaching(page);
   assert.equal(await phone(page).locator('.context-caption').textContent(), item.context);
   if (item.options) await phone(page).locator(`[data-study-answer="${correct ? item.correctIndex : (item.correctIndex + 1) % item.options.length}"]`).click();
   else await phone(page).locator('#study-text').fill(correct ? item.accepted[0] : 'resposta propositalmente errada');
@@ -139,7 +142,7 @@ test('Hoje, Idiomas, unidade e Revisar share one working navigation with the rig
     await settle(page, '#phone .welcome-a');
     assert.equal(await nav(page).isHidden(), true, 'boas-vindas');
     await go(page, 'languages');
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await position(page);
     assert.equal(await nav(page).isHidden(), true, 'atividade');
     assert.deepEqual(errors, []);
@@ -151,7 +154,7 @@ test('Hoje opens the next real step directly and offers to resume without losing
   try {
     assert.match(await phone(page).locator('.course-strip').textContent(), /INGLÊS · A1.*0 de 5 etapas/);
     assert.equal(await text(cta(page)), 'Começar a Lição 1');
-    await cta(page).click();
+    { await cta(page).click(); await completeTeaching(page); }
     assert.deepEqual(await position(page), { activity: 1, answered: 0, feedback: false });
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Inglês · A1.*Lição 1/);
     const items = UNITS.en.A1.steps[0].items;
@@ -163,7 +166,7 @@ test('Hoje opens the next real step directly and offers to resume without losing
     assert.match(await phone(page).locator('.next').textContent(), /Em andamento: atividade 2 de 5, com 1 resposta conferida\./);
     await reload(page);
     assert.equal(await text(cta(page)), 'Retomar Lição 1');
-    await cta(page).click();
+    { await cta(page).click(); await completeTeaching(page); }
     assert.deepEqual(await position(page), { activity: 2, answered: 1, feedback: false });
     for (let i = 1; i < 5; i++) { await answer(page, items[i], i < 4); await next(page); }
     await phone(page).locator('.study-result').waitFor();
@@ -173,7 +176,7 @@ test('Hoje opens the next real step directly and offers to resume without losing
     await go(page, 'dashboard');
     assert.match(await phone(page).locator('.course-strip').textContent(), /1 de 5 etapas/);
     assert.equal(await text(cta(page)), 'Continuar com a Lição 2');
-    await cta(page).click();
+    { await cta(page).click(); await completeTeaching(page); }
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Lição 2/);
     assert.equal(await phone(page).locator('.context-caption').textContent(), UNITS.en.A1.steps[1].items[0].context);
     assert.deepEqual(errors, []);
@@ -202,7 +205,7 @@ test('the chosen language and level follow Hoje, Idiomas and Revisar, survive re
     assert.equal(await phone(page).locator('[data-level="A2"]').getAttribute('aria-pressed'), 'true');
 
     await navButton(page, 'Hoje').click();
-    await cta(page).click();
+    { await cta(page).click(); await completeTeaching(page); }
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Espanhol · A2.*Lição 3/);
     await answer(page, UNITS.es.A2.steps[2].items[0], true);
     // Uma seleção diferente gravada fora da página não vence a tentativa ao recarregar a atividade.
@@ -245,12 +248,12 @@ test('Revisar practises a completed step without advancing the trail or touching
 
     await navButton(page, 'Hoje').click();
     assert.equal(await text(cta(page)), 'Continuar com a Lição 4');
-    await cta(page).click();
+    { await cta(page).click(); await completeTeaching(page); }
     await answer(page, UNITS.en.A1.steps[3].items[0], true); await next(page);
     await leaveWith(page, 'Salvar e sair');
 
     await navButton(page, 'Revisar').click();
-    await phone(page).getByRole('button', { name: 'Praticar Lição 1', exact: true }).click();
+    { await phone(page).getByRole('button', { name: 'Praticar Lição 1', exact: true }).click(); await completeTeaching(page); }
     assert.equal(await page.locator('#attempt-dialog').evaluate(d => d.open), false, 'outra origem: sem pergunta');
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Revisão · Lição 1/);
     await playStep(page, 'en', 'A1', 0, 5);
@@ -349,7 +352,7 @@ test('Spanish activities show a short format hint and English keeps its authored
   const { context, page, errors } = await open();
   try {
     await chooseCourse(page, 'es');
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     const items = UNITS.es.A1.steps[0].items;
     for (let i = 0; i < 5; i++) {
       const help = phone(page).getByRole('button', { name: 'Precisa de uma pista?', exact: true });
@@ -365,7 +368,7 @@ test('Spanish activities show a short format hint and English keeps its authored
 
     await go(page, 'languages');
     await chooseCourse(page, 'en');
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await phone(page).getByRole('button', { name: 'Precisa de uma pista?', exact: true }).click();
     assert.equal(await text(phone(page).locator('#exercise-help')), UNITS.en.A1.steps[0].items[0].helpPt.trim());
     assert.deepEqual(errors, []);

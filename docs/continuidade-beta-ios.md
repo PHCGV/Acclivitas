@@ -1,8 +1,14 @@
 # Continuidade da beta — frente iOS
 
-Atualizado em 17/11/2026. Branch de trabalho: `feat/ios-beta`.
+Atualizado em 19/11/2026. Branch de referência: `feat/ios-beta`. O coreano está numa worktree local separada, sem envio ao GitHub.
 
-Estado atual da ampliação FR/IT/DE: cinco cursos na prévia, **224 unidades, 1.120 etapas e 5.600 atividades**. Alemão/Deutsch acrescenta 72 unidades novas; as seções abaixo preservam o histórico de cada etapa. Revisão humana de idioma permanece pendente. Os resultados dos testes são registrados pelo runner e pelo líder, sem certificação de nível.
+Estado atual: o **coreano / 한국어** entrou com 72 unidades novas (12 A1/12 A2/24 B1/24 B2, 1.800 atividades, sem piloto, IDs `ko-a1-u01`…`ko-b2-u24`). São 360 cenas reutilizadas em cinco formatos, não 1.800 cenários independentes. A prévia passa a ter **sete cursos, com 368 unidades, 1.840 etapas e 9.200 atividades**, e as 7.400 atividades anteriores (incluindo o japonês) continuam iguais. Detalhes, autoria mista e limites em [curso-coreano-a1-b2.md](curso-coreano-a1-b2.md).
+
+Ficam pendentes a revisão humana de idioma, o IME físico, a voz real e Safari/iPhone. Os testes de IME e de voz usam eventos e vozes simulados. O curso não tem certificação QECR/TOPIK. Os resultados da suíte e do QA final serão registrados pelo runner e pelo líder.
+
+Histórico anterior (JA, 18/11/2026): o **japonês / 日本語** entrou com 72 unidades (1.800 atividades, sem piloto). A prévia passou a ter seis cursos, com 296 unidades, 1.480 etapas e 7.400 atividades. Detalhes em [curso-japones-a1-b2.md](curso-japones-a1-b2.md).
+
+Histórico anterior (FR/IT/DE, 17/11/2026): cinco cursos, 224 unidades, 1.120 etapas e 5.600 atividades. As seções abaixo guardam o histórico de cada etapa.
 
 ## Estado entregue
 

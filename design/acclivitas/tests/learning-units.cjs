@@ -10,6 +10,7 @@
 // coberto por learning-full-courses.cjs, com o HTML completo.
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
+const { completeTeaching } = require('./pedagogy-test-helpers.cjs');
 const { chromium } = require('playwright');
 const http = require('node:http');
 const path = require('node:path');
@@ -19,9 +20,9 @@ const vm = require('node:vm');
 const PREVIEW = path.resolve(__dirname, '../previews');
 const REPO = path.resolve(__dirname, '../../..');
 const PAGE = path.join(PREVIEW, 'welcome-motion-prototype.html');
-const AUTHORED = /<script src="\.\.\/content\/[a-z0-9-]+\.js"><\/script>\r?\n?/g;
+const AUTHORED = /<script src="\.\.\/content\/(?!pedagogy-data\.js")[a-z0-9-]+\.js"><\/script>\r?\n?/g;
 const FIXTURE_HTML = fs.readFileSync(PAGE, 'utf8').replace(AUTHORED, '');
-assert.ok(FIXTURE_HTML.includes('<script src="learning-course-library.js"></script>') && !/\.\.\/content\//.test(FIXTURE_HTML.replace(/<!--[\s\S]*?-->/g, '')), 'fixture: página real sem fontes autorais');
+assert.ok(FIXTURE_HTML.includes('<script src="learning-course-library.js"></script>') && !/\.\.\/content\//.test(FIXTURE_HTML.replace(/<!--[\s\S]*?-->/g, '').replace('<script src="../content/pedagogy-data.js"></script>', '')), 'fixture: página real sem fontes autorais');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml',
   '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf',
   '.wav': 'audio/wav', '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg' };
@@ -206,6 +207,7 @@ async function chooseCourse(page, lang) {
   await phone(page).locator('.languages-screen').waitFor();
 }
 async function position(page) {
+  await completeTeaching(page);
   await phone(page).locator('.lesson-screen').waitFor();
   return page.evaluate(() => ({
     activity: Number(document.querySelector('.question-count').firstChild.textContent),
@@ -214,6 +216,7 @@ async function position(page) {
   }));
 }
 async function answer(page, item, correct) {
+  await completeTeaching(page);
   assert.equal(await phone(page).locator('.context-caption').textContent(), item.context);
   if (item.options) await phone(page).locator(`[data-study-answer="${correct ? item.correctIndex : (item.correctIndex + 1) % item.options.length}"]`).click();
   else await phone(page).locator('#study-text').fill(correct ? item.accepted[0] : 'resposta propositalmente errada');
@@ -257,11 +260,11 @@ test('3/5 keeps the step, 4/5 unlocks; the four lessons and checkpoint of unit 1
     await forge(page, '<button id="forged" data-review data-unit="1" data-step="0">x</button>');
     assert.equal(await phone(page).locator('.lesson-screen').count(), 0);
 
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await playStep(page, PILOT, 4, 3);
     assert.equal(await outcome(page), 'retry');
     assert.equal(JSON.parse(await stored(page, `${PROGRESS}:fr:A1`)).passed.length, 4);
-    await phone(page).locator('.study-result [data-begin][data-step="4"]').click();
+    { await phone(page).locator('.study-result [data-begin][data-step="4"]').click(); await completeTeaching(page); }
     await playStep(page, PILOT, 4, 4);
     assert.equal(await outcome(page), 'unit-complete');
     assert.match(await text(phone(page).locator('.result-status')), /^Unidade 01 concluída: quatro lições e checkpoint\. Unidade 02 liberada\.$/);
@@ -269,12 +272,12 @@ test('3/5 keeps the step, 4/5 unlocks; the four lessons and checkpoint of unit 1
 
     const toUnit2 = phone(page).locator('.study-result .primary[data-unit="1"][data-step="0"]');
     assert.equal(await text(toUnit2), 'Começar a Unidade 02');
-    await toUnit2.click();
+    { await toUnit2.click(); await completeTeaching(page); }
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Francês · A1.*Unidade 02 · Lição 1/);
     await playStep(page, T2, 0, 3);
     assert.equal(await outcome(page), 'retry');
     assert.equal(await stored(page, `${PROGRESS}:fr:A1:${T2.id}`), null);
-    await phone(page).locator('.study-result [data-begin][data-step="0"]').click();
+    { await phone(page).locator('.study-result [data-begin][data-step="0"]').click(); await completeTeaching(page); }
     await playStep(page, T2, 0, 4);
     assert.equal(await outcome(page), 'advanced');
     assert.deepEqual(JSON.parse(await stored(page, `${PROGRESS}:fr:A1:${T2.id}`)), JSON.parse(record(T2, 1)));
@@ -328,7 +331,7 @@ test('unit 2 keeps draft and feedback across reloads; reviewing unit 1 never tou
   try {
     assert.match(await text(phone(page).locator('.course-strip')), /FRANCÊS · A1 · UNIDADE 02.*1 de 5 etapas/);
     assert.equal(await text(cta(page)), 'Continuar com a Lição 2');
-    await cta(page).click();
+    { await cta(page).click(); await completeTeaching(page); }
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Unidade 02 · Lição 2/);
     await answer(page, items[0], true);
     await reload(page);
@@ -349,6 +352,7 @@ test('unit 2 keeps draft and feedback across reloads; reviewing unit 1 never tou
     assert.match(await text(phone(page).locator('.review-hero')), /Francês · A1 · Unidade 02 · 1 de 5 etapas concluídas/);
     await phone(page).getByRole('button', { name: 'Praticar o checkpoint da Unidade 01', exact: true }).click();
     assert.equal(await page.locator('#attempt-dialog').evaluate(d => d.open), false, 'outra unidade/origem: sem pergunta');
+    await completeTeaching(page);
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Revisão · Unidade 01 · Checkpoint/);
     await playStep(page, PILOT, 4, 5);
     assert.equal(await outcome(page), 'passed');
@@ -382,7 +386,7 @@ test('unit 2 keeps draft and feedback across reloads; reviewing unit 1 never tou
     assert.match(await meta(page), /UNIDADE 01 DE 03/);
 
     await navButton(page, 'Hoje').click();
-    await cta(page).click();
+    { await cta(page).click(); await completeTeaching(page); }
     const dialog = page.getByRole('dialog', { name: 'Você tem uma lição em andamento.' });
     await dialog.getByRole('button', { name: 'Retomar de onde parei', exact: true }).click();
     assert.deepEqual(await position(page), { activity: 2, answered: 1, feedback: false });
@@ -405,7 +409,7 @@ test('with a completed unit selected, Hoje and Idiomas open the next real step o
     const card = phone(page).locator('.chapter-card .primary[data-unit="1"]');
     assert.deepEqual([await text(card), await card.getAttribute('data-step')], ['Continuar a Unidade 02 · Lição 3', '2']);
     await navButton(page, 'Hoje').click();
-    await cta(page).click();
+    { await cta(page).click(); await completeTeaching(page); }
     assert.equal(await page.locator('#attempt-dialog').evaluate(d => d.open), false, 'sem tentativa pendente: sem pergunta');
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Francês · A1.*Unidade 02 · Lição 3/);
     await playStep(page, T2, 2, 4);
@@ -437,7 +441,7 @@ test('without storage, units unlock and the chosen unit is kept in memory while 
   try {
     await chooseCourse(page, 'fr');
     for (let step = 0; step < 5; step++) {
-      await phone(page).locator(step ? `.study-result [data-begin][data-step="${step}"]` : '.chapter-card [data-begin]').click();
+      { await phone(page).locator(step ? `.study-result [data-begin][data-step="${step}"]` : '.chapter-card [data-begin]').click(); await completeTeaching(page); }
       await playStep(page, PILOT, step, 4);
     }
     assert.equal(await outcome(page), 'unit-complete');
@@ -500,7 +504,7 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 320, height: 568 }
     const seeds = { ...frSelected, [PROGRESS + ':fr:A1']: record(PILOT, 5), [UNITS_KEY]: JSON.stringify({ 'fr:A1': T2.id }) };
     const { context, page, errors } = await open({ ...viewport, init: [[seedOnce, seeds]] });
     try {
-      await phone(page).locator('.chapter-card [data-begin]').click();
+      { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
       await playStep(page, T2, 0, 4);
       const label = await text(phone(page).locator('.result-course-context'));
       assert.match(label, /Francês · A1 · Unidade 02 de 03/);
@@ -518,7 +522,7 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 320, height: 568 }
       assert.deepEqual(layout.covered, []);
       assert.equal(layout.overflow, false);
       assert.ok(layout.context.left >= 0 && layout.context.right <= viewport.width + 1);
-      await phone(page).locator('.study-result .primary[data-begin]').click();
+      { await phone(page).locator('.study-result .primary[data-begin]').click(); await completeTeaching(page); }
       assert.match(await text(phone(page).locator('.lesson-context')), /Unidade 02 · Lição 2/);
       assert.deepEqual(errors, []);
     } finally { await context.close(); }

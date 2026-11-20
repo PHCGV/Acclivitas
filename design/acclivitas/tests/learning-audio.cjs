@@ -5,6 +5,7 @@
 //    e voz neural pelo serviço local real com provedor FALSO (MP3 de silêncio; não avalia a qualidade do Azure).
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
+const { completeTeaching } = require('./pedagogy-test-helpers.cjs');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
@@ -67,6 +68,46 @@ test('voiceFor: locale exato, depois idioma-base; local antes de remota; nunca o
   assert.equal(A.voiceFor([v('David', 'en-US'), v('Maria', 'pt-BR')], 'fr-FR'), null);
   assert.equal(A.voiceFor(list, ''), null);
 });
+
+for (const [locale, languageName, text] of [
+  ['ja-JP', 'japonês', 'おはようございます。'],
+  ['ko-KR', 'coreano', '안녕하세요.'],
+]) {
+  test(`${locale}: exact and base voices preserve the requested language; missing voices reveal text without speaking another language`, async () => {
+    const other = v('Other CJK', locale === 'ja-JP' ? 'ko-KR' : 'ja-JP');
+    const unrelated = [v('EN', 'en-US'), v('PT', 'pt-BR'), other];
+    const local = v('Exact local', locale.replace('-', '_'));
+    const remote = v('Exact remote', locale, false);
+    const baseVoice = v('Base language', locale.split('-')[0]);
+    assert.equal(A.voiceFor([...unrelated, baseVoice, remote, local], locale), local);
+    assert.equal(A.voiceFor([...unrelated, baseVoice], locale), baseVoice);
+    assert.equal(A.voiceFor(unrelated, locale), null);
+    const request = { key: `${locale}|A1|0|1`, text, locale, languageName };
+    const speech = fakeSpeech([...unrelated, local]);
+    const spoken = player(speech);
+    spoken.p.play(request);
+    await flush();
+    assert.equal(speech.spoken.length, 1);
+    assert.equal(speech.spoken[0].text, text);
+    assert.equal(speech.spoken[0].lang.replace(/_/g, '-'), locale);
+    assert.equal(speech.spoken[0].voice, local);
+    spoken.p.stop();
+    const missing = fakeSpeech(unrelated);
+    const unavailable = player(missing);
+    unavailable.p.play(request);
+    await flush();
+    // Sem voz compatível, o player espera voiceschanged até voiceWaitMs (relógio controlado) e nunca fala outra língua nesse intervalo.
+    assert.equal(unavailable.p.state.status, 'loading');
+    assert.equal(missing.spoken.length, 0);
+    unavailable.c.tick(A.DEFAULTS.voiceWaitMs);
+    await flush();
+    assert.equal(unavailable.p.state.status, 'unavailable');
+    assert.equal(unavailable.p.state.reveal, true);
+    assert.equal(unavailable.p.state.notice, A.MESSAGES.missingVoice(languageName));
+    assert.equal(missing.spoken.length, 0);
+    unavailable.p.stop();
+  });
+}
 
 test('lista vazia: espera voiceschanged e fala com a voz remota correta, texto e locale do item', async () => {
   const speech = fakeSpeech([]);
@@ -312,6 +353,7 @@ const phone = page => page.locator('#phone');
 const playButton = page => phone(page).locator('[data-play]');
 const status = page => phone(page).locator('[data-audio-status]');
 async function answer(page, text) {
+  await completeTeaching(page);
   const options = phone(page).locator('[data-study-answer]');
   if (await options.count()) {
     const texts = await options.evaluateAll(buttons => buttons.map(b => b.querySelector('span[lang]').textContent));
@@ -320,10 +362,11 @@ async function answer(page, text) {
   } else await phone(page).locator('#study-text').fill(text);
 }
 // Abre a primeira lição do curso selecionado e avança (respondendo certo) até a primeira atividade LISTEN.
+// Usa a biblioteca de cursos (primeira unidade A1 real), válida tanto para cursos com piloto na semente quanto para os sem piloto (DE/JA).
 async function toFirstListen(page, language) {
-  await phone(page).locator('.chapter-card [data-begin]').click();
+  { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
   await phone(page).locator('.lesson-screen').waitFor();
-  const items = await page.evaluate(lang => window.coursePreviewUnits[lang].A1.steps[0].items.map(i => ({ kind: i.kind, answer: i.accepted[0], text: i.speakText || i.reference, locale: i.locale })), language);
+  const items = await page.evaluate(lang => window.AcclivitasLibrary.units(lang, 'A1')[0].steps[0].items.map(i => ({ kind: i.kind, answer: i.accepted[0], text: i.speakText || i.reference, locale: i.locale })), language);
   const at = items.findIndex(item => item.kind === 'LISTEN');
   assert.ok(at >= 0, 'lição 1 tem atividade LISTEN');
   for (let i = 0; i < at; i++) {
@@ -375,6 +418,46 @@ test('UI: francês sem voz francesa mostra o aviso e o texto; nunca fala com voz
   assert.deepEqual(errors, []);
   await context.close();
 });
+
+// JA/KO: vozes e reprodução SIMULADAS (fakeSynthesis); nenhum motor/voz real é usado ou instalado.
+for (const course of [
+  { lang: 'ja', locale: 'ja-JP', label: 'japonês', voice: 'Fake Japanese', script: /[぀-ヿ一-鿿]/u, otherLocale: 'ko-KR' },
+  { lang: 'ko', locale: 'ko-KR', label: 'coreano', voice: 'Fake Korean', script: /[가-힣]/u, otherLocale: 'ja-JP' },
+]) {
+test(`UI: ${course.label} com voz ${course.locale} simulada fala o texto real do item`, async () => {
+  const voices = [{ name: 'Fake David', lang: 'en-US', localService: true }, { name: 'Fake Maria', lang: 'pt-BR', localService: true },
+    { name: 'Fake Korean', lang: 'ko-KR', localService: true }, { name: 'Fake Japanese', lang: 'ja-JP', localService: true }];
+  const { context, page, errors } = await open({ language: course.lang, synth: { voices } });
+  const item = await toFirstListen(page, course.lang);
+  assert.equal(item.locale, course.locale, 'item LISTEN usa o locale do curso');
+  assert.match(item.text, course.script, 'texto do áudio na escrita do idioma');
+  assert.doesNotMatch(item.text, /[A-Za-z]/, 'sem romanização no texto falado');
+  await playButton(page).click();
+  await page.waitForFunction(() => window.__speech.log.spoken.length === 1);
+  assert.deepEqual((await summary(page)).last, { text: item.text, lang: course.locale, voice: course.voice });
+  await page.evaluate(() => window.__speech.fire('start'));
+  await page.waitForFunction(() => document.querySelector('[data-play-text]').textContent === 'Tocando…');
+  await page.evaluate(() => window.__speech.fire('end'));
+  await page.waitForFunction(() => document.querySelector('[data-play-text]').textContent === 'Ouvir de novo');
+  assert.equal(await phone(page).locator('.audio-transcript').count(), 0, 'fim normal não revela o texto');
+  assert.deepEqual(errors, []);
+  await context.close();
+});
+
+test(`UI: ${course.label} sem voz ${course.locale} não usa EN/PT nem o outro idioma CJK`, async () => {
+  const { context, page, errors } = await open({ language: course.lang });
+  const item = await toFirstListen(page, course.lang);
+  await page.evaluate(otherLocale => window.__speech.setVoices([{ name: 'David', lang: 'en-US', localService: true }, { name: 'Maria', lang: 'pt-BR', localService: true }, { name: 'Other CJK', lang: otherLocale, localService: true }]), course.otherLocale);
+  await playButton(page).click();
+  await page.waitForFunction(label => document.querySelector('[data-audio-status]').textContent.startsWith(`Não há voz em ${label}`), course.label);
+  assert.equal(await status(page).textContent(), A.MESSAGES.missingVoice(course.label));
+  assert.equal(await phone(page).locator('.audio-transcript').textContent(), item.text);
+  assert.equal((await summary(page)).count, 0, 'nunca usa uma voz de outro idioma');
+  assert.equal(await playButton(page).getAttribute('aria-label'), 'Ouvir a frase novamente');
+  assert.deepEqual(errors, []);
+  await context.close();
+});
+}
 
 test('UI: sem API de síntese, aviso e texto; erro seguido de sucesso mantém o texto aberto', async () => {
   const none = await open({ synth: { api: false } });

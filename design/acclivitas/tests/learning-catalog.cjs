@@ -4,6 +4,7 @@
 // Cada teste usa um contexto novo do navegador; respostas certas/erradas vêm dos próprios dados exportados.
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
+const { completeTeaching } = require('./pedagogy-test-helpers.cjs');
 const { chromium } = require('playwright');
 const { pathToFileURL } = require('node:url');
 const path = require('node:path');
@@ -79,6 +80,7 @@ async function chooseCourse(page, lang, level) {
   if (level) await phone(page).locator(`[data-level="${level}"]`).click();
 }
 async function position(page) {
+  await completeTeaching(page);
   await phone(page).locator('.lesson-screen').waitFor();
   return page.evaluate(() => ({
     activity: Number(document.querySelector('.question-count').firstChild.textContent),
@@ -88,6 +90,7 @@ async function position(page) {
 }
 // Confere que a tela mostra exatamente o item da etapa e responde certo ou errado conforme o gabarito exportado.
 async function answer(page, item, correct) {
+  await completeTeaching(page);
   assert.equal(await phone(page).locator('.context-caption').textContent(), item.context);
   const options = phone(page).locator('[data-study-answer]');
   if (item.options) {
@@ -187,7 +190,7 @@ test('exported data: 10 units, 50 steps, 250 activities; FR/IT pilots are tracea
   assert.equal(REGISTRY.has('de', 'A1'), false);
 });
 
-test('the catalog lists five real courses (German added in stage 4/4), searches without accents or case, keeps focus while filtering and explains an empty result', async () => {
+test('the catalog lists seven real courses, searches native names and codes, keeps focus while filtering and explains an empty result', async () => {
   const listen = () => { window.__closeMessages = 0; addEventListener('message', e => { if (e.data === 'acclivitas-preview-close') window.__closeMessages++; }); };
   const { context, page, errors } = await open({ init: [[listen]] });
   try {
@@ -198,19 +201,24 @@ test('the catalog lists five real courses (German added in stage 4/4), searches 
     await activeIs(page, '#catalog-title');
     assert.deepEqual(await group(page, 'catalog-mine'), []);
     assert.match(await text(phone(page).locator('[aria-labelledby="catalog-mine"] .catalog-note')), /quando você abre a primeira atividade/);
-    assert.deepEqual(await group(page, 'catalog-explore'), [['en', 'Conhecer'], ['es', 'Conhecer'], ['fr', 'Conhecer'], ['it', 'Conhecer'], ['de', 'Conhecer']]);
+    assert.deepEqual(await group(page, 'catalog-explore'), [['en', 'Conhecer'], ['es', 'Conhecer'], ['fr', 'Conhecer'], ['it', 'Conhecer'], ['de', 'Conhecer'], ['ja', 'Conhecer'], ['ko', 'Conhecer']]);
     const cards = await phone(page).locator('.catalog-card').evaluateAll(cs => cs.map(c => [c.querySelector('h4 span').textContent, c.querySelector('.catalog-endonym').textContent, c.querySelector('.catalog-endonym').lang, c.querySelector('.catalog-levels').textContent]));
-    assert.deepEqual(cards.map(c => c.slice(0, 3)), [['Inglês', 'English', 'en'], ['Espanhol', 'Español', 'es'], ['Francês', 'Français', 'fr'], ['Italiano', 'Italiano', 'it'], ['Alemão', 'Deutsch', 'de']]);
+    assert.deepEqual(cards.map(c => c.slice(0, 3)), [['Inglês', 'English', 'en'], ['Espanhol', 'Español', 'es'], ['Francês', 'Français', 'fr'], ['Italiano', 'Italiano', 'it'], ['Alemão', 'Deutsch', 'de'], ['Japonês', '日本語', 'ja'], ['Coreano', '한국어', 'ko']]);
     assert.match(cards[0][3], /A1 · A2 · B1 · B2/);
     // Francês e italiano deixaram de ser só o piloto A1 (cursos autorais A1–B2, content/french-a1-b2*.js e italian-a1-b2*.js).
     assert.equal(cards[2][3], 'Disponível: A1 · 12 unidades / A2 · 12 unidades / B1 · 24 unidades / B2 · 24 unidades');
     assert.equal(cards[3][3], 'Disponível: A1 · 12 unidades / A2 · 12 unidades / B1 · 24 unidades / B2 · 24 unidades');
     // Alemão: idioma novo, sem piloto na semente (content/german-a1-b2*.js), com as mesmas contagens 12/12/24/24.
     assert.equal(cards[4][3], 'Disponível: A1 · 12 unidades / A2 · 12 unidades / B1 · 24 unidades / B2 · 24 unidades');
+    assert.equal(cards[5][3], 'Disponível: A1 · 12 unidades / A2 · 12 unidades / B1 · 24 unidades / B2 · 24 unidades');
+    // Coreano: idioma novo, sem piloto na semente (content/korean-a1-b2*.js), também 12/12/24/24.
+    assert.equal(cards[6][3], 'Disponível: A1 · 12 unidades / A2 · 12 unidades / B1 · 24 unidades / B2 · 24 unidades');
     assert.match(await text(phone(page).locator('.catalog-card.is-current')), /Inglês.*Curso atual/);
     assert.equal(await phone(page).getByRole('button', { name: 'Conhecer Francês', exact: true }).count(), 1);
     assert.equal(await phone(page).getByRole('button', { name: 'Conhecer Alemão', exact: true }).count(), 1);
-    assert.doesNotMatch(await phone(page).locator('#catalog-results').textContent(), /Japonês|Mandarim|undefined/);
+    assert.equal(await phone(page).getByRole('button', { name: 'Conhecer Japonês', exact: true }).count(), 1);
+    assert.equal(await phone(page).getByRole('button', { name: 'Conhecer Coreano', exact: true }).count(), 1);
+    assert.doesNotMatch(await phone(page).locator('#catalog-results').textContent(), /Mandarim|undefined/);
 
     const search = phone(page).getByRole('searchbox', { name: 'Buscar idioma' });
     await search.click();
@@ -219,7 +227,7 @@ test('the catalog lists five real courses (German added in stage 4/4), searches 
     assert.equal(await search.inputValue(), 'frances');
     assert.deepEqual(await codes(page), ['fr']);
     assert.equal(await text(phone(page).locator('#catalog-status')), '1 idioma encontrado.');
-    for (const [query, expected] of [['ESPAÑOL', ['es']], ['english', ['en']], ['Italiano', ['it']], ['fr', ['fr']], ['EN', ['en']], ['alemao', ['de']], ['DEUTSCH', ['de']], ['de', ['de']], ['', ['en', 'es', 'fr', 'it', 'de']]]) {
+    for (const [query, expected] of [['ESPAÑOL', ['es']], ['english', ['en']], ['Italiano', ['it']], ['fr', ['fr']], ['EN', ['en']], ['alemao', ['de']], ['DEUTSCH', ['de']], ['de', ['de']], ['japones', ['ja']], ['日本語', ['ja']], ['JA', ['ja']], ['coreano', ['ko']], ['Coreano', ['ko']], ['한국어', ['ko']], ['한국어'.normalize('NFD'), ['ko']], ['KO', ['ko']], ['ko', ['ko']], ['', ['en', 'es', 'fr', 'it', 'de', 'ja', 'ko']]]) {
       await search.fill(query);
       assert.deepEqual(await codes(page), expected, query);
     }
@@ -227,13 +235,13 @@ test('the catalog lists five real courses (German added in stage 4/4), searches 
     await activeIs(page, '#catalog-search');
     assert.deepEqual(await codes(page), []);
     assert.equal(await text(phone(page).locator('#catalog-status')), 'Nenhum idioma encontrado.');
-    assert.match(await text(phone(page).locator('.catalog-empty')), /Nenhum curso disponível corresponde a “xyz”\. Nesta prévia há inglês, espanhol, francês, italiano ou alemão\..*código/);
+    assert.match(await text(phone(page).locator('.catalog-empty')), /Nenhum curso disponível corresponde a “xyz”\. Nesta prévia há inglês, espanhol, francês, italiano, alemão, japonês ou coreano\..*código/);
 
     // Escape limpa a busca; com o campo vazio, volta a Idiomas com foco em "Trocar idioma". Não fecha a prévia incorporada.
     await page.keyboard.press('Escape');
     assert.equal(await search.inputValue(), '');
     await activeIs(page, '#catalog-search');
-    assert.equal((await codes(page)).length, 5);
+    assert.equal((await codes(page)).length, 7);
     await page.keyboard.press('Escape');
     await phone(page).locator('.languages-screen').waitFor();
     await activeIs(page, '.language-body [data-open-catalog]');
@@ -242,7 +250,7 @@ test('the catalog lists five real courses (German added in stage 4/4), searches 
     // No acolhimento, o mesmo seletor abre o catálogo; voltar retorna às boas-vindas e escolher leva a Idiomas.
     await page.goto(`${BASE}?variant=A&embed=1`);
     await settle(page, '#phone .welcome-a');
-    assert.match(await text(phone(page).locator('.copy-a p')), /inglês, espanhol, francês, italiano ou alemão/);
+    assert.match(await text(phone(page).locator('.copy-a p')), /inglês, espanhol, francês, italiano, alemão, japonês ou coreano/);
     assert.match(await text(phone(page).locator('.welcome-a [data-open-catalog]')), /Inglês\s*English\s*Trocar idioma/);
     await phone(page).locator('.welcome-a [data-open-catalog]').click();
     await phone(page).getByRole('button', { name: 'Voltar às boas-vindas', exact: true }).click();
@@ -308,8 +316,8 @@ test('each course keeps its own level: ES B2 → FR A1 → ES B2; Italian shows 
     assert.match(await text(phone(page).locator('.course-current')), /Espanhol/);
     assert.deepEqual((await levelButtons(page)).find(([, pressed]) => pressed === 'true'), ['B2', 'true']);
 
-    // Registros forjados: nível inexistente (FR C1, IT C1, DE C1 — o alemão agora existe de A1 a B2) e curso não habilitado (zz) são descartados ao carregar.
-    await page.evaluate(([s, l]) => { localStorage.setItem(s, JSON.stringify({ v: 1, language: 'fr', level: 'C1' })); localStorage.setItem(l, JSON.stringify({ es: 'B2', fr: 'C1', it: 'C1', de: 'C1', zz: 'A1' })); }, [SELECTION, LEVELS]);
+    // Registros forjados: nível inexistente (FR C1, IT C1, DE C1, KO C1 — o coreano agora existe de A1 a B2) e curso não habilitado (zz) são descartados ao carregar.
+    await page.evaluate(([s, l]) => { localStorage.setItem(s, JSON.stringify({ v: 1, language: 'fr', level: 'C1' })); localStorage.setItem(l, JSON.stringify({ es: 'B2', fr: 'C1', it: 'C1', de: 'C1', ko: 'C1', zz: 'A1' })); }, [SELECTION, LEVELS]);
     await reload(page);
     assert.match(await text(phone(page).locator('.course-current')), /Inglês/);
     assert.deepEqual(JSON.parse(await stored(page, LEVELS)), { es: 'B2', en: 'A1' });
@@ -333,7 +341,7 @@ test('Meus cursos holds only courses whose activity was opened or that already h
   try {
     await phone(page).locator('[data-open-catalog]').click();
     assert.deepEqual(await group(page, 'catalog-mine'), [['en', 'Continuar'], ['es', 'Continuar']]);
-    assert.deepEqual(await group(page, 'catalog-explore'), [['fr', 'Conhecer'], ['it', 'Conhecer'], ['de', 'Conhecer']]);
+    assert.deepEqual(await group(page, 'catalog-explore'), [['fr', 'Conhecer'], ['it', 'Conhecer'], ['de', 'Conhecer'], ['ja', 'Conhecer'], ['ko', 'Conhecer']]);
     assert.equal(await cardProgress(page, 'en'), 'A1 · 0 de 5 etapas · em andamento: Lição 1');
     assert.equal(await cardProgress(page, 'es'), 'A2 · 2 de 5 etapas');
     assert.equal(await phone(page).locator('.catalog-card:has([data-catalog-course="fr"]) .catalog-progress').count(), 0);
@@ -341,13 +349,13 @@ test('Meus cursos holds only courses whose activity was opened or that already h
     // Apenas conhecer/selecionar não inicia.
     await phone(page).getByRole('button', { name: 'Conhecer Italiano', exact: true }).click();
     await phone(page).locator('[data-open-catalog]').click();
-    assert.deepEqual(await group(page, 'catalog-explore'), [['fr', 'Conhecer'], ['it', 'Conhecer'], ['de', 'Conhecer']]);
+    assert.deepEqual(await group(page, 'catalog-explore'), [['fr', 'Conhecer'], ['it', 'Conhecer'], ['de', 'Conhecer'], ['ja', 'Conhecer'], ['ko', 'Conhecer']]);
     assert.match(await text(phone(page).locator('.catalog-card.is-current')), /Italiano.*Curso atual/);
     assert.equal(await stored(page, STARTED), null);
 
     // Abrir a primeira atividade inicia, mesmo que a tentativa seja descartada depois.
     await phone(page).getByRole('button', { name: 'Conhecer Italiano', exact: true }).click();
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     assert.deepEqual(await position(page), { activity: 1, answered: 0, feedback: false });
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Italiano · A1.*Lição 1/);
     await leaveWith(page, 'Descartar tentativa');
@@ -371,7 +379,7 @@ test('French and Italian attempts save and resume separately with drafts and ope
   try {
     const fr = UNITS.fr.A1.steps[0].items, it = UNITS.it.A1.steps[0].items;
     await chooseCourse(page, 'fr');
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await answer(page, fr[0], true); await next(page);
     await phone(page).locator('[data-study-answer="0"]').click();
     assert.match(await phone(page).locator('.lesson-context').textContent(), /Francês · A1.*Lição 1/);
@@ -380,7 +388,7 @@ test('French and Italian attempts save and resume separately with drafts and ope
 
     await chooseCourse(page, 'it');
     assert.equal(await phone(page).locator('.resume-card').count(), 0);
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     assert.equal(await page.locator('#attempt-dialog').evaluate(d => d.open), false, 'outro curso: sem pergunta');
     await answer(page, it[0], true); await next(page);
     await answer(page, it[1], false);
@@ -414,11 +422,11 @@ test('pilot progress: 3/5 repeats, 4/5 advances, review never advances, and othe
   const { context, page, errors } = await open();
   try {
     await chooseCourse(page, 'fr');
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await playStep(page, 'fr', 'A1', 0, 3);
     assert.equal(await outcome(page), 'retry');
     assert.equal(await stored(page, `${PROGRESS}:fr:A1`), null);
-    await phone(page).locator('.study-result [data-begin][data-step="0"]').click();
+    { await phone(page).locator('.study-result [data-begin][data-step="0"]').click(); await completeTeaching(page); }
     await playStep(page, 'fr', 'A1', 0, 4);
     assert.equal(await outcome(page), 'advanced');
     assert.match(await phone(page).locator('.result-status').textContent(), /Lição 2 liberada/);
@@ -454,7 +462,7 @@ test('without storage the catalog, course choice and pilot progress keep working
   try {
     assert.equal(await page.evaluate(() => { try { window.localStorage; return false; } catch { return true; } }), true, 'storage failure simulated');
     await chooseCourse(page, 'it');
-    await phone(page).locator('.chapter-card [data-begin]').click();
+    { await phone(page).locator('.chapter-card [data-begin]').click(); await completeTeaching(page); }
     await playStep(page, 'it', 'A1', 0, 4);
     await backToTrail(page);
     assert.deepEqual(await routeStates(page), states(1));
