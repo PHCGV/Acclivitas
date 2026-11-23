@@ -32,8 +32,9 @@ object StructuredCourse {
         require(root.getString("language")==course.language && root.getInt("version")==1)
         val version="${course.language}-${root.getInt("version")}"
         val sources=root.getJSONArray("sources")
-        val knownSources=(0 until sources.length()).associate { i -> sources.getJSONObject(i).let {
-            it.getString("id") to "${it.getString("title")} · ${it.getString("version")} · ${it.getString("url")}"
+        val knownSources=(0 until sources.length()).associate { i -> sources.getJSONObject(i).let { source ->
+            val location = if (course.fromPreview) source.getString("license") else source.getString("url")
+            source.getString("id") to "${source.getString("title")} · ${source.getString("version")} · $location"
         } }
         val tasks=mutableListOf<ApplicationTask>()
         val json=root.getJSONArray("units")
@@ -58,18 +59,23 @@ object StructuredCourse {
                 if(kind in setOf(ExerciseKind.CHOICE,ExerciseKind.LISTEN)) require(options.distinct().size==4 && correct in options.indices && options[correct] in accepted)
                 require(q.getString("locale").startsWith("${course.language}-"))
                 if(course==StudyCourse.ENGLISH && level.startsWith("B")) require(!q.optString("helpPt").isBlank())
-                StudyItem("course:$id:$n",kind,q.getString("prompt"),q.getString("reference"),accepted,options,correct,
+                val itemId = if (course.fromPreview) q.getString("id").also { require(it.startsWith("$id-")) } else "course:$id:$n"
+                StudyItem(itemId,kind,q.getString("prompt"),q.getString("reference"),accepted,options,correct,
                     q.getString("explanation"),title,speakText=q.optString("speakText").takeIf { it.isNotBlank() && it!="null" },
-                    language=course.language,locale=q.getString("locale"),context=q.getString("context"),objective=objective,curriculumVersion=version,sourceRefs=refs,courseId=course.id,helpPt=q.optString("helpPt").takeIf {it.isNotBlank()},comprehension=true)
+                    language=course.language,locale=q.getString("locale"),context=q.getString("context"),objective=q.optString("answerObjective").ifBlank { objective },curriculumVersion=version,sourceRefs=refs,courseId=course.id,helpPt=q.optString("helpPt").takeIf {it.isNotBlank()},comprehension=true,
+                    semanticCorrection=level in listOf("A1","A2") && kind==ExerciseKind.TEXT && q.optBoolean("semanticCorrection"))
             }
-            val a=j.getJSONObject("application")
-            val rubric=StudyCodec.strings(a.getJSONArray("rubric"));require(rubric.size==4)
-            val modality=a.getString("modality");require(modality in setOf("TEXT","SPEECH"))
-            tasks+=ApplicationTask("$id:application",id,title,course.language,level,a.getString("prompt"),a.getString("example"),
-                rubric,modality,a.getString("locale"),objective,version,refs,course.id)
+            if (!course.fromPreview) {
+                val a=j.getJSONObject("application")
+                val rubric=StudyCodec.strings(a.getJSONArray("rubric"));require(rubric.size==4)
+                val modality=a.getString("modality");require(modality in setOf("TEXT","SPEECH"))
+                tasks+=ApplicationTask("$id:application",id,title,course.language,level,a.getString("prompt"),a.getString("example"),
+                    rubric,modality,a.getString("locale"),objective,version,refs,course.id)
+            }
             CourseUnit(id,level,title,j.getString("description"),items,course.language,objective,refs,course.id,structured=true,editorialStatus=j.optString("editorialStatus").takeIf {it.isNotBlank()})
         }
         require(units.map { it.id }.distinct().size==units.size)
+        if (course.fromPreview) require(units.flatMap { it.items }.map { it.id }.toSet().size == units.sumOf { it.items.size })
         return CourseBank(units,tasks)
     }
 }

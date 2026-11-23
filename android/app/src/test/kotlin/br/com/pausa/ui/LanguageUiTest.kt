@@ -30,6 +30,22 @@ class LanguageUiTest {
     @Before fun start() {waitFor {graph.repository.snapshot.value!=null}}
     @After fun close() {graph.scope.cancel();graph.database.close()}
 
+    @Test fun `onboarding and Idiomas can select all five courses`() {
+        compose.onNodeWithText("Francês", substring = false).performScrollTo().performClick()
+        waitFor { !model.busy.value && graph.repository.snapshot.value!!.language == "fr" }
+        compose.onNodeWithText("Começar a estudar sem monitor").performScrollTo().performClick()
+        waitFor { !model.busy.value }
+
+        val languages = mapOf("Alemão" to "de", "Italiano" to "it", "Espanhol" to "es", "Inglês" to "en", "Francês" to "fr")
+        for ((label, code) in languages) {
+            compose.onNodeWithText(label, substring = false).performScrollTo().performClick()
+            waitFor { !model.busy.value && graph.repository.snapshot.value!!.language == code }
+        }
+        compose.onNodeWithText("Conteúdo autoral · revisão humana de idioma pendente")
+            .performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Começar lição de francês").performScrollTo().assertIsDisplayed()
+    }
+
     @Test fun `Spanish selection exposes four levels persists and English offers four with a separate legacy track`() {
         compose.onNodeWithText("Espanhol",substring=false).performScrollTo().performClick()
         waitFor {!model.busy.value && graph.repository.snapshot.value!!.language=="es"}

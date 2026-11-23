@@ -5,21 +5,29 @@ import java.util.Locale
 
 enum class ExerciseKind { CHOICE, TEXT, GAP, LISTEN, SPEAK, FLASHCARD }
 enum class EvaluationMode { VERIFIED, SELF }
-enum class StudyLanguage(val code: String, val label: String, val levels: List<String>) {
-    ENGLISH("en", "Inglês", listOf("A1", "A2", "B1", "B2")),
-    SPANISH("es", "Espanhol", listOf("A1", "A2", "B1", "B2"));
+enum class StudyLanguage(val code: String, val label: String, val locale: String, val greeting: String) {
+    ENGLISH("en", "Inglês", "en-US", "Hello!"),
+    SPANISH("es", "Espanhol", "es-ES", "¡Hola!"),
+    FRENCH("fr", "Francês", "fr-FR", "Bonjour !"),
+    ITALIAN("it", "Italiano", "it-IT", "Ciao!"),
+    GERMAN("de", "Alemão", "de-DE", "Hallo!");
+    val levels = listOf("A1", "A2", "B1", "B2")
     companion object {
         fun from(code: String) = entries.firstOrNull { it.code == code }
-            ?: throw IllegalArgumentException("Escolha inglês ou espanhol.")
+            ?: throw IllegalArgumentException("Escolha um idioma disponível.")
     }
 }
-enum class StudyCourse(val id: String, val language: String, val label: String, val levels: List<String>) {
+enum class StudyCourse(val id: String, val language: String, val label: String, val levels: List<String>, val fromPreview: Boolean = false) {
     ENGLISH("english-cefr-1", "en", "Trilha por competências", listOf("A1","A2","B1","B2")),
     ENGLISH_LEGACY("english-legacy", "en", "Curso anterior — A1/A2", listOf("A1","A2")),
-    SPANISH("spanish-cefr-1", "es", "Trilha por competências", listOf("A1","A2","B1","B2"));
+    SPANISH("spanish-cefr-1", "es", "Trilha por competências", listOf("A1","A2","B1","B2")),
+    FRENCH("french-cefr-1", "fr", "Trilha por competências", StudyLanguage.FRENCH.levels, fromPreview = true),
+    ITALIAN("italian-cefr-1", "it", "Trilha por competências", StudyLanguage.ITALIAN.levels, fromPreview = true),
+    GERMAN("german-cefr-1", "de", "Trilha por competências", StudyLanguage.GERMAN.levels, fromPreview = true);
     companion object {
         fun from(id: String) = entries.first { it.id == id }
-        fun selected(language: String, englishCourse: String = ENGLISH.id) = if(language == "es") SPANISH.id else englishCourse
+        fun selected(language: String, englishCourse: String = ENGLISH.id) =
+            if (language == "en") englishCourse else entries.firstOrNull { it.language == language }?.id ?: englishCourse
     }
 }
 data class StudyMedia(val path: String, val kind: String, val side: String = "front")
@@ -33,6 +41,7 @@ data class StudyItem(
     val sourceRefs: List<String> = emptyList(),
     val courseId: String? = null, val helpPt: String? = null,
     val comprehension: Boolean = false,
+    val semanticCorrection: Boolean = false,
 )
 sealed interface StudySource {
     data class Lesson(val id: String) : StudySource
@@ -46,9 +55,13 @@ sealed interface StudyAnswer {
     data class SelfRating(val remembered: Boolean) : StudyAnswer
 }
 object StudyRules {
+    private fun isPreviewItem(item: StudyItem) = StudyCourse.entries.any { it.fromPreview && it.id == item.courseId }
+
     fun withoutSpeech(item: StudyItem): StudyItem {
         if (item.kind != ExerciseKind.SPEAK) return item
         val phrase = item.speakText ?: item.reference
+        if (isPreviewItem(item)) return item.copy(kind = ExerciseKind.TEXT,
+            prompt = "Escreva a frase como aparece.\n$phrase", speakText = null)
         val word = Regex("[\\p{L}\\p{M}]+(?:'[\\p{L}\\p{M}]+)?").findAll(phrase).lastOrNull()
         return if (word != null) item.copy(kind = ExerciseKind.GAP,
             prompt = "Complete a frase sem microfone: " + phrase.replaceRange(word.range, "____") +
@@ -76,9 +89,11 @@ object StudyRules {
     private fun courseForm(value: String): String = normalize(value).replace('’', '\'')
         .replace(Regex("[a-z]+(?:'[a-z]+)?")) { contractions[it.value] ?: it.value }
         .replace(Regex("(?<![0-9]),|,(?![0-9])"), " ").replace(Regex("\\s+"), " ").trim()
+    private fun previewForm(value: String) = normalize(value).replace('’', '\'').replace('‘', '\'')
     private fun matches(item: StudyItem, answer: String): Boolean = item.accepted.any {
         normalize(it) == normalize(answer) || when {
             item.language=="es" -> normalize(it).replace(Regex("[¿¡]"), "").trim() == normalize(answer).replace(Regex("[¿¡]"), "").trim()
+            isPreviewItem(item) -> previewForm(it) == previewForm(answer)
             item.id.startsWith("course:") -> courseForm(it) == courseForm(answer)
             else -> false
         }

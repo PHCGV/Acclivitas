@@ -26,12 +26,14 @@ class LocalProfileTest {
     }
     @After fun close() {db.close()}
     @Test fun `identity and preferences persist across modes and demo reset`() = runBlocking {
-        repo.saveLocalProfile("  Marina  ","think")
+        val style = AvatarStyle("think", AvatarColor.VIOLET, AvatarAccessory.BRACELET, AvatarHand.LEFT)
+        repo.saveLocalProfile("  Marina  ",style)
         repo.setPreferences("REVIEW_WEEK",true,false,false)
         repo.completeOnboarding()
         repo.switchProfile(Profile.NORMAL);repo.switchProfile(Profile.DEMO);repo.resetDemo()
         val s=repo.snapshot.value!!.settings
         assertEquals("Marina",s.displayName);assertEquals("think",s.avatar)
+        assertEquals(style,s.avatarStyle)
         assertEquals("REVIEW_WEEK",s.goal);assertTrue(s.reduceMotion)
         assertFalse(s.offerListening);assertFalse(s.offerSpeaking);assertTrue(s.onboardingCompleted)
         assertEquals(s,db.dao().settings())
@@ -44,10 +46,12 @@ class LocalProfileTest {
         assertEquals("Ana",repo.snapshot.value!!.settings.displayName)
     }
     @Test fun `clear local data clears identity and preferences too`() = runBlocking {
-        repo.saveLocalProfile("Ana","celebrate");repo.setPreferences("UNIT_WEEK",true,false,false)
+        repo.saveLocalProfile("Ana",AvatarStyle("correct",AvatarColor.MINT,AvatarAccessory.STAR,AvatarHand.LEFT))
+        repo.setPreferences("UNIT_WEEK",true,false,false)
         repo.clearData()
         val s=repo.snapshot.value!!.settings
         assertEquals("",s.displayName);assertEquals("wave",s.avatar);assertEquals("DAILY",s.goal)
+        assertEquals(AvatarStyle(),s.avatarStyle)
         assertFalse(s.reduceMotion);assertTrue(s.offerListening);assertTrue(s.offerSpeaking)
     }
 }

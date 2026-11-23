@@ -39,9 +39,11 @@ class StudyRepository(
     private val now: () -> Long = System::currentTimeMillis,
     private val localNow: () -> LocalDateTime = LocalDateTime::now,
     val course: CourseBank? = null,
+    private val semanticCorrection: SemanticCorrection? = null,
 ) {
     private val dao = database.dao()
     private val mutex = Mutex()
+    private val answerMutex = Mutex()
     private val ready = CompletableDeferred<Unit>()
     private val mutableSnapshot = MutableStateFlow<StudySnapshot?>(null)
     val snapshot = mutableSnapshot.asStateFlow()
@@ -372,46 +374,74 @@ class StudyRepository(
         }
     }
 
-    suspend fun submitAnswer(attemptId: String, itemId: String, answer: StudyAnswer): AttemptEntity = update {
-        val saved=checkNotNull(dao.attempt(attemptId)) { "Estudo indisponível." }
-        val row=current()
-        check(saved.source!="LEGACY" && saved.profile==row.profile && saved.generation==row.generation) { "Esta lição expirou. Inicie outra." }
-        if(saved.completedAt!=null || itemId in saved.questionIds.take(saved.answers.size)) return@update saved
-        check(saved.questionIds[saved.answers.size]==itemId) { "Responda à atividade atual." }
-        require(answer !is StudyAnswer.Spoken || answer.final) { "Aguarde o reconhecimento final da frase." }
-        val items=StudyCodec.readItems(requireNotNull(saved.itemsJson))
-        val item=items[saved.answers.size]
-        require(when(answer) {
-            is StudyAnswer.Choice -> item.kind in setOf(ExerciseKind.CHOICE,ExerciseKind.LISTEN) && answer.index in item.options.indices
-            is StudyAnswer.Text -> item.kind in setOf(ExerciseKind.TEXT,ExerciseKind.GAP,ExerciseKind.SPEAK,ExerciseKind.LISTEN) && answer.value.isNotBlank() && answer.value.length<=10_000
-            is StudyAnswer.Spoken -> item.kind==ExerciseKind.SPEAK && answer.final && answer.transcript.isNotBlank() && answer.transcript.length<=10_000
-            is StudyAnswer.SelfRating -> item.kind==ExerciseKind.FLASHCARD
-        }) { "Resposta incompatível com esta atividade. Tente novamente." }
-        val right=StudyRules.correct(item,answer)
-        val prior=dao.progress(row.profile).firstOrNull { it.questionId==itemId }
-        val progress=(prior?.progress() ?: QuestionProgress(itemId)).answer(right,LocalDate.parse(today()),now())
-        val declared=answer is StudyAnswer.SelfRating
-        dao.saveProgress(QuestionProgressEntity.from(row.profile,progress).copy(
-            declaredSeen=(prior?.declaredSeen ?: 0)+if(declared) 1 else 0,
-            declaredCorrect=(prior?.declaredCorrect ?: 0)+if(declared && right) 1 else 0))
-        val typed=JSONArray(saved.typedAnswers).put(StudyCodec.answer(answer).put("correct",right).put("helpUsed",itemId in saved.helpedItemIds))
-        var result=saved.copy(answers=saved.answers+if(right) 1 else 0,typedAnswers=typed.toString())
-        if(result.answers.size==items.size) {
-            val correct=result.answers.sum()
-            val reward=if(result.rewardEligible && items.size==5) TimeRules.reward(row.budget(),correct) else Reward(row.budget(),0)
-            dao.saveBudget(row.withBudget(reward.budget))
-            result=result.copy(completedAt=now(),correct=correct,grantedMs=reward.grantedMs,bonusReason=when {
-                reward.grantedMs>0 -> null
-                result.bonusReason!=null -> result.bonusReason
-                correct<4 -> "São necessários pelo menos quatro resultados positivos em cinco."
-                row.rewardCount>=6 -> "O teto compartilhado de seis bônus foi atingido."
-                else -> "Esta sessão não tem elegibilidade para bônus."
-            })
-            if(result.source=="LESSON" && correct>=4 && dao.completions(row.profile).none {it.lessonId==result.sourceId}) dao.saveCompletion(LessonCompletionEntity(row.profile,requireNotNull(result.sourceId),now()))
-            event(row.profile,"Estudo concluído: $correct/${items.size}. Bônus: ${reward.grantedMs/1000} segundos.")
+    suspend fun submitAnswer(attemptId: String, itemId: String, answer: StudyAnswer): AttemptEntity = answerMutex.withLock {
+        ready.await()
+        val original = dao.attempt(attemptId)
+        val itemBefore = original?.itemsJson?.let(StudyCodec::readItems)?.getOrNull(original.answers.size)
+        val eligible = original?.source == "LESSON" && original.completedAt == null &&
+            itemBefore?.id == itemId && itemBefore.kind == ExerciseKind.TEXT && itemBefore.semanticCorrection &&
+            itemBefore.language in setOf("en", "es") && !itemBefore.objective.isNullOrBlank() &&
+            answer is StudyAnswer.Text && answer.value.isNotBlank() && answer.value.length <= 10_000 &&
+            !StudyRules.correct(itemBefore, answer)
+        val decision = if (eligible)
+            semanticCorrection?.evaluate(itemBefore, answer.value) else null
+
+        update {
+            val saved=checkNotNull(dao.attempt(attemptId)) { "Estudo indisponível." }
+            val row=current()
+            check(saved.source!="LEGACY" && saved.profile==row.profile && saved.generation==row.generation) { "Esta lição expirou. Inicie outra." }
+            if(saved.completedAt!=null || itemId in saved.questionIds.take(saved.answers.size)) return@update saved
+            check(saved.questionIds[saved.answers.size]==itemId) { "Responda à atividade atual." }
+            require(answer !is StudyAnswer.Spoken || answer.final) { "Aguarde o reconhecimento final da frase." }
+            val items=StudyCodec.readItems(requireNotNull(saved.itemsJson))
+            val item=items[saved.answers.size]
+            require(when(answer) {
+                is StudyAnswer.Choice -> item.kind in setOf(ExerciseKind.CHOICE,ExerciseKind.LISTEN) && answer.index in item.options.indices
+                is StudyAnswer.Text -> item.kind in setOf(ExerciseKind.TEXT,ExerciseKind.GAP,ExerciseKind.SPEAK,ExerciseKind.LISTEN) && answer.value.isNotBlank() && answer.value.length<=10_000
+                is StudyAnswer.Spoken -> item.kind==ExerciseKind.SPEAK && answer.final && answer.transcript.isNotBlank() && answer.transcript.length<=10_000
+                is StudyAnswer.SelfRating -> item.kind==ExerciseKind.FLASHCARD
+            }) { "Resposta incompatível com esta atividade. Tente novamente." }
+            val applicable = decision.takeIf { item == itemBefore && saved.generation == original?.generation }
+            val right = StudyRules.correct(item,answer) || (applicable?.experimental == false && applicable.verdict == "equivalente")
+            val prior=dao.progress(row.profile).firstOrNull { it.questionId==itemId }
+            val progress=(prior?.progress() ?: QuestionProgress(itemId)).answer(right,LocalDate.parse(today()),now())
+            val declared=answer is StudyAnswer.SelfRating
+            dao.saveProgress(QuestionProgressEntity.from(row.profile,progress).copy(
+                declaredSeen=(prior?.declaredSeen ?: 0)+if(declared) 1 else 0,
+                declaredCorrect=(prior?.declaredCorrect ?: 0)+if(declared && right) 1 else 0))
+            val typed=JSONArray(saved.typedAnswers).put(StudyCodec.answer(answer).put("correct",right).put("helpUsed",itemId in saved.helpedItemIds))
+            if (eligible && item == itemBefore) {
+                typed.getJSONObject(typed.length()-1).apply {
+                    put("correctionSource", when {
+                        applicable == null -> "rules_fallback"
+                        applicable.experimental -> "cascade_preview"
+                        else -> "local_model"
+                    })
+                    applicable?.let {
+                        put("modelVersion", it.model)
+                        put("modelVerdict", it.verdict)
+                        put("modelExplanation", it.explanation)
+                    }
+                }
+            }
+            var result=saved.copy(answers=saved.answers+if(right) 1 else 0,typedAnswers=typed.toString())
+            if(result.answers.size==items.size) {
+                val correct=result.answers.sum()
+                val reward=if(result.rewardEligible && items.size==5) TimeRules.reward(row.budget(),correct) else Reward(row.budget(),0)
+                dao.saveBudget(row.withBudget(reward.budget))
+                result=result.copy(completedAt=now(),correct=correct,grantedMs=reward.grantedMs,bonusReason=when {
+                    reward.grantedMs>0 -> null
+                    result.bonusReason!=null -> result.bonusReason
+                    correct<4 -> "São necessários pelo menos quatro resultados positivos em cinco."
+                    row.rewardCount>=6 -> "O teto compartilhado de seis bônus foi atingido."
+                    else -> "Esta sessão não tem elegibilidade para bônus."
+                })
+                if(result.source=="LESSON" && correct>=4 && dao.completions(row.profile).none {it.lessonId==result.sourceId}) dao.saveCompletion(LessonCompletionEntity(row.profile,requireNotNull(result.sourceId),now()))
+                event(row.profile,"Estudo concluído: $correct/${items.size}. Bônus: ${reward.grantedMs/1000} segundos.")
+            }
+            dao.saveAttempt(result)
+            result
         }
-        dao.saveAttempt(result)
-        result
     }
 
     suspend fun claimReturn(attemptId: String): ReturnResult = update {
@@ -512,11 +542,16 @@ class StudyRepository(
         dao.saveSettings(requireNotNull(dao.settings()).copy(themeMode=themeMode,soundEffects=soundEffects))
     }
 
-    suspend fun saveLocalProfile(displayName: String, avatar: String) = update {
+    suspend fun saveLocalProfile(displayName: String, avatar: String) = saveLocalProfile(displayName, AvatarStyle(avatar))
+
+    suspend fun saveLocalProfile(displayName: String, style: AvatarStyle) = update {
         require(displayName.trim().length <= 40) { "Use até 40 caracteres para seu nome." }
-        require(avatar in setOf("wave", "think", "celebrate")) { "Escolha um avatar disponível." }
+        require(style.pose in setOf("wave", "think", "celebrate", "correct")) { "Escolha um avatar disponível." }
         val settings = requireNotNull(dao.settings())
-        dao.saveSettings(settings.copy(displayName = displayName.trim(), avatar = avatar))
+        dao.saveSettings(settings.copy(
+            displayName = displayName.trim(), avatar = style.pose, avatarColor = style.color.name,
+            avatarAccessory = style.accessory.name, avatarHand = style.hand.name,
+        ))
     }
 
     suspend fun setPreferences(goal: String, reduceMotion: Boolean, offerListening: Boolean, offerSpeaking: Boolean) = update {

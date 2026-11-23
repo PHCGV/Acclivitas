@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9eff6">
+  <title>Acclivitas · Comparação das três direções</title>
+  <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="comparacao.css">
+  <script src="medidas.js" defer></script>
+  <script src="comparacao.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="viewer-brand" href="index.html"><span class="brand-mark"><img src="assets/marca.svg" alt="" width="25" height="25"></span>Acclivitas</a>
+    <a class="compare-link" href="index.html">Abrir protótipo <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="comparison">
+    <header class="comparison-intro">
+      <h1>Três direções, a mesma lição</h1>
+      <p>Compare a hierarquia, a navegação e a quantidade de texto nos mesmos momentos de uso.</p>
+    </header>
+    <section class="compare-section" aria-labelledby="screen-title">
+      <div class="compare-heading">
+        <h2 id="screen-title">Telas lado a lado</h2>
+        <div class="scene-select"><label for="compare-scene">Tela</label>
+          <select id="compare-scene">
+            <option value="hoje">Hoje</option><option value="sessao">Escolha da sessão</option>
+            <option value="resultado">Resultado</option><option value="redes">Controle de redes</option>
+            <option value="trilha">Trilha</option><option value="correcao">Correção</option>
+            <option value="pausa">Pausa da rede</option><option value="baralhos">Biblioteca de baralhos</option>
+            <option value="perfil">Perfil</option>
+          </select>
+        </div>
+      </div>
+      <div class="compare-grid">
+        <article class="compare-card" data-look="conservative">
+          <header><span class="direction-swatch swatch-clear" aria-hidden="true"></span><h3>Conservadora</h3></header>
+          <p>Navegação familiar, cartões claros e progresso discreto.</p>
+          <img src="capturas/conservative-hoje.png" width="390" height="844" alt="Hoje, direção Conservadora">
+          <a href="index.html?direcao=conservative">Experimentar Conservadora <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="compare-card" data-look="middle">
+          <header><span class="direction-swatch swatch-rhythm" aria-hidden="true"></span><h3>Intermediária</h3></header>
+          <p>Próxima ação em destaque e gestos da Liva nos momentos de estudo.</p>
+          <img src="capturas/middle-hoje.png" width="390" height="844" alt="Hoje, direção Intermediária">
+          <a href="index.html?direcao=middle">Experimentar Intermediária <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="compare-card" data-look="extreme">
+          <header><span class="direction-swatch swatch-stage" aria-hidden="true"></span><h3>Extremista</h3></header>
+          <p>Tipografia maior, menos elementos em destaque e acesso a Redes na barra.</p>
+          <img src="capturas/extreme-hoje.png" width="390" height="844" alt="Hoje, direção Extremista">
+          <a href="index.html?direcao=extreme">Experimentar Extremista <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <details class="comparison-baseline">
+        <summary>Ver a tela Android usada como referência</summary>
+        <img src="capturas/antes/hoje.png" width="390" height="844" alt="Hoje no Android atual">
+      </details>
+    </section>
+    <section class="compare-section" aria-labelledby="copy-title">
+      <h2 id="copy-title">Texto na primeira vista</h2>
+      <p>Comparamos o Android atual aos protótipos em largura de 390. A meta é reduzir pelo menos 30% em cada tela.</p>
+      <div class="copy-table" id="copy-results"></div>
+      <details class="comparison-method">
+        <summary>Como contamos</summary>
+        <p>Na abertura de cada tela, contamos palavras, números, horários e frações legíveis antes da primeira rolagem. Incluímos a navegação visível. Símbolos e conteúdo recolhido ficaram fora. As referências vieram de capturas do Compose em 390 × 844 dp, com a escolha da sessão recortada ao diálogo. Os protótipos foram capturados no Chromium em 390 × 844 px, com fontes carregadas e animações reduzidas.</p>
+        <p>O recorte usa inglês A1, primeira lição, acesso desativado, modo Demonstração e resultado de 5/5 com bônus de 30 segundos. A contagem mede a quantidade de texto visível. A compreensão e a facilidade de descobrir as ações precisam ser avaliadas com usuários.</p>
+      </details>
+    </section>
+    <section class="compare-section" aria-labelledby="reference-title">
+      <h2 id="reference-title">Referências do Dribbble</h2>
+      <div class="reference-grid">
+        <article><h3>Daily Word Cards</h3><p>A referência concentra uma palavra por cartão. Aqui usamos esse princípio para manter um único enunciado em destaque e recolher a ajuda.</p><a href="https://dribbble.com/shots/27026338-Language-Learning-App-Daily-Word-Cards-UI">Ver Daily Word Cards ↗</a></article>
+        <article><h3>Edlino</h3><p>A referência separa as etapas de estudo em cartões. No Acclivitas, a unidade atual se abre e as demais ficam recolhidas.</p><a href="https://dribbble.com/shots/26442643-Edlino-Language-Learning-Mobile-App-UI-UX">Ver Edlino ↗</a></article>
+        <article><h3>Lumen</h3><p>A referência dá protagonismo à tipografia. Aplicamos essa hierarquia à próxima lição e ao placar na direção Extremista.</p><a href="https://dribbble.com/shots/27657662-Lumen-E-Learning-App-UI">Ver Lumen ↗</a></article>
+        <article><h3>Ronas IT</h3><p>A referência usa transições durante o estudo. A Liva reage ao que aconteceu com gestos curtos e poses estáticas no modo de movimento reduzido.</p><a href="https://dribbble.com/shots/25025802-Language-Learning-Mobile-App-animation">Ver Ronas IT ↗</a></article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

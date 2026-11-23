@@ -53,7 +53,7 @@ class LargeTextFlowTest {
         compose.onNodeWithText("Importar arquivo Anki (.apkg)").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Idiomas",substring=false).performClick()
         compose.onNodeWithText("Começar lição de inglês").performScrollTo().performClick()
-        compose.onNodeWithText("Só estudar").performClick()
+        compose.onNodeWithText("Só estudar").performScrollTo().assertIsDisplayed().performClick()
         compose.waitUntil(10000) {shadowOf(Looper.getMainLooper()).idle();repo.snapshot.value!!.attempts.isNotEmpty()}
         try {compose.onNodeWithText("Conferir resposta").assertIsNotEnabled();compose.runOnIdle {captureNative(compose.activity,"texto200-questao")}}
         catch(error:AssertionError) {throw AssertionError(compose.onRoot().printToString(),error)}

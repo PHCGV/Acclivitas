@@ -28,6 +28,9 @@ data class SettingsEntity(
     @ColumnInfo(defaultValue = "1") val soundEffects: Boolean = true,
     @ColumnInfo(defaultValue = "'en'") val studyLanguage: String = "en",
     @ColumnInfo(defaultValue = "'english-cefr-1'") val englishCourse: String = StudyCourse.ENGLISH.id,
+    @ColumnInfo(defaultValue = "'BLUE'") val avatarColor: String = "BLUE",
+    @ColumnInfo(defaultValue = "'NONE'") val avatarAccessory: String = "NONE",
+    @ColumnInfo(defaultValue = "'RIGHT'") val avatarHand: String = "RIGHT",
 )
 
 @Entity(tableName = "budgets")
@@ -194,7 +197,8 @@ interface PausaDao {
     @Query("DELETE FROM diagnostics") suspend fun clearEvents()
 }
 
-@Database(entities = [SettingsEntity::class, BudgetEntity::class, AttemptEntity::class, DiagnosticEntity::class, FocusEntity::class, QuestionProgressEntity::class, DeckEntity::class, ImportedCardEntity::class, CourseStateEntity::class, LessonCompletionEntity::class, ApplicationRecordEntity::class], version = 7, exportSchema = true)
+@Database(entities = [SettingsEntity::class, BudgetEntity::class, AttemptEntity::class, DiagnosticEntity::class, FocusEntity::class, QuestionProgressEntity::class, DeckEntity::class, ImportedCardEntity::class, CourseStateEntity::class, LessonCompletionEntity::class, ApplicationRecordEntity::class], version = 8, exportSchema = true,
+    autoMigrations = [AutoMigration(from = 7, to = 8)])
 @TypeConverters(Converters::class)
 abstract class PausaDatabase : RoomDatabase() {
     abstract fun dao(): PausaDao

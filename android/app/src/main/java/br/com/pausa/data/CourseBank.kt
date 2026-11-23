@@ -11,7 +11,7 @@ data class CourseLesson(val id: String, val unit: CourseUnit, val position: Int,
 }
 class CourseBank(val units: List<CourseUnit>, val applications: List<ApplicationTask> = emptyList()) {
     val items = units.flatMap { it.items }
-    fun lessons(level: String, language: String = "en", courseId: String = if(language=="es") StudyCourse.SPANISH.id else StudyCourse.ENGLISH_LEGACY.id): List<CourseLesson> = units.filter { it.level == level && it.courseId == courseId }.flatMap { unit ->
+    fun lessons(level: String, language: String = "en", courseId: String = StudyCourse.selected(language, StudyCourse.ENGLISH_LEGACY.id)): List<CourseLesson> = units.filter { it.level == level && it.courseId == courseId }.flatMap { unit ->
         (0..4).map { slot -> CourseLesson("${unit.id}:$slot", unit, slot,
             if (slot == 4) (if(unit.structured) unit.items.drop(20).take(5) else listOf(2, 7, 12, 17, 19).map { unit.items[it] }) else unit.items.drop(slot * 5).take(5)) }
     }
@@ -25,7 +25,7 @@ class CourseBank(val units: List<CourseUnit>, val applications: List<Application
         val index = ordered.indexOfFirst { it.id == id }
         return ordered.take(index).all { it.id in completed }
     }
-    fun next(level: String, completed: Set<String>, language: String = "en", courseId: String = if(language=="es") StudyCourse.SPANISH.id else StudyCourse.ENGLISH_LEGACY.id) = lessons(level,language,courseId).firstOrNull { it.id !in completed }
+    fun next(level: String, completed: Set<String>, language: String = "en", courseId: String = StudyCourse.selected(language, StudyCourse.ENGLISH_LEGACY.id)) = lessons(level,language,courseId).firstOrNull { it.id !in completed }
     companion object {
         fun legacy(q: Question) = StudyItem(q.id, ExerciseKind.CHOICE, q.prompt, q.options[q.answerIndex],
             options = q.options, correctIndex = q.answerIndex, explanation = q.explanation, topic = q.topic,language="en",locale="en-US")
@@ -68,9 +68,17 @@ class CourseBank(val units: List<CourseUnit>, val applications: List<Application
                 CourseUnit(id, j.getString("level"), title, description, generated)
             }
             require(units.size == 24 && units.flatMap { it.items }.map { it.id }.distinct().size == 480)
-            val spanish=SpanishCourse.load(context.assets.open("course/spanish_a1_b2.json").bufferedReader().use { it.readText() })
-            val english=StructuredCourse.load(context.assets.open("course/english_a1_b2.json").bufferedReader().use {it.readText()},StudyCourse.ENGLISH)
-            return CourseBank(units+spanish.units+english.units,spanish.applications+english.applications)
+            val structured = listOf(
+                "spanish" to StudyCourse.SPANISH,
+                "english" to StudyCourse.ENGLISH,
+                "french" to StudyCourse.FRENCH,
+                "italian" to StudyCourse.ITALIAN,
+                "german" to StudyCourse.GERMAN,
+            ).map { (file, track) ->
+                val source = context.assets.open("course/${file}_a1_b2.json").bufferedReader().use { it.readText() }
+                StructuredCourse.load(source, track)
+            }
+            return CourseBank(units + structured.flatMap { it.units }, structured.flatMap { it.applications })
         }
     }
 }

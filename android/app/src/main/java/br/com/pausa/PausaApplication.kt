@@ -30,7 +30,8 @@ class AppGraph(application: Application) {
     val database = Room.databaseBuilder(application, PausaDatabase::class.java, "pausa.db").addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7).build()
     val bank = QuestionBank.load(application)
     val course = CourseBank.load(application, bank)
-    val repository = StudyRepository(database, bank, course = course)
+    val cascadeCorrection = br.com.pausa.data.CascadeCorrection(application)
+    val repository = StudyRepository(database, bank, course = course, semanticCorrection = cascadeCorrection)
 
     init {
         scope.launch(Dispatchers.IO) {

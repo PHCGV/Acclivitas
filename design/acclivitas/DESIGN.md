@@ -1,5 +1,7 @@
 # Acclivitas — Pausa que vira prática
 
+Este documento registra a proposta inicial. A [direção Intermediária](DIRECAO-INTERMEDIARIA.md) reúne as decisões adotadas para a interface atual.
+
 Proposta autoral de identidade e interface Android. Versão de design 1.2, 3 de novembro de 2026. Público inicial: adultos brasileiros que querem estudar inglês e usar redes com mais intenção. Slogan de referência: **Aprendendo línguas a todo momento.**
 
 ## Conceito e limites da entrega

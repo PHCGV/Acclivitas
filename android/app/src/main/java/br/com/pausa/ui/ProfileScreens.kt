@@ -1,6 +1,5 @@
 package br.com.pausa.ui
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.sp
@@ -12,8 +11,10 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import br.com.pausa.data.*
@@ -28,7 +29,7 @@ import java.util.Locale
         BrandLine()
         ConversationArt(state.language,welcome=true,eventKey="welcome")
         Text("Uma pausa.\nUm novo começo.",fontFamily=DisplayFont,fontSize=40.sp,lineHeight=42.sp,fontWeight=FontWeight.Bold,color=Color.White)
-        Text("Aprenda inglês ou espanhol.\nFaça seu tempo render descobertas.",color=Color.White.copy(alpha=.9f))
+        Text("Aprenda idiomas.\nFaça seu tempo render descobertas.",color=Color.White.copy(alpha=.9f))
     }
 }) {
     Eyebrow("Por onde começar?",Blue)
@@ -51,34 +52,14 @@ import java.util.Locale
 }
 
 @Composable internal fun ProfileScreen(page:String,state:StudySnapshot,course:CourseBank,busy:Boolean,onPage:(String)->Unit,
-    onIdentity:(String,String)->Unit,onPreferences:(String,Boolean,Boolean,Boolean)->Unit,onLevel:(String)->Unit,
+    onIdentity:(String,AvatarStyle)->Unit,onPreferences:(String,Boolean,Boolean,Boolean)->Unit,onLevel:(String)->Unit,
     onExperience:(String,Boolean)->Unit,onClear:()->Unit,onAttempt:(String)->Unit,
     onLanguage:(String)->Unit = {},onProduction:(String)->Unit = {},onEnglishCourse:(String)->Unit = {}) = Page {
     val settings=state.settings
     val stats=remember(state.attempts,state.completions,java.time.LocalDate.now()) {practiceStats(state.attempts,state.completions)}
     if(page!="profile") TextButton(onClick={onPage("profile")}) {Text("‹ Voltar ao perfil")}
     when(page) {
-        "identity" -> {
-            Text("Um pouco de você.",style=MaterialTheme.typography.headlineLarge)
-            Text("Seu nome e avatar ficam somente neste aparelho.",color=Muted)
-            var name by rememberSaveable(settings.displayName) {mutableStateOf(settings.displayName)}
-            var avatar by rememberSaveable(settings.avatar) {mutableStateOf(settings.avatar)}
-            val names=listOf("wave" to "Receptiva","think" to "Atenta","celebrate" to "Celebração")
-            names.forEach { (value,label) ->
-                Surface(onClick={avatar=value},shape=MaterialTheme.shapes.medium,color=if(avatar==value) BlueSoft else MaterialTheme.colorScheme.surface,
-                    border=BorderStroke(if(avatar==value) 2.dp else 1.dp,if(avatar==value) Blue else MaterialTheme.colorScheme.outline),
-                    modifier=Modifier.fillMaxWidth(),enabled=!busy) {
-                    Row(Modifier.padding(12.dp),verticalAlignment=Alignment.CenterVertically) {
-                        Liva(avatarPose(value),Modifier.size(64.dp),animate=false)
-                        RadioButton(selected=avatar==value,onClick=null)
-                        Text(label)
-                    }
-                }
-            }
-            OutlinedTextField(value=name,onValueChange={name=it.take(40)},enabled=!busy,label={Text("Seu nome neste aparelho")},
-                supportingText={Text("Opcional · até 40 caracteres")},modifier=Modifier.fillMaxWidth())
-            Button(onClick={onIdentity(name,avatar)},enabled=!busy,modifier=Modifier.fillMaxWidth()) {Text("Salvar personalização")}
-        }
+        "identity" -> EditProfile(settings, busy, onIdentity)
         "goals", "preferences" -> {
             var goal by rememberSaveable(settings.goal) {mutableStateOf(settings.goal)}
             var reduced by rememberSaveable(settings.reduceMotion) {mutableStateOf(settings.reduceMotion)}
@@ -96,8 +77,8 @@ import java.util.Locale
             } else {
                 Text("Nível do curso",style=MaterialTheme.typography.titleLarge)
                 LanguagePicker(state.language,busy,onLanguage)
-        EnglishCoursePicker(state,busy,onEnglishCourse)
-        LevelPicker(state.courseState.level,busy,onLevel,state.language,state.courseId)
+                EnglishCoursePicker(state,busy,onEnglishCourse)
+                LevelPicker(state.courseState.level,busy,onLevel,state.language,state.courseId)
                 PreferenceToggle("Oferecer atividades de escuta",listening,!busy) {listening=it}
                 PreferenceToggle("Oferecer repetição com transcrição",speaking,!busy) {speaking=it}
                 PreferenceToggle("Reduzir animações no aplicativo",reduced,!busy) {reduced=it}
@@ -155,33 +136,78 @@ import java.util.Locale
         }
         else -> {
             Row(verticalAlignment=Alignment.CenterVertically) {
-                Liva(avatarPose(settings.avatar),Modifier.size(82.dp),animate=false)
+                ProfileAvatar(settings.avatarStyle, Modifier.size(82.dp))
                 Column(Modifier.weight(1f)) {
                     Eyebrow("Seu espaço",Blue)
                     Text(settings.displayName.ifBlank {"Seu perfil"},style=MaterialTheme.typography.headlineLarge)
                     Text("Neste aparelho · sem conta",color=Muted)
                 }
             }
-            OutlinedButton(onClick={onPage("identity")},modifier=Modifier.fillMaxWidth()) {Text("Personalizar avatar e nome")}
-            ModeLabel(state)
-            Panel {
-                Text("${stats.daysThisWeek} dias de prática nesta semana",style=MaterialTheme.typography.titleMedium)
-                Text("${state.completions.count {course.lesson(it.lessonId)?.checkpoint==true}} unidades concluídas")
-                Text("${formatTime(stats.earnedTodayMs)} conquistados hoje")
+            OutlinedButton(onClick = { onPage("identity") }, modifier = Modifier.fillMaxWidth()) { Text("Personalizar avatar e nome") }
+            val (progress, goal, goalLabel) = goalProgress(settings.goal, stats)
+            AdaptiveColumns(first = {
+                Panel {
+                    Text("Seu objetivo", style = MaterialTheme.typography.titleLarge)
+                    Text("$progress/$goal $goalLabel")
+                    LearningProgress(progress.toFloat() / goal)
+                    TextButton(onClick = { onPage("goals") }) { Text("Ajustar objetivo") }
+                }
+            }, second = {
+                ProfileProgress(state, course)
+            })
+            StatCard("Sessões concluídas", state.attempts.count { it.completedAt != null }.toString())
+            StatCard("Tempo conquistado hoje", formatTime(stats.earnedTodayMs))
+            ProfileLink("Histórico e explicações", "Suas sessões e revisões") { onPage("history") }
+            ProfileLink("Preferências de aprendizagem", "Idioma, nível, escuta, fala e movimento") { onPage("preferences") }
+            ProfileLink("Aparência e sons", "Tema claro, escuro ou do sistema") { onPage("appearance") }
+            ProfileLink("Modos e horários", "Controle do tempo nas redes") { onPage("settings") }
+            ProfileLink("Privacidade", "Armazenamento local e permissões") { onPage("privacy") }
+        }
+    }
+}
+
+private data class UnitProgress(val completed: Int, val total: Int) {
+    val label get() = "$completed de $total unidades"
+    val fraction get() = completed.toFloat() / total.coerceAtLeast(1)
+}
+
+@Composable private fun ProfileProgress(state: StudySnapshot, bank: CourseBank) = Panel {
+    Text("Progresso por idioma", style = MaterialTheme.typography.titleLarge)
+    ModeLabel(state)
+    val progress = remember(bank, state.completions) {
+        val completed = state.completions.map { it.lessonId }.toSet()
+        StudyCourse.entries.associateWith { course ->
+            course.levels.associateWith { level ->
+                val checkpoints = bank.lessons(level, course.language, course.id).filter { it.checkpoint }
+                UnitProgress(checkpoints.count { it.id in completed }, checkpoints.size)
             }
-            Panel {
-                Eyebrow("Seu objetivo",Blue)
-                Text(when(settings.goal) {"REVIEW_WEEK" -> "${stats.reviewDaysThisWeek}/3 dias de revisão nesta semana"; "UNIT_WEEK" -> "${stats.unitsThisWeek}/1 unidade nesta semana";else -> "${stats.sessionsToday}/1 sessão hoje"},style=MaterialTheme.typography.titleLarge)
-                TextButton(onClick={onPage("goals")}) {Text("Ajustar objetivo")}
+        }
+    }
+    StudyLanguage.entries.forEach { language ->
+        var expanded by rememberSaveable(language.code) { mutableStateOf(false) }
+        val courses = progress.filterKeys { it.language == language.code }
+        Surface(onClick = { expanded = !expanded }, shape = MaterialTheme.shapes.small,
+            color = MaterialTheme.colorScheme.surfaceVariant,
+            modifier = Modifier.fillMaxWidth().semantics { stateDescription = if (expanded) "Expandido" else "Recolhido" }) {
+            Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    LanguageFlag(language.code)
+                    Text(language.label, Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+                    Text(if (expanded) "−" else "+", Modifier.clearAndSetSemantics {}, color = Blue)
+                }
+                courses.forEach { (course, levels) ->
+                    val sum = UnitProgress(levels.values.sumOf { it.completed }, levels.values.sumOf { it.total })
+                    Text(if (courses.size > 1) "${course.label} · ${sum.label}" else sum.label,
+                        color = Muted, style = MaterialTheme.typography.bodySmall)
+                    if (sum.total > 0) LearningProgress(sum.fraction)
+                }
             }
-            ProfileLink("Preferências de aprendizagem","Idioma, nível, escuta, fala e movimento") {onPage("preferences")}
-            ProfileLink("Histórico e explicações","Verificadas e declaradas separadas") {onPage("history")}
-            ProfileLink("Aparência e sons","Tema claro, escuro ou do sistema") {onPage("appearance")}
-            Eyebrow("Controle de tempo",Blue)
-            ProfileLink("Modos e horários","Normal e Demonstração são modos de tempo") {onPage("settings")}
-            Eyebrow("Seus dados",Blue)
-            ProfileLink("Privacidade","Armazenamento local e permissões") {onPage("privacy")}
-            Text("Seu ritmo não precisa de comparação.",color=Muted)
+        }
+        if (expanded) courses.forEach { (course, levels) ->
+            Column(Modifier.fillMaxWidth().padding(start = 12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                if (courses.size > 1) Text(course.label, style = MaterialTheme.typography.labelLarge)
+                levels.forEach { (level, count) -> Text("$level · ${count.label}", color = Muted) }
+            }
         }
     }
 }
@@ -201,13 +227,13 @@ import java.util.Locale
     Text(title,style=MaterialTheme.typography.titleLarge);Text(description,color=Muted)
 }
 @Composable internal fun ModeLabel(state:StudySnapshot) {Text("Modo ${if(state.current.profile=="DEMO") "Demonstração" else "Normal"} · dados de aprendizagem deste modo",color=Muted,style=MaterialTheme.typography.bodySmall)}
-private fun avatarPose(avatar:String)=when(avatar) {"think"->LivaExpression.THINK;"celebrate"->LivaExpression.CELEBRATE;else->LivaExpression.WAVE}
 
 @Composable internal fun LanguagePicker(language:String,busy:Boolean,onLanguage:(String)->Unit) {
     Text("Quero estudar",style=MaterialTheme.typography.titleMedium)
     FlowRow(horizontalArrangement=Arrangement.spacedBy(12.dp)) {
         StudyLanguage.entries.forEach { value ->
-            FilterChip(selected=language==value.code,onClick={onLanguage(value.code)},enabled=!busy,label={Text(value.label)})
+                FilterChip(selected=language==value.code,onClick={onLanguage(value.code)},enabled=!busy,
+                    leadingIcon={ LanguageFlag(value.code) },label={Text(value.label)})
         }
     }
 }

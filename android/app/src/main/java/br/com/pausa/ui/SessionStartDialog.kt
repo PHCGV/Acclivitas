@@ -39,24 +39,40 @@ internal fun microphoneGranted(context:Context)=ContextCompat.checkSelfPermissio
         lifecycle.lifecycle.addObserver(observer);onDispose {lifecycle.lifecycle.removeObserver(observer)}
     }
     val capped=state.current.rewardCount>=6
+    val reward = if (state.current.profile == "DEMO") "30 segundos" else "5 minutos"
     AlertDialog(onDismissRequest=onDismiss,title={Text("Como quer estudar agora?")},text={
-        Column(Modifier.verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(14.dp)) {
-            Text("O aprendizado sempre fica registrado. Você escolhe se esta sessão também pode acrescentar tempo ao saldo.")
-            Text(if(capped) "Você já usou os seis bônus deste período. Pode continuar estudando."
-                else "Com cinco atividades e pelo menos quatro resultados positivos, ganhe ${if(state.current.profile=="DEMO") "30 segundos" else "5 minutos"}, mesmo se já tiver saldo.")
-            Text("O bônus não encerra um horário de foco.",color=Muted)
+        Column(Modifier.verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(12.dp)) {
+            SessionChoice("Conquistar tempo", if (capped) {
+                "Você já usou os seis bônus deste período."
+            } else {
+                "Ganhe $reward com 4 resultados positivos em 5 atividades, mesmo com saldo. O horário de foco continua ativo."
+            }, "Contar para o saldo", !busy && !capped, true) { onStart(true, canSpeak && granted && available) }
+            SessionChoice("Apenas estudar",
+                "Registre seu aprendizado e continue no seu ritmo.", "Só estudar", !busy, false) {
+                onStart(false, canSpeak && granted && available)
+            }
             Row {Checkbox(checked=canSpeak,onCheckedChange={canSpeak=it},enabled=state.settings.offerSpeaking && !busy,modifier=Modifier.semantics {contentDescription="Posso falar agora"})
                 Text("Posso falar agora",Modifier.padding(top=12.dp))}
             if(!canSpeak || !state.settings.offerSpeaking) Text("As atividades de fala serão trocadas por lacunas, sem microfone.",color=Muted)
             else if(!available) Text("Reconhecimento local indisponível neste aparelho. Vamos usar atividades sem microfone.",color=Muted)
             else if(!granted) {
-                Text("O microfone está desativado. Você pode habilitá-lo ou continuar com outras atividades.",color=Muted)
+                Text("Habilite o microfone ou continue com outras atividades.",color=Muted)
                 OutlinedButton(onClick={permission.launch(Manifest.permission.RECORD_AUDIO)},enabled=!busy) {Text("Habilitar microfone")}
-            } else Text("Microfone habilitado. A gravação só começa quando você tocar em Gravar frase.",color=Muted)
+            } else Text("O microfone só é usado quando você tocar em Gravar frase.",color=Muted)
         }
-    },confirmButton={Column(verticalArrangement=Arrangement.spacedBy(8.dp)) {
-        Button(onClick={onStart(true,canSpeak && granted && available)},enabled=!busy && !capped,modifier=Modifier.fillMaxWidth()) {Text("Contar para o saldo")}
-        OutlinedButton(onClick={onStart(false,canSpeak && granted && available)},enabled=!busy,modifier=Modifier.fillMaxWidth()) {Text("Só estudar")}
-        TextButton(onClick=onDismiss,enabled=!busy,modifier=Modifier.align(androidx.compose.ui.Alignment.End)) {Text("Cancelar")}
-    }})
+    },confirmButton={TextButton(onClick=onDismiss,enabled=!busy) {Text("Cancelar")}})
+}
+
+@Composable
+private fun SessionChoice(title: String, description: String, action: String,
+                          enabled: Boolean, reward: Boolean, onClick: () -> Unit) {
+    Panel(tint = if (reward) RewardSurface else MaterialTheme.colorScheme.surface) {
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            CompositionLocalProvider(LocalContentColor provides (if (reward) RewardInk else Blue)) { NavIcon(if (reward) 0 else 1) }
+            Text(title, style = MaterialTheme.typography.titleMedium)
+        }
+        Text(description, style = MaterialTheme.typography.bodySmall)
+        if (reward) Button(onClick = onClick, enabled = enabled, modifier = Modifier.fillMaxWidth()) { Text(action) }
+        else OutlinedButton(onClick = onClick, enabled = enabled, modifier = Modifier.fillMaxWidth()) { Text(action) }
+    }
 }

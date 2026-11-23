@@ -13,6 +13,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
@@ -26,24 +27,49 @@ import br.com.pausa.anki.*
 import br.com.pausa.core.*
 import br.com.pausa.data.*
 import java.io.File
+import java.time.LocalDate
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
-@Composable internal fun DeckLibrary(state: StudySnapshot, onFile: (android.net.Uri)->Unit,onSearch: ()->Unit,onDeck: (String)->Unit) = Page {
-    val picker=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> uri?.let(onFile) }
-    Eyebrow("Seu material de estudo",Teal)
-    Text("Meus baralhos",style=MaterialTheme.typography.headlineLarge)
-    Text("Importe um pacote .apkg do Anki ou escolha um baralho público. Depois de importados, os cards funcionam offline.",color=Muted)
-    Button(onClick={picker.launch(arrayOf("*/*"))},modifier=Modifier.fillMaxWidth()) { Text("Importar arquivo Anki (.apkg)") }
-    OutlinedButton(onClick=onSearch,modifier=Modifier.fillMaxWidth()) { Text("Buscar no AnkiWeb") }
-    Text("Os baralhos ficam separados por modo de tempo. O Acclivitas não sincroniza contas AnkiWeb nem importa intervalos do autor.",color=Muted)
-    if(state.decks.isEmpty()) EmptyMessage("Seu primeiro baralho começa aqui.","Importe um arquivo ou explore o catálogo para começar.")
-    state.decks.forEach { deck -> Panel {
-        Text(deck.name,style=MaterialTheme.typography.titleLarge)
-        Text("${deck.cardCount} cards • ${deck.verifiedCount} com resposta verificável")
-        Text(if(deck.evaluation=="SELF") "Autoavaliação • resultado declarado" else "Resposta verificável",color=Teal)
-        Button(onClick={onDeck(deck.id)}) { Text("Abrir baralho") }
-    } }
+@Composable internal fun DeckLibrary(
+    state: StudySnapshot, busy: Boolean, onFile: (android.net.Uri) -> Unit,
+    onSearch: () -> Unit, onDeck: (String) -> Unit, onStudy: (String) -> Unit,
+) = Page {
+    val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> uri?.let(onFile) }
+    Text("Meus baralhos", style = MaterialTheme.typography.headlineLarge)
+    val imports: @Composable ColumnScope.() -> Unit = {
+        Button(onClick = { picker.launch(arrayOf("*/*")) }, modifier = Modifier.fillMaxWidth()) {
+            Text("Importar arquivo Anki (.apkg)")
+        }
+        OutlinedButton(onClick = onSearch, modifier = Modifier.fillMaxWidth()) { Text("Buscar no AnkiWeb") }
+        Text("Depois de importar, você pode estudar offline. Seus baralhos ficam separados por modo de tempo.", color = Muted)
+    }
+    if (state.decks.isEmpty()) Panel {
+        EmptyMessage("Seu primeiro baralho começa aqui.", "Revise vocabulário com cartões de frente e verso.")
+        imports()
+    } else AdaptiveColumns(first = {
+        val today = LocalDate.now().toString()
+        val progressByDeck = remember(state.progress) {
+            state.progress.filter { it.questionId.startsWith("deck:") }.groupBy { it.questionId.split(':', limit = 3)[1] }
+        }
+        state.decks.forEach { deck -> Panel {
+            val progress = progressByDeck[deck.id].orEmpty()
+            val due = progress.count { it.due?.let { day -> day <= today } == true }
+            val seen = progress.count { it.seen > 0 }
+            Text(deck.name, style = MaterialTheme.typography.titleLarge)
+            Text("${deck.cardCount} cards · ${deck.verifiedCount} verificáveis")
+            Text(if (deck.evaluation == "SELF") "Autoavaliação" else "Resposta verificável", color = Teal)
+            Text(if (due > 0) "$due para revisar" else "Sem revisão pendente", color = Muted)
+            if (seen > 0 && deck.cardCount > 0) {
+                Text("$seen de ${deck.cardCount} estudados", color = Muted)
+                LearningProgress(seen.toFloat() / deck.cardCount)
+            }
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Button(onClick = { onStudy(deck.id) }, enabled = !busy) { Text("Estudar") }
+                TextButton(onClick = { onDeck(deck.id) }) { Text("Abrir baralho") }
+            }
+        } }
+    }, second = { Panel(content = imports) })
 }
 
 @Composable internal fun ImportScreen(status: ImportStatus,busy: Boolean,onConfirm: (EvaluationMode,String?,String?)->Unit,onCancel: ()->Unit,onBrowser: ()->Unit) = Page {
@@ -110,7 +136,9 @@ import kotlinx.coroutines.withContext
     var search by rememberSaveable(deck.id) {mutableStateOf("")}
     var edit by rememberSaveable(deck.id) {mutableStateOf<String?>(null)}
     var variants by rememberSaveable(deck.id,edit) {mutableStateOf("")}
-    LazyColumn(Modifier.fillMaxSize().padding(horizontal=22.dp),verticalArrangement=Arrangement.spacedBy(14.dp)) {
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+    LazyColumn(Modifier.widthIn(max = 780.dp).fillMaxWidth().fillMaxHeight().padding(horizontal = 20.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp), contentPadding = PaddingValues(vertical = 16.dp)) {
         item {
             Text(deck.name,style=MaterialTheme.typography.headlineLarge)
             Text("${deck.cardCount} cards • ${deck.verifiedCount} verificáveis",color=Muted)
@@ -134,6 +162,7 @@ import kotlinx.coroutines.withContext
             }
         }
         item {Spacer(Modifier.height(20.dp))}
+    }
     }
     if(edit!=null) AlertDialog(onDismissRequest={edit=null},title={Text("Respostas verificáveis")},text={
         Column {

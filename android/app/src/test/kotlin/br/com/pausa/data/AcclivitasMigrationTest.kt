@@ -20,7 +20,7 @@ import org.robolectric.annotation.SQLiteMode
 @Config(sdk=[34], application=android.app.Application::class)
 @SQLiteMode(SQLiteMode.Mode.LEGACY)
 class AcclivitasMigrationTest {
-    @Test fun `v4 preferences and frozen session conditions survive v5 upgrade`()=runBlocking {
+    @Test fun `v4 preferences and frozen session conditions survive upgrade to v8`()=runBlocking {
         val context=ApplicationProvider.getApplicationContext<Context>()
         val name="acclivitas-upgrade-v4.db"
         context.deleteDatabase(name)
@@ -51,7 +51,7 @@ class AcclivitasMigrationTest {
             assertEquals("SYSTEM",settings.themeMode);assertTrue(settings.soundEffects)
             val attempt=db.dao().attempt("practice")!!
             assertFalse(attempt.rewardEligible);assertEquals("[]",attempt.itemsJson)
-            assertEquals(7,db.openHelper.writableDatabase.version)
+            assertEquals(8,db.openHelper.writableDatabase.version)
         } finally {db.close();context.deleteDatabase(name)}
     }
     @Test fun `database includes persistent local identity and presentation preferences`() = runBlocking {
@@ -59,7 +59,7 @@ class AcclivitasMigrationTest {
         val db=Room.inMemoryDatabaseBuilder(context,PausaDatabase::class.java).build()
         try {
             val sql=db.openHelper.writableDatabase
-            assertEquals(7,sql.version)
+            assertEquals(8,sql.version)
             val columns=sql.query("PRAGMA table_info(settings)").use { cursor ->
                 buildSet { while(cursor.moveToNext()) add(cursor.getString(cursor.getColumnIndexOrThrow("name"))) }
             }

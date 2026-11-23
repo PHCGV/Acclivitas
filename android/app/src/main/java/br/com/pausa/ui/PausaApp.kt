@@ -1,4 +1,6 @@
 package br.com.pausa.ui
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 
 import android.content.Intent
 import android.app.TimePickerDialog
@@ -6,10 +8,14 @@ import androidx.core.net.toUri
 import androidx.compose.ui.res.stringResource
 import br.com.pausa.R
 import android.provider.Settings
+import android.util.LruCache
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.Canvas
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -24,11 +30,10 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.zIndex
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.luminance
-import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.semantics
@@ -74,6 +79,7 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
     var deckId by rememberSaveable { mutableStateOf<String?>(null) }
     var appsReturn by rememberSaveable { mutableStateOf("settings") }
     var screen by rememberSaveable { mutableStateOf("home") }
+    var navTouch by remember { mutableIntStateOf(0) }
     var pendingStudy by rememberSaveable {mutableStateOf<String?>(null)}
     var pendingLanguage by rememberSaveable {mutableStateOf("en")}
     var pendingCourse by rememberSaveable {mutableStateOf(br.com.pausa.core.StudyCourse.ENGLISH.id)}
@@ -155,37 +161,56 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
         }
     }
 
-    AcclivitasTheme(snapshot?.settings?.reduceMotion ?: false,snapshot?.settings?.themeMode ?: "SYSTEM",snapshot?.settings?.soundEffects ?: true) {
+    AcclivitasTheme(snapshot?.settings?.reduceMotion ?: false,snapshot?.settings?.themeMode ?: "SYSTEM",
+        snapshot?.settings?.soundEffects ?: true, hand = snapshot?.settings?.avatarStyle?.hand ?: AvatarHand.RIGHT) {
         val sounds=LocalUiSounds.current
+        val reducedMotion = LocalReducedMotion.current
+        val screenAlpha = remember(screen) { Animatable(1f) }
+        LaunchedEffect(screen, reducedMotion) {
+            if (reducedMotion) screenAlpha.snapTo(1f)
+            else {
+                screenAlpha.snapTo(.86f)
+                screenAlpha.animateTo(1f, tween(200))
+            }
+        }
         val immersive=screen in listOf("onboarding","learn","quiz","restriction") && snapshot!=null
-        val darkSurface=MaterialTheme.colorScheme.surface.luminance()<.5f
+        val blueStatusBar = screen == "onboarding" || screen == "restriction"
+        val darkSurface = MaterialTheme.colorScheme.surface.luminance() < .5f
         SideEffect {
             (context as? android.app.Activity)?.let {activity->
-                androidx.core.view.WindowCompat.getInsetsController(activity.window,activity.window.decorView).isAppearanceLightStatusBars=!immersive && !darkSurface
+                androidx.core.view.WindowCompat.getInsetsController(activity.window,activity.window.decorView).isAppearanceLightStatusBars = !blueStatusBar && !darkSurface
             }
         }
         Scaffold(
-            containerColor = if(immersive) BrandBlue else Paper,
+            containerColor = if (blueStatusBar) BrandBlue else Paper,
             snackbarHost = { SnackbarHost(snackbar) },
             topBar = {
-                if(!immersive) FlowRow(Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
+                if (!immersive) Box(Modifier.fillMaxWidth().statusBarsPadding(), contentAlignment = Alignment.Center) {
+                    Row(Modifier.widthIn(max = 1040.dp).fillMaxWidth().padding(horizontal = 20.dp, vertical = 10.dp),
+                        verticalAlignment = Alignment.CenterVertically) {
                         Liva(LivaExpression.IDENTITY, Modifier.size(30.dp), animate = false)
                         Text("Acclivitas", fontFamily = DisplayFont, fontSize = 24.sp, fontWeight = FontWeight.Bold)
                     }
                 }
             },
             bottomBar = {
-                if (screen !in listOf("quiz", "restriction", "import", "browser", "chooser", "onboarding", "application")) NavigationBar(containerColor = MaterialTheme.colorScheme.surface) {
-                    listOf("home" to "Hoje", "learn" to "Idiomas", "decks" to "Baralhos", "profile" to "Perfil").forEachIndexed { index, (key, label) ->
-                        NavigationBarItem(selected = screen == key || (key == "profile" && screen in listOf("settings", "apps", "diagnostics", "preferences", "identity", "goals", "privacy", "history", "appearance")),
-                            onClick = { sounds?.play(UiSound.CLICK);originPackage=null;screen = key }, icon = { NavIcon(index) }, label = { Text(label) })
+                if (screen !in listOf("quiz", "restriction", "import", "browser", "chooser", "onboarding", "application")) {
+                    Box(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface), contentAlignment = Alignment.Center) {
+                        NavigationBar(Modifier.widthIn(max = 640.dp), containerColor = MaterialTheme.colorScheme.surface) {
+                            listOf("home" to "Hoje", "learn" to "Idiomas", "decks" to "Baralhos", "profile" to "Perfil").forEachIndexed { index, (key, label) ->
+                                val selected = screen == key || key == "decks" && screen == "deck" ||
+                                    key == "profile" && screen in listOf("settings", "apps", "diagnostics", "preferences", "identity", "goals", "privacy", "history", "appearance")
+                                NavigationBarItem(selected = selected,
+                                    onClick = { sounds?.play(UiSound.CLICK); originPackage = null; navTouch++; screen = key },
+                                    icon = { NavIcon(index, selected && navTouch > 0, if (selected) navTouch else 0) },
+                                    label = { Text(label) })
+                            }
+                        }
                     }
                 } else Spacer(Modifier.fillMaxWidth().windowInsetsBottomHeight(WindowInsets.navigationBars).background(MaterialTheme.colorScheme.surface))
             },
         ) { padding ->
-            Box(Modifier.fillMaxSize().padding(padding).imePadding()) {
+            Box(Modifier.fillMaxSize().padding(padding).imePadding().graphicsLayer { alpha = screenAlpha.value }) {
                 val state = snapshot
                 when {
                     startupError != null -> Page { Text(startupError!!); Text("Os dados não foram apagados.", color = Muted) }
@@ -212,7 +237,9 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
                             onConclude = { model.concludeQuiz(attempt.id) { context.startActivity(it) } })
                     }
                     screen == "chooser" -> StudyChooser(state,model.course,busy,{openStudy(it,originPackage)},{screen="decks"})
-                    screen == "decks" -> DeckLibrary(state,{model.importFile(it);screen="import"},{screen="browser"},{deckId=it;model.loadDeck(it);screen="deck"})
+                    screen == "decks" -> DeckLibrary(state, busy, { model.importFile(it); screen = "import" },
+                        { screen = "browser" }, { deckId = it; model.loadDeck(it); screen = "deck" },
+                        { openStudy(StudySource.Deck(it), originPackage) })
                     screen == "browser" -> AnkiBrowser {url,ua,cookie->model.downloadDeck(url,ua,cookie);screen="import"}
                     screen == "import" -> ImportScreen(importStatus,busy,model::confirmImport,{model.cancelImport();screen="decks"}, {
                         context.startActivity(Intent(Intent.ACTION_VIEW,"https://ankiweb.net/shared/decks".toUri()))
@@ -232,7 +259,7 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
                         onAccess = ::openAccess, onApps = { appsReturn="settings";model.loadApps(); screen = "apps" },
                         onToggle = model::toggleControl, onReset = { confirm = "demo" },
                         onClear = { confirm = "clear" }, onDiagnostics = { screen = "diagnostics" },
-                        onFocus = model::setFocus, onHelp = { accessHelp = true },onWizard={screen="wizard"},onAppearance={screen="appearance"})
+                        onFocus = model::setFocus, onHelp = { accessHelp = true },onWizard={screen="wizard"},onAppearance={screen="appearance"},onModelImport=model::importLocalModel, hasBundledCorrection=model.hasBundledCorrection)
                     screen == "application" -> {
                         val record=state.applications.firstOrNull {it.id==applicationId}
                         if(record==null) Page {Text("Produção indisponível neste modo.");TextButton(onClick={screen="learn"}) {Text("Voltar à trilha")}}
@@ -245,7 +272,11 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
                         onApplication={task->model.startApplication(task) {id->applicationId=id;screen="application"}},
                         onProduction={id->applicationId=id;screen="application"})
                     else -> HomeScreen(state, monitor, enabled, busy, apps, now,
-                        onQuiz = { nextStudy() }, onSettings = { screen = "wizard" },
+                        onQuiz = {
+                            val saved = resumableLesson(state, model.course)
+                            if (saved == null) nextStudy()
+                            else { attemptId = saved.id; originPackage = null; screen = "quiz" }
+                        }, onSettings = { screen = "wizard" },
                         onControl={screen="settings"},course=model.course,onReview={openStudy(StudySource.Review)},onHistory={screen="history"},
                         onApps = { appsReturn="settings";model.loadApps(); screen = "apps" }, onToggle = model::toggleControl)
                 }
@@ -304,12 +335,15 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
 }
 
 @Composable internal fun Page(content: @Composable ColumnScope.() -> Unit) {
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
-        verticalArrangement = Arrangement.spacedBy(18.dp), content = content)
+    Box(Modifier.fillMaxSize().background(Paper), contentAlignment = Alignment.TopCenter) {
+        Column(Modifier.widthIn(max = 1040.dp).fillMaxWidth().fillMaxHeight()
+            .verticalScroll(rememberScrollState()).padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp), content = content)
+    }
 }
 
-@Composable internal fun Panel(content: @Composable ColumnScope.() -> Unit) {
-    Surface(shape = RoundedCornerShape(22.dp), color = MaterialTheme.colorScheme.surface, modifier = Modifier.fillMaxWidth()) {
+@Composable internal fun Panel(tint: Color = MaterialTheme.colorScheme.surface, content: @Composable ColumnScope.() -> Unit) {
+    Surface(shape = MaterialTheme.shapes.large, color = tint, modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp), content = content)
     }
 }
@@ -319,26 +353,6 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
         letterSpacing = 1.sp, fontWeight = FontWeight.Bold)
 }
 
-@Composable private fun NavIcon(index: Int) {
-    val color = LocalContentColor.current
-    Canvas(Modifier.size(23.dp)) {
-        val w = size.width; val h = size.height; val stroke = Stroke(2.dp.toPx())
-        when (index) {
-            0 -> { drawCircle(color, radius = w * .4f, style = stroke)
-                drawLine(color, Offset(w / 2, h * .24f), Offset(w / 2, h / 2), 2.dp.toPx())
-                drawLine(color, Offset(w / 2, h / 2), Offset(w * .7f, h * .6f), 2.dp.toPx()) }
-            1 -> { drawRect(color, Offset(w * .12f, h * .15f), Size(w * .76f, h * .7f), style = stroke)
-                drawLine(color, Offset(w / 2, h * .15f), Offset(w / 2, h * .85f), 2.dp.toPx()) }
-            2 -> { drawRect(color,Offset(w*.1f,h*.28f),Size(w*.7f,h*.62f),style=stroke)
-                drawRect(color,Offset(w*.25f,h*.1f),Size(w*.65f,h*.62f),style=stroke) }
-            else -> {
-                drawCircle(color, w*.17f, Offset(w/2,h*.25f),style=stroke)
-                drawArc(color,180f,180f,false,Offset(w*.15f,h*.5f),Size(w*.7f,h*.65f),style=stroke)
-            }
-        }
-    }
-}
-
 @Composable private fun HomeScreen(
     state: StudySnapshot, monitor: MonitorStatus, enabled: Boolean, busy: Boolean, apps: List<InstalledApp>,
     now: LocalDateTime, onQuiz: () -> Unit, onSettings: () -> Unit, onApps: () -> Unit, onToggle: () -> Unit,
@@ -346,71 +360,106 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
 ) = Page {
     val row=state.current
     val sounds=LocalUiSounds.current
+    var timeTouch by remember { mutableIntStateOf(0) }
+    val settingsTouch = remember { MutableInteractionSource() }
+    val pressingSettings by settingsTouch.collectIsPressedAsState()
     val demo=row.profile==Profile.DEMO.name
     val focusEnd=state.focus.window().endsAt(now)
-    val next=course.next(state.courseState.level,state.completions.map {it.lessonId}.toSet(),state.language,state.courseId)
+    val resumed = resumableLesson(state, course)
+    val next = resumed?.sourceId?.let(course::lesson)
+        ?: course.next(state.courseState.level, state.completions.map { it.lessonId }.toSet(), state.language, state.courseId)
     val activeIds=course.units.filter {it.courseId==state.courseId}.flatMap {it.items}.map {it.id}.toSet()
     val due=state.progress.count {it.questionId in activeIds && it.due?.let {d->d<=now.toLocalDate().toString()}==true}
     val stats=practiceStats(state.attempts,state.completions,now.toLocalDate())
-    Text(state.settings.displayName.takeIf {it.isNotBlank()}?.let {"Olá, $it"} ?: "Seu espaço para aprender",color=Muted)
-    Text("Um pouco hoje.\nMais caminho amanhã.",style=MaterialTheme.typography.headlineLarge)
-    Surface(color=BrandBlue,shape=RoundedCornerShape(28.dp),modifier=Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(22.dp),verticalArrangement=Arrangement.spacedBy(14.dp)) {
-            Row(verticalAlignment=Alignment.CenterVertically) {
-                Text("TEMPO PARA SUAS REDES",Modifier.weight(1f),color=Color.White,style=MaterialTheme.typography.labelMedium)
-                androidx.compose.material3.IconButton(onClick={sounds?.play(UiSound.CLICK);onControl()},modifier=Modifier.semantics {contentDescription="Configurações do controle"}) {
-                    Text("⚙",color=Color.White,fontSize=28.sp)
-                }
-            }
-            Text(formatTime(row.remainingMs),color=Color.White,fontFamily=DisplayFont,fontSize=50.sp,fontWeight=FontWeight.Bold)
-            Surface(color=Color.White,shape=RoundedCornerShape(10.dp)) {
-                Text(when {!enabled->"○ Acesso desativado";!monitor.connected->"… Aguardando conexão";!row.active->"Ⅱ Controle pausado";else->"✓ Controle ativo"},Modifier.padding(10.dp),color=Color(0xFF195F99),style=MaterialTheme.typography.bodySmall)
-            }
-            LinearProgressIndicator(progress={(row.remainingMs.toFloat()/(row.baseMs+row.rewardCount*if(demo) 30_000L else 300_000L).coerceAtLeast(1L)).coerceIn(0f,1f)},
-                modifier=Modifier.fillMaxWidth(),color=Color.White,trackColor=Color.White.copy(alpha=.25f))
-            if(focusEnd!=null && row.active) Text("Ⅱ Foco até ${timeLabel(state.focus.endMinute)} · seu saldo fica preservado.",color=Color.White)
-            Text(if(demo) "Demonstração · tempo acelerado" else "Normal · cota diária",color=Color.White)
-            HorizontalDivider(color=Color.White.copy(alpha=.4f))
-            Text(row.selectedPackages.joinToString(" e ") {pkg->apps.find {it.packageName==pkg}?.label ?: pkg}.ifBlank {"Nenhum aplicativo selecionado"},color=Color.White)
-            if(row.selectedPackages.isNotEmpty()) Text("Saldo compartilhado",color=Color.White,style=MaterialTheme.typography.bodySmall)
+    val streak = studyStreak(state.attempts, now.toLocalDate())
+    val (progress, goal, goalLabel) = goalProgress(state.settings.goal, stats)
+    val language = StudyLanguage.from(state.language).label
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        ProfileAvatar(state.settings.avatarStyle, Modifier.size(52.dp))
+        Column(Modifier.weight(1f)) {
+            Text(state.settings.displayName.takeIf { it.isNotBlank() }?.let { "Olá, $it" } ?: "Olá!",
+                style = MaterialTheme.typography.headlineLarge)
+            Text(if (streak == 0) "Uma lição para começar" else "$streak ${if (streak == 1) "dia seguido" else "dias seguidos"} de estudo",
+                color = Muted)
+            if (stats.earnedTodayMs > 0) Text("${formatTime(stats.earnedTodayMs)} conquistados hoje",
+                color = RewardInk, style = MaterialTheme.typography.bodySmall)
         }
     }
-    if(!enabled || !monitor.connected || !state.settings.disclosureAccepted) {
-        OutlinedButton(onClick=onSettings,modifier=Modifier.fillMaxWidth()) {Text("Configurar o Acclivitas")}
-    } else OutlinedButton(onClick=onToggle,enabled=!busy && row.selectedPackages.isNotEmpty(),modifier=Modifier.fillMaxWidth()) {
-        Text(if(row.active) "Pausar controle" else "Iniciar controle")
-    }
-    Surface(color=BlueSoft,shape=RoundedCornerShape(26.dp),modifier=Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(20.dp),verticalArrangement=Arrangement.spacedBy(14.dp)) {
-            Row(verticalAlignment=Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) {
-                    Eyebrow("Sua próxima lição",MaterialTheme.colorScheme.onPrimaryContainer)
-                    Text(next?.unit?.title ?: "Seu aprendizado continua.",style=MaterialTheme.typography.titleLarge)
-                    Text(next?.let {"${it.unit.level} · ${it.title}"} ?: "Nível concluído · hora de revisar",color=Muted)
+    AdaptiveColumns(first = {
+        LearningHero {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                        LanguageFlag(state.language)
+                        Text("$language · ${state.courseState.level}", color = Color(0xFFCDE7FC))
+                    }
+                    Text(next?.unit?.title ?: "Revise o que aprendeu", style = MaterialTheme.typography.headlineMedium)
+                    next?.let { lesson ->
+                        val voice = listOfNotNull(
+                            "escuta".takeIf { state.settings.offerListening && lesson.items.any { it.kind == ExerciseKind.LISTEN } },
+                            "fala".takeIf { state.settings.offerSpeaking && lesson.items.any { it.kind == ExerciseKind.SPEAK } },
+                        )
+                        Text((listOf(lesson.title) + voice).joinToString(" · "), color = Color(0xFFDDEFFF))
+                    }
                 }
-                Liva(when {focusEnd!=null || row.active.not() && enabled -> LivaExpression.FOCUS
-                    enabled && !monitor.connected -> LivaExpression.THINK
-                    !enabled -> LivaExpression.WAVE
-                    else -> LivaExpression.GUIDE},Modifier.size(90.dp),eventKey="home:${enabled}:${monitor.connected}:${row.active}:${focusEnd!=null}")
+                HeroLiva(LivaExpression.GUIDE, "home:${next?.id}")
             }
-            Button(onClick=onQuiz,enabled=!busy,modifier=Modifier.fillMaxWidth().heightIn(min=52.dp)) {Text(if(next==null) "Revisar ${StudyLanguage.from(state.language).label.lowercase()}" else "Continuar lição")}
-            Text(if(row.rewardCount<6) "Sessão elegível: cinco atividades e pelo menos quatro resultados positivos podem liberar ${if(demo) "30 s" else "5 min"}." else "Os seis bônus já foram usados. Você pode continuar estudando.",color=Muted)
+            Button(onClick = onQuiz, enabled = !busy, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Color(0xFF12426B))) {
+                Text(if (next == null) "Revisar ${language.lowercase()}" else "Continuar lição")
+            }
         }
-    }
-    ProfileLink("$due revisões para hoje","Retome o que você já encontrou.",onReview)
-    ProfileLink("Histórico e explicações","Releia respostas e acompanhe seu aprendizado.",onHistory)
-    Panel {
-        Eyebrow("Aprendizagem",Blue)
-        val stages=course.lessons(state.courseState.level,state.language,state.courseId)
-        Text("${StudyLanguage.from(state.language).label} · ${stages.count {stage->state.completions.any {it.lessonId==stage.id}}}/${stages.size} etapas em ${state.courseState.level}")
-        Text("${stats.daysThisWeek} dias de prática nesta semana",color=Muted)
-        HorizontalDivider()
-        Text("${formatTime(stats.earnedTodayMs)} conquistados hoje · ${row.rewardCount}/6 bônus")
-        Text("O progresso no curso é separado do saldo e não representa certificação.",color=Muted)
-    }
-    if(state.focus.enabled) Text("Foco diário: ${timeLabel(state.focus.startMinute)}–${timeLabel(state.focus.endMinute)} · horário do aparelho",color=Muted)
-    TextButton(onClick=onApps) {Text("Escolher aplicativos")}
-    monitor.error?.let {Text(it,color=ErrorInk)}
+        Panel {
+            Text("Seu objetivo", style = MaterialTheme.typography.titleLarge)
+            Text("$progress/$goal $goalLabel")
+            LearningProgress(progress.toFloat() / goal)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                StatCard("Sessões hoje", stats.sessionsToday.toString(), Modifier.weight(1f))
+                StatCard("Dias nesta semana", "${stats.daysThisWeek}/7", Modifier.weight(1f))
+            }
+        }
+        ProfileLink("$due revisões para hoje", "Praticar vocabulário", onReview)
+        ProfileLink("Histórico e explicações", "Rever suas sessões", onHistory)
+    }, second = {
+        Panel {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Tempo para suas redes", Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
+                IconButton(onClick = { sounds?.play(UiSound.CLICK); onControl() }, interactionSource = settingsTouch,
+                    modifier = Modifier.semantics { contentDescription = "Configurações do controle" }) {
+                    Text("⚙", color = Blue, fontSize = 26.sp)
+                }
+            }
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                CompositionLocalProvider(LocalContentColor provides Blue) {
+                    MotionIcon(MotionGlyph.CLOCK, active = pressingSettings || timeTouch > 0, event = timeTouch)
+                }
+                Text(formatTime(row.remainingMs), color = Blue, style = MaterialTheme.typography.displaySmall)
+            }
+            Text(when {
+                !enabled -> "Acesso desativado"
+                !monitor.connected -> "Aguardando conexão"
+                !row.active -> "Controle pausado"
+                else -> "Controle ativo"
+            })
+            LearningProgress((row.remainingMs.toDouble() /
+                (row.baseMs + row.rewardCount * Profile.valueOf(row.profile).bonusMs).coerceAtLeast(1)).toFloat())
+            Text("${row.rewardCount}/6 bônus no período", color = Muted)
+            Text(if (demo) "Demonstração · tempo acelerado" else "Normal · cota diária", color = Muted)
+            if (focusEnd != null && row.active) Text("Foco até ${timeLabel(state.focus.endMinute)}")
+            if (state.focus.enabled) Text("Foco diário: ${timeLabel(state.focus.startMinute)}–${timeLabel(state.focus.endMinute)}", color = Muted)
+            Text(row.selectedPackages.joinToString(" e ") { pkg ->
+                apps.find { it.packageName == pkg }?.label ?: pkg
+            }.ifBlank { "Nenhum aplicativo selecionado" }, color = Muted)
+            if (!enabled || !monitor.connected || !state.settings.disclosureAccepted) {
+                OutlinedButton(onClick = onSettings, modifier = Modifier.fillMaxWidth()) { Text("Configurar o Acclivitas") }
+            } else {
+                OutlinedButton(onClick = { timeTouch++; onToggle() }, enabled = !busy && row.selectedPackages.isNotEmpty(),
+                    modifier = Modifier.fillMaxWidth()) { Text(if (row.active) "Pausar controle" else "Iniciar controle") }
+            }
+            TextButton(onClick = onApps) { Text("Escolher aplicativos") }
+            monitor.error?.let { Text(it, color = ErrorInk) }
+        }
+    })
 }
 
 @Composable private fun SettingsScreen(
@@ -418,9 +467,20 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
     onProfile: (Profile) -> Unit, onMinutes: (Int) -> Unit, onAccess: () -> Unit, onApps: () -> Unit,
     onToggle: () -> Unit, onReset: () -> Unit, onClear: () -> Unit, onDiagnostics: () -> Unit,
     onFocus: (FocusWindow) -> Unit, onHelp: () -> Unit, onWizard: ()->Unit,onAppearance: ()->Unit,
+    onModelImport: (android.net.Uri)->Unit, hasBundledCorrection: Boolean,
 ) = Page {
     val row = state.current
     Text("Configurações", style = MaterialTheme.typography.headlineLarge)
+    val modelPicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        uri?.let(onModelImport)
+    }
+    if (hasBundledCorrection) {
+        Text("Modelo de correção offline incluído. O app o prepara na primeira questão elegível.")
+    } else {
+        OutlinedButton(onClick={modelPicker.launch(arrayOf("application/octet-stream", "*/*"))}, enabled=!busy) {
+            Text("Importar pacote de correção offline")
+        }
+    }
     OutlinedButton(onClick=onAppearance) {Text("Aparência e sons")}
     OutlinedButton(onClick=onWizard) { Text("Configuração guiada") }
     Panel {
@@ -466,6 +526,7 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
 
 @Composable internal fun AppPicker(row: BudgetEntity, apps: List<InstalledApp>, busy: Boolean, onToggle: (InstalledApp) -> Unit,onSuggest:()->Unit, onDone: () -> Unit) {
     var search by rememberSaveable { mutableStateOf("") }
+    val icons = remember(apps) { LruCache<String, ImageBitmap>(64) }
     Column(Modifier.fillMaxSize().padding(horizontal = 22.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Text("Escolha seus aplicativos", style = MaterialTheme.typography.titleLarge)
         Text("O saldo será compartilhado. Alterar a seleção pausa o controle.", color = Muted)
@@ -479,10 +540,10 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
                 if(search.isBlank()) item {OutlinedButton(onClick=onSuggest,enabled=!busy) {Text("Selecionar redes sugeridas")}}
             }
             if(filtered.isEmpty()) item {Text("Nenhum aplicativo encontrado. Abra esta tela novamente após instalar um aplicativo.",color=Muted)}
-            items(suggestions,key={it.packageName}) {app->AppSelectionRow(app,app.packageName in row.selectedPackages,busy,onToggle)}
+            items(suggestions,key={it.packageName}) {app->AppSelectionRow(app,app.packageName in row.selectedPackages,busy,icons,onToggle)}
             val others=filtered.filter {it.packageName !in suggestedSocialPackages}
             if(others.isNotEmpty()) item {Text("Outros aplicativos",style=MaterialTheme.typography.titleMedium)}
-            items(others,key={it.packageName}) {app->AppSelectionRow(app,app.packageName in row.selectedPackages,busy,onToggle)}
+            items(others,key={it.packageName}) {app->AppSelectionRow(app,app.packageName in row.selectedPackages,busy,icons,onToggle)}
         }
         Button(onClick = onDone, enabled = !busy, modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp)) {
             Text("Concluir • ${row.selectedPackages.size} selecionado(s)")
@@ -490,10 +551,10 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
     }
 }
 
-@Composable private fun AppSelectionRow(app:InstalledApp,selected:Boolean,busy:Boolean,onToggle:(InstalledApp)->Unit) {
+@Composable private fun AppSelectionRow(app:InstalledApp,selected:Boolean,busy:Boolean,icons:LruCache<String, ImageBitmap>,onToggle:(InstalledApp)->Unit) {
     val sounds=LocalUiSounds.current
     Row(Modifier.fillMaxWidth().toggleable(selected,enabled=!busy,role=Role.Checkbox,onValueChange={sounds?.play(UiSound.CLICK);onToggle(app)}).padding(vertical=10.dp),verticalAlignment=Alignment.CenterVertically) {
-        InstalledAppIcon(app)
+        InstalledAppIcon(app, icons)
         Text(app.label,Modifier.weight(1f).padding(horizontal=12.dp),fontWeight=FontWeight.SemiBold)
         Checkbox(checked=selected,onCheckedChange=null,enabled=!busy)
     }
@@ -507,6 +568,7 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
     var index by rememberSaveable(attempt.id) { mutableIntStateOf(attempt.answers.size.coerceAtMost(4)) }
     var selected by rememberSaveable(attempt.id, index) { mutableIntStateOf(-1) }
     var showResult by rememberSaveable(attempt.id) { mutableStateOf(attempt.completedAt != null) }
+    val liveResult = rememberSaveable(attempt.id) { attempt.completedAt == null }
     var showDetails by rememberSaveable(attempt.id) {mutableStateOf(false)}
     val sounds=LocalUiSounds.current
     var resultSoundPlayed by rememberSaveable(attempt.id) {mutableStateOf(attempt.completedAt!=null)}
@@ -515,13 +577,14 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
         ConversationPage(hero={
             Column(Modifier.fillMaxWidth().background(BrandBlue).padding(22.dp),verticalArrangement=Arrangement.spacedBy(18.dp)) {
                 BrandLine("LIÇÃO CONCLUÍDA")
-                Box(Modifier.fillMaxWidth(),contentAlignment=Alignment.Center) {Liva(if(attempt.correct>=4) LivaExpression.CELEBRATE else LivaExpression.THINK,Modifier.size(144.dp),eventKey="legacy-result:${attempt.id}")}
+                Box(Modifier.fillMaxWidth(),contentAlignment=Alignment.Center) {Liva(if(attempt.correct>=4) LivaExpression.CELEBRATE else LivaExpression.THINK,Modifier.size(144.dp),eventKey="legacy-result:${attempt.id}",animate=liveResult)}
                 Text(if(attempt.correct>=4) "Você deu mais\num passo." else "Cada tentativa\nensina.",style=MaterialTheme.typography.displaySmall,color=Color.White)
             }
         }) {
             Text("${attempt.correct} de 5", fontSize = 48.sp, fontWeight = FontWeight.Bold, fontFamily = FontFamily.Monospace)
             Text(if (attempt.correct >= 4) "Mais um passo no inglês." else "Vamos praticar mais um pouco.", style = MaterialTheme.typography.titleLarge)
             Panel {
+                if (attempt.grantedMs > 0) RewardToken("legacy-reward:${attempt.id}", liveResult)
                 Text(if (attempt.grantedMs > 0) if(attempt.profile=="DEMO") "+${attempt.grantedMs / 1000} segundos liberados" else "+${attempt.grantedMs / 60000} minutos liberados" else
                     "Sem bônus: ${attempt.bonusReason ?: "esta sessão não liberou tempo; sessões antigas podem não registrar o motivo detalhado."}", fontWeight = FontWeight.Bold)
                 Text("A aprovação exige pelo menos 4 acertos. Você pode repetir sem perder o que já conquistou.", color = Muted)
@@ -548,7 +611,7 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
     val answered = attempt.answers.getOrNull(index)
     var feedbackPlayed by rememberSaveable(attempt.id,index) {mutableStateOf(answered!=null)}
     LaunchedEffect(answered) {if(answered!=null && !feedbackPlayed) {feedbackPlayed=true;sounds?.play(if(answered==question.answerIndex) UiSound.CORRECT else UiSound.REVIEW)}}
-    LessonLayout("Inglês · ${question.topic}",index,questions.size,attempt.answers.size,onDone,footer={
+    LessonLayout("Inglês · ${question.topic}",index,questions.size,attempt.answers.size,onDone,language="en",footer={
         if(answered!=null) StudyFeedback(answered==question.answerIndex,
             if(answered==question.answerIndex) "Você acertou!" else "Vamos aprender com esta resposta.",
             "Resposta: ${question.options[question.answerIndex]}",question.explanation,"${attempt.id}:$index:feedback")
@@ -563,7 +626,7 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
         Column(Modifier.fillMaxWidth().background(BrandBlue).padding(22.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
             Text("LEIA E ESCOLHA",color=Color.White,fontSize=11.sp,letterSpacing=1.sp,fontWeight=FontWeight.Bold)
             Text("Uma conversa\ncomeça.",style=MaterialTheme.typography.headlineLarge,color=Color.White)
-            ConversationPrompt(question.prompt,if(answered!=null) {if(answered==question.answerIndex) LivaExpression.CORRECT else LivaExpression.ERROR} else LivaExpression.GUIDE,"${attempt.id}:$index:prompt")
+            ConversationPrompt(question.prompt,if(answered!=null) {if(answered==question.answerIndex) LivaExpression.CORRECT else LivaExpression.ERROR} else LivaExpression.GUIDE,"${attempt.id}:$index:prompt",animate=answered==null)
         }
         AnswerSurface {
             Text(if(attempt.rewardEligible) "4 acertos para liberar tempo." else "Prática livre • sem bônus nesta lição.",color=Muted,fontSize=14.sp)
@@ -572,7 +635,9 @@ fun PausaApp(model: PausaViewModel, quizRequests: StateFlow<Int>, restrictionReq
                 Row(horizontalArrangement=Arrangement.spacedBy(12.dp)) {
                     row.forEach {option->
                         val chosen=if(answered==null) selected==option else answered==option
-                        ConversationOption(question.options[option],option,chosen,answered==null && !busy,{selected=option},Modifier.weight(1f))
+                        val outcome = answered?.let { when (option) { question.answerIndex -> true; it -> false; else -> null } }
+                        ConversationOption(question.options[option],option,chosen,answered==null && !busy,
+                            {selected=option},Modifier.weight(1f),outcome)
                     }
                     if(columns==2 && row.size==1) Spacer(Modifier.weight(1f))
                 }

@@ -31,17 +31,15 @@ Não há mudança no banco nem novas permissões. [Detalhes e evidências](docs/
 
 ## Identidade, perfil e interface
 
-A interface nativa implementa a direção [Pausa que vira prática](design/acclivitas/DESIGN.md), com azul #2074BA, vermelho #EE1D23, branco, Bricolage Grotesque e Source Sans 3 locais. **Hoje, Idiomas, Baralhos e Perfil** são os destinos principais. A **engrenagem no cartão de saldo** reúne modos de tempo, aplicativos, foco e acessibilidade, separado da identidade local. A seleção destaca redes conhecidas instaladas e mostra seus ícones do Android; nada é monitorado automaticamente.
+A [direção Intermediária](design/acclivitas/DIRECAO-INTERMEDIARIA.md) é a base visual do Acclivitas. **Hoje, Idiomas, Baralhos e Perfil** são os destinos principais. Hoje destaca a próxima lição e mantém o saldo de redes acessível. A seleção mostra os ícones dos aplicativos instalados e sugere redes conhecidas para escolha manual.
 
-Liva tem nove poses contextuais e movimentos únicos de 360–620 ms. Acerto recebe joinha; erro recebe indicador em sinal de não. As mãos internas permanecem azuis e sem faixa; os painéis de feedback usam cores semânticas, texto e símbolos. A faixa vermelha permanece no ícone. Redução de movimento local e animações desativadas no Android preservam poses e informações sem gestos animados.
+A Liva acompanha o estudo com gestos de orientação, acerto e revisão. Em **Perfil**, nome, pose, cor, acessório e mão são escolhas locais. A mão escolhida também aparece nas reações. O progresso por idioma e nível corresponde ao modo ativo. **Aparência e sons** reúne tema e efeitos sonoros. A redução de movimento fica em **Preferências de aprendizagem**.
 
-Em **Perfil**, nome e avatar são locais, assim como objetivos e preferências de escuta/fala/movimento. **Aparência e sons** oferece tema do sistema, claro e escuro, além de efeitos sonoros opcionais; sons respeitam silêncio, vibração, Não perturbe, volume e atividade de voz. Nome/avatar/preferências são globais; estatísticas e progresso correspondem ao modo indicado. Uma sessão conta ao terminar cinco atividades independentemente da nota; metas não alteram os bônus. O histórico separa resultados verificados de declarações pessoais. Não há login, amigos ou ranking no APK.
-
-A versão anterior entra diretamente no painel, com seus dados preservados. Uma instalação nova oferece a escolha de idioma e nível e **Começar a estudar sem monitor**. Capturas renderizadas da interface Android e limitações de validação estão no [relatório](docs/verificacao-0.8.0.md). A decisão técnica está no [ADR-002](docs/decisions/002-acclivitas-nativo.md).
+A atualização preserva os dados do perfil e do estudo. Uma instalação nova oferece a escolha de idioma e nível e **Começar a estudar sem monitor**. [Prévia navegável](design/acclivitas/previews/tres-direcoes/index.html) · [Comparação das três direções](design/acclivitas/previews/tres-direcoes/comparacao.html)
 
 ## Curso e revisões
 
-Em **Idiomas**, escolha **Inglês** ou **Espanhol**, também disponíveis na apresentação e nas preferências. A seleção é global; nível, respostas e etapas são separados entre os cursos e modos de tempo. Ao voltar a um idioma, o último nível é retomado. A revisão e os totais da trilha correspondem ao curso selecionado. O histórico geral identifica o idioma de cada sessão e mantém seus snapshots.
+Em **Idiomas**, escolha **Inglês**, **Espanhol**, **Francês**, **Italiano** ou **Alemão**, também disponíveis na apresentação e nas preferências. A seleção é global; nível, respostas e etapas são separados entre os cursos e modos de tempo. Ao voltar a um idioma, o último nível é retomado. A revisão e os totais da trilha correspondem ao curso selecionado. O histórico geral identifica o idioma de cada sessão e mantém seus snapshots.
 
 **Inglês — Trilha por competências:** A1–B2, com 12 unidades A1, 12 A2, 24 B1 e 24 B2; 1.800 atividades e 72 produções abertas opcionais. Quatro lições e um checkpoint próprio por unidade, misturando contextos. B1/B2 apresentam atividades em inglês, ajuda em português sob demanda com uso registrado e explicações em português. Objetivos, fontes, localizadores e estado editorial estão no aplicativo e no [currículo](docs/curriculo-ingles-a1-b2.md). A revisão pedagógica independente permanece pendente.
 

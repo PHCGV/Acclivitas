@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9eff6">
+  <title>Acclivitas · Três direções</title>
+  <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="legacy.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="viewer-brand" href="index.html"><span class="brand-mark"><img src="assets/marca.svg" alt="" width="25" height="25"></span>Acclivitas</a>
+    <a class="compare-link" href="comparacao.html">Ver comparação <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="workspace">
+    <aside class="lab-controls" aria-labelledby="lab-title">
+      <h1 id="lab-title">Três direções</h1>
+      <p class="intro">Troque o design sem perder o passo da demonstração.</p>
+      <fieldset class="directions">
+        <legend class="sr-only">Direção visual</legend>
+        <label class="direction"><input type="radio" name="direction" value="conservative"><span class="direction-swatch swatch-clear" aria-hidden="true"></span><span><strong>Conservadora</strong><small>Claro e direto</small></span></label>
+        <label class="direction"><input type="radio" name="direction" value="middle" checked><span class="direction-swatch swatch-rhythm" aria-hidden="true"></span><span><strong>Intermediária</strong><small>Ritmo de estudo</small></span></label>
+        <label class="direction"><input type="radio" name="direction" value="extreme"><span class="direction-swatch swatch-stage" aria-hidden="true"></span><span><strong>Extremista</strong><small>Estúdio de pausa</small></span></label>
+      </fieldset>
+      <div class="lab-settings">
+        <label for="scenario">Cenário</label>
+        <div class="scenario-row"><select id="scenario">
+          <option value="daily">Rotina de estudo</option>
+          <option value="new">Primeiro acesso</option>
+          <option value="empty-balance">Saldo esgotado</option>
+          <option value="focus">Foco ativo</option>
+          <option value="cap">Teto de bônus</option>
+          <option value="microphone">Microfone indisponível</option>
+          <option value="library">Baralhos importados</option>
+        </select><button type="button" id="restart" title="Reiniciar cenário" aria-label="Reiniciar cenário">↻</button></div>
+        <div class="lab-switches">
+          <button type="button" id="theme" aria-pressed="false">Modo escuro</button>
+          <button type="button" id="reduce" aria-pressed="false">Reduzir movimento</button>
+        </div>
+      </div>
+      <p class="sandbox-note">Protótipo local · Dados de demonstração</p>
+    </aside>
+    <section class="stage" aria-label="Protótipo navegável">
+      <div class="device" data-direction="middle" data-theme="light">
+        <section class="screen-scroll" id="screen" aria-label="Acclivitas"></section>
+        <nav id="app-nav" class="app-nav" aria-label="Navegação do Acclivitas"></nav>
+        <div class="sr-only" role="status" id="announce"></div>
+      </div>
+    </section>
+  </main>
+  <noscript>Ative o JavaScript para navegar pelos protótipos.</noscript>
+</body>
+</html>

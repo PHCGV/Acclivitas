@@ -58,6 +58,7 @@ class VoiceUiTest {
     @Test fun `record button starts local microphone and transcription waits for confirmation`() {
         showSpeech(available=true,granted=true)
         assertNull(ShadowSpeechRecognizer.getLatestSpeechRecognizer())
+        compose.runOnIdle { captureNative(compose.activity, "fala-controles") }
         compose.onNodeWithText("Gravar frase no aparelho").performScrollTo().performClick()
         compose.runOnIdle {
             shadowOf(Looper.getMainLooper()).idle()
@@ -70,6 +71,25 @@ class VoiceUiTest {
         }
         compose.onNodeWithText("Frase reconhecida • confira antes de confirmar").performScrollTo().assertIsDisplayed()
         assertNull(answer)
+        compose.onNodeWithTag("liva_think").assertExists()
+        compose.runOnIdle { captureNative(compose.activity, "fala-transcricao") }
+        compose.onNodeWithText("Gravar novamente").performScrollTo().performClick()
+        compose.onNodeWithText("Conferir resposta").assertIsNotEnabled()
+        compose.runOnIdle {
+            val recognizer = shadowOf(ShadowSpeechRecognizer.getLatestSpeechRecognizer())
+            recognizer.triggerSupportResult(android.speech.RecognitionSupport.Builder().addInstalledOnDeviceLanguage("en-US").build())
+            shadowOf(Looper.getMainLooper()).idle()
+            recognizer.triggerOnReadyForSpeech(Bundle())
+        }
+        compose.onNodeWithTag("liva_speak").assertExists()
+        compose.runOnIdle {
+            val recognizer = shadowOf(ShadowSpeechRecognizer.getLatestSpeechRecognizer())
+            recognizer.triggerOnEndOfSpeech()
+            recognizer.triggerOnResults(Bundle().apply {
+                putStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION, arrayListOf("I'm fine thank you"))
+            })
+        }
+        compose.onNodeWithText("Frase reconhecida • confira antes de confirmar").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Conferir resposta").performClick()
         assertEquals(StudyAnswer.Spoken("I'm fine thank you"),answer)
         assertEquals(0,replacements)

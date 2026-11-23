@@ -19,6 +19,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
 import org.robolectric.annotation.SQLiteMode
 import org.robolectric.Shadows.shadowOf
 import kotlinx.coroutines.cancel
@@ -47,6 +48,7 @@ class PausaUiTest {
         graph.database.close()
     }
 
+    @GraphicsMode(GraphicsMode.Mode.NATIVE)
     @Test fun `complete lesson shows corrections and credits exhausted demo exactly once`() {
         val repo = (compose.activity.application as PausaApplication).graph.repository
         backgroundAction {
@@ -65,14 +67,37 @@ class PausaUiTest {
             compose.onNodeWithText(question.options[question.answerIndex], substring = false).performScrollTo().performClick()
             compose.onNodeWithText("Conferir resposta").performClick()
             waitFor { repo.snapshot.value!!.attempts.first().answers.size == index + 1 }
-            compose.onNodeWithText("Você acertou!").performScrollTo().assertIsDisplayed()
+            compose.onNodeWithText("Correto").performScrollTo().assertIsDisplayed()
             compose.onNodeWithText(if (index == 4) "Ver resultado" else "Próxima questão").performClick()
         }
         compose.onNodeWithText("5 de 5").assertIsDisplayed()
         assertEquals(30_000L, repo.snapshot.value!!.current.remainingMs)
         assertEquals(1, repo.snapshot.value!!.current.rewardCount)
+        compose.onNodeWithTag("reward-token").assertIsDisplayed()
+        compose.waitUntil(5_000) {
+            compose.runOnIdle {
+                val coin = compose.activity.window.decorView
+                    .findViewWithTag<android.widget.ImageView>("motion/reward")?.drawable
+                coin is android.graphics.drawable.BitmapDrawable || coin is android.graphics.drawable.AnimatedImageDrawable
+            }
+        }
+        compose.runOnIdle { captureNative(compose.activity, "resultado-com-bonus") }
         compose.onNodeWithText("Voltar ao meu saldo").performScrollTo().performClick()
-        compose.onNodeWithText("00:30", substring = false).assertIsDisplayed()
+        compose.onNodeWithText("00:30", substring = false).performScrollTo().assertIsDisplayed()
+    }
+
+    @Test fun `today resumes the in-progress lesson with its existing reward choice`() {
+        val repo = (compose.activity.application as PausaApplication).graph.repository
+        compose.onNodeWithText("Continuar lição").performScrollTo().performClick()
+        compose.onNodeWithText("Só estudar").performScrollTo().performClick()
+        waitFor { repo.snapshot.value!!.attempts.size == 1 }
+        val started = repo.snapshot.value!!.attempts.single()
+        compose.onNodeWithContentDescription("Sair da lição").performClick()
+        compose.onNodeWithText("Continuar lição").performScrollTo().performClick()
+        compose.onNodeWithText("Conferir resposta").assertIsDisplayed()
+        compose.onNodeWithText("Como quer estudar agora?").assertDoesNotExist()
+        assertEquals(started.id, repo.snapshot.value!!.attempts.single().id)
+        assertEquals(false, repo.snapshot.value!!.attempts.single().countForBalance)
     }
 
     @Test fun `renewing the quota closes an expired lesson`() {
@@ -83,8 +108,8 @@ class PausaUiTest {
         compose.onNodeWithText("Contar para o saldo").performClick()
         waitFor { repo.snapshot.value!!.attempts.isNotEmpty() }
         backgroundAction { repo.setNormalMinutes(60) }
-        compose.onNodeWithText("Um pouco hoje.\nMais caminho amanhã.").assertIsDisplayed()
-        compose.onNodeWithText("60:00", substring = false).assertIsDisplayed()
+        compose.onNodeWithText("Olá!").assertIsDisplayed()
+        compose.onNodeWithText("60:00", substring = false).performScrollTo().assertIsDisplayed()
     }
 
     @Test fun `restricted settings help opens only this apps details`() {
@@ -132,6 +157,7 @@ class PausaUiTest {
         assertEquals(android.content.pm.PackageManager.PERMISSION_DENIED,
             androidx.core.content.ContextCompat.checkSelfPermission(compose.activity,android.Manifest.permission.RECORD_AUDIO))
     }
+    @GraphicsMode(GraphicsMode.Mode.NATIVE)
     @Test fun `Anki preview requires a mode and imported self session reveals answers before rating`() {
         val model=ViewModelProvider(compose.activity)[PausaViewModel::class.java]
         compose.onNodeWithText("Baralhos",substring=false).performClick()
@@ -145,14 +171,22 @@ class PausaUiTest {
         compose.onNodeWithText("Confirmar importação").performScrollTo().performClick()
         waitFor {model.snapshot.value!!.decks.isNotEmpty() && !model.busy.value}
         compose.onNodeWithText("Voltar aos baralhos").performScrollTo().performClick()
-        compose.onNodeWithText("Abrir baralho").performScrollTo().performClick()
+        compose.onNodeWithText("Abrir baralho").performScrollTo().assertIsDisplayed()
+        compose.runOnIdle { captureNative(compose.activity, "baralhos-importados") }
+        compose.onNodeWithText("Abrir baralho").performClick()
         waitFor {!model.busy.value && model.deckCards.value.size==5}
         compose.onNodeWithText("Estudar este baralho").performScrollTo().assertIsEnabled().performClick()
         compose.onNodeWithText("Só estudar").performClick()
         waitFor {model.snapshot.value!!.attempts.isNotEmpty()}
         compose.onNodeWithText("Lembrei",substring=false).assertDoesNotExist()
+        compose.onNodeWithText("Frente", substring = false).assertExists()
+        compose.onNodeWithText("Verso", substring = false).assertDoesNotExist()
         compose.onNodeWithText("Revelar verso").performScrollTo().performClick()
-        compose.onNodeWithText("Lembrei",substring=false).performScrollTo().performClick()
+        compose.onNodeWithText("Lembrei",substring=false).performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Verso", substring = false).assertExists()
+        compose.onNodeWithText("Frente", substring = false).assertDoesNotExist()
+        compose.runOnIdle { captureNative(compose.activity, "baralho-flashcard") }
+        compose.onNodeWithText("Lembrei",substring=false).performClick()
         try {waitFor {model.snapshot.value!!.attempts.first().answers.size==1}} catch(error: Exception) {
             throw AssertionError("Self answer failed: busy=${model.busy.value}, message=${model.message.value}, attempt=${model.snapshot.value!!.attempts.first()}",error)
         }
