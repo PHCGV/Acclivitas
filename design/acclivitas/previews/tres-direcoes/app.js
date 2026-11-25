@@ -377,7 +377,7 @@ function exercise() {
       }
       if (part.bank?.length && !answered) inputs += `<div class="word-bank">${part.bank.map(word => button(word,'word',{kind:'compact',arg:word})).join('')}</div>`;
       inputs += `<div class="field"><label for="answer">${q.kind === 'SPEAK' ? 'Transcrição' : 'Sua resposta'}</label>
-        <textarea id="answer" rows="2" maxlength="320"${answered ? ' readonly' : ''}${q.kind === 'SPEAK' && !a.typed ? ' placeholder="A transcrição aparece aqui"' : ''}>${safe(a.typed)}</textarea></div>`;
+        <textarea id="answer" rows="2" maxlength="400" lang="${safe(q.locale || a.language)}"${answered ? ' readonly' : ''}${q.kind === 'SPEAK' && !a.typed ? ' placeholder="A transcrição aparece aqui"' : ''}>${safe(a.typed)}</textarea></div>`;
     }
   }
   const feedback = answered ? `<section class="feedback ${passed ? 'positive' : 'negative'}" aria-label="Correção">
@@ -400,7 +400,12 @@ function exercise() {
   </div>`;
 }
 
-const normalize = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase().replace(/[’‘]/g,"'").replace(/[.!?¿¡,;:]+/g,' ').replace(/\s+/g,' ').trim();
+const normalize = (value, locale = '') => {
+  const text = String(value ?? '').normalize('NFKC').toLocaleLowerCase().replace(/[’‘]/g,"'");
+  // Preserva partículas, kana/kanji e os espaços naturais do coreano.
+  if (/^(ja|ko)(-|$)/.test(locale)) return text.trim().replace(/[.!?。！？]+$/u, '').replace(/\s+/g, ' ').trim();
+  return text.replace(/[.!?¿¡,;:]+/g,' ').replace(/\s+/g,' ').trim();
+};
 
 function grade(rating) {
   const a = app.attempt;
@@ -416,9 +421,9 @@ function grade(rating) {
     ok = a.choice === q.correctIndex;
   } else {
     if (!a.typed.trim() || a.voice === 'recording') return;
-    const answer = normalize(a.typed);
+    const answer = normalize(a.typed, q.locale);
     const accepted = q.accepted?.length ? q.accepted : [q.reference];
-    ok = accepted.some(value => normalize(value) === answer);
+    ok = accepted.some(value => normalize(value, q.locale) === answer);
     const sample = normalize(q.reference) === 'my name is sam' && /^(hi|hello) my name is sam$/.test(answer);
     equivalent = Boolean(sample && !ok);
     ok ||= equivalent;

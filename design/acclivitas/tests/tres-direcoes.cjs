@@ -8,7 +8,7 @@ const { pathToFileURL } = require('node:url');
 const url = pathToFileURL(resolve(__dirname, '../previews/tres-direcoes/index.html'));
 const directions = ['conservative','middle','extreme'];
 let browser;
-before(async () => { browser = await chromium.launch({headless:true}); });
+before(async () => { browser = await chromium.launch({headless:true, executablePath:process.env.ACCLIVITAS_TEST_BROWSER || undefined}); });
 after(async () => { await browser?.close(); });
 
 async function fixture(t,direction,scenario='daily',options={}) {
@@ -37,6 +37,61 @@ const btn = (page,name) => app(page).getByRole('button',{name,exact:true});
 const tap = async (page,name) => btn(page,name).click();
 const heading = (page,name) => app(page).getByRole('heading',{name,exact:true}).waitFor();
 const byAction = (page,key) => app(page).locator(`[data-action="${key}"]`);
+
+for (const direction of directions) for (const [code,name] of [['ja','Japonês'],['ko','Coreano']]) {
+  test(`${direction}: ${name} abre A1–B2, conclui lição e preserva o progresso do outro idioma`,async t=>{
+    const page=await fixture(t,direction);
+    await app(page).getByRole('button',{name:/Inglês · A1|Inglês A1/}).click();
+    await tap(page,name);
+    await tap(page,'B2');
+    await tap(page,'Ver trilha');
+    assert.equal(await app(page).locator('.unit-card').count(),24);
+    await app(page).getByRole('button',{name:new RegExp(`${name} · B2|${name} B2`)}).click();
+    await tap(page,'A1');
+    await tap(page,'Ver trilha');
+    assert.equal(await app(page).locator('.unit-card').count(),12);
+    await tap(page,'Continuar lição');
+    await tap(page,'Só estudar');
+    const items=await page.evaluate(code=>COURSES[code].levels.A1[0].lessons[0],code);
+    for (let i=0;i<items.length;i++) {
+      const q=items[i];
+      if (q.options) {
+        if (q.kind==='LISTEN') {
+          await tap(page,'Usar versão escrita');
+          await app(page).getByText(q.speakText,{exact:true}).waitFor();
+          assert.equal(await btn(page,'Ouvir áudio').count(),0);
+        }
+        await tap(page,q.options[q.correctIndex]);
+      } else {
+        const answer=app(page).getByLabel('Sua resposta',{exact:true});
+        assert.equal(await answer.getAttribute('maxlength'),'400');
+        assert.equal(await answer.getAttribute('lang'),q.locale);
+        // Exercita composição canônica do hangul e pontuação final japonesa sem alterar partículas.
+        const typed=q.accepted[0].normalize(code==='ko'?'NFD':'NFKC')+'。';
+        await answer.fill(typed);
+      }
+      await tap(page,'Conferir');
+      await app(page).getByRole('region',{name:'Correção'}).getByText('Correto',{exact:true}).waitFor();
+      await tap(page,i===4?'Ver resultado':'Próxima questão');
+    }
+    assert.equal(await app(page).locator('.result-stats strong').innerText(),'5/5');
+    await tap(page,'Voltar para Hoje');
+    await tap(page,'Perfil');
+    const progress=app(page).locator('.language-progress-card').filter({hasText:name});
+    await progress.locator('summary').click();
+    await progress.getByText('0 de 12 unidades',{exact:true}).first().waitFor();
+    assert.equal(await page.evaluate(code=>[...learning().completed].filter(id=>id.startsWith(code+'-')).length,code),1);
+    const other=code==='ja'?'ko':'ja';
+    assert.equal(await page.evaluate(code=>[...learning().completed].filter(id=>id.startsWith(code+'-')).length,other),0);
+    await page.evaluate(()=>{
+      if(normalize('は','ja-JP')===normalize('が','ja-JP')) throw Error('Partícula japonesa foi ignorada');
+      if(normalize('한국 어','ko-KR')===normalize('한국어','ko-KR')) throw Error('Espaço coreano foi ignorado');
+    });
+    const images=await app(page).locator('.language-flag').evaluateAll(nodes=>nodes.map(img=>({ok:img.complete&&img.naturalWidth>0,src:img.getAttribute('src')})));
+    assert.ok(images.every(img=>img.ok),JSON.stringify(images));
+  });
+}
+
 async function lesson(page,{earn=true,equivalent=false,badLast=false}={}) {
   await tap(page,earn?'Ganhar tempo':'Só estudar');
   const fixture = await page.evaluate(() => COURSES.en.levels.A1[0].lessons[0]);
@@ -202,12 +257,12 @@ test('microfone indisponível apresenta alternativa escrita e microfone permitid
   await app(mic).getByRole('region',{name:'Correção'}).getByText('Correto',{exact:true}).waitFor();
 });
 
-test('cinco idiomas, modo escuro, teclado e conteúdo a 200% em telas de 360 a 430 px',async t=>{
+test('sete idiomas, modo escuro, teclado e conteúdo a 200% em telas de 360 a 430 px',async t=>{
   for(const [i,direction] of directions.entries()) {
     const page=await fixture(t,direction,'daily',{context:{viewport:{width:[360,390,430][i],height:844}}});
     await page.evaluate(()=>{document.documentElement.style.fontSize='200%';});
     await app(page).getByRole('button',{name:/Inglês · A1|Inglês A1/}).click();
-    assert.equal(await app(page).locator('.language-option').count(),5);
+    assert.equal(await app(page).locator('.language-option').count(),7);
     await tap(page,'Francês');
     await tap(page,'B2');
     await tap(page,'Ver trilha');
@@ -333,7 +388,7 @@ test('checkpoint avança o perfil na trilha e no modo em que foi concluído',asy
   await english.getByText('Curso anterior — A1/A2 · 0 de 4 unidades',{exact:true}).waitFor();
   await english.locator('summary').click();
   await english.getByText('1 de 2 unidades',{exact:true}).waitFor();
-  assert.equal(await app(page).locator('.language-progress-card .language-flag').count(),5);
+  assert.equal(await app(page).locator('.language-progress-card .language-flag').count(),7);
   await tap(page,'Hoje');
   await app(page).getByRole('button',{name:/Redes 01:00/}).click();
   await tap(page,'Normal');
