@@ -25,6 +25,25 @@ async function fixture(t,direction,scenario='daily',options={}) {
   const params=new URLSearchParams({direcao:direction,cenario:scenario});
   if (!options.viewer) params.set('embed','1');
   await page.goto(`${url.href}?${params}`);
+  // Estas regressões partem de conteúdo já preparado. O fluxo de iniciante tem cenários próprios abaixo.
+  if (!options.beginner) await page.evaluate(()=>{
+    const L=ProgressiveLearning;
+    const complete=plan=>{
+      if(!plan)return;
+      while(!L.P.complete(L.store,plan)) {
+        const record=L.store.get(plan),entry=plan.entries[record.passed.length];
+        if(entry.type==='production')L.saveDraft(plan,'Texto de prática já estudado.',true);
+        else L.choose(plan,L.P.optionsFor(plan,record.passed.length).indexOf(entry.question.answer));
+        L.next(plan);
+      }
+    };
+    for(const [code,course] of Object.entries(COURSES)) {
+      complete(L.foundations(code));
+      for(const [level,units] of Object.entries(course.levels))for(const unit of units.slice(0,2))for(let i=0;i<unit.lessons.length;i++)complete(L.lesson(code,level,unit,i));
+    }
+    for(const [level,units] of Object.entries(LEGACY_ENGLISH.levels))for(const unit of units.slice(0,2))for(let i=0;i<unit.lessons.length;i++)complete(L.lesson('en',level,unit,i));
+    render();
+  });
   t.after(()=>{
     assert.deepEqual(errors,[]);
     assert.deepEqual(network,[]);
@@ -37,6 +56,114 @@ const btn = (page,name) => app(page).getByRole('button',{name,exact:true});
 const tap = async (page,name) => btn(page,name).click();
 const heading = (page,name) => app(page).getByRole('heading',{name,exact:true}).waitFor();
 const byAction = (page,key) => app(page).locator(`[data-action="${key}"]`);
+
+for(const [code,name,concept] of [
+  ['en','Inglês','De uma palavra ao significado'],['es','Espanhol','De uma palavra ao significado'],
+  ['fr','Francês','De uma palavra ao significado'],['it','Italiano','De uma palavra ao significado'],
+  ['de','Alemão','De uma palavra ao significado'],['ja','Japonês','Antes de ler: as três escritas'],
+  ['ko','Coreano','Antes de ler: o alfabeto hangul'],
+]) test(`${name}: primeiro ensina, permite errar com apoio e depois pede lembrança`,async t=>{
+  const page=await fixture(t,'middle','daily',{beginner:true,context:{viewport:{width:320,height:720}}});
+  await app(page).getByRole('button',{name:'Inglês · A1',exact:true}).click();
+  await tap(page,name); await tap(page,'Ver trilha');
+  await tap(page,'Continuar lição'); await tap(page,'Só estudar');
+  await heading(page,'Comece do zero');
+  await app(page).getByRole('heading',{name:concept,exact:true}).waitFor();
+  assert.equal(await page.evaluate(()=>app.attempt),null);
+  assert.equal(await page.evaluate(()=>learning().sessions),0);
+  const before=await page.evaluate(()=>budget().balance);
+  const right=await page.evaluate(()=>{
+    const L=ProgressiveLearning,p=app.preparation.plan,r=L.store.get(p);
+    return L.P.optionsFor(p,r.passed.length).indexOf(p.entries[r.passed.length].question.answer);
+  });
+  await app(page).locator(`[data-action="learn-pick"][data-arg="${(right+1)%3}"]`).click();
+  assert.equal(await byAction(page,'learn-next').isDisabled(),true);
+  await app(page).getByRole('status').filter({hasText:'Esta prática não tira pontos'}).waitFor();
+  assert.equal(await page.evaluate(()=>budget().balance),before);
+  await app(page).locator(`[data-action="learn-pick"][data-arg="${right}"]`).click();
+  await tap(page,'Continuar');
+  await app(page).getByRole('heading',{name:'Agora use o que aprendeu',exact:true}).waitFor();
+  assert.equal(await app(page).locator('.learn-examples').count(),0);
+  await tap(page,'Rever explicação');
+  assert.ok(await app(page).locator('.learn-examples li').count()>0);
+  assert.equal(await page.locator('#screen').evaluate(node=>node.scrollWidth-node.clientWidth),0);
+  await app(page).getByRole('button',{name:'Voltar à escolha da sessão',exact:true}).click();
+  await tap(page,'Só estudar');
+  assert.equal(await page.evaluate(()=>ProgressiveLearning.store.get(app.preparation.plan).passed.length),1);
+  await page.reload();
+  assert.equal(await page.evaluate(code=>ProgressiveLearning.store.get(ProgressiveLearning.foundations(code)).passed.length,code),1);
+  const other=code==='en'?'ja':'en';
+  assert.equal(await page.evaluate(code=>ProgressiveLearning.store.get(ProgressiveLearning.foundations(code)).passed.length,other),0);
+});
+
+for(const [code,name] of [['ja','Japonês'],['ko','Coreano']]) test(`${name}: termina fundamentos e modelo antes de abrir a primeira avaliação`,async t=>{
+  const page=await fixture(t,'middle','daily',{beginner:true});
+  await tap(page,'Inglês · A1'); await tap(page,name); await tap(page,'Ver trilha');
+  await tap(page,'Continuar lição'); await tap(page,'Ganhar tempo');
+  let count=0,hasKanjiDefinition=false,hasVocabulary=false;
+  while(await page.evaluate(()=>route==='prepare')) {
+    assert.ok(++count<70,'a preparação deve chegar às atividades');
+    const text=await app(page).innerText();
+    hasKanjiDefinition ||= text.includes('O que é um kanji?');
+    hasVocabulary ||= text.includes('Palavras e expressões desta lição');
+    assert.equal(await page.evaluate(()=>learning().sessions),0);
+    assert.equal(await page.evaluate(()=>budget().grants),0);
+    const right=await page.evaluate(()=>{
+      const L=ProgressiveLearning,p=app.preparation.plan,r=L.store.get(p);
+      return L.P.optionsFor(p,r.passed.length).indexOf(p.entries[r.passed.length].question.answer);
+    });
+    await app(page).locator(`[data-action="learn-pick"][data-arg="${right}"]`).click();
+    await tap(page,'Continuar');
+  }
+  assert.ok(hasVocabulary);
+  if(code==='ja')assert.ok(hasKanjiDefinition);
+  assert.equal(await page.evaluate(()=>route),'exercise');
+  assert.equal(await page.evaluate(()=>app.attempt.answers.length),0);
+  assert.equal(await page.evaluate(()=>budget().grants),0);
+  if(code==='ja')assert.ok(await page.evaluate(()=>ProgressiveLearning.foreign('本','ja','A1').includes('<rt>ほん</rt>')));
+  const q=await page.evaluate(()=>app.attempt.items[0]);
+  await tap(page,q.options[q.correctIndex]); await tap(page,'Conferir');
+  await app(page).getByRole('region',{name:'Correção'}).getByText('Correto',{exact:true}).waitFor();
+  assert.equal(await page.evaluate(()=>app.attempt.answers.length),1);
+});
+
+test('checkpoint retoma modelo anterior e B1/B2 pedem produção própria com apoio reduzido',async t=>{
+  const page=await fixture(t,'middle','daily',{beginner:true});
+  const state=await page.evaluate(()=>{
+    const L=ProgressiveLearning;
+    const unit=COURSES.ja.levels.A1[0],plan=L.lesson('ja','A1',unit,4);
+    const upper=L.lesson('ko','B2',COURSES.ko.levels.B2[0],0);
+    return {
+      checkpoint:plan.checkpoint,
+      models:plan.entries.filter(e=>e.model).map(e=>e.model.speak.id),
+      assessed:unit.lessons[4].map(q=>q.id),
+      production:upper.entries.some(e=>e.type==='production'),
+      reading:L.reading('안녕하세요','ko','B2'),
+      hangul:L.foundations('ko').entries.filter(e=>e.composition).map(e=>e.card.title),
+      mixed:L.mixed('O que significa 本?','ja','A1'),
+    };
+  });
+  assert.equal(state.checkpoint,true);
+  assert.ok(state.models.every(id=>!state.assessed.includes(id)));
+  assert.equal(state.production,true);
+  assert.equal(state.reading,'');
+  assert.ok(state.hangul.every(title=>title==='Acrescente uma consoante final'));
+  assert.ok(state.mixed.startsWith('O que significa <span lang="ja">'));
+});
+
+test('fundamentos podem ser consultados novamente sem alterar a nota, e a voz respeita o idioma',async t=>{
+  const page=await fixture(t,'middle','daily',{beginner:true});
+  await tap(page,'Inglês · A1'); await tap(page,'Japonês'); await tap(page,'Consultar fundamentos');
+  await heading(page,'Fundamentos');
+  await app(page).locator('summary').filter({hasText:'O que é um kanji?'}).click();
+  await app(page).getByText('Um kanji é um caractere usado para escrever palavras.',{exact:false}).waitFor();
+  await page.evaluate(()=>Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
+    getVoices:()=>[{lang:'en-US',localService:true}],cancel:()=>{},speak:()=>{throw Error('Não pode usar inglês para japonês');},
+  }}));
+  await app(page).getByRole('button',{name:'Ouvir o exemplo',exact:true}).first().click();
+  await app(page).getByRole('status').filter({hasText:'Sem voz disponível neste idioma'}).waitFor();
+  assert.equal(await page.evaluate(()=>learning().sessions),0);
+});
 
 for (const direction of directions) for (const [code,name] of [['ja','Japonês'],['ko','Coreano']]) {
   test(`${direction}: ${name} abre A1–B2, conclui lição e preserva o progresso do outro idioma`,async t=>{
