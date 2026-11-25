@@ -1,0 +1,27 @@
+.learn-meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.9rem}
+.learn-concept,.learn-practice,.learn-feedback{display:grid;gap:12px;padding:16px;border:1px solid var(--line);border-radius:var(--card-rad);background:var(--surface)}
+.learn-concept p,.learn-practice p,.learn-feedback p{line-height:1.55}
+.learn-examples{display:grid;gap:8px;list-style:none;padding:0;margin:0}
+.learn-examples li{display:grid;gap:5px;padding:12px;border-radius:var(--rad);background:var(--soft);line-height:1.45}
+.learn-examples strong{font-size:1.3rem;font-weight:700;overflow-wrap:anywhere;line-height:1.8}
+.learn-model{font-size:1.35rem;line-height:2;padding:14px;border-radius:var(--rad);background:var(--soft);overflow-wrap:anywhere}
+.reading-aid{color:var(--muted);font-size:.95rem;line-height:1.6}
+.learn-lines{white-space:pre-line}
+.learn-feedback{background:var(--good-bg);color:var(--ink);border-color:var(--good)}
+.learn-practice .answer{min-height:52px;line-height:1.65;overflow-wrap:anywhere}
+.learning-page ruby{ruby-position:over;line-height:2.1}
+.learning-page rt,.exercise-page rt{font-size:.58em;font-weight:500;color:var(--accent)}
+.learning-page details>summary{min-height:44px;padding:10px 0;color:var(--accent);cursor:pointer}
+.learning-page .screen-heading h2{font-size:1.7rem;line-height:1.12}
+.hangul-build{padding:20px;background:var(--soft);font-size:1.8rem;text-align:center;border-radius:var(--rad)}
+.lesson-support{padding:12px;border:1px solid var(--line);border-radius:var(--rad);background:var(--surface)}
+.lesson-support summary{min-height:32px;cursor:pointer;color:var(--accent);font-weight:700}
+.lesson-support p{white-space:pre-line;line-height:1.55;margin-top:10px}
+.learn-chart{max-width:100%;overflow-x:auto}
+.learn-chart table{border-collapse:collapse;font-size:.9rem;line-height:1.6}
+.learn-chart th,.learn-chart td{padding:8px;border:1px solid var(--line);text-align:left}
+.learn-jamo{display:grid;gap:12px;margin:0}
+.learn-jamo div{padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--rad)}
+.learn-jamo dd{margin:8px 0 0;line-height:1.7;font-size:1.2rem}
+.exercise-page .example-text{line-height:2;overflow-wrap:anywhere}
+@media(max-width:370px){.learn-concept,.learn-practice,.learn-feedback{padding:12px}.learning-page .screen-heading h2{font-size:1.45rem}}

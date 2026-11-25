@@ -8,6 +8,7 @@ const scenarioControl = document.querySelector('#scenario');
 const themeControl = document.querySelector('#theme');
 const motionControl = document.querySelector('#reduce');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const Learning = window.ProgressiveLearning;
 
 const GLYPHS = {
   home: 'M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z',
@@ -116,12 +117,13 @@ const currentStep = unit => {
 const selectedDeck = () => app.decks.find(deck => deck.id === app.deck);
 const lessonLabel = i => i === 4 ? 'Checkpoint' : `Lição ${i + 1}`;
 const accessStatus = () => ({off:'Desativado', waiting:'Aguardando conexão', paused:'Pausado', active:'Ativo'})[app.access];
-const tab = () => route === 'home' ? 'home' : ['trail','courses','application'].includes(route) ? 'trail'
+const tab = () => route === 'home' ? 'home' : ['trail','courses','fundamentals','application'].includes(route) ? 'trail'
   : ['library','deck','catalog','import','answers'].includes(route) ? 'library'
   : ['control','apps','network','restriction','wizard','permission','diagnostics','offline-model'].includes(route) ? 'control' : 'profile';
 
 function stopAudio() {
   if (speaker) { speaker.pause(); speaker = null; }
+  if (window.speechSynthesis?.speaking) window.speechSynthesis.cancel();
 }
 
 function navigate(to, root = false) {
@@ -164,7 +166,7 @@ function resetScenario(scenario) {
 }
 
 function renderNav() {
-  const invisible = ['welcome','session','microphone','exercise','result','restriction','permission','network'].includes(route) || Boolean(panel);
+  const invisible = ['welcome','session','prepare','microphone','exercise','result','restriction','permission','network'].includes(route) || Boolean(panel);
   appNav.hidden = invisible;
   if (invisible) return;
   const items = view.direction === 'extreme'
@@ -198,6 +200,7 @@ function home() {
   const unit = activeUnit();
   const progress = Math.min(learning().sessions, app.goal);
   const hasDraft = app.attempt && app.attempt.mode === app.mode && !app.attempt.result;
+  const beginning = app.level === 'A1' && !Learning.P.complete(Learning.store,Learning.foundations(app.language));
   const time = `<button type="button" class="summary-tile time-tile" data-action="go" data-arg="control">${icon('clock')}<span>Redes</span><strong>${formatTime(budget().balance)}</strong>${icon('chevron')}</button>`;
   const reviews = `<button type="button" class="summary-tile review-tile" data-action="study" data-arg="review">${icon('review')}<span>Revisar</span><strong>${learning().reviews}</strong>${icon('chevron')}</button>`;
   const goal = `<section class="goal-card" aria-label="Meta diária"><div><span>Meta diária</span><strong>${progress}/${app.goal}</strong></div>${pulse(progress, app.goal, 'Sessões de hoje')}</section>`;
@@ -209,7 +212,7 @@ function home() {
         <h3>${safe(unit.title)}</h3><p class="lesson-index">${lessonLabel(currentStep(unit))}</p>
       </div>
       <div class="hero-art">${liva('guide', between || extreme)}</div>
-      ${button(hasDraft ? 'Retomar lição' : 'Continuar lição', hasDraft ? 'resume' : 'study',{glyph:'arrow',arg:'lesson'})}
+      ${button(hasDraft ? 'Retomar lição' : beginning ? 'Aprender do zero' : 'Continuar lição', hasDraft ? 'resume' : 'study',{glyph:'arrow',arg:'lesson'})}
     </section>
     <div class="home-summary">${extreme ? reviews + time : time + reviews}</div>
     ${goal}
@@ -223,6 +226,7 @@ function courseSelector() {
       `<button type="button" class="language-option" data-action="language" data-arg="${key}" aria-pressed="${app.language === key}">${flag(key)}<strong>${c.name}</strong>${app.language === key ? icon('check') : ''}</button>`).join('')}</div>
     ${app.language === 'en' ? `<fieldset class="avatar-options"><legend>Trilha de inglês</legend>
       ${Object.entries(ENGLISH_TRACKS).map(([key,label]) => `<button type="button" data-action="english-track" data-arg="${key}" aria-pressed="${app.englishTrack === key}">${label}</button>`).join('')}</fieldset>` : ''}
+    ${goButton('Consultar fundamentos','fundamentals',{kind:'secondary',glyph:'book'})}
     <h3 class="section-title">Nível</h3><div class="segmented path-levels">${Object.keys(course().levels).map(level =>
       `<button type="button" data-action="level" data-arg="${level}" aria-pressed="${app.level === level}">${level}</button>`).join('')}</div>
     ${goButton('Ver trilha','trail',{glyph:'arrow'})}
@@ -263,6 +267,7 @@ function session() {
   const capped = budget().grants >= 6;
   const title = app.selectedLesson.source === 'review' ? 'Revisar' : app.selectedLesson.source === 'deck' ? 'Estudar baralho' : lessonLabel(app.selectedLesson.index);
   return `<div class="app-page session-page"><div class="sheet-grip" aria-hidden="true"></div>${heading(title)}
+    ${app.selectedLesson.source !== 'deck' ? '<p class="muted">Primeiro, entenda o exemplo e pratique com apoio. Depois, faça as cinco atividades.</p>' : ''}
     <div class="session-choices">
       <div class="session-tile gain"><span class="row-icon">${icon('clock')}</span><div><strong>+${shortTime(awardSeconds())}</strong><p>${capped ? 'Teto de 6 bônus atingido' : '4 de 5 resultados positivos'}</p></div>
         ${button('Ganhar tempo','start',{arg:'gain',disabled:capped})}</div>
@@ -325,6 +330,12 @@ function studySource(source) {
 function startAttempt(earn) {
   const selected = app.selectedLesson;
   const source = selected.source;
+  const preparation = source === 'deck' ? null : Learning.pending(app.language,app.level,selected.unit,selected.index);
+  if (preparation) {
+    app.preparation = {plan:preparation,earn,showModel:false};
+    navigate('prepare');
+    return;
+  }
   const replaceSpeech = !app.allowSpeech || app.microphone !== 'granted';
   const items = selected.items.map(q => {
     if (q.kind === 'SPEAK' && replaceSpeech) return {...q, kind:'TEXT', prompt:`Escreva a frase.\n${q.reference}`};
@@ -348,7 +359,7 @@ function exercise() {
   const phaseArt = answered ? (passed ? 'correct' : 'error') : a.voice === 'playing' ? 'listen' : a.voice === 'recording' ? 'speak' : 'think';
   const caption = `${a.source === 'deck' ? 'Baralho' : COURSES[a.language].name} · ${a.position + 1}/${a.items.length}`;
   const hasAnswer = choiceType ? a.choice !== null : Boolean(a.typed.trim()) && a.voice !== 'recording';
-  const passage = part.passage && `<div class="example-text">${safe(part.passage)}</div>`;
+  const passage = part.passage && `<div class="example-text">${Learning.foreign(part.passage,a.language,app.level)}</div>`;
   let inputs = '';
   if (q.kind === 'FLASH') {
     inputs = `<div class="flashcard ${a.revealed && !answered ? 'flipped' : ''}"><small>${a.revealed ? 'Verso' : 'Frente'}</small><strong>${safe(a.revealed ? q.reference : q.prompt)}</strong></div>
@@ -367,7 +378,7 @@ function exercise() {
         const selected = a.choice === i;
         const outcome = answered && i === q.correctIndex ? ' is-right' : answered && selected ? ' is-wrong' : '';
         return `<button type="button" class="answer${outcome}" data-action="choose" data-arg="${i}" aria-pressed="${selected}"${answered ? ' disabled' : ''}>
-          <span class="letter" aria-hidden="true">${String.fromCharCode(65+i)}</span><span>${safe(option)}</span>${outcome ? icon(i === q.correctIndex ? 'check' : 'cross') : ''}</button>`;
+          <span class="letter" aria-hidden="true">${String.fromCharCode(65+i)}</span><span>${Learning.mixed(option,a.language,app.level)}</span>${outcome ? icon(i === q.correctIndex ? 'check' : 'cross') : ''}</button>`;
       }).join('')}</div>`;
     } else if (hasInput) {
       if (q.kind === 'SPEAK' && !answered) {
@@ -377,7 +388,7 @@ function exercise() {
       }
       if (part.bank?.length && !answered) inputs += `<div class="word-bank">${part.bank.map(word => button(word,'word',{kind:'compact',arg:word})).join('')}</div>`;
       inputs += `<div class="field"><label for="answer">${q.kind === 'SPEAK' ? 'Transcrição' : 'Sua resposta'}</label>
-        <textarea id="answer" rows="2" maxlength="320"${answered ? ' readonly' : ''}${q.kind === 'SPEAK' && !a.typed ? ' placeholder="A transcrição aparece aqui"' : ''}>${safe(a.typed)}</textarea></div>`;
+        <textarea id="answer" rows="2" maxlength="400" lang="${safe(q.locale || a.language)}"${answered ? ' readonly' : ''}${q.kind === 'SPEAK' && !a.typed ? ' placeholder="A transcrição aparece aqui"' : ''}>${safe(a.typed)}</textarea></div>`;
     }
   }
   const feedback = answered ? `<section class="feedback ${passed ? 'positive' : 'negative'}" aria-label="Correção">
@@ -393,6 +404,7 @@ function exercise() {
     <div class="question-body">
       ${q.kind !== 'FLASH' ? `<div class="prompt"><h3>${safe(part.title)}</h3>${!answered && (q.kind === 'SPEAK' || a.voice === 'playing') ? liva(phaseArt,a.voice !== 'idle') : ''}</div>` : ''}
       ${part.support ? `<p class="small muted">${safe(part.support)}</p>` : ''}${passage || ''}
+      ${a.source !== 'deck' && a.index !== 4 ? `<details class="lesson-support"><summary>Rever a explicação da lição</summary><p>${safe(a.unit.description || a.unit.objective)}</p></details>` : ''}
       ${q.helpPt && !answered ? details('Ajuda em português', q.helpPt) : ''}
       ${inputs}${feedback}
     </div>
@@ -400,7 +412,12 @@ function exercise() {
   </div>`;
 }
 
-const normalize = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase().replace(/[’‘]/g,"'").replace(/[.!?¿¡,;:]+/g,' ').replace(/\s+/g,' ').trim();
+const normalize = (value, locale = '') => {
+  const text = String(value ?? '').normalize('NFKC').toLocaleLowerCase().replace(/[’‘]/g,"'");
+  // Preserva partículas, kana/kanji e os espaços naturais do coreano.
+  if (/^(ja|ko)(-|$)/.test(locale)) return text.trim().replace(/[.!?。！？]+$/u, '').replace(/\s+/g, ' ').trim();
+  return text.replace(/[.!?¿¡,;:]+/g,' ').replace(/\s+/g,' ').trim();
+};
 
 function grade(rating) {
   const a = app.attempt;
@@ -416,9 +433,9 @@ function grade(rating) {
     ok = a.choice === q.correctIndex;
   } else {
     if (!a.typed.trim() || a.voice === 'recording') return;
-    const answer = normalize(a.typed);
+    const answer = normalize(a.typed, q.locale);
     const accepted = q.accepted?.length ? q.accepted : [q.reference];
-    ok = accepted.some(value => normalize(value) === answer);
+    ok = accepted.some(value => normalize(value, q.locale) === answer);
     const sample = normalize(q.reference) === 'my name is sam' && /^(hi|hello) my name is sam$/.test(answer);
     equivalent = Boolean(sample && !ok);
     ok ||= equivalent;
@@ -834,6 +851,8 @@ function confirmPanel(title,action,label) {
 }
 
 const pages = {
+  prepare:() => Learning.render(app.preparation.plan,app.preparation.showModel),
+  fundamentals:() => Learning.reference(app.language),
   home, welcome, courses:courseSelector, trail, session, exercise, result, microphone,
   control, apps, wizard, permission, restriction, network, diagnostics, 'offline-model':offlineModel,
   library, catalog, import:importDeck, deck:deckScreen, answers:deckAnswers,
@@ -909,6 +928,28 @@ function recordSample() {
 }
 
 const actions = {
+  'learn-back'() { back(); },
+  'learn-show'() { app.preparation.showModel=true; render({keepScroll:true}); },
+  'learn-pick'(value) {
+    if (!Learning.choose(app.preparation.plan,Number(value))) return;
+    render({keepScroll:true});
+    screen.querySelector('.learn-feedback')?.scrollIntoView({block:'nearest'});
+  },
+  'learn-next'() {
+    const preparation=app.preparation;
+    if (!Learning.next(preparation.plan)) return;
+    if (!Learning.P.complete(Learning.store,preparation.plan)) {
+      preparation.showModel=false;
+      stopAudio(); render({focusHeading:true}); return;
+    }
+    const selected=app.selectedLesson;
+    const next=Learning.pending(app.language,app.level,selected.unit,selected.index);
+    if (next) { preparation.plan=next; preparation.showModel=false; stopAudio(); render({focusHeading:true}); }
+    else startAttempt(preparation.earn);
+  },
+  'learn-audio'(text,node) {
+    Learning.play(text,node.dataset.language,status=>{ const field=screen.querySelector('.learn-audio-status'); if(field)field.textContent=status; });
+  },
   go(value) { if (value === 'home') app.origin = null; navigate(value); },
   tab(value) { if (value === 'home') app.origin = null; navigate(value,true); },
   back,
@@ -1048,6 +1089,12 @@ function playTap() {
 
 device.addEventListener('input', event => {
   const field = event.target;
+  if (field.id === 'learn-draft') {
+    const check=screen.querySelector('#learn-reviewed');
+    check.checked=false;
+    Learning.saveDraft(app.preparation.plan,field.value,false);
+    screen.querySelector('[data-action="learn-next"]').disabled=true;
+  }
   if (field.id === 'answer') {
     app.attempt.typed = field.value;
     const submit = screen.querySelector('[data-action="grade"]');
@@ -1067,6 +1114,10 @@ device.addEventListener('input', event => {
 
 device.addEventListener('change',event => {
   const field = event.target;
+  if (field.id === 'learn-reviewed') {
+    const text=screen.querySelector('#learn-draft').value;
+    screen.querySelector('[data-action="learn-next"]').disabled=!Learning.saveDraft(app.preparation.plan,text,field.checked);
+  }
   if (field.id === 'speech') { app.allowSpeech = field.checked; render({keepScroll:true}); screen.querySelector('#speech')?.focus(); }
   if (field.id === 'reduce-inside') { view.reduce = field.checked; render({keepScroll:true}); screen.querySelector('#reduce-inside')?.focus(); }
   if (field.dataset.pref) app[field.dataset.pref] = field.checked;
