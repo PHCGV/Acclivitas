@@ -1,0 +1,1024 @@
+{
+  "id": "fr-a2-u06",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Viagem e reservas",
+  "objective": "Reservar e alterar hospedagem, fazer perguntas formais com inversão, entender condições e usar o pronome y.",
+  "description": "Reservar e alterar hospedagem, fazer perguntas formais com inversão, entender condições e usar o pronome y.\nJe voudrais réserver une chambre pour deux nuits, du 4 au 6 mai. Perguntas formais: avez-vous… ?, est-il possible de… ? Y substitui um lugar (j'y vais, j'y suis allé). Condições: à partir de, avant, compris, en supplément, complet. Hotéis, datas e preços são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u06"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u06:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Viagem e reservas",
+        "summary": "Reservar e alterar hospedagem, fazer perguntas formais com inversão, entender condições e usar o pronome y.",
+        "notes": [
+          "Je voudrais réserver + o quê + pour + duração. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u06:fr-a2-u06:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u06:fr-a2-u06:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Je voudrais réserver + o quê + pour + duração. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído.",
+            "examples": [
+              [
+                "Je voudrais réserver une chambre pour deux nuits.",
+                "Telefonema para um hotel"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Telefonema para um hotel\nJe voudrais une chambre ____ deux personnes.",
+              "options": [
+                "pour",
+                "pendant",
+                "dans",
+                "en"
+              ],
+              "answer": "pour",
+              "feedback": "Je voudrais une chambre pour deux personnes.\nUne chambre pour deux personnes = um quarto para duas pessoas. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7ebcd2b5e266a392c0d10c0e37647b2fd2a8917a453fbd9dba964c7a16116f77"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u06-l1-01",
+          "kind": "CHOICE",
+          "context": "Telefonema para um hotel",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nBonjour, je voudrais réserver une chambre double pour trois nuits, du 12 au 15 août. Le petit-déjeuner est-il compris ?\nQuantas noites a pessoa quer reservar?",
+          "reference": "Três",
+          "accepted": [
+            "Três"
+          ],
+          "options": [
+            "Duas",
+            "Três",
+            "Quatro",
+            "Quinze"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pour trois nuits, du 12 au 15 août = três noites, de 12 a 15 de agosto. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l1-02",
+          "kind": "LISTEN",
+          "context": "Telefonema para um hotel",
+          "locale": "fr-FR",
+          "prompt": "Situação: Telefonema para um hotel. Ouça. O que o recepcionista diz?",
+          "reference": "Désolé, l'hôtel est complet ce week-end.",
+          "speakText": "Désolé, l'hôtel est complet ce week-end.",
+          "accepted": [
+            "O hotel está lotado."
+          ],
+          "options": [
+            "O hotel está lotado.",
+            "O hotel está fechado.",
+            "O quarto é caro.",
+            "Há quartos livres."
+          ],
+          "correctIndex": 0,
+          "explanation": "Complet = lotado, sem vagas. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l1-03",
+          "kind": "GAP",
+          "context": "Telefonema para um hotel",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: pour · pendant · dans · en\nJe voudrais une chambre ____ deux personnes.",
+          "reference": "Je voudrais une chambre pour deux personnes.",
+          "accepted": [
+            "pour"
+          ],
+          "explanation": "Une chambre pour deux personnes = um quarto para duas pessoas. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l1-04",
+          "kind": "TEXT",
+          "context": "Telefonema para um hotel",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBonjour, je voudrais réserver une chambre double pour trois nuits, du 12 au 15 août. Le petit-déjeuner est-il compris ?\nQue tipo de quarto a pessoa pede? Copie com o artigo.",
+          "reference": "une chambre double",
+          "accepted": [
+            "une chambre double"
+          ],
+          "explanation": "Une chambre double = quarto duplo ou de casal. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l1-05",
+          "kind": "SPEAK",
+          "context": "Telefonema para um hotel",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais réserver une chambre pour deux nuits.",
+          "reference": "Je voudrais réserver une chambre pour deux nuits.",
+          "speakText": "Je voudrais réserver une chambre pour deux nuits.",
+          "accepted": [
+            "Je voudrais réserver une chambre pour deux nuits."
+          ],
+          "explanation": "Je voudrais réserver + o quê + pour + duração. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u06:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Viagem e reservas",
+        "summary": "Reservar e alterar hospedagem, fazer perguntas formais com inversão, entender condições e usar o pronome y.",
+        "notes": [
+          "Inversão verbo-sujeito com hífen: avez-vous. Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u06:fr-a2-u06:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u06:fr-a2-u06:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Inversão verbo-sujeito com hífen: avez-vous. Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement.",
+            "examples": [
+              [
+                "Avez-vous une chambre avec vue sur la mer ?",
+                "E-mail para um albergue"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: E-mail para um albergue\n____-vous une chambre libre pour ce soir ?",
+              "options": [
+                "Avez",
+                "Ai",
+                "Ont",
+                "Avons"
+              ],
+              "answer": "Avez",
+              "feedback": "Avez-vous une chambre libre pour ce soir ?\nInversão com vous: avez-vous… ? = os senhores têm…? Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "76ae2866f9e2530d997bbc9d9bdd27a487b86472e2bfe7a8942b7974d4b894e4"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u06-l2-01",
+          "kind": "CHOICE",
+          "context": "E-mail para um albergue",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nMadame, Monsieur, avez-vous un parking ? Les animaux sont-ils acceptés ? À quelle heure peut-on arriver ? Cordialement, Paulo Lima.\nO que Paulo NÃO pergunta?",
+          "reference": "Quanto custa a diária",
+          "accepted": [
+            "Quanto custa a diária"
+          ],
+          "options": [
+            "Quanto custa a diária",
+            "Se há estacionamento",
+            "Se aceitam animais",
+            "A que horas pode chegar"
+          ],
+          "correctIndex": 0,
+          "explanation": "Paulo pergunta sobre estacionamento, animais e horário; o preço não aparece. Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l2-02",
+          "kind": "LISTEN",
+          "context": "E-mail para um albergue",
+          "locale": "fr-FR",
+          "prompt": "Situação: E-mail para um albergue. Ouça. O que a pessoa pede?",
+          "reference": "Pouvez-vous me confirmer la réservation par e-mail ?",
+          "speakText": "Pouvez-vous me confirmer la réservation par e-mail ?",
+          "accepted": [
+            "Confirmação por e-mail."
+          ],
+          "options": [
+            "Um quarto maior.",
+            "Um desconto.",
+            "Cancelamento da reserva.",
+            "Confirmação por e-mail."
+          ],
+          "correctIndex": 3,
+          "explanation": "Pouvez-vous me confirmer… ? = pode me confirmar…? (inversão formal). Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l2-03",
+          "kind": "GAP",
+          "context": "E-mail para um albergue",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Ai · Ont · Avons · Avez\n____-vous une chambre libre pour ce soir ?",
+          "reference": "Avez-vous une chambre libre pour ce soir ?",
+          "accepted": [
+            "Avez"
+          ],
+          "explanation": "Inversão com vous: avez-vous… ? = os senhores têm…? Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l2-04",
+          "kind": "TEXT",
+          "context": "E-mail para um albergue",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMadame, Monsieur, avez-vous un parking ? Les animaux sont-ils acceptés ? À quelle heure peut-on arriver ? Cordialement, Paulo Lima.\nComo Paulo encerra o e-mail? Copie a fórmula.",
+          "reference": "Cordialement",
+          "accepted": [
+            "Cordialement"
+          ],
+          "explanation": "Cordialement é um fecho comum em e-mails formais. Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l2-05",
+          "kind": "SPEAK",
+          "context": "E-mail para um albergue",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nAvez-vous une chambre avec vue sur la mer ?",
+          "reference": "Avez-vous une chambre avec vue sur la mer ?",
+          "speakText": "Avez-vous une chambre avec vue sur la mer ?",
+          "accepted": [
+            "Avez-vous une chambre avec vue sur la mer ?",
+            "Avez-vous une chambre avec vue sur la mer?"
+          ],
+          "explanation": "Inversão verbo-sujeito com hífen: avez-vous. Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u06:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Viagem e reservas",
+        "summary": "Reservar e alterar hospedagem, fazer perguntas formais com inversão, entender condições e usar o pronome y.",
+        "notes": [
+          "Y = lá (lugar já mencionado), antes do verbo. Y substitui um lugar introduzido por à, en, dans ou chez: j'y vais = vou lá. Fica antes do verbo ou do auxiliar: j'y suis allé."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u06:fr-a2-u06:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u06:fr-a2-u06:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Y = lá (lugar já mencionado), antes do verbo. Y substitui um lugar introduzido por à, en, dans ou chez: j'y vais = vou lá. Fica antes do verbo ou do auxiliar: j'y suis allé.",
+            "examples": [
+              [
+                "J'y vais en train demain.",
+                "Conversa sobre destinos de viagem"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa sobre destinos de viagem\nTu vas à la plage ? — Oui, j'____ vais cet après-midi.",
+              "options": [
+                "y",
+                "lui",
+                "le",
+                "en"
+              ],
+              "answer": "y",
+              "feedback": "Tu vas à la plage ? — Oui, j'y vais cet après-midi.\nY substitui à + lugar: aller à la plage → j'y vais. Y substitui um lugar introduzido por à, en, dans ou chez: j'y vais = vou lá. Fica antes do verbo ou do auxiliar: j'y suis allé."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "cb323c497f11a27e82a71f491fed37d560f49c5a9e3ee90dc350338f0301a003"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u06-l3-01",
+          "kind": "CHOICE",
+          "context": "Conversa sobre destinos de viagem",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nTu connais Annecy ? — Oui, j'y suis allé l'été dernier. On y fait du kayak sur le lac, c'est magnifique.\nQue atividade se faz em Annecy?",
+          "reference": "Caiaque no lago",
+          "accepted": [
+            "Caiaque no lago"
+          ],
+          "options": [
+            "Caiaque no lago",
+            "Esqui",
+            "Escalada",
+            "Mergulho"
+          ],
+          "correctIndex": 0,
+          "explanation": "On y fait du kayak sur le lac = lá se pratica caiaque no lago. Y substitui um lugar introduzido por à, en, dans ou chez: j'y vais = vou lá. Fica antes do verbo ou do auxiliar: j'y suis allé.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l3-02",
+          "kind": "LISTEN",
+          "context": "Conversa sobre destinos de viagem",
+          "locale": "fr-FR",
+          "prompt": "Situação: Conversa sobre destinos de viagem. Ouça. Quando vão ao museu?",
+          "reference": "Le musée ? Nous y allons demain.",
+          "speakText": "Le musée ? Nous y allons demain.",
+          "accepted": [
+            "Amanhã."
+          ],
+          "options": [
+            "Já foram.",
+            "Não vão.",
+            "Amanhã.",
+            "Hoje."
+          ],
+          "correctIndex": 2,
+          "explanation": "Nous y allons = vamos lá; y retoma le musée. Y substitui um lugar introduzido por à, en, dans ou chez: j'y vais = vou lá. Fica antes do verbo ou do auxiliar: j'y suis allé.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l3-03",
+          "kind": "GAP",
+          "context": "Conversa sobre destinos de viagem",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: y · lui · le · en\nTu vas à la plage ? — Oui, j'____ vais cet après-midi.",
+          "reference": "Tu vas à la plage ? — Oui, j'y vais cet après-midi.",
+          "accepted": [
+            "y"
+          ],
+          "explanation": "Y substitui à + lugar: aller à la plage → j'y vais. Y substitui um lugar introduzido por à, en, dans ou chez: j'y vais = vou lá. Fica antes do verbo ou do auxiliar: j'y suis allé.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l3-04",
+          "kind": "TEXT",
+          "context": "Conversa sobre destinos de viagem",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nTu connais Annecy ? — Oui, j'y suis allé l'été dernier. On y fait du kayak sur le lac, c'est magnifique.\nQuando a pessoa foi a Annecy? Copie em francês.",
+          "reference": "l'été dernier",
+          "accepted": [
+            "l'été dernier"
+          ],
+          "explanation": "J'y suis allé l'été dernier = fui lá no verão passado. Y substitui um lugar introduzido por à, en, dans ou chez: j'y vais = vou lá. Fica antes do verbo ou do auxiliar: j'y suis allé.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l3-05",
+          "kind": "SPEAK",
+          "context": "Conversa sobre destinos de viagem",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJ'y vais en train demain.",
+          "reference": "J'y vais en train demain.",
+          "speakText": "J'y vais en train demain.",
+          "accepted": [
+            "J'y vais en train demain."
+          ],
+          "explanation": "Y = lá (lugar já mencionado), antes do verbo. Y substitui um lugar introduzido por à, en, dans ou chez: j'y vais = vou lá. Fica antes do verbo ou do auxiliar: j'y suis allé.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u06:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Viagem e reservas",
+        "summary": "Reservar e alterar hospedagem, fazer perguntas formais com inversão, entender condições e usar o pronome y.",
+        "notes": [
+          "Compris = incluído; pergunta típica na recepção. Condições: à partir de, avant, disponible, en supplément (pago à parte), gratuit (grátis), compris (incluído)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u06:fr-a2-u06:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u06:fr-a2-u06:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Compris = incluído; pergunta típica na recepção. Condições: à partir de, avant, disponible, en supplément (pago à parte), gratuit (grátis), compris (incluído).",
+            "examples": [
+              [
+                "Le petit-déjeuner est compris dans le prix ?",
+                "Regulamento afixado no hotel"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Regulamento afixado no hotel\nLa chambre est disponible à ____ de quatorze heures.",
+              "options": [
+                "partir",
+                "part",
+                "partie",
+                "partant"
+              ],
+              "answer": "partir",
+              "feedback": "La chambre est disponible à partir de quatorze heures.\nÀ partir de = a partir de; é uma expressão fixa. Condições: à partir de, avant, disponible, en supplément (pago à parte), gratuit (grátis), compris (incluído)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b99b2831944dc890febe269b30659469a2c870166fb825680a31bd0bfaba2e55"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u06-l4-01",
+          "kind": "CHOICE",
+          "context": "Regulamento afixado no hotel",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLes chambres sont disponibles à partir de 14 h et doivent être libérées avant 11 h. Le petit-déjeuner est servi de 7 h à 10 h, en supplément.\nAté que horas é preciso deixar o quarto?",
+          "reference": "Antes das 11h",
+          "accepted": [
+            "Antes das 11h"
+          ],
+          "options": [
+            "A partir das 14h",
+            "Antes das 11h",
+            "Antes das 7h",
+            "Até as 10h"
+          ],
+          "correctIndex": 1,
+          "explanation": "Doivent être libérées avant 11 h = devem ser liberados antes das 11h. Condições: à partir de, avant, disponible, en supplément (pago à parte), gratuit (grátis), compris (incluído).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l4-02",
+          "kind": "LISTEN",
+          "context": "Regulamento afixado no hotel",
+          "locale": "fr-FR",
+          "prompt": "Situação: Regulamento afixado no hotel. Ouça. O que se diz sobre o wifi?",
+          "reference": "Le wifi est gratuit dans tout l'hôtel.",
+          "speakText": "Le wifi est gratuit dans tout l'hôtel.",
+          "accepted": [
+            "É gratuito em todo o hotel."
+          ],
+          "options": [
+            "Só funciona na recepção.",
+            "É pago.",
+            "Não há wifi.",
+            "É gratuito em todo o hotel."
+          ],
+          "correctIndex": 3,
+          "explanation": "Gratuit = grátis; dans tout l'hôtel = em todo o hotel. Condições: à partir de, avant, disponible, en supplément (pago à parte), gratuit (grátis), compris (incluído).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l4-03",
+          "kind": "GAP",
+          "context": "Regulamento afixado no hotel",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: part · partie · partant · partir\nLa chambre est disponible à ____ de quatorze heures.",
+          "reference": "La chambre est disponible à partir de quatorze heures.",
+          "accepted": [
+            "partir"
+          ],
+          "explanation": "À partir de = a partir de; é uma expressão fixa. Condições: à partir de, avant, disponible, en supplément (pago à parte), gratuit (grátis), compris (incluído).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l4-04",
+          "kind": "TEXT",
+          "context": "Regulamento afixado no hotel",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLes chambres sont disponibles à partir de 14 h et doivent être libérées avant 11 h. Le petit-déjeuner est servi de 7 h à 10 h, en supplément.\nO café da manhã está incluído? Copie a expressão que responde.",
+          "reference": "en supplément",
+          "accepted": [
+            "en supplément"
+          ],
+          "explanation": "En supplément = cobrado à parte; portanto não está incluído. Condições: à partir de, avant, disponible, en supplément (pago à parte), gratuit (grátis), compris (incluído).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-l4-05",
+          "kind": "SPEAK",
+          "context": "Regulamento afixado no hotel",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nLe petit-déjeuner est compris dans le prix ?",
+          "reference": "Le petit-déjeuner est compris dans le prix ?",
+          "speakText": "Le petit-déjeuner est compris dans le prix ?",
+          "accepted": [
+            "Le petit-déjeuner est compris dans le prix ?",
+            "Le petit-déjeuner est compris dans le prix?"
+          ],
+          "explanation": "Compris = incluído; pergunta típica na recepção. Condições: à partir de, avant, disponible, en supplément (pago à parte), gratuit (grátis), compris (incluído).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u06:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u06:fr-a2-u06:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u06:fr-a2-u06:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Je voudrais réserver + o quê + pour + duração. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído.",
+            "examples": [
+              [
+                "Je voudrais réserver une chambre pour deux nuits.",
+                "Telefonema para um hotel"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Telefonema para um hotel\nJe voudrais une chambre ____ deux personnes.",
+              "options": [
+                "pour",
+                "pendant",
+                "dans",
+                "en"
+              ],
+              "answer": "pour",
+              "feedback": "Je voudrais une chambre pour deux personnes.\nUne chambre pour deux personnes = um quarto para duas pessoas. Reservas: réserver une chambre simple ou double pour + número de noites, du … au … (datas); complet = lotado; compris = incluído."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A2:fr-a2-u06:fr-a2-u06:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Inversão verbo-sujeito com hífen: avez-vous. Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement.",
+            "examples": [
+              [
+                "Avez-vous une chambre avec vue sur la mer ?",
+                "E-mail para um albergue"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: E-mail para um albergue\n____-vous une chambre libre pour ce soir ?",
+              "options": [
+                "Avez",
+                "Ai",
+                "Ont",
+                "Avons"
+              ],
+              "answer": "Avez",
+              "feedback": "Avez-vous une chambre libre pour ce soir ?\nInversão com vous: avez-vous… ? = os senhores têm…? Em textos formais pergunta-se com inversão: avez-vous… ?, pouvez-vous… ?; com sujeito nome: les animaux sont-ils acceptés ? Fecho: Cordialement."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "74d32b60058283c36e8e7ff028be566c2815ae04902004778b5e5ebd7cb89f44"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u06-cp-01",
+          "kind": "CHOICE",
+          "context": "Alteração de reserva por telefone",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nBonjour, j'ai réservé une chambre du 3 au 5 juin, mais j'arriverai un jour plus tard. Est-il possible de garder la chambre jusqu'au 6 ?\nO que a pessoa quer mudar?",
+          "reference": "Chegar um dia depois e ficar até o dia 6",
+          "accepted": [
+            "Chegar um dia depois e ficar até o dia 6"
+          ],
+          "options": [
+            "Cancelar a reserva",
+            "Chegar um dia depois e ficar até o dia 6",
+            "Trocar de quarto",
+            "Chegar um dia antes"
+          ],
+          "correctIndex": 1,
+          "explanation": "J'arriverai un jour plus tard e garder la chambre jusqu'au 6: chegar um dia depois e ficar até o dia 6. Retomada: datas com du … au …, perguntas formais com inversão (est-il possible de… ?) e futuro para avisar mudanças.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-cp-02",
+          "kind": "LISTEN",
+          "context": "Alteração de reserva por telefone",
+          "locale": "fr-FR",
+          "prompt": "Situação: Alteração de reserva por telefone. Ouça. O que o recepcionista fez?",
+          "reference": "Pas de problème, j'ai modifié votre réservation.",
+          "speakText": "Pas de problème, j'ai modifié votre réservation.",
+          "accepted": [
+            "Alterou a reserva."
+          ],
+          "options": [
+            "Alterou a reserva.",
+            "Cancelou a reserva.",
+            "Recusou o pedido.",
+            "Pediu um documento."
+          ],
+          "correctIndex": 0,
+          "explanation": "J'ai modifié votre réservation = alterei sua reserva. Retomada: datas com du … au …, perguntas formais com inversão (est-il possible de… ?) e futuro para avisar mudanças.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-cp-03",
+          "kind": "GAP",
+          "context": "Alteração de reserva por telefone",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Sont · Es · Est · Être\n____-il possible d'avoir une chambre calme ?",
+          "reference": "Est-il possible d'avoir une chambre calme ?",
+          "accepted": [
+            "Est"
+          ],
+          "explanation": "Est-il possible de… ? = é possível…?; il pede est. Retomada: datas com du … au …, perguntas formais com inversão (est-il possible de… ?) e futuro para avisar mudanças.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-cp-04",
+          "kind": "TEXT",
+          "context": "Alteração de reserva por telefone",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBonjour, j'ai réservé une chambre du 3 au 5 juin, mais j'arriverai un jour plus tard. Est-il possible de garder la chambre jusqu'au 6 ?\nQuais eram as datas da reserva original? Copie em francês.",
+          "reference": "du 3 au 5 juin",
+          "accepted": [
+            "du 3 au 5 juin"
+          ],
+          "explanation": "Du 3 au 5 juin = de 3 a 5 de junho. Retomada: datas com du … au …, perguntas formais com inversão (est-il possible de… ?) e futuro para avisar mudanças.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u06-cp-05",
+          "kind": "SPEAK",
+          "context": "Alteração de reserva por telefone",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nEst-il possible de changer la date de ma réservation ?",
+          "reference": "Est-il possible de changer la date de ma réservation ?",
+          "speakText": "Est-il possible de changer la date de ma réservation ?",
+          "accepted": [
+            "Est-il possible de changer la date de ma réservation ?",
+            "Est-il possible de changer la date de ma réservation?"
+          ],
+          "explanation": "Est-il possible de + infinitivo ? (registro formal). Retomada: datas com du … au …, perguntas formais com inversão (est-il possible de… ?) e futuro para avisar mudanças.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Viagem e reservas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

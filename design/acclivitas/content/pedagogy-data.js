@@ -224,27 +224,35 @@
   // A entrada não presume que o aluno conheça a escrita ou o que as expressões significam.
   // Estes exemplos são autorais; as referências metodológicas ficam em PEDAGOGIA.md.
   const firstWords = {
-    en: ['Hello', 'olá', 'My name is Maya.', 'Meu nome é Maya.', 'My name is', 'meu nome é'],
+    en: ['Hello', 'olá', 'My name is Maya.', 'Meu nome é Maya.', 'My name is', 'meu nome é', 'Maya'],
     es: ['Hola', 'olá', 'Me llamo Ana.', 'Eu me chamo Ana.', 'Me llamo', 'eu me chamo'],
     fr: ['Bonjour', 'olá, bom dia', "Je m’appelle Ana.", 'Eu me chamo Ana.', 'Je m’appelle', 'eu me chamo'],
     it: ['Ciao', 'oi, tchau em situações informais', 'Mi chiamo Ana.', 'Eu me chamo Ana.', 'Mi chiamo', 'eu me chamo'],
     de: ['Hallo', 'olá', 'Ich heiße Ana.', 'Eu me chamo Ana.', 'Ich heiße', 'eu me chamo'],
   };
-  for (const [lang, [word, meaning, sentence, translation, expression, expressionMeaning]] of Object.entries(firstWords)) {
+  const firstUses = {
+    en: {title:'Cumprimente com Hello',other:['Hi','oi, mais informal'],greeting:'Use Hello para cumprimentar alguém ao chegar ou começar uma conversa. Hi é uma alternativa mais informal.',intro:'My name is significa “meu nome é”. My quer dizer “meu/minha”, name é “nome” e is é “é”. Use My name is seguido do seu nome: My name is Maya.'},
+    es: {title:'Cumprimente com Hola',other:['Buenos días','bom dia'],greeting:'Use Hola para cumprimentar alguém ao chegar ou começar uma conversa. Pela manhã, você também pode dizer Buenos días.',intro:'Me llamo significa “eu me chamo”. Use Me llamo seguido do seu nome: Me llamo Ana. Me se refere à própria pessoa; a expressão completa serve para dizer como você se chama.'},
+    fr: {title:'Cumprimente com Bonjour',other:['Salut','oi, informal'],greeting:'Use Bonjour para cumprimentar durante o dia. Salut é uma opção informal entre amigos e pessoas próximas.',intro:'Je m’appelle significa “eu me chamo”. Je é “eu” e m’appelle, com Je, diz “me chamo”. Use a expressão seguida do nome: Je m’appelle Ana.'},
+    it: {title:'Cumprimente com Ciao',other:['Buongiorno','bom dia, cumprimento mais formal'],greeting:'Use Ciao para dizer “oi” ou “tchau” a amigos e pessoas próximas. Para cumprimentar com mais formalidade durante o dia, use Buongiorno.',intro:'Mi chiamo significa “eu me chamo”. Use Mi chiamo seguido do seu nome: Mi chiamo Ana. Mi se refere à própria pessoa; a expressão completa apresenta seu nome.'},
+    de: {title:'Cumprimente com Hallo',other:['Guten Tag','bom dia/boa tarde, cumprimento mais formal'],greeting:'Use Hallo para dizer “olá” ao encontrar alguém. Guten Tag é uma alternativa mais formal durante o dia.',intro:'Ich heiße significa “eu me chamo”. Ich é “eu”; heiße informa como essa pessoa se chama. Use a expressão seguida do nome: Ich heiße Ana.'},
+  };
+  for (const [lang, [word, meaning, sentence, translation, expression, expressionMeaning, name = 'Ana']] of Object.entries(firstWords)) {
+    const use=firstUses[lang];
     foundations[lang].unshift(
-      card('De uma palavra ao significado', [[word, meaning], [expression, expressionMeaning]],
-        'Uma palavra é uma unidade com significado. Uma expressão junta palavras que usamos com uma intenção. Primeiro veja o significado; depois use a expressão em uma situação real.',
+      card(use.title, [[word, meaning], use.other],
+        use.greeting,
         q('O que ' + word + ' comunica neste exemplo?', meaning, ['um número', 'um pedido de desculpas'], word + ' é usado como cumprimento aqui.'),
         q('Você acabou de encontrar alguém. Qual expressão abre a conversa?', word, ['42', 'Ana'], 'Use o cumprimento que acabou de aprender.')),
-      card('Junte palavras para se apresentar', [[expression, expressionMeaning], ['Ana', 'nome da pessoa'], [sentence, translation]],
-        'Uma frase comunica uma ideia. Nesta apresentação, a expressão vem antes do nome. Ana é um nome de exemplo: você pode trocá-lo pelo seu. Não traduza cada letra: observe os grupos de palavras e o que fazem juntos.',
-        q('Na frase ' + sentence + ', qual é o nome da pessoa?', 'Ana', [word, expression], 'O nome vem depois da expressão de apresentação.'),
-        q('Qual expressão você usa antes do seu nome?', expression, [word, 'Ana'], expression + ' significa “' + expressionMeaning + '”.')),
+      card('Diga seu nome', [[expression, expressionMeaning], [sentence, translation]],
+        use.intro,
+        q('Na frase ' + sentence + ', qual é o nome da pessoa?', name, [word, expression], 'Nesta frase, o nome é ' + name + '. Ele vem depois da expressão de apresentação.'),
+        q('Qual expressão você usa antes do seu nome?', expression, [word, name], expression + ' significa “' + expressionMeaning + '”.')),
     );
   }
   foundations.ja.unshift(card('Antes de ler: as três escritas',
     [['あ', 'hiragana: sinal para a unidade rítmica a', 'a'], ['ア', 'katakana: outro sinal para a', 'a'], ['本', 'kanji usado na palavra livro', 'ほん · hon']],
-    'O japonês combina hiragana, katakana e kanji. Hiragana e katakana representam unidades de som; kanji participam da escrita de palavras e carregam informação de significado. Não são desenhos para adivinhar. Vamos aprender sons, palavras e usos em passos pequenos.',
+    'あ, em hiragana, e ア, em katakana, se leem a. 本 é a palavra “livro”, lida ほん (hon) neste exemplo. Você encontrará essas três escritas ao ler japonês.',
     q('Qual destes sinais é hiragana?', 'あ', ['ア', '本'], 'あ é hiragana. ア é katakana e 本 é kanji.'),
     q('Em qual sistema está o sinal ア?', 'Katakana', ['Hiragana', 'Kanji'], 'ア pertence ao katakana; aqui representa a.')));
   foundations.ja.push(
@@ -259,12 +267,12 @@
   );
   foundations.ko.unshift(card('Antes de ler: o alfabeto hangul',
     [['ㅎ', 'uma letra consoante'], ['ㅏ', 'uma letra vogal'], ['하', 'duas letras reunidas em um bloco de sílaba', 'ha']],
-    'O coreano usa um alfabeto chamado hangul. Suas letras, chamadas jamo, se agrupam em blocos de sílabas. Um bloco não é uma palavra inteira por definição. Vamos montar um bloco, depois reconhecer palavras e só então combinar uma apresentação.',
+    'ㅎ representa a consoante h e ㅏ, a vogal a. Juntas, formam 하, lido ha. Essas letras se chamam jamo e fazem parte do hangul, o alfabeto coreano.',
     q('O que forma o bloco 하?', 'ㅎ + ㅏ', ['ㅏ + ㄴ', 'ㅇ + ㅗ'], 'A consoante ㅎ e a vogal ㅏ formam 하.'),
     q('Como se chamam as letras usadas para montar esses blocos?', 'Jamo', ['Kanji', 'Katakana'], 'Jamo são as letras do hangul.')));
   foundations.ko.push(card('Da palavra à apresentação',
     [['저', 'eu, forma modesta', 'jeo'], ['는', 'partícula que marca o tema neste exemplo', 'neun'], ['저는', 'quanto a mim, nesta apresentação', 'jeo-neun'], ['민수예요', 'sou Minsu, neste contexto', 'Min-su-ye-yo']],
-    'As letras formam blocos; os blocos formam palavras. Em 저는 민수예요, 저는 introduz quem fala e 민수 é o nome. 예요 encerra a apresentação depois deste nome, que termina em vogal. Os espaços separam grupos de palavras; a partícula 는 fica junto de 저.',
+    '저는 introduz quem fala, como “eu” nesta apresentação. 민수 é o nome Minsu. Depois desse nome, 예요 completa a apresentação: 저는 민수예요 significa “eu sou Minsu”. A partícula 는 fica junto de 저.',
     q('Na apresentação 저는 민수예요, qual é o nome?', '민수', ['저는', '는'], '민수 é Minsu. As outras partes organizam a apresentação.'),
     q('Qual frase apresenta Minsu?', '저는 민수예요.', ['감사합니다.', '안녕하세요.'], 'A primeira frase diz “eu sou Minsu”; as outras agradecem e cumprimentam.')));
 

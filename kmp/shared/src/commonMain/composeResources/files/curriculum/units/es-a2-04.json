@@ -1,0 +1,922 @@
+{
+  "id": "es-a2-04",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Fazer e responder a convites",
+  "objective": "Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+  "description": "Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.\n¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Conversation; pp. 73–74; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 5. Relacionarse socialmente; convites"
+    }
+  ],
+  "application": {
+    "prompt": "Convide alguém para uma atividade e escreva uma possível resposta. Inclua uma aceitação ou recusa cordial e um detalhe prático.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "—¿Quieres venir al cine el sábado? Podemos ver la película de las seis. —Gracias por invitarme. Sí, me gustaría ir. Nos vemos en la entrada a las cinco y media.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Fazer e responder a convites",
+        "summary": "Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-04:es-a2-04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-04:es-a2-04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "¿Quieres venir a cenar el martes?",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el jueves.\nSituação: Trabalho e colaboração\n¿____ tomar un café el jueves después del trabajo?",
+              "options": [
+                "Querés",
+                "Quieres",
+                "gustaría",
+                "Queréis"
+              ],
+              "answer": "Querés",
+              "feedback": "¿Querés tomar un café el jueves después del trabajo?\n¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6dd48dd75ac9868338ec1a18cb796854cfff9c8b7397278830ea8e79d978149a"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Quieres venir a cenar el martes?\nPara qual dia foi feito o convite?",
+          "reference": "el martes",
+          "accepted": [
+            "el martes"
+          ],
+          "options": [
+            "el martes",
+            "el miércoles",
+            "el jueves",
+            "el viernes"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-04:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Os gustaría visitar la biblioteca el miércoles?",
+          "speakText": "¿Os gustaría visitar la biblioteca el miércoles?",
+          "accepted": [
+            "Convidar alguém para uma atividade."
+          ],
+          "options": [
+            "Indicar um defeito em um serviço.",
+            "Convidar alguém para uma atividade.",
+            "Comunicar uma obrigação.",
+            "Fazer uma comparação de preços."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-04:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el jueves. Banco: Quieres · gustaría · Querés · Queréis\n¿____ tomar un café el jueves después del trabajo?",
+          "reference": "¿Querés tomar un café el jueves después del trabajo?",
+          "accepted": [
+            "Querés"
+          ],
+          "id": "course:es-a2-04:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Te gustaría caminar por el centro el viernes?\nEm qual dia seria o passeio?",
+          "reference": "el viernes",
+          "accepted": [
+            "el viernes"
+          ],
+          "id": "course:es-a2-04:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Quieres venir a cenar el martes?",
+          "reference": "¿Quieres venir a cenar el martes?",
+          "speakText": "¿Quieres venir a cenar el martes?",
+          "accepted": [
+            "¿Quieres venir a cenar el martes?"
+          ],
+          "id": "course:es-a2-04:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Fazer e responder a convites",
+        "summary": "Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-04:es-a2-04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-04:es-a2-04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "¿Os gustaría visitar la biblioteca el miércoles?",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el viernes.\nSituação: Viagem e serviços\n¿Te ____ caminar por el centro el viernes?",
+              "options": [
+                "gustaría",
+                "Quieres",
+                "Querés",
+                "Queréis"
+              ],
+              "answer": "gustaría",
+              "feedback": "¿Te gustaría caminar por el centro el viernes?\n¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8921d122cddb26cdfa16e7fbeb075cd29df9cfa4044f1da1fbd08beed187d786"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Os gustaría visitar la biblioteca el miércoles?\nEm qual dia seria a visita?",
+          "reference": "el miércoles",
+          "accepted": [
+            "el miércoles"
+          ],
+          "options": [
+            "el martes",
+            "el miércoles",
+            "el jueves",
+            "el viernes"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-04:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Querés tomar un café el jueves después del trabajo?",
+          "speakText": "¿Querés tomar un café el jueves después del trabajo?",
+          "accepted": [
+            "Convidar alguém para uma atividade."
+          ],
+          "options": [
+            "Indicar um defeito em um serviço.",
+            "Comunicar uma obrigação.",
+            "Convidar alguém para uma atividade.",
+            "Fazer uma comparação de preços."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-04:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el viernes. Banco: Quieres · gustaría · Querés · Queréis\n¿Te ____ caminar por el centro el viernes?",
+          "reference": "¿Te gustaría caminar por el centro el viernes?",
+          "accepted": [
+            "gustaría"
+          ],
+          "id": "course:es-a2-04:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Quieres venir a cenar el martes?\nPara qual dia foi feito o convite?",
+          "reference": "el martes",
+          "accepted": [
+            "el martes"
+          ],
+          "id": "course:es-a2-04:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Os gustaría visitar la biblioteca el miércoles?",
+          "reference": "¿Os gustaría visitar la biblioteca el miércoles?",
+          "speakText": "¿Os gustaría visitar la biblioteca el miércoles?",
+          "accepted": [
+            "¿Os gustaría visitar la biblioteca el miércoles?"
+          ],
+          "id": "course:es-a2-04:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Fazer e responder a convites",
+        "summary": "Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-04:es-a2-04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-04:es-a2-04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "¿Querés tomar un café el jueves después del trabajo?",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el martes.\nSituação: Conversa e convivência\n¿____ venir a cenar el martes?",
+              "options": [
+                "Quieres",
+                "gustaría",
+                "Querés",
+                "Queréis"
+              ],
+              "answer": "Quieres",
+              "feedback": "¿Quieres venir a cenar el martes?\n¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1acce15fa6a911f4332a8a6686713b170af682a40bc90181df90f2e823faff02"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Querés tomar un café el jueves después del trabajo?\nPara qual dia é o café?",
+          "reference": "el jueves",
+          "accepted": [
+            "el jueves"
+          ],
+          "options": [
+            "el martes",
+            "el miércoles",
+            "el jueves",
+            "el viernes"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-04:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Te gustaría caminar por el centro el viernes?",
+          "speakText": "¿Te gustaría caminar por el centro el viernes?",
+          "accepted": [
+            "Convidar alguém para uma atividade."
+          ],
+          "options": [
+            "Indicar um defeito em um serviço.",
+            "Comunicar uma obrigação.",
+            "Fazer uma comparação de preços.",
+            "Convidar alguém para uma atividade."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-04:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el martes. Banco: Quieres · gustaría · Querés · Queréis\n¿____ venir a cenar el martes?",
+          "reference": "¿Quieres venir a cenar el martes?",
+          "accepted": [
+            "Quieres"
+          ],
+          "id": "course:es-a2-04:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Os gustaría visitar la biblioteca el miércoles?\nEm qual dia seria a visita?",
+          "reference": "el miércoles",
+          "accepted": [
+            "el miércoles"
+          ],
+          "id": "course:es-a2-04:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Querés tomar un café el jueves después del trabajo?",
+          "reference": "¿Querés tomar un café el jueves después del trabajo?",
+          "speakText": "¿Querés tomar un café el jueves después del trabajo?",
+          "accepted": [
+            "¿Querés tomar un café el jueves después del trabajo?"
+          ],
+          "id": "course:es-a2-04:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Fazer e responder a convites",
+        "summary": "Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-04:es-a2-04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-04:es-a2-04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "¿Te gustaría caminar por el centro el viernes?",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el miércoles.\nSituação: Estudo e cultura\n¿Os ____ visitar la biblioteca el miércoles?",
+              "options": [
+                "gustaría",
+                "Quieres",
+                "Querés",
+                "Queréis"
+              ],
+              "answer": "gustaría",
+              "feedback": "¿Os gustaría visitar la biblioteca el miércoles?\n¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4a33c3193ce95b1c0893fefcf6dc91483e70c233def3635c5b19199d87694b29"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Te gustaría caminar por el centro el viernes?\nEm qual dia seria o passeio?",
+          "reference": "el viernes",
+          "accepted": [
+            "el viernes"
+          ],
+          "options": [
+            "el martes",
+            "el miércoles",
+            "el jueves",
+            "el viernes"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-04:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Quieres venir a cenar el martes?",
+          "speakText": "¿Quieres venir a cenar el martes?",
+          "accepted": [
+            "Convidar alguém para uma atividade."
+          ],
+          "options": [
+            "Convidar alguém para uma atividade.",
+            "Indicar um defeito em um serviço.",
+            "Comunicar uma obrigação.",
+            "Fazer uma comparação de preços."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-04:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el miércoles. Banco: Quieres · gustaría · Querés · Queréis\n¿Os ____ visitar la biblioteca el miércoles?",
+          "reference": "¿Os gustaría visitar la biblioteca el miércoles?",
+          "accepted": [
+            "gustaría"
+          ],
+          "id": "course:es-a2-04:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Querés tomar un café el jueves después del trabajo?\nPara qual dia é o café?",
+          "reference": "el jueves",
+          "accepted": [
+            "el jueves"
+          ],
+          "id": "course:es-a2-04:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Te gustaría caminar por el centro el viernes?",
+          "reference": "¿Te gustaría caminar por el centro el viernes?",
+          "speakText": "¿Te gustaría caminar por el centro el viernes?",
+          "accepted": [
+            "¿Te gustaría caminar por el centro el viernes?"
+          ],
+          "id": "course:es-a2-04:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-04:es-a2-04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "feb06d7f57ac27b4b53a518ae3e7aaaabbaa38fe776669223d50650d04e46b30"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Queréis participar en el taller el sábado?\nQual é o dia do encontro?",
+          "reference": "el sábado",
+          "accepted": [
+            "el sábado"
+          ],
+          "options": [
+            "el sábado",
+            "el martes",
+            "el miércoles",
+            "el jueves"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-04:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Queréis participar en el taller el sábado?",
+          "speakText": "¿Queréis participar en el taller el sábado?",
+          "accepted": [
+            "Convidar alguém para uma atividade."
+          ],
+          "options": [
+            "Indicar um defeito em um serviço.",
+            "Convidar alguém para uma atividade.",
+            "Comunicar uma obrigação.",
+            "Fazer uma comparação de preços."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-04:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el sábado. Banco: Quieres · gustaría · Querés · Queréis\n¿____ participar en el taller el sábado?",
+          "reference": "¿Queréis participar en el taller el sábado?",
+          "accepted": [
+            "Queréis"
+          ],
+          "id": "course:es-a2-04:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Queréis participar en el taller el sábado?\nQual é o dia do encontro?",
+          "reference": "el sábado",
+          "accepted": [
+            "el sábado"
+          ],
+          "id": "course:es-a2-04:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Te gustaría...? e ¿Quieres...? podem introduzir convites. Para recusar cordialmente, é possível agradecer e dar uma razão breve.\nObjetivo: Fazer e responder a convites em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Queréis participar en el taller el sábado?",
+          "reference": "¿Queréis participar en el taller el sábado?",
+          "speakText": "¿Queréis participar en el taller el sábado?",
+          "accepted": [
+            "¿Queréis participar en el taller el sábado?"
+          ],
+          "id": "course:es-a2-04:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Fazer e responder a convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

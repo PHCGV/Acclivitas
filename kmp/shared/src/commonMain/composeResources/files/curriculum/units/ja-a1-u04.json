@@ -1,0 +1,981 @@
+{
+  "id": "ja-a1-u04",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A1",
+  "title": "Casa, cômodos e onde ficam as coisas",
+  "objective": "Descrever uma moradia, dizer o que existe e onde ficam objetos e animais, e informar o que não funciona.",
+  "description": "Descrever uma moradia, dizer o que existe e onde ficam objetos e animais, e informar o que não funciona.\nPara indicar existência, use あります com coisas e plantas; います com pessoas e animais. Plantas são vivas, mas usam あります. Lugar + に + あります/います diz onde está: つくえの上にあります. AのB = o B de A: ソファの下 (embaixo do sofá). Palavras de posição: 上 (うえ, em cima), 下 (した, embaixo), 中 (なか, dentro), よこ (ao lado), まえ (na frente). も substitui が ou は com o sentido de também. Coisas se contam com ひとつ, ふたつ, みっつ. Para um defeito: 〜がでません (não sai), 〜がつきません (não acende/não liga). Andares: 1かい (いっかい, térreo), 2かい (にかい, piso imediatamente acima do térreo). Romaji de apoio: 上 ue, 下 shita, 中 naka.\nAplicação aberta (reflexão, sem correção automática): Descreva em japonês, só para você, três objetos do lugar onde está agora e onde ficam.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a1-u04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e onde ficam as coisas",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam objetos e animais, e informar o que não funciona.",
+        "notes": [
+          "この + lugar + は + adjetivo + です descreve o espaço que se vê. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u04:ja-a1-u04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u04:ja-a1-u04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "この + lugar + は + adjetivo + です descreve o espaço que se vê. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande.",
+            "examples": [
+              [
+                "このへやはひろいです。",
+                "Visita a um apartamento para alugar em Chiba"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Visita a um apartamento para alugar em Chiba\nベランダ____あります。でも、エレベーターはありません。",
+              "options": [
+                "も",
+                "で",
+                "を",
+                "へ"
+              ],
+              "answer": "も",
+              "feedback": "ベランダもあります。でも、エレベーターはありません。\nA varanda é mais uma coisa boa da casa; も acrescenta com o sentido de também. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8bfbcbd70a50a8a2502591213ae293d425e0fc07359caa5f286401cb5ddada9e"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u04-l1-01",
+          "kind": "CHOICE",
+          "context": "Visita a um apartamento para alugar em Chiba",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nこのへやはひろいです。まどがおおきいです。ベランダもあります。でも、エレベーターはありません。\nO que falta no prédio?",
+          "reference": "Elevador",
+          "accepted": [
+            "Elevador"
+          ],
+          "options": [
+            "Elevador",
+            "Espaço no quarto",
+            "Janela grande",
+            "Varanda"
+          ],
+          "correctIndex": 0,
+          "explanation": "でも、エレベーターはありません: não há elevador. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l1-02",
+          "kind": "LISTEN",
+          "context": "Visita a um apartamento para alugar em Chiba",
+          "locale": "ja-JP",
+          "prompt": "Situação: Visita a um apartamento para alugar em Chiba. Ouça. O que é espaçoso?",
+          "reference": "だいどころはせまいですが、おふろはひろいです。",
+          "speakText": "だいどころはせまいですが、おふろはひろいです。",
+          "accepted": [
+            "O banheiro com banheira"
+          ],
+          "options": [
+            "A cozinha",
+            "O banheiro com banheira",
+            "O quarto",
+            "A sala"
+          ],
+          "correctIndex": 1,
+          "explanation": "だいどころ (cozinha) é せまい, apertada; おふろ é ひろい, espaçosa. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l1-03",
+          "kind": "GAP",
+          "context": "Visita a um apartamento para alugar em Chiba",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: で · を · も · へ\nベランダ____あります。でも、エレベーターはありません。",
+          "reference": "ベランダもあります。でも、エレベーターはありません。",
+          "accepted": [
+            "も"
+          ],
+          "explanation": "A varanda é mais uma coisa boa da casa; も acrescenta com o sentido de também. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande.",
+          "helpPt": "Escolha a partícula que acrescenta mais um item, como também.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l1-04",
+          "kind": "TEXT",
+          "context": "Visita a um apartamento para alugar em Chiba",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nこのへやはひろいです。まどがおおきいです。ベランダもあります。でも、エレベーターはありません。\nCopie a frase sobre a janela.",
+          "reference": "まどがおおきいです",
+          "accepted": [
+            "まどがおおきいです"
+          ],
+          "explanation": "まどがおおきいです é a segunda frase: a janela é grande. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l1-05",
+          "kind": "SPEAK",
+          "context": "Visita a um apartamento para alugar em Chiba",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nこのへやはひろいです。",
+          "reference": "このへやはひろいです。",
+          "speakText": "このへやはひろいです。",
+          "accepted": [
+            "このへやはひろいです。"
+          ],
+          "explanation": "この + lugar + は + adjetivo + です descreve o espaço que se vê. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e onde ficam as coisas",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam objetos e animais, e informar o que não funciona.",
+        "notes": [
+          "Objeto + は + lugar + にあります responde onde algo está. AのB + に + あります/います diz onde algo está. Para o gato, ser vivo, usa-se います. Também se pode dizer só lugar + です: めがねはテレビのよこです."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u04:ja-a1-u04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u04:ja-a1-u04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Objeto + は + lugar + にあります responde onde algo está. AのB + に + あります/います diz onde algo está. Para o gato, ser vivo, usa-se います. Também se pode dizer só lugar + です: めがねはテレビのよこです.",
+            "examples": [
+              [
+                "かぎはつくえの上にあります。",
+                "Mensagem para um colega de casa em Yokohama"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem para um colega de casa em Yokohama\nねこはソファの下に____。",
+              "options": [
+                "います",
+                "ありません",
+                "です",
+                "あります"
+              ],
+              "answer": "います",
+              "feedback": "ねこはソファの下にいます。\nO gato é um ser vivo e o texto diz onde ele está: います. AのB + に + あります/います diz onde algo está. Para o gato, ser vivo, usa-se います. Também se pode dizer só lugar + です: めがねはテレビのよこです."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "75ae6d9434fa1d6bc60383141841588b07b0fe405f391f2689840d78d11db295"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u04-l2-01",
+          "kind": "CHOICE",
+          "context": "Mensagem para um colega de casa em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nかぎはつくえの上にあります。めがねはテレビのよこです。ねこはソファの下にいます。\nOnde está o gato?",
+          "reference": "Embaixo do sofá",
+          "accepted": [
+            "Embaixo do sofá"
+          ],
+          "options": [
+            "Dentro da bolsa",
+            "Embaixo do sofá",
+            "Em cima da mesa",
+            "Ao lado da televisão"
+          ],
+          "correctIndex": 1,
+          "explanation": "ねこはソファの下にいます: o gato está embaixo do sofá. AのB + に + あります/います diz onde algo está. Para o gato, ser vivo, usa-se います. Também se pode dizer só lugar + です: めがねはテレビのよこです.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l2-02",
+          "kind": "LISTEN",
+          "context": "Mensagem para um colega de casa em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mensagem para um colega de casa em Yokohama. Ouça. Onde está a carteira?",
+          "reference": "さいふはかばんの中にあります。",
+          "speakText": "さいふはかばんの中にあります。",
+          "accepted": [
+            "Dentro da bolsa"
+          ],
+          "options": [
+            "Embaixo da mesa",
+            "Ao lado da bolsa",
+            "Em cima da bolsa",
+            "Dentro da bolsa"
+          ],
+          "correctIndex": 3,
+          "explanation": "かばんの中 = dentro da bolsa; さいふ é carteira. AのB + に + あります/います diz onde algo está. Para o gato, ser vivo, usa-se います. Também se pode dizer só lugar + です: めがねはテレビのよこです.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l2-03",
+          "kind": "GAP",
+          "context": "Mensagem para um colega de casa em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: います · ありません · です · あります\nねこはソファの下に____。",
+          "reference": "ねこはソファの下にいます。",
+          "accepted": [
+            "います"
+          ],
+          "explanation": "O gato é um ser vivo e o texto diz onde ele está: います. AのB + に + あります/います diz onde algo está. Para o gato, ser vivo, usa-se います. Também se pode dizer só lugar + です: めがねはテレビのよこです.",
+          "helpPt": "O gato é um ser vivo; escolha o verbo de existência certo.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l2-04",
+          "kind": "TEXT",
+          "context": "Mensagem para um colega de casa em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nかぎはつくえの上にあります。めがねはテレビのよこです。ねこはソファの下にいます。\nCopie o trecho entre かぎは e にあります, sem incluir essas partes.",
+          "reference": "つくえの上",
+          "accepted": [
+            "つくえの上"
+          ],
+          "explanation": "かぎはつくえの上にあります: o lugar é つくえの上. AのB + に + あります/います diz onde algo está. Para o gato, ser vivo, usa-se います. Também se pode dizer só lugar + です: めがねはテレビのよこです.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l2-05",
+          "kind": "SPEAK",
+          "context": "Mensagem para um colega de casa em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nかぎはつくえの上にあります。",
+          "reference": "かぎはつくえの上にあります。",
+          "speakText": "かぎはつくえの上にあります。",
+          "accepted": [
+            "かぎはつくえの上にあります。"
+          ],
+          "explanation": "Objeto + は + lugar + にあります responde onde algo está. AのB + に + あります/います diz onde algo está. Para o gato, ser vivo, usa-se います. Também se pode dizer só lugar + です: めがねはテレビのよこです.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e onde ficam as coisas",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam objetos e animais, e informar o que não funciona.",
+        "notes": [
+          "Coisa + が + quantidade + あります informa quantos objetos há. ひとつ, ふたつ e みっつ contam objetos em geral. A ordem usual é coisa + が + quantidade + あります."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u04:ja-a1-u04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u04:ja-a1-u04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Coisa + が + quantidade + あります informa quantos objetos há. ひとつ, ふたつ e みっつ contam objetos em geral. A ordem usual é coisa + が + quantidade + あります.",
+            "examples": [
+              [
+                "ベッドがふたつあります。",
+                "Quarto de hóspedes de uma casa em Hakodate"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Quarto de hóspedes de uma casa em Hakodate\nへやにつくえが____あります。",
+              "options": [
+                "ひとつ",
+                "いちまい",
+                "ひとり",
+                "いっぴき"
+              ],
+              "answer": "ひとつ",
+              "feedback": "へやにつくえがひとつあります。\nMesa é um objeto comum, contado com ひとつ; ひとり é para pessoas e いっぴき para animais. ひとつ, ふたつ e みっつ contam objetos em geral. A ordem usual é coisa + が + quantidade + あります."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c7b8c9534d0a8ca44eba95031949d543bdeae9769e2917792cac1fe79644e634"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u04-l3-01",
+          "kind": "CHOICE",
+          "context": "Quarto de hóspedes de uma casa em Hakodate",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nへやにベッドがふたつと、つくえがひとつあります。でも、テレビはありません。\nQuantas camas há no quarto?",
+          "reference": "Duas",
+          "accepted": [
+            "Duas"
+          ],
+          "options": [
+            "Três",
+            "Nenhuma",
+            "Duas",
+            "Uma"
+          ],
+          "correctIndex": 2,
+          "explanation": "ベッドがふたつ: duas camas; つくえがひとつ: uma mesa. ひとつ, ふたつ e みっつ contam objetos em geral. A ordem usual é coisa + が + quantidade + あります.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l3-02",
+          "kind": "LISTEN",
+          "context": "Quarto de hóspedes de uma casa em Hakodate",
+          "locale": "ja-JP",
+          "prompt": "Situação: Quarto de hóspedes de uma casa em Hakodate. Ouça. O que a pessoa diz sobre a geladeira?",
+          "reference": "れいぞうこの中になにもありません。",
+          "speakText": "れいぞうこの中になにもありません。",
+          "accepted": [
+            "Que está vazia"
+          ],
+          "options": [
+            "Que está vazia",
+            "Que é nova",
+            "Que está quebrada",
+            "Que está cheia"
+          ],
+          "correctIndex": 0,
+          "explanation": "なにもありません = não há nada; れいぞうこ é a geladeira. ひとつ, ふたつ e みっつ contam objetos em geral. A ordem usual é coisa + が + quantidade + あります.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l3-03",
+          "kind": "GAP",
+          "context": "Quarto de hóspedes de uma casa em Hakodate",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: いちまい · ひとつ · ひとり · いっぴき\nへやにつくえが____あります。",
+          "reference": "へやにつくえがひとつあります。",
+          "accepted": [
+            "ひとつ"
+          ],
+          "explanation": "Mesa é um objeto comum, contado com ひとつ; ひとり é para pessoas e いっぴき para animais. ひとつ, ふたつ e みっつ contam objetos em geral. A ordem usual é coisa + が + quantidade + あります.",
+          "helpPt": "Mesas são objetos; procure o contador geral de coisas.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l3-04",
+          "kind": "TEXT",
+          "context": "Quarto de hóspedes de uma casa em Hakodate",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nへやにベッドがふたつと、つくえがひとつあります。でも、テレビはありません。\nCopie o nome do aparelho que não há no quarto.",
+          "reference": "テレビ",
+          "accepted": [
+            "テレビ"
+          ],
+          "explanation": "でも、テレビはありません: a televisão é o que falta. ひとつ, ふたつ e みっつ contam objetos em geral. A ordem usual é coisa + が + quantidade + あります.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l3-05",
+          "kind": "SPEAK",
+          "context": "Quarto de hóspedes de uma casa em Hakodate",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nベッドがふたつあります。",
+          "reference": "ベッドがふたつあります。",
+          "speakText": "ベッドがふたつあります。",
+          "accepted": [
+            "ベッドがふたつあります。"
+          ],
+          "explanation": "Coisa + が + quantidade + あります informa quantos objetos há. ひとつ, ふたつ e みっつ contam objetos em geral. A ordem usual é coisa + が + quantidade + あります.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e onde ficam as coisas",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam objetos e animais, e informar o que não funciona.",
+        "notes": [
+          "Coisa + が + でません informa um defeito com clareza. すみません abre um pedido com educação. 〜がでません diz que algo não sai, e 〜がつきません que não acende ou não liga. それから = além disso. 302ごうしつ se lê さんびゃくにごうしつ: ごうしつ acompanha o número do apartamento."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u04:ja-a1-u04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u04:ja-a1-u04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Coisa + が + でません informa um defeito com clareza. すみません abre um pedido com educação. 〜がでません diz que algo não sai, e 〜がつきません que não acende ou não liga. それから = além disso. 302ごうしつ se lê さんびゃくにごうしつ: ごうしつ acompanha o número do apartamento.",
+            "examples": [
+              [
+                "おふろのおゆがでません。",
+                "Ligação para o administrador de um prédio em Kawasaki"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ligação para o administrador de um prédio em Kawasaki\nすみません、おふろのおゆが____。こまっています。",
+              "options": [
+                "でません",
+                "つきません",
+                "すみません",
+                "います"
+              ],
+              "answer": "でません",
+              "feedback": "すみません、おふろのおゆがでません。こまっています。\nPara dizer que a água quente não sai, usa-se おゆがでません. つきません descreve algo que não acende ou liga; すみません pede desculpas, e います se usa com pessoas e animais. すみません abre um pedido com educação. 〜がでません diz que algo não sai, e 〜がつきません que não acende ou não liga. それから = além disso. 302ごうしつ se lê さんびゃくにごうしつ: ごうしつ acompanha o número do apartamento."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "044b0efbb77be339ae016c6ca8673c67f04510eb7542426fe60640d6c22a8f0f"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u04-l4-01",
+          "kind": "CHOICE",
+          "context": "Ligação para o administrador de um prédio em Kawasaki",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nすみません、302ごうしつのアナです。おふろのおゆがでません。それから、トイレのでんきもつきません。\nQuais são os dois problemas?",
+          "reference": "Não sai água quente e a luz do banheiro não acende",
+          "accepted": [
+            "Não sai água quente e a luz do banheiro não acende"
+          ],
+          "options": [
+            "A porta não abre e falta água fria",
+            "A geladeira e a televisão quebraram",
+            "O elevador e a luz do corredor",
+            "Não sai água quente e a luz do banheiro não acende"
+          ],
+          "correctIndex": 3,
+          "explanation": "おゆがでません (não sai água quente) e トイレのでんきもつきません (a luz do banheiro também não acende). すみません abre um pedido com educação. 〜がでません diz que algo não sai, e 〜がつきません que não acende ou não liga. それから = além disso. 302ごうしつ se lê さんびゃくにごうしつ: ごうしつ acompanha o número do apartamento.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l4-02",
+          "kind": "LISTEN",
+          "context": "Ligação para o administrador de um prédio em Kawasaki",
+          "locale": "ja-JP",
+          "prompt": "Situação: Ligação para o administrador de um prédio em Kawasaki. Ouça. O que a pessoa pede?",
+          "reference": "エアコンがつきません。みてください。",
+          "speakText": "エアコンがつきません。みてください。",
+          "accepted": [
+            "Que alguém veja o ar-condicionado"
+          ],
+          "options": [
+            "Que alguém veja o ar-condicionado",
+            "Que abram a janela",
+            "Que tragam uma geladeira",
+            "Que desliguem a luz"
+          ],
+          "correctIndex": 0,
+          "explanation": "エアコンがつきません: o ar-condicionado não liga; みてください pede que alguém o examine. すみません abre um pedido com educação. 〜がでません diz que algo não sai, e 〜がつきません que não acende ou não liga. それから = além disso. 302ごうしつ se lê さんびゃくにごうしつ: ごうしつ acompanha o número do apartamento.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l4-03",
+          "kind": "GAP",
+          "context": "Ligação para o administrador de um prédio em Kawasaki",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: つきません · すみません · います · でません\nすみません、おふろのおゆが____。こまっています。",
+          "reference": "すみません、おふろのおゆがでません。こまっています。",
+          "accepted": [
+            "でません"
+          ],
+          "explanation": "Para dizer que a água quente não sai, usa-se おゆがでません. つきません descreve algo que não acende ou liga; すみません pede desculpas, e います se usa com pessoas e animais. すみません abre um pedido com educação. 〜がでません diz que algo não sai, e 〜がつきません que não acende ou não liga. それから = além disso. 302ごうしつ se lê さんびゃくにごうしつ: ごうしつ acompanha o número do apartamento.",
+          "helpPt": "Pense no verbo que combina com água saindo, na negativa.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l4-04",
+          "kind": "TEXT",
+          "context": "Ligação para o administrador de um prédio em Kawasaki",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nすみません、302ごうしつのアナです。おふろのおゆがでません。それから、トイレのでんきもつきません。\nCopie o número do apartamento de Ana, com a palavra que o acompanha.",
+          "reference": "302ごうしつ",
+          "accepted": [
+            "302ごうしつ"
+          ],
+          "explanation": "302ごうしつのアナです: ごうしつ acompanha o número do apartamento. すみません abre um pedido com educação. 〜がでません diz que algo não sai, e 〜がつきません que não acende ou não liga. それから = além disso. 302ごうしつ se lê さんびゃくにごうしつ: ごうしつ acompanha o número do apartamento.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-l4-05",
+          "kind": "SPEAK",
+          "context": "Ligação para o administrador de um prédio em Kawasaki",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nおふろのおゆがでません。",
+          "reference": "おふろのおゆがでません。",
+          "speakText": "おふろのおゆがでません。",
+          "accepted": [
+            "おふろのおゆがでません。"
+          ],
+          "explanation": "Coisa + が + でません informa um defeito com clareza. すみません abre um pedido com educação. 〜がでません diz que algo não sai, e 〜がつきません que não acende ou não liga. それから = além disso. 302ごうしつ se lê さんびゃくにごうしつ: ごうしつ acompanha o número do apartamento.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A1:ja-a1-u04:ja-a1-u04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u04:ja-a1-u04:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "この + lugar + は + adjetivo + です descreve o espaço que se vê. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande.",
+            "examples": [
+              [
+                "このへやはひろいです。",
+                "Visita a um apartamento para alugar em Chiba"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Visita a um apartamento para alugar em Chiba\nベランダ____あります。でも、エレベーターはありません。",
+              "options": [
+                "も",
+                "で",
+                "を",
+                "へ"
+              ],
+              "answer": "も",
+              "feedback": "ベランダもあります。でも、エレベーターはありません。\nA varanda é mais uma coisa boa da casa; も acrescenta com o sentido de também. あります indica que algo existe e ありません nega. も (também) ocupa o lugar de が: ベランダもあります. ひろい = espaçoso; おおきい = grande."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f0a1c2969c60c54da7554ee1c5515824ec669c9682b30b2f605287cdca6c448a"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u04-cp-01",
+          "kind": "CHOICE",
+          "context": "Anúncio de um quarto em uma casa compartilhada de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nへやは2かいです。まどのまえにつくえがあります。ベッドはドアのよこです。だいどころはみんなでつかいます。\nO que se pode concluir sobre a cozinha?",
+          "reference": "É compartilhada com outros moradores",
+          "accepted": [
+            "É compartilhada com outros moradores"
+          ],
+          "options": [
+            "Não existe na casa",
+            "É só do novo morador",
+            "É compartilhada com outros moradores",
+            "Fica dentro do quarto"
+          ],
+          "correctIndex": 2,
+          "explanation": "だいどころはみんなでつかいます: todos usam a cozinha juntos. みんなで = todos juntos; だいどころはみんなでつかいます indica uso compartilhado. 2かい (にかい) é o piso imediatamente acima do térreo; na numeração japonesa, o térreo é 1かい (いっかい).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-cp-02",
+          "kind": "LISTEN",
+          "context": "Anúncio de um quarto em uma casa compartilhada de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Situação: Anúncio de um quarto em uma casa compartilhada de Kyoto. Ouça. Onde fica o banheiro?",
+          "reference": "トイレは1かいにあります。",
+          "speakText": "トイレは1かいにあります。",
+          "accepted": [
+            "No térreo"
+          ],
+          "options": [
+            "No segundo andar",
+            "Ao lado do quarto",
+            "Dentro do quarto",
+            "No térreo"
+          ],
+          "correctIndex": 3,
+          "explanation": "1かい é o térreo na contagem japonesa de andares. みんなで = todos juntos; だいどころはみんなでつかいます indica uso compartilhado. 2かい (にかい) é o piso imediatamente acima do térreo; na numeração japonesa, o térreo é 1かい (いっかい).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-cp-03",
+          "kind": "GAP",
+          "context": "Anúncio de um quarto em uma casa compartilhada de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: が · から · に · を\nまどのまえ____つくえがあります。",
+          "reference": "まどのまえにつくえがあります。",
+          "accepted": [
+            "に"
+          ],
+          "explanation": "Lugar onde algo existe recebe に antes de あります. みんなで = todos juntos; だいどころはみんなでつかいます indica uso compartilhado. 2かい (にかい) é o piso imediatamente acima do térreo; na numeração japonesa, o térreo é 1かい (いっかい).",
+          "helpPt": "Lugar de existência pede a partícula de localização.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-cp-04",
+          "kind": "TEXT",
+          "context": "Anúncio de um quarto em uma casa compartilhada de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nへやは2かいです。まどのまえにつくえがあります。ベッドはドアのよこです。だいどころはみんなでつかいます。\nCopie o trecho entre ベッドは e です, sem incluir essas partes.",
+          "reference": "ドアのよこ",
+          "accepted": [
+            "ドアのよこ"
+          ],
+          "explanation": "ベッドはドアのよこです: a cama fica ao lado da porta. みんなで = todos juntos; だいどころはみんなでつかいます indica uso compartilhado. 2かい (にかい) é o piso imediatamente acima do térreo; na numeração japonesa, o térreo é 1かい (いっかい).",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u04-cp-05",
+          "kind": "SPEAK",
+          "context": "Anúncio de um quarto em uma casa compartilhada de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nまどのまえにつくえがあります。",
+          "reference": "まどのまえにつくえがあります。",
+          "speakText": "まどのまえにつくえがあります。",
+          "accepted": [
+            "まどのまえにつくえがあります。"
+          ],
+          "explanation": "Lugar + に + coisa + があります apresenta o que há em um ponto do quarto. みんなで = todos juntos; だいどころはみんなでつかいます indica uso compartilhado. 2かい (にかい) é o piso imediatamente acima do térreo; na numeração japonesa, o térreo é 1かい (いっかい).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Casa, cômodos e onde ficam as coisas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

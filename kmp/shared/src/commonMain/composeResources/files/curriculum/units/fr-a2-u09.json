@@ -1,0 +1,1028 @@
+{
+  "id": "fr-a2-u09",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Encontros e combinações",
+  "objective": "Combinar lugar e hora, remarcar, avisar atrasos e usar pronomes tônicos.",
+  "description": "Combinar lugar e hora, remarcar, avisar atrasos e usar pronomes tônicos.\nOn se retrouve où ? à quelle heure ? Ça te va ? — Ça me va. Remarcar: décaler à, remettre à, au lieu de. Atrasos: je suis en retard, j'arrive dans cinq minutes (dans = daqui a). Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles (chez nous, avec eux, attends-moi). Situações fictícias.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u09"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u09:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Encontros e combinações",
+        "summary": "Combinar lugar e hora, remarcar, avisar atrasos e usar pronomes tônicos.",
+        "notes": [
+          "Se retrouver = encontrar-se num lugar combinado. Combinar: on se retrouve + lugar + hora ?, ça te va ?, ça me va. Depois de preposição e no imperativo usa-se o pronome tônico: avant moi, attends-moi."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u09:fr-a2-u09:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u09:fr-a2-u09:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Se retrouver = encontrar-se num lugar combinado. Combinar: on se retrouve + lugar + hora ?, ça te va ?, ça me va. Depois de preposição e no imperativo usa-se o pronome tônico: avant moi, attends-moi.",
+            "examples": [
+              [
+                "On se retrouve à la gare à huit heures ?",
+                "Mensagens para um café depois do trabalho"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagens para um café depois do trabalho\nSi tu arrives le premier, attends-____ à l'intérieur.",
+              "options": [
+                "moi",
+                "je",
+                "me",
+                "mon"
+              ],
+              "answer": "moi",
+              "feedback": "Si tu arrives le premier, attends-moi à l'intérieur.\nNo imperativo afirmativo usa-se o pronome tônico: attends-moi. Combinar: on se retrouve + lugar + hora ?, ça te va ?, ça me va. Depois de preposição e no imperativo usa-se o pronome tônico: avant moi, attends-moi."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "66005479538675a9dc66c41d71ee71f222b5017e0e6d2c87d9c86c41a54320c0"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u09-l1-01",
+          "kind": "CHOICE",
+          "context": "Mensagens para um café depois do trabalho",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nOn se retrouve devant la librairie à 18 h ? — Ça me va. Si tu arrives avant moi, attends-moi à l'intérieur.\nOnde eles vão se encontrar?",
+          "reference": "Em frente à livraria",
+          "accepted": [
+            "Em frente à livraria"
+          ],
+          "options": [
+            "Na casa de um deles",
+            "Na estação",
+            "Dentro do café",
+            "Em frente à livraria"
+          ],
+          "correctIndex": 3,
+          "explanation": "Devant la librairie = em frente à livraria. Combinar: on se retrouve + lugar + hora ?, ça te va ?, ça me va. Depois de preposição e no imperativo usa-se o pronome tônico: avant moi, attends-moi.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l1-02",
+          "kind": "LISTEN",
+          "context": "Mensagens para um café depois do trabalho",
+          "locale": "fr-FR",
+          "prompt": "Situação: Mensagens para um café depois do trabalho. Ouça. O que a pessoa pergunta?",
+          "reference": "Ça te va, samedi à midi ?",
+          "speakText": "Ça te va, samedi à midi ?",
+          "accepted": [
+            "Se sábado ao meio-dia está bom."
+          ],
+          "options": [
+            "Se sábado ao meio-dia está bom.",
+            "Onde vão almoçar.",
+            "Se o outro está bem.",
+            "Que dia é hoje."
+          ],
+          "correctIndex": 0,
+          "explanation": "Ça te va ? = está bom para você? Combinar: on se retrouve + lugar + hora ?, ça te va ?, ça me va. Depois de preposição e no imperativo usa-se o pronome tônico: avant moi, attends-moi.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l1-03",
+          "kind": "GAP",
+          "context": "Mensagens para um café depois do trabalho",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: je · me · moi · mon\nSi tu arrives le premier, attends-____ à l'intérieur.",
+          "reference": "Si tu arrives le premier, attends-moi à l'intérieur.",
+          "accepted": [
+            "moi"
+          ],
+          "explanation": "No imperativo afirmativo usa-se o pronome tônico: attends-moi. Combinar: on se retrouve + lugar + hora ?, ça te va ?, ça me va. Depois de preposição e no imperativo usa-se o pronome tônico: avant moi, attends-moi.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l1-04",
+          "kind": "TEXT",
+          "context": "Mensagens para um café depois do trabalho",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nOn se retrouve devant la librairie à 18 h ? — Ça me va. Si tu arrives avant moi, attends-moi à l'intérieur.\nComo a pessoa aceita a proposta? Copie a expressão.",
+          "reference": "Ça me va",
+          "accepted": [
+            "Ça me va"
+          ],
+          "explanation": "Ça me va = para mim está bom. Combinar: on se retrouve + lugar + hora ?, ça te va ?, ça me va. Depois de preposição e no imperativo usa-se o pronome tônico: avant moi, attends-moi.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l1-05",
+          "kind": "SPEAK",
+          "context": "Mensagens para um café depois do trabalho",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nOn se retrouve à la gare à huit heures ?",
+          "reference": "On se retrouve à la gare à huit heures ?",
+          "speakText": "On se retrouve à la gare à huit heures ?",
+          "accepted": [
+            "On se retrouve à la gare à huit heures ?",
+            "On se retrouve à la gare à huit heures?"
+          ],
+          "explanation": "Se retrouver = encontrar-se num lugar combinado. Combinar: on se retrouve + lugar + hora ?, ça te va ?, ça me va. Depois de preposição e no imperativo usa-se o pronome tônico: avant moi, attends-moi.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u09:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Encontros e combinações",
+        "summary": "Combinar lugar e hora, remarcar, avisar atrasos e usar pronomes tônicos.",
+        "notes": [
+          "Décaler = adiar ou mudar o horário. Remarcar: décaler à, remettre à, au lieu de (em vez de). Uma desculpa curta (désolé, j'ai…) torna o pedido mais natural."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u09:fr-a2-u09:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u09:fr-a2-u09:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Décaler = adiar ou mudar o horário. Remarcar: décaler à, remettre à, au lieu de (em vez de). Uma desculpa curta (désolé, j'ai…) torna o pedido mais natural.",
+            "examples": [
+              [
+                "Est-ce qu'on peut décaler à demain ?",
+                "Imprevisto antes do jantar marcado"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Imprevisto antes do jantar marcado\nEst-ce qu'on peut décaler le rendez-vous ____ jeudi ?",
+              "options": [
+                "à",
+                "depuis",
+                "dans",
+                "en"
+              ],
+              "answer": "à",
+              "feedback": "Est-ce qu'on peut décaler le rendez-vous à jeudi ?\nDécaler à + novo momento: décaler à jeudi. Remarcar: décaler à, remettre à, au lieu de (em vez de). Uma desculpa curta (désolé, j'ai…) torna o pedido mais natural."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0f56ac1671bf422f358b39e22fb7d7ada63f02978a7a8868011e373fc9d00b49"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u09-l2-01",
+          "kind": "CHOICE",
+          "context": "Imprevisto antes do jantar marcado",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nDésolé, j'ai une réunion qui finit tard. Est-ce qu'on peut décaler le dîner à 20 h 30 au lieu de 19 h ?\nPor que a pessoa quer mudar o horário?",
+          "reference": "Tem uma reunião que termina tarde",
+          "accepted": [
+            "Tem uma reunião que termina tarde"
+          ],
+          "options": [
+            "Perdeu o ônibus",
+            "Está doente",
+            "Esqueceu o compromisso",
+            "Tem uma reunião que termina tarde"
+          ],
+          "correctIndex": 3,
+          "explanation": "J'ai une réunion qui finit tard = tenho uma reunião que termina tarde. Remarcar: décaler à, remettre à, au lieu de (em vez de). Uma desculpa curta (désolé, j'ai…) torna o pedido mais natural.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l2-02",
+          "kind": "LISTEN",
+          "context": "Imprevisto antes do jantar marcado",
+          "locale": "fr-FR",
+          "prompt": "Situação: Imprevisto antes do jantar marcado. Ouça. O que a pessoa propõe?",
+          "reference": "Pas de souci, on peut remettre ça à demain.",
+          "speakText": "Pas de souci, on peut remettre ça à demain.",
+          "accepted": [
+            "Deixar para amanhã."
+          ],
+          "options": [
+            "Cancelar de vez.",
+            "Encontrar-se agora.",
+            "Ir sem o outro.",
+            "Deixar para amanhã."
+          ],
+          "correctIndex": 3,
+          "explanation": "Remettre ça à demain = deixar para amanhã. Remarcar: décaler à, remettre à, au lieu de (em vez de). Uma desculpa curta (désolé, j'ai…) torna o pedido mais natural.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l2-03",
+          "kind": "GAP",
+          "context": "Imprevisto antes do jantar marcado",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: depuis · dans · en · à\nEst-ce qu'on peut décaler le rendez-vous ____ jeudi ?",
+          "reference": "Est-ce qu'on peut décaler le rendez-vous à jeudi ?",
+          "accepted": [
+            "à"
+          ],
+          "explanation": "Décaler à + novo momento: décaler à jeudi. Remarcar: décaler à, remettre à, au lieu de (em vez de). Uma desculpa curta (désolé, j'ai…) torna o pedido mais natural.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l2-04",
+          "kind": "TEXT",
+          "context": "Imprevisto antes do jantar marcado",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDésolé, j'ai une réunion qui finit tard. Est-ce qu'on peut décaler le dîner à 20 h 30 au lieu de 19 h ?\nQue expressão indica a troca de um horário por outro? Copie.",
+          "reference": "au lieu de",
+          "accepted": [
+            "au lieu de"
+          ],
+          "explanation": "Au lieu de = em vez de. Remarcar: décaler à, remettre à, au lieu de (em vez de). Uma desculpa curta (désolé, j'ai…) torna o pedido mais natural.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l2-05",
+          "kind": "SPEAK",
+          "context": "Imprevisto antes do jantar marcado",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nEst-ce qu'on peut décaler à demain ?",
+          "reference": "Est-ce qu'on peut décaler à demain ?",
+          "speakText": "Est-ce qu'on peut décaler à demain ?",
+          "accepted": [
+            "Est-ce qu'on peut décaler à demain ?",
+            "Est-ce qu'on peut décaler à demain?"
+          ],
+          "explanation": "Décaler = adiar ou mudar o horário. Remarcar: décaler à, remettre à, au lieu de (em vez de). Uma desculpa curta (désolé, j'ai…) torna o pedido mais natural.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u09:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Encontros e combinações",
+        "summary": "Combinar lugar e hora, remarcar, avisar atrasos e usar pronomes tônicos.",
+        "notes": [
+          "Être en retard + dans + duração. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u09:fr-a2-u09:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u09:fr-a2-u09:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Être en retard + dans + duração. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim.",
+            "examples": [
+              [
+                "Je suis en retard, j'arrive dans cinq minutes.",
+                "Atraso por pane no metrô"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Atraso por pane no metrô\nJ'arrive ____ dix minutes, attends-moi !",
+              "options": [
+                "dans",
+                "pendant",
+                "il y a",
+                "depuis"
+              ],
+              "answer": "dans",
+              "feedback": "J'arrive dans dix minutes, attends-moi !\nDans + duração indica quando algo vai acontecer: dans dix minutes = daqui a dez minutos. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "caa20ebfddc77a6f7f987a01f35f1a0a1f34a39698fc7a92842bce5905e78422"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u09-l3-01",
+          "kind": "CHOICE",
+          "context": "Atraso por pane no metrô",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJe suis coincé dans le métro, il y a un problème technique. J'arrive dans un quart d'heure, commencez sans moi !\nO que a pessoa sugere?",
+          "reference": "Que comecem sem ela",
+          "accepted": [
+            "Que comecem sem ela"
+          ],
+          "options": [
+            "Que esperem uma hora",
+            "Que cancelem",
+            "Que a busquem",
+            "Que comecem sem ela"
+          ],
+          "correctIndex": 3,
+          "explanation": "Commencez sans moi = comecem sem mim. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l3-02",
+          "kind": "LISTEN",
+          "context": "Atraso por pane no metrô",
+          "locale": "fr-FR",
+          "prompt": "Situação: Atraso por pane no metrô. Ouça. Onde a pessoa está?",
+          "reference": "Je suis devant chez toi, tu descends ?",
+          "speakText": "Je suis devant chez toi, tu descends ?",
+          "accepted": [
+            "Em frente à casa do outro."
+          ],
+          "options": [
+            "No trabalho.",
+            "No metrô.",
+            "Em frente à casa do outro.",
+            "Dentro da casa do outro."
+          ],
+          "correctIndex": 2,
+          "explanation": "Devant chez toi = em frente à sua casa. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l3-03",
+          "kind": "GAP",
+          "context": "Atraso por pane no metrô",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: pendant · dans · il y a · depuis\nJ'arrive ____ dix minutes, attends-moi !",
+          "reference": "J'arrive dans dix minutes, attends-moi !",
+          "accepted": [
+            "dans"
+          ],
+          "explanation": "Dans + duração indica quando algo vai acontecer: dans dix minutes = daqui a dez minutos. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l3-04",
+          "kind": "TEXT",
+          "context": "Atraso por pane no metrô",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJe suis coincé dans le métro, il y a un problème technique. J'arrive dans un quart d'heure, commencez sans moi !\nEm quanto tempo a pessoa chega? Copie em francês.",
+          "reference": "dans un quart d'heure",
+          "accepted": [
+            "dans un quart d'heure",
+            "un quart d'heure"
+          ],
+          "explanation": "Dans un quart d'heure = daqui a quinze minutos. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l3-05",
+          "kind": "SPEAK",
+          "context": "Atraso por pane no metrô",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe suis en retard, j'arrive dans cinq minutes.",
+          "reference": "Je suis en retard, j'arrive dans cinq minutes.",
+          "speakText": "Je suis en retard, j'arrive dans cinq minutes.",
+          "accepted": [
+            "Je suis en retard, j'arrive dans cinq minutes.",
+            "Je suis en retard j'arrive dans cinq minutes."
+          ],
+          "explanation": "Être en retard + dans + duração. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u09:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Encontros e combinações",
+        "summary": "Combinar lugar e hora, remarcar, avisar atrasos e usar pronomes tônicos.",
+        "notes": [
+          "Toi (tônico) destaca o sujeito; avec nous depois de preposição. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u09:fr-a2-u09:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u09:fr-a2-u09:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Toi (tônico) destaca o sujeito; avec nous depois de preposição. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?).",
+            "examples": [
+              [
+                "Et toi, tu viens avec nous ?",
+                "Organização de um jantar entre amigos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Organização de um jantar entre amigos\nTu viens avec ____ au concert ? On a un billet de plus.",
+              "options": [
+                "nous",
+                "on",
+                "notre",
+                "nos"
+              ],
+              "answer": "nous",
+              "feedback": "Tu viens avec nous au concert ? On a un billet de plus.\nDepois de preposição usa-se o pronome tônico: avec nous. On é sujeito e não vem depois de avec. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "75c68888468737c91645d3adbd2b1df9091902323f42f81dc510eef894b46d7b"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u09-l4-01",
+          "kind": "CHOICE",
+          "context": "Organização de um jantar entre amigos",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLe dîner, c'est chez nous. Léo vient avec sa copine ; eux, ils apportent le dessert. Et toi, tu peux apporter des boissons ?\nO que Léo e a namorada levam?",
+          "reference": "A sobremesa",
+          "accepted": [
+            "A sobremesa"
+          ],
+          "options": [
+            "A sobremesa",
+            "As bebidas",
+            "O pão",
+            "Nada"
+          ],
+          "correctIndex": 0,
+          "explanation": "Eux, ils apportent le dessert = eles levam a sobremesa. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l4-02",
+          "kind": "LISTEN",
+          "context": "Organização de um jantar entre amigos",
+          "locale": "fr-FR",
+          "prompt": "Situação: Organização de um jantar entre amigos. Ouça. O que a pessoa diz?",
+          "reference": "Je ne peux pas venir sans elle.",
+          "speakText": "Je ne peux pas venir sans elle.",
+          "accepted": [
+            "Não pode ir sem ela."
+          ],
+          "options": [
+            "Vai com ele.",
+            "Vai sozinha.",
+            "Não pode ir sem ela.",
+            "Ela não pode ir."
+          ],
+          "correctIndex": 2,
+          "explanation": "Sans elle = sem ela; pronome tônico depois de preposição. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l4-03",
+          "kind": "GAP",
+          "context": "Organização de um jantar entre amigos",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: on · notre · nos · nous\nTu viens avec ____ au concert ? On a un billet de plus.",
+          "reference": "Tu viens avec nous au concert ? On a un billet de plus.",
+          "accepted": [
+            "nous"
+          ],
+          "explanation": "Depois de preposição usa-se o pronome tônico: avec nous. On é sujeito e não vem depois de avec. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l4-04",
+          "kind": "TEXT",
+          "context": "Organização de um jantar entre amigos",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLe dîner, c'est chez nous. Léo vient avec sa copine ; eux, ils apportent le dessert. Et toi, tu peux apporter des boissons ?\nOnde é o jantar? Copie a expressão.",
+          "reference": "chez nous",
+          "accepted": [
+            "chez nous"
+          ],
+          "explanation": "C'est chez nous = é na nossa casa. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-l4-05",
+          "kind": "SPEAK",
+          "context": "Organização de um jantar entre amigos",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nEt toi, tu viens avec nous ?",
+          "reference": "Et toi, tu viens avec nous ?",
+          "speakText": "Et toi, tu viens avec nous ?",
+          "accepted": [
+            "Et toi, tu viens avec nous ?",
+            "Et toi, tu viens avec nous?",
+            "Et toi tu viens avec nous?"
+          ],
+          "explanation": "Toi (tônico) destaca o sujeito; avec nous depois de preposição. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u09:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u09:fr-a2-u09:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u09:fr-a2-u09:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Être en retard + dans + duração. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim.",
+            "examples": [
+              [
+                "Je suis en retard, j'arrive dans cinq minutes.",
+                "Atraso por pane no metrô"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Atraso por pane no metrô\nJ'arrive ____ dix minutes, attends-moi !",
+              "options": [
+                "dans",
+                "pendant",
+                "il y a",
+                "depuis"
+              ],
+              "answer": "dans",
+              "feedback": "J'arrive dans dix minutes, attends-moi !\nDans + duração indica quando algo vai acontecer: dans dix minutes = daqui a dez minutos. Dans + duração = daqui a (futuro); il y a + duração = há (passado). Être coincé = estar preso; sans moi = sem mim."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A2:fr-a2-u09:fr-a2-u09:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Toi (tônico) destaca o sujeito; avec nous depois de preposição. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?).",
+            "examples": [
+              [
+                "Et toi, tu viens avec nous ?",
+                "Organização de um jantar entre amigos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Organização de um jantar entre amigos\nTu viens avec ____ au concert ? On a un billet de plus.",
+              "options": [
+                "nous",
+                "on",
+                "notre",
+                "nos"
+              ],
+              "answer": "nous",
+              "feedback": "Tu viens avec nous au concert ? On a un billet de plus.\nDepois de preposição usa-se o pronome tônico: avec nous. On é sujeito e não vem depois de avec. Pronomes tônicos: moi, toi, lui, elle, nous, vous, eux, elles. Usam-se depois de preposição (chez nous, avec eux) e para destacar (et toi ?)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6834cf148f6fc74a9612afaae79a09b4660df1f44e6c954d5317249c64e57a81"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u09-cp-01",
+          "kind": "CHOICE",
+          "context": "Combinação para correr no parque",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nOn se retrouve dimanche à 9 h à l'entrée du parc ? S'il pleut, on décale à 11 h. Préviens-moi si tu es en retard.\nO que acontece se chover?",
+          "reference": "A corrida passa para as 11h",
+          "accepted": [
+            "A corrida passa para as 11h"
+          ],
+          "options": [
+            "A corrida passa para as 11h",
+            "A corrida é cancelada",
+            "Eles correm no ginásio",
+            "Eles se encontram no café"
+          ],
+          "correctIndex": 0,
+          "explanation": "S'il pleut, on décale à 11 h = se chover, adiamos para as 11h. Retomada: on se retrouve, décaler à, dans + duração e pronomes tônicos no imperativo (préviens-moi).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-cp-02",
+          "kind": "LISTEN",
+          "context": "Combinação para correr no parque",
+          "locale": "fr-FR",
+          "prompt": "Situação: Combinação para correr no parque. Ouça. Onde a pessoa está?",
+          "reference": "J'arrive dans deux minutes, je suis au coin de la rue.",
+          "speakText": "J'arrive dans deux minutes, je suis au coin de la rue.",
+          "accepted": [
+            "Na esquina da rua."
+          ],
+          "options": [
+            "Em casa.",
+            "No ponto de ônibus.",
+            "Dentro do parque.",
+            "Na esquina da rua."
+          ],
+          "correctIndex": 3,
+          "explanation": "Au coin de la rue = na esquina. Retomada: on se retrouve, décaler à, dans + duração e pronomes tônicos no imperativo (préviens-moi).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-cp-03",
+          "kind": "GAP",
+          "context": "Combinação para correr no parque",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: chez · depuis · pendant · à\nOn se retrouve ____ l'entrée du parc.",
+          "reference": "On se retrouve à l'entrée du parc.",
+          "accepted": [
+            "à"
+          ],
+          "explanation": "Ponto de encontro: à l'entrée = na entrada. Chez é para casas ou pessoas. Retomada: on se retrouve, décaler à, dans + duração e pronomes tônicos no imperativo (préviens-moi).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-cp-04",
+          "kind": "TEXT",
+          "context": "Combinação para correr no parque",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nOn se retrouve dimanche à 9 h à l'entrée du parc ? S'il pleut, on décale à 11 h. Préviens-moi si tu es en retard.\nO que a pessoa pede em caso de atraso? Copie o verbo com o pronome.",
+          "reference": "Préviens-moi",
+          "accepted": [
+            "Préviens-moi"
+          ],
+          "explanation": "Préviens-moi = me avise. Retomada: on se retrouve, décaler à, dans + duração e pronomes tônicos no imperativo (préviens-moi).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u09-cp-05",
+          "kind": "SPEAK",
+          "context": "Combinação para correr no parque",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nS'il pleut, on décale à onze heures.",
+          "reference": "S'il pleut, on décale à onze heures.",
+          "speakText": "S'il pleut, on décale à onze heures.",
+          "accepted": [
+            "S'il pleut, on décale à onze heures.",
+            "S'il pleut on décale à onze heures."
+          ],
+          "explanation": "Condição real si + presente; décaler à = mudar para. Retomada: on se retrouve, décaler à, dans + duração e pronomes tônicos no imperativo (préviens-moi).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Encontros e combinações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,918 @@
+{
+  "id": "es-a2-11",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Selecionar e repassar uma informação",
+  "objective": "Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+  "description": "Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.\nAo mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.4.1.1; Relaying specific information; pp. 93–95; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 1. Dar y pedir información; transmissão de dados"
+    }
+  ],
+  "application": {
+    "prompt": "Leia um aviso e envie a outra pessoa apenas as informações necessárias para participar. Identifique a fonte e preserve o local e a data.\nAviso fictício do centro: «La visita será el martes doce de mayo en el museo municipal. Entrada por la calle Norte. Nos vemos a las diez».\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Según el aviso del centro, la visita será el martes doce de mayo en el museo municipal. La entrada está en la calle Norte. Nos vemos allí a las diez.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-11:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Selecionar e repassar uma informação",
+        "summary": "Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-11:es-a2-11:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-11:es-a2-11:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Según el aviso, la cena será en el patio, no en la cocina.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Trabalho e colaboração”?",
+              "options": [
+                "Según el correo, la reunión será en recepción, no en la oficina.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Según el correo, la reunión será en recepción, no en la oficina.",
+              "feedback": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1bec09c2f5b4b604183e1fc356cec5a2ea0eb4558a5a9748243d0dc56af9196c"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nSegún el aviso, la cena será en el patio, no en la cocina.\nEm qual lugar será a cena?",
+          "reference": "el patio",
+          "accepted": [
+            "el patio"
+          ],
+          "options": [
+            "el patio",
+            "el laboratorio",
+            "recepción",
+            "la terminal"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-11:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Según la nota, la clase será en el laboratorio, no en la biblioteca.",
+          "speakText": "Según la nota, la clase será en el laboratorio, no en la biblioteca.",
+          "accepted": [
+            "Repassar uma informação de um aviso."
+          ],
+          "options": [
+            "Fazer uma avaliação negativa de uma pessoa.",
+            "Repassar uma informação de um aviso.",
+            "Expressar uma preferência alimentar.",
+            "Formular uma promessa."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-11:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: recepción. Banco: será\nSegún el correo, la reunión ____ en recepción, no en la oficina.",
+          "reference": "Según el correo, la reunión será en recepción, no en la oficina.",
+          "accepted": [
+            "será"
+          ],
+          "id": "course:es-a2-11:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nSegún el billete, la salida será en la terminal, no en el hotel.\nOnde será a saída?",
+          "reference": "la terminal",
+          "accepted": [
+            "la terminal"
+          ],
+          "id": "course:es-a2-11:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nSegún el aviso, la cena será en el patio, no en la cocina.",
+          "reference": "Según el aviso, la cena será en el patio, no en la cocina.",
+          "speakText": "Según el aviso, la cena será en el patio, no en la cocina.",
+          "accepted": [
+            "Según el aviso, la cena será en el patio, no en la cocina."
+          ],
+          "id": "course:es-a2-11:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-11:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Selecionar e repassar uma informação",
+        "summary": "Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-11:es-a2-11:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-11:es-a2-11:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Según la nota, la clase será en el laboratorio, no en la biblioteca.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Viagem e serviços”?",
+              "options": [
+                "Según el billete, la salida será en la terminal, no en el hotel.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Según el billete, la salida será en la terminal, no en el hotel.",
+              "feedback": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "faa77d75c890b9f247464af216199973cf83cfba17d6fdc664cff327012cbea2"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nSegún la nota, la clase será en el laboratorio, no en la biblioteca.\nEm qual lugar ocorrerá a aula?",
+          "reference": "el laboratorio",
+          "accepted": [
+            "el laboratorio"
+          ],
+          "options": [
+            "el patio",
+            "el laboratorio",
+            "recepción",
+            "la terminal"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-11:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Según el correo, la reunión será en recepción, no en la oficina.",
+          "speakText": "Según el correo, la reunión será en recepción, no en la oficina.",
+          "accepted": [
+            "Repassar uma informação de um aviso."
+          ],
+          "options": [
+            "Fazer uma avaliação negativa de uma pessoa.",
+            "Expressar uma preferência alimentar.",
+            "Repassar uma informação de um aviso.",
+            "Formular uma promessa."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-11:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: la terminal. Banco: será\nSegún el billete, la salida ____ en la terminal, no en el hotel.",
+          "reference": "Según el billete, la salida será en la terminal, no en el hotel.",
+          "accepted": [
+            "será"
+          ],
+          "id": "course:es-a2-11:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nSegún el aviso, la cena será en el patio, no en la cocina.\nEm qual lugar será a cena?",
+          "reference": "el patio",
+          "accepted": [
+            "el patio"
+          ],
+          "id": "course:es-a2-11:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nSegún la nota, la clase será en el laboratorio, no en la biblioteca.",
+          "reference": "Según la nota, la clase será en el laboratorio, no en la biblioteca.",
+          "speakText": "Según la nota, la clase será en el laboratorio, no en la biblioteca.",
+          "accepted": [
+            "Según la nota, la clase será en el laboratorio, no en la biblioteca."
+          ],
+          "id": "course:es-a2-11:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-11:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Selecionar e repassar uma informação",
+        "summary": "Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-11:es-a2-11:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-11:es-a2-11:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Según el correo, la reunión será en recepción, no en la oficina.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Conversa e convivência”?",
+              "options": [
+                "Según el aviso, la cena será en el patio, no en la cocina.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Según el aviso, la cena será en el patio, no en la cocina.",
+              "feedback": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "41d5253494ea5575834d5612e417c00af1a4908f53db66b5d63212c005a488d8"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nSegún el correo, la reunión será en recepción, no en la oficina.\nOnde será a reunião?",
+          "reference": "recepción",
+          "accepted": [
+            "recepción"
+          ],
+          "options": [
+            "el patio",
+            "el laboratorio",
+            "recepción",
+            "la terminal"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-11:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Según el billete, la salida será en la terminal, no en el hotel.",
+          "speakText": "Según el billete, la salida será en la terminal, no en el hotel.",
+          "accepted": [
+            "Repassar uma informação de um aviso."
+          ],
+          "options": [
+            "Fazer uma avaliação negativa de uma pessoa.",
+            "Expressar uma preferência alimentar.",
+            "Formular uma promessa.",
+            "Repassar uma informação de um aviso."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-11:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el patio. Banco: será\nSegún el aviso, la cena ____ en el patio, no en la cocina.",
+          "reference": "Según el aviso, la cena será en el patio, no en la cocina.",
+          "accepted": [
+            "será"
+          ],
+          "id": "course:es-a2-11:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nSegún la nota, la clase será en el laboratorio, no en la biblioteca.\nEm qual lugar ocorrerá a aula?",
+          "reference": "el laboratorio",
+          "accepted": [
+            "el laboratorio"
+          ],
+          "id": "course:es-a2-11:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nSegún el correo, la reunión será en recepción, no en la oficina.",
+          "reference": "Según el correo, la reunión será en recepción, no en la oficina.",
+          "speakText": "Según el correo, la reunión será en recepción, no en la oficina.",
+          "accepted": [
+            "Según el correo, la reunión será en recepción, no en la oficina."
+          ],
+          "id": "course:es-a2-11:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-11:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Selecionar e repassar uma informação",
+        "summary": "Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-11:es-a2-11:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-11:es-a2-11:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Según el billete, la salida será en la terminal, no en el hotel.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Estudo e cultura”?",
+              "options": [
+                "Según la nota, la clase será en el laboratorio, no en la biblioteca.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Según la nota, la clase será en el laboratorio, no en la biblioteca.",
+              "feedback": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c6cf2ff1271c4e899c8ed0d2873ca437dd949bdc17054173482af0e733ba68c8"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nSegún el billete, la salida será en la terminal, no en el hotel.\nOnde será a saída?",
+          "reference": "la terminal",
+          "accepted": [
+            "la terminal"
+          ],
+          "options": [
+            "el patio",
+            "el laboratorio",
+            "recepción",
+            "la terminal"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-11:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Según el aviso, la cena será en el patio, no en la cocina.",
+          "speakText": "Según el aviso, la cena será en el patio, no en la cocina.",
+          "accepted": [
+            "Repassar uma informação de um aviso."
+          ],
+          "options": [
+            "Repassar uma informação de um aviso.",
+            "Fazer uma avaliação negativa de uma pessoa.",
+            "Expressar uma preferência alimentar.",
+            "Formular uma promessa."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-11:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el laboratorio. Banco: será\nSegún la nota, la clase ____ en el laboratorio, no en la biblioteca.",
+          "reference": "Según la nota, la clase será en el laboratorio, no en la biblioteca.",
+          "accepted": [
+            "será"
+          ],
+          "id": "course:es-a2-11:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nSegún el correo, la reunión será en recepción, no en la oficina.\nOnde será a reunião?",
+          "reference": "recepción",
+          "accepted": [
+            "recepción"
+          ],
+          "id": "course:es-a2-11:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nSegún el billete, la salida será en la terminal, no en el hotel.",
+          "reference": "Según el billete, la salida será en la terminal, no en el hotel.",
+          "speakText": "Según el billete, la salida será en la terminal, no en el hotel.",
+          "accepted": [
+            "Según el billete, la salida será en la terminal, no en el hotel."
+          ],
+          "id": "course:es-a2-11:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-11:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-11:es-a2-11:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "d877145d606e4369cc4095a8c7ce3c75d699dac24412a044b091cdb6df484c41"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nSegún el cartel, el taller será en el jardín, no en la sala.\nOnde será o encontro?",
+          "reference": "el jardín",
+          "accepted": [
+            "el jardín"
+          ],
+          "options": [
+            "el jardín",
+            "el patio",
+            "el laboratorio",
+            "recepción"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-11:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Según el cartel, el taller será en el jardín, no en la sala.",
+          "speakText": "Según el cartel, el taller será en el jardín, no en la sala.",
+          "accepted": [
+            "Repassar uma informação de um aviso."
+          ],
+          "options": [
+            "Fazer uma avaliação negativa de uma pessoa.",
+            "Repassar uma informação de um aviso.",
+            "Expressar uma preferência alimentar.",
+            "Formular uma promessa."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-11:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el jardín. Banco: será\nSegún el cartel, el taller ____ en el jardín, no en la sala.",
+          "reference": "Según el cartel, el taller será en el jardín, no en la sala.",
+          "accepted": [
+            "será"
+          ],
+          "id": "course:es-a2-11:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nSegún el cartel, el taller será en el jardín, no en la sala.\nOnde será o encontro?",
+          "reference": "el jardín",
+          "accepted": [
+            "el jardín"
+          ],
+          "id": "course:es-a2-11:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao mediar um aviso, selecione a informação útil ao destinatário. Não acrescente dados que não aparecem na fonte. Según el aviso identifica a origem do dado.\nObjetivo: Selecionar e repassar uma informação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nSegún el cartel, el taller será en el jardín, no en la sala.",
+          "reference": "Según el cartel, el taller será en el jardín, no en la sala.",
+          "speakText": "Según el cartel, el taller será en el jardín, no en la sala.",
+          "accepted": [
+            "Según el cartel, el taller será en el jardín, no en la sala."
+          ],
+          "id": "course:es-a2-11:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Selecionar e repassar uma informação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

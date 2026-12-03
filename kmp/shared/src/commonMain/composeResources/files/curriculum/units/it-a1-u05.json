@@ -1,0 +1,1023 @@
+{
+  "id": "it-a1-u05",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A1",
+  "title": "Horas, dias e datas",
+  "objective": "Perguntar e dizer horas, horários de funcionamento, dias da semana e datas de compromissos.",
+  "description": "Perguntar e dizer horas, horários de funcionamento, dias da semana e datas de compromissos.\nChe ore sono? Sono le quattro; com uma hora: è l'una. Dalle… alle… marca início e fim. Il lunedì (com artigo) indica hábito; lunedì (sem artigo) indica um dia específico. Datas: il 14 giugno, com mês em minúscula.\nAplicação aberta (reflexão, sem correção automática): Anote em italiano três compromissos da sua semana, com dia e hora.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a1-u05"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a1-u05:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e datas",
+        "summary": "Perguntar e dizer horas, horários de funcionamento, dias da semana e datas de compromissos.",
+        "notes": [
+          "Il sabato com artigo indica algo que se repete todo sábado. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u05:it-a1-u05:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u05:it-a1-u05:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Il sabato com artigo indica algo que se repete todo sábado. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito.",
+            "examples": [
+              [
+                "Il sabato apre solo la mattina.",
+                "Placa de horário de uma farmácia em Perúgia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Placa de horário de uma farmácia em Perúgia\nLa farmacia è aperta ____ 15.30 alle 19.30.",
+              "options": [
+                "dalle",
+                "nelle",
+                "alle",
+                "della"
+              ],
+              "answer": "dalle",
+              "feedback": "La farmacia è aperta dalle 15.30 alle 19.30.\nDa + le = dalle marca o início do horário; alle marca o fim. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c3eb64c872a06b494a10fea4ab4973a8c2e840de4151a1a983e79d00746490af"
+      },
+      "items": [
+        {
+          "id": "it-a1-u05-l1-01",
+          "kind": "CHOICE",
+          "context": "Placa de horário de uma farmácia em Perúgia",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nOrario: dal lunedì al venerdì, dalle 8.30 alle 13 e dalle 15.30 alle 19.30. Il sabato apre solo la mattina. La domenica è chiusa.\nQuando a farmácia abre no sábado?",
+          "reference": "Só de manhã",
+          "accepted": [
+            "Só de manhã"
+          ],
+          "options": [
+            "Só de manhã",
+            "Não abre",
+            "Só à tarde",
+            "O dia inteiro"
+          ],
+          "correctIndex": 0,
+          "explanation": "Il sabato apre solo la mattina. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l1-02",
+          "kind": "LISTEN",
+          "context": "Placa de horário de uma farmácia em Perúgia",
+          "locale": "it-IT",
+          "prompt": "Situação: Placa de horário de uma farmácia em Perúgia. Ouça. A que horas o museu fecha?",
+          "reference": "Il museo apre alle nove e chiude alle diciotto.",
+          "speakText": "Il museo apre alle nove e chiude alle diciotto.",
+          "accepted": [
+            "Às 18h"
+          ],
+          "options": [
+            "Às 8h",
+            "Às 18h",
+            "Às 19h",
+            "Às 9h"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chiude alle diciotto: fecha às 18h. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l1-03",
+          "kind": "GAP",
+          "context": "Placa de horário de uma farmácia em Perúgia",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: nelle · dalle · alle · della\nLa farmacia è aperta ____ 15.30 alle 19.30.",
+          "reference": "La farmacia è aperta dalle 15.30 alle 19.30.",
+          "accepted": [
+            "dalle"
+          ],
+          "explanation": "Da + le = dalle marca o início do horário; alle marca o fim. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l1-04",
+          "kind": "TEXT",
+          "context": "Placa de horário de uma farmácia em Perúgia",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nOrario: dal lunedì al venerdì, dalle 8.30 alle 13 e dalle 15.30 alle 19.30. Il sabato apre solo la mattina. La domenica è chiusa.\nEm que dia a farmácia fica fechada?",
+          "reference": "La domenica",
+          "accepted": [
+            "La domenica",
+            "domenica"
+          ],
+          "explanation": "La domenica è chiusa. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l1-05",
+          "kind": "SPEAK",
+          "context": "Placa de horário de uma farmácia em Perúgia",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nIl sabato apre solo la mattina.",
+          "reference": "Il sabato apre solo la mattina.",
+          "speakText": "Il sabato apre solo la mattina.",
+          "accepted": [
+            "Il sabato apre solo la mattina."
+          ],
+          "explanation": "Il sabato com artigo indica algo que se repete todo sábado. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u05:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e datas",
+        "summary": "Perguntar e dizer horas, horários de funcionamento, dias da semana e datas de compromissos.",
+        "notes": [
+          "Alle + hora indica o momento de um compromisso. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u05:it-a1-u05:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u05:it-a1-u05:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Alle + hora indica o momento de um compromisso. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora.",
+            "examples": [
+              [
+                "L'appuntamento è alle cinque e un quarto.",
+                "Telefonema para marcar um corte de cabelo em Como"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Telefonema para marcar um corte de cabelo em Como\nAdesso ____ le quattro e un quarto.",
+              "options": [
+                "sono",
+                "è",
+                "ha",
+                "fa"
+              ],
+              "answer": "sono",
+              "feedback": "Adesso sono le quattro e un quarto.\nCom horas no plural (le quattro), o verbo é sono. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0ee5eace96758513ae7f6531ff1b459892d0b71c3d4cf926ac737612baec1b42"
+      },
+      "items": [
+        {
+          "id": "it-a1-u05-l2-01",
+          "kind": "CHOICE",
+          "context": "Telefonema para marcar um corte de cabelo em Como",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\n— Che ore sono? — Sono le quattro e un quarto. — Allora l'appuntamento è tra un'ora, alle cinque e un quarto.\nA que horas é o compromisso?",
+          "reference": "5h15",
+          "accepted": [
+            "5h15"
+          ],
+          "options": [
+            "5h15",
+            "4h45",
+            "5h45",
+            "4h15"
+          ],
+          "correctIndex": 0,
+          "explanation": "Alle cinque e un quarto: às 5h15. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l2-02",
+          "kind": "LISTEN",
+          "context": "Telefonema para marcar um corte de cabelo em Como",
+          "locale": "it-IT",
+          "prompt": "Situação: Telefonema para marcar um corte de cabelo em Como. Ouça. Que horas são?",
+          "reference": "È l'una e mezza.",
+          "speakText": "È l'una e mezza.",
+          "accepted": [
+            "1h30"
+          ],
+          "options": [
+            "1h15",
+            "12h30",
+            "1h30",
+            "2h30"
+          ],
+          "correctIndex": 2,
+          "explanation": "L'una e mezza é uma e meia. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l2-03",
+          "kind": "GAP",
+          "context": "Telefonema para marcar um corte de cabelo em Como",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sono · è · ha · fa\nAdesso ____ le quattro e un quarto.",
+          "reference": "Adesso sono le quattro e un quarto.",
+          "accepted": [
+            "sono"
+          ],
+          "explanation": "Com horas no plural (le quattro), o verbo é sono. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l2-04",
+          "kind": "TEXT",
+          "context": "Telefonema para marcar um corte de cabelo em Como",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\n— Che ore sono? — Sono le quattro e un quarto. — Allora l'appuntamento è tra un'ora, alle cinque e un quarto.\nEm quanto tempo será o compromisso?",
+          "reference": "tra un'ora",
+          "accepted": [
+            "tra un'ora"
+          ],
+          "explanation": "Tra un'ora: daqui a uma hora. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l2-05",
+          "kind": "SPEAK",
+          "context": "Telefonema para marcar um corte de cabelo em Como",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nL'appuntamento è alle cinque e un quarto.",
+          "reference": "L'appuntamento è alle cinque e un quarto.",
+          "speakText": "L'appuntamento è alle cinque e un quarto.",
+          "accepted": [
+            "L'appuntamento è alle cinque e un quarto."
+          ],
+          "explanation": "Alle + hora indica o momento de um compromisso. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u05:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e datas",
+        "summary": "Perguntar e dizer horas, horários de funcionamento, dias da semana e datas de compromissos.",
+        "notes": [
+          "Sem preposição entre dia e mês: quattordici giugno. Datas em italiano: dia + mês sem preposição (14 giugno); os meses e dias da semana são escritos com letra minúscula."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u05:it-a1-u05:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u05:it-a1-u05:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Sem preposição entre dia e mês: quattordici giugno. Datas em italiano: dia + mês sem preposição (14 giugno); os meses e dias da semana são escritos com letra minúscula.",
+            "examples": [
+              [
+                "Si sposano sabato quattordici giugno.",
+                "Convite de casamento de primos em Trento"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Convite de casamento de primos em Trento\nIl matrimonio è ____ 14 giugno, alle undici.",
+              "options": [
+                "il",
+                "in",
+                "lo",
+                "la"
+              ],
+              "answer": "il",
+              "feedback": "Il matrimonio è il 14 giugno, alle undici.\nAntes de uma data usa-se o artigo il: il 14 giugno. Datas em italiano: dia + mês sem preposição (14 giugno); os meses e dias da semana são escritos com letra minúscula."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "01e03b9cb35bc48221e846b41657be806e31b898343a32d3f39bc1a1ff1b103d"
+      },
+      "items": [
+        {
+          "id": "it-a1-u05-l3-01",
+          "kind": "CHOICE",
+          "context": "Convite de casamento de primos em Trento",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nGiorgia e Paolo si sposano sabato 14 giugno alle 11, nella chiesa di San Lorenzo. Dopo la cerimonia, pranzo al ristorante Il Castagno.\nEm que mês é o casamento?",
+          "reference": "Junho",
+          "accepted": [
+            "Junho"
+          ],
+          "options": [
+            "Abril",
+            "Janeiro",
+            "Julho",
+            "Junho"
+          ],
+          "correctIndex": 3,
+          "explanation": "Giugno é junho; luglio seria julho. Datas em italiano: dia + mês sem preposição (14 giugno); os meses e dias da semana são escritos com letra minúscula.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l3-02",
+          "kind": "LISTEN",
+          "context": "Convite de casamento de primos em Trento",
+          "locale": "it-IT",
+          "prompt": "Situação: Convite de casamento de primos em Trento. Ouça. Quando é o aniversário?",
+          "reference": "Il mio compleanno è il tre marzo.",
+          "speakText": "Il mio compleanno è il tre marzo.",
+          "accepted": [
+            "3 de março"
+          ],
+          "options": [
+            "30 de março",
+            "3 de março",
+            "13 de março",
+            "3 de maio"
+          ],
+          "correctIndex": 1,
+          "explanation": "Il tre marzo: 3 de março; maggio seria maio. Datas em italiano: dia + mês sem preposição (14 giugno); os meses e dias da semana são escritos com letra minúscula.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l3-03",
+          "kind": "GAP",
+          "context": "Convite de casamento de primos em Trento",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: il · in · lo · la\nIl matrimonio è ____ 14 giugno, alle undici.",
+          "reference": "Il matrimonio è il 14 giugno, alle undici.",
+          "accepted": [
+            "il"
+          ],
+          "explanation": "Antes de uma data usa-se o artigo il: il 14 giugno. Datas em italiano: dia + mês sem preposição (14 giugno); os meses e dias da semana são escritos com letra minúscula.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l3-04",
+          "kind": "TEXT",
+          "context": "Convite de casamento de primos em Trento",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nGiorgia e Paolo si sposano sabato 14 giugno alle 11, nella chiesa di San Lorenzo. Dopo la cerimonia, pranzo al ristorante Il Castagno.\nOnde será o almoço? Copie o trecho de localização iniciado por al ristorante.",
+          "reference": "al ristorante Il Castagno",
+          "accepted": [
+            "al ristorante Il Castagno"
+          ],
+          "explanation": "Pranzo al ristorante Il Castagno. Datas em italiano: dia + mês sem preposição (14 giugno); os meses e dias da semana são escritos com letra minúscula.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l3-05",
+          "kind": "SPEAK",
+          "context": "Convite de casamento de primos em Trento",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nSi sposano sabato quattordici giugno.",
+          "reference": "Si sposano sabato quattordici giugno.",
+          "speakText": "Si sposano sabato quattordici giugno.",
+          "accepted": [
+            "Si sposano sabato quattordici giugno."
+          ],
+          "explanation": "Sem preposição entre dia e mês: quattordici giugno. Datas em italiano: dia + mês sem preposição (14 giugno); os meses e dias da semana são escritos com letra minúscula.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u05:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e datas",
+        "summary": "Perguntar e dizer horas, horários de funcionamento, dias da semana e datas de compromissos.",
+        "notes": [
+          "Andare in palestra é ir à academia. Nesta agenda, lunedì indica uma segunda específica; com artigo, il lunedì indica um hábito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u05:it-a1-u05:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u05:it-a1-u05:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Andare in palestra é ir à academia. Nesta agenda, lunedì indica uma segunda específica; com artigo, il lunedì indica um hábito.",
+            "examples": [
+              [
+                "Mercoledì vado in palestra.",
+                "Agenda semanal de Valentina, estudante em Pavia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agenda semanal de Valentina, estudante em Pavia\nGiovedì Valentina ____ in biblioteca.",
+              "options": [
+                "lavora",
+                "lavori",
+                "lavoro",
+                "lavorano"
+              ],
+              "answer": "lavora",
+              "feedback": "Giovedì Valentina lavora in biblioteca.\nValentina é 3ª pessoa do singular: lavora. Nesta agenda, lunedì indica uma segunda específica; com artigo, il lunedì indica um hábito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "315266000badab82fb8c214ab5d1ff5cd6e8192e071f28e24e3d038a29c2f929"
+      },
+      "items": [
+        {
+          "id": "it-a1-u05-l4-01",
+          "kind": "CHOICE",
+          "context": "Agenda semanal de Valentina, estudante em Pavia",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nLunedì ho lezione di chimica, mercoledì vado in palestra e giovedì lavoro in biblioteca. Venerdì sera sono libera.\nQuando Valentina está livre?",
+          "reference": "Na sexta à noite",
+          "accepted": [
+            "Na sexta à noite"
+          ],
+          "options": [
+            "Na segunda",
+            "Na quinta",
+            "Na sexta à noite",
+            "Na quarta"
+          ],
+          "correctIndex": 2,
+          "explanation": "Venerdì sera sono libera. Nesta agenda, lunedì indica uma segunda específica; com artigo, il lunedì indica um hábito.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l4-02",
+          "kind": "LISTEN",
+          "context": "Agenda semanal de Valentina, estudante em Pavia",
+          "locale": "it-IT",
+          "prompt": "Situação: Agenda semanal de Valentina, estudante em Pavia. Ouça. O que a pessoa tem na terça à tarde?",
+          "reference": "Martedì pomeriggio ho un esame.",
+          "speakText": "Martedì pomeriggio ho un esame.",
+          "accepted": [
+            "Uma prova"
+          ],
+          "options": [
+            "Uma viagem",
+            "Uma consulta",
+            "Uma aula de dança",
+            "Uma prova"
+          ],
+          "correctIndex": 3,
+          "explanation": "Esame é prova ou exame acadêmico. Nesta agenda, lunedì indica uma segunda específica; com artigo, il lunedì indica um hábito.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l4-03",
+          "kind": "GAP",
+          "context": "Agenda semanal de Valentina, estudante em Pavia",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: lavori · lavoro · lavora · lavorano\nGiovedì Valentina ____ in biblioteca.",
+          "reference": "Giovedì Valentina lavora in biblioteca.",
+          "accepted": [
+            "lavora"
+          ],
+          "explanation": "Valentina é 3ª pessoa do singular: lavora. Nesta agenda, lunedì indica uma segunda específica; com artigo, il lunedì indica um hábito.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l4-04",
+          "kind": "TEXT",
+          "context": "Agenda semanal de Valentina, estudante em Pavia",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nLunedì ho lezione di chimica, mercoledì vado in palestra e giovedì lavoro in biblioteca. Venerdì sera sono libera.\nQue matéria Valentina tem na segunda-feira?",
+          "reference": "chimica",
+          "accepted": [
+            "chimica"
+          ],
+          "explanation": "Lezione di chimica: aula de química. Nesta agenda, lunedì indica uma segunda específica; com artigo, il lunedì indica um hábito.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-l4-05",
+          "kind": "SPEAK",
+          "context": "Agenda semanal de Valentina, estudante em Pavia",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nMercoledì vado in palestra.",
+          "reference": "Mercoledì vado in palestra.",
+          "speakText": "Mercoledì vado in palestra.",
+          "accepted": [
+            "Mercoledì vado in palestra."
+          ],
+          "explanation": "Andare in palestra é ir à academia. Nesta agenda, lunedì indica uma segunda específica; com artigo, il lunedì indica um hábito.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u05:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A1:it-a1-u05:it-a1-u05:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u05:it-a1-u05:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Il sabato com artigo indica algo que se repete todo sábado. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito.",
+            "examples": [
+              [
+                "Il sabato apre solo la mattina.",
+                "Placa de horário de uma farmácia em Perúgia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Placa de horário de uma farmácia em Perúgia\nLa farmacia è aperta ____ 15.30 alle 19.30.",
+              "options": [
+                "dalle",
+                "nelle",
+                "alle",
+                "della"
+              ],
+              "answer": "dalle",
+              "feedback": "La farmacia è aperta dalle 15.30 alle 19.30.\nDa + le = dalle marca o início do horário; alle marca o fim. Dalle… alle… marca início e fim de horário; com dias da semana, il sabato significa aos sábados, um hábito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A1:it-a1-u05:it-a1-u05:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Alle + hora indica o momento de um compromisso. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora.",
+            "examples": [
+              [
+                "L'appuntamento è alle cinque e un quarto.",
+                "Telefonema para marcar um corte de cabelo em Como"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Telefonema para marcar um corte de cabelo em Como\nAdesso ____ le quattro e un quarto.",
+              "options": [
+                "sono",
+                "è",
+                "ha",
+                "fa"
+              ],
+              "answer": "sono",
+              "feedback": "Adesso sono le quattro e un quarto.\nCom horas no plural (le quattro), o verbo é sono. Para horas usa-se sono le + número (sono le quattro); para uma hora, è l'una. Tra indica um tempo futuro a partir de agora."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e0dcff01f8f7b0afd958f0c06b6d69ced346ed56b11f1a7e28e2dac20ab10d2a"
+      },
+      "items": [
+        {
+          "id": "it-a1-u05-cp-01",
+          "kind": "CHOICE",
+          "context": "Aviso de mudança de horário de uma biblioteca em Lucca",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nDa lunedì 3 febbraio la biblioteca apre alle 9 invece che alle 10. Il giovedì resta aperta fino alle 21. Il primo sabato del mese è chiusa.\nO que muda a partir de 3 de fevereiro?",
+          "reference": "A biblioteca abre uma hora mais cedo",
+          "accepted": [
+            "A biblioteca abre uma hora mais cedo"
+          ],
+          "options": [
+            "A biblioteca abre uma hora mais cedo",
+            "A biblioteca passa a abrir às 10h",
+            "A biblioteca fecha todos os sábados",
+            "A biblioteca fecha às 21h todos os dias"
+          ],
+          "correctIndex": 0,
+          "explanation": "Apre alle 9 invece che alle 10: uma hora antes. Invece che compara o horário novo com o antigo; fino alle indica o limite do horário.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-cp-02",
+          "kind": "LISTEN",
+          "context": "Aviso de mudança de horário de uma biblioteca em Lucca",
+          "locale": "it-IT",
+          "prompt": "Situação: Aviso de mudança de horário de uma biblioteca em Lucca. Ouça. Até que horas a loja fica aberta?",
+          "reference": "Il negozio resta aperto fino alle otto.",
+          "speakText": "Il negozio resta aperto fino alle otto.",
+          "accepted": [
+            "Até as 8h"
+          ],
+          "options": [
+            "Até as 9h",
+            "Até as 8h",
+            "Desde as 8h",
+            "Até as 18h"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fino alle otto: até as oito. Invece che compara o horário novo com o antigo; fino alle indica o limite do horário.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-cp-03",
+          "kind": "GAP",
+          "context": "Aviso de mudança de horário de uma biblioteca em Lucca",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: dalle · tra · prima · fino\nIl giovedì la biblioteca resta aperta ____ alle 21.",
+          "reference": "Il giovedì la biblioteca resta aperta fino alle 21.",
+          "accepted": [
+            "fino"
+          ],
+          "explanation": "Fino a marca o limite final; a frase indica até que horas fica aberta. Invece che compara o horário novo com o antigo; fino alle indica o limite do horário.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-cp-04",
+          "kind": "TEXT",
+          "context": "Aviso de mudança de horário de uma biblioteca em Lucca",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDa lunedì 3 febbraio la biblioteca apre alle 9 invece che alle 10. Il giovedì resta aperta fino alle 21. Il primo sabato del mese è chiusa.\nQuando a biblioteca fica fechada?",
+          "reference": "Il primo sabato del mese",
+          "accepted": [
+            "Il primo sabato del mese",
+            "primo sabato del mese"
+          ],
+          "explanation": "Il primo sabato del mese è chiusa. Invece che compara o horário novo com o antigo; fino alle indica o limite do horário.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u05-cp-05",
+          "kind": "SPEAK",
+          "context": "Aviso de mudança de horário de uma biblioteca em Lucca",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nDa lunedì la biblioteca apre alle nove.",
+          "reference": "Da lunedì la biblioteca apre alle nove.",
+          "speakText": "Da lunedì la biblioteca apre alle nove.",
+          "accepted": [
+            "Da lunedì la biblioteca apre alle nove."
+          ],
+          "explanation": "Da + dia indica a partir de quando vale a mudança. Invece che compara o horário novo com o antigo; fino alle indica o limite do horário.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

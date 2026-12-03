@@ -1,0 +1,1086 @@
+{
+  "id": "de-b1-u12",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B1",
+  "title": "Confirmar e esclarecer informações",
+  "objective": "Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.",
+  "description": "Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.\nPerguntas indiretas começam com expressões como Können Sie mir sagen… ou Ich wüsste gern…; depois vem ob (pergunta de sim ou não) ou uma palavra interrogativa, e o verbo conjugado vai ao fim. Ob não equivale a wenn. Confirmar é repetir o dado recebido e verificar se está correto.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b1-u12"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b1-u12:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Confirmar e esclarecer informações",
+        "summary": "Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.",
+        "notes": [
+          "O modelo usa ob com o verbo no fim. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u12:de-b1-u12:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa ob com o verbo no fim. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa.",
+            "examples": [
+              [
+                "Ich möchte fragen, ob mein Termin am Donnerstag noch gilt.",
+                "Ligação fictícia de Emil a um consultório"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ligação fictícia de Emil a um consultório\nEmil fragt, ____ sein Termin noch gilt.",
+              "options": [
+                "ob",
+                "denn",
+                "dass",
+                "sondern"
+              ],
+              "answer": "ob",
+              "feedback": "Emil fragt, ob sein Termin noch gilt.\nDepois de fragen, uma pergunta de sim ou não é introduzida por ob. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa ob com o verbo no fim. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa.",
+            "examples": [
+              [
+                "Ich möchte fragen, ob mein Termin am Donnerstag noch gilt.",
+                "Ligação fictícia de Emil a um consultório"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "3d6b60e7f03557d480bc5d0f6e0ccf318ea408a952215652c02564fbb99965a1"
+      },
+      "items": [
+        {
+          "id": "de-b1-u12-l1-01",
+          "kind": "CHOICE",
+          "context": "Ligação fictícia de Emil a um consultório",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nEmil ruft in der Praxis an und fragt, ob sein Termin am Donnerstag noch gilt. Die Mitarbeiterin bestätigt den Termin und erinnert ihn daran, seine Versichertenkarte mitzubringen.\nO que Emil queria confirmar?",
+          "reference": "Se a consulta de quinta continua valendo",
+          "accepted": [
+            "Se a consulta de quinta continua valendo"
+          ],
+          "options": [
+            "Quanto custa a consulta",
+            "Qual é o endereço do consultório",
+            "Se a consulta de quinta continua valendo",
+            "Se pode trocar de médico"
+          ],
+          "correctIndex": 2,
+          "explanation": "A oração com ob formula a dúvida de Emil. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l1-02",
+          "kind": "LISTEN",
+          "context": "Ligação fictícia de Emil a um consultório",
+          "locale": "de-DE",
+          "prompt": "Situação: Ligação fictícia de Emil a um consultório. Ouça. Qual foi a resposta?",
+          "reference": "Die Mitarbeiterin bestätigt den Termin.",
+          "speakText": "Die Mitarbeiterin bestätigt den Termin.",
+          "accepted": [
+            "A consulta foi confirmada"
+          ],
+          "options": [
+            "Ninguém atendeu",
+            "A consulta mudou de dia",
+            "A consulta foi cancelada",
+            "A consulta foi confirmada"
+          ],
+          "correctIndex": 3,
+          "explanation": "Bestätigen significa confirmar. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l1-03",
+          "kind": "GAP",
+          "context": "Ligação fictícia de Emil a um consultório",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: denn · dass · sondern · ob\nEmil fragt, ____ sein Termin noch gilt.",
+          "reference": "Emil fragt, ob sein Termin noch gilt.",
+          "accepted": [
+            "ob"
+          ],
+          "explanation": "Depois de fragen, uma pergunta de sim ou não é introduzida por ob. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l1-04",
+          "kind": "TEXT",
+          "context": "Ligação fictícia de Emil a um consultório",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nEmil ruft in der Praxis an und fragt, ob sein Termin am Donnerstag noch gilt. Die Mitarbeiterin bestätigt den Termin und erinnert ihn daran, seine Versichertenkarte mitzubringen.\nCopie o que Emil deve levar, com o possessivo.",
+          "reference": "seine Versichertenkarte",
+          "accepted": [
+            "seine Versichertenkarte"
+          ],
+          "explanation": "O trecho é o objeto de mitzubringen. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l1-05",
+          "kind": "SPEAK",
+          "context": "Ligação fictícia de Emil a um consultório",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch möchte fragen, ob mein Termin am Donnerstag noch gilt.",
+          "reference": "Ich möchte fragen, ob mein Termin am Donnerstag noch gilt.",
+          "speakText": "Ich möchte fragen, ob mein Termin am Donnerstag noch gilt.",
+          "accepted": [
+            "Ich möchte fragen, ob mein Termin am Donnerstag noch gilt.",
+            "Ich möchte fragen ob mein Termin am Donnerstag noch gilt."
+          ],
+          "explanation": "O modelo usa ob com o verbo no fim. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u12:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Confirmar e esclarecer informações",
+        "summary": "Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.",
+        "notes": [
+          "O modelo pede informação com cortesia. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u12:de-b1-u12:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo pede informação com cortesia. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma.",
+            "examples": [
+              [
+                "Können Sie mir sagen, wann der nächste Zug abfährt?",
+                "Pergunta fictícia de Sara na estação"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Pergunta fictícia de Sara na estação\nKönnen Sie mir sagen, wann der nächste Zug nach Erfurt ____?",
+              "options": [
+                "abfährt",
+                "abgefahren",
+                "fährt ab",
+                "abfahren"
+              ],
+              "answer": "abfährt",
+              "feedback": "Können Sie mir sagen, wann der nächste Zug nach Erfurt abfährt?\nNa pergunta indireta, o verbo separável fica unido no fim. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo pede informação com cortesia. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma.",
+            "examples": [
+              [
+                "Können Sie mir sagen, wann der nächste Zug abfährt?",
+                "Pergunta fictícia de Sara na estação"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2bcbfc0216ee9cdcf826d57a493912fcc876ef22bb6031ec5cf3ff7d2be25089"
+      },
+      "items": [
+        {
+          "id": "de-b1-u12-l2-01",
+          "kind": "CHOICE",
+          "context": "Pergunta fictícia de Sara na estação",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nSara fragt am Schalter: Können Sie mir sagen, wann der nächste Zug nach Erfurt abfährt? Der Mitarbeiter antwortet, dass er um 14:37 Uhr von Gleis 5 fährt.\nDe qual plataforma sai o trem?",
+          "reference": "Plataforma 5",
+          "accepted": [
+            "Plataforma 5"
+          ],
+          "options": [
+            "Plataforma 37",
+            "Plataforma 14",
+            "Plataforma 5",
+            "Plataforma 3"
+          ],
+          "correctIndex": 2,
+          "explanation": "Von Gleis 5 indica a plataforma. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l2-02",
+          "kind": "LISTEN",
+          "context": "Pergunta fictícia de Sara na estação",
+          "locale": "de-DE",
+          "prompt": "Situação: Pergunta fictícia de Sara na estação. Ouça. A que horas sai o próximo trem?",
+          "reference": "Der nächste Zug nach Erfurt fährt um 14:37 Uhr.",
+          "speakText": "Der nächste Zug nach Erfurt fährt um 14:37 Uhr.",
+          "accepted": [
+            "14h37"
+          ],
+          "options": [
+            "14h37",
+            "15h37",
+            "13h47",
+            "14h73"
+          ],
+          "correctIndex": 0,
+          "explanation": "O horário dito é 14h37. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l2-03",
+          "kind": "GAP",
+          "context": "Pergunta fictícia de Sara na estação",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: abgefahren · abfährt · fährt ab · abfahren\nKönnen Sie mir sagen, wann der nächste Zug nach Erfurt ____?",
+          "reference": "Können Sie mir sagen, wann der nächste Zug nach Erfurt abfährt?",
+          "accepted": [
+            "abfährt"
+          ],
+          "explanation": "Na pergunta indireta, o verbo separável fica unido no fim. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l2-04",
+          "kind": "TEXT",
+          "context": "Pergunta fictícia de Sara na estação",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nSara fragt am Schalter: Können Sie mir sagen, wann der nächste Zug nach Erfurt abfährt? Der Mitarbeiter antwortet, dass er um 14:37 Uhr von Gleis 5 fährt.\nCopie o destino do trem, com a preposição.",
+          "reference": "nach Erfurt",
+          "accepted": [
+            "nach Erfurt"
+          ],
+          "explanation": "O trecho indica a direção do trem. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l2-05",
+          "kind": "SPEAK",
+          "context": "Pergunta fictícia de Sara na estação",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nKönnen Sie mir sagen, wann der nächste Zug abfährt?",
+          "reference": "Können Sie mir sagen, wann der nächste Zug abfährt?",
+          "speakText": "Können Sie mir sagen, wann der nächste Zug abfährt?",
+          "accepted": [
+            "Können Sie mir sagen, wann der nächste Zug abfährt?",
+            "Können Sie mir sagen wann der nächste Zug abfährt?"
+          ],
+          "explanation": "O modelo pede informação com cortesia. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u12:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Confirmar e esclarecer informações",
+        "summary": "Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.",
+        "notes": [
+          "O modelo formula uma pergunta indireta formal. Wie viele e ob introduzem duas perguntas indiretas; nur auf die erste Frage mostra que uma informação continua em aberto."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u12:de-b1-u12:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma pergunta indireta formal. Wie viele e ob introduzem duas perguntas indiretas; nur auf die erste Frage mostra que uma informação continua em aberto.",
+            "examples": [
+              [
+                "Ich wüsste gern, ob es einen Einstufungstest gibt.",
+                "E-mail fictício de Jan a uma escola de idiomas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: E-mail fictício de Jan a uma escola de idiomas\nJan möchte wissen, ob es einen Einstufungstest ____.",
+              "options": [
+                "gibt",
+                "gebt",
+                "gegeben",
+                "geben"
+              ],
+              "answer": "gibt",
+              "feedback": "Jan möchte wissen, ob es einen Einstufungstest gibt.\nEs gibt fica com gibt no fim da pergunta indireta. Wie viele e ob introduzem duas perguntas indiretas; nur auf die erste Frage mostra que uma informação continua em aberto."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma pergunta indireta formal. Wie viele e ob introduzem duas perguntas indiretas; nur auf die erste Frage mostra que uma informação continua em aberto.",
+            "examples": [
+              [
+                "Ich wüsste gern, ob es einen Einstufungstest gibt.",
+                "E-mail fictício de Jan a uma escola de idiomas"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "14ec98a8e0617b38a6d13a424a321fc9fc37b5590ef31cb19b83ae815ef1b364"
+      },
+      "items": [
+        {
+          "id": "de-b1-u12-l3-01",
+          "kind": "CHOICE",
+          "context": "E-mail fictício de Jan a uma escola de idiomas",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIch wüsste gern, wie viele Personen in einem Kurs sind und ob es einen Einstufungstest gibt, schreibt Jan. Die Schule antwortet nur auf die erste Frage: höchstens zwölf Personen.\nQue informação Jan ainda não recebeu?",
+          "reference": "Se há teste de nivelamento",
+          "accepted": [
+            "Se há teste de nivelamento"
+          ],
+          "options": [
+            "Se o curso existe",
+            "Se há teste de nivelamento",
+            "O número máximo de alunos",
+            "O nome da escola"
+          ],
+          "correctIndex": 1,
+          "explanation": "Só a primeira pergunta foi respondida. Wie viele e ob introduzem duas perguntas indiretas; nur auf die erste Frage mostra que uma informação continua em aberto.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l3-02",
+          "kind": "LISTEN",
+          "context": "E-mail fictício de Jan a uma escola de idiomas",
+          "locale": "de-DE",
+          "prompt": "Situação: E-mail fictício de Jan a uma escola de idiomas. Ouça. Quantas pessoas, no máximo, há em um curso?",
+          "reference": "In einem Kurs sind höchstens zwölf Personen.",
+          "speakText": "In einem Kurs sind höchstens zwölf Personen.",
+          "accepted": [
+            "Doze"
+          ],
+          "options": [
+            "Duas",
+            "Dez",
+            "Vinte",
+            "Doze"
+          ],
+          "correctIndex": 3,
+          "explanation": "Höchstens zwölf indica o limite máximo. Wie viele e ob introduzem duas perguntas indiretas; nur auf die erste Frage mostra que uma informação continua em aberto.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l3-03",
+          "kind": "GAP",
+          "context": "E-mail fictício de Jan a uma escola de idiomas",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: gebt · gegeben · gibt · geben\nJan möchte wissen, ob es einen Einstufungstest ____.",
+          "reference": "Jan möchte wissen, ob es einen Einstufungstest gibt.",
+          "accepted": [
+            "gibt"
+          ],
+          "explanation": "Es gibt fica com gibt no fim da pergunta indireta. Wie viele e ob introduzem duas perguntas indiretas; nur auf die erste Frage mostra que uma informação continua em aberto.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l3-04",
+          "kind": "TEXT",
+          "context": "E-mail fictício de Jan a uma escola de idiomas",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIch wüsste gern, wie viele Personen in einem Kurs sind und ob es einen Einstufungstest gibt, schreibt Jan. Die Schule antwortet nur auf die erste Frage: höchstens zwölf Personen.\nCopie a resposta da escola sobre o tamanho das turmas.",
+          "reference": "höchstens zwölf Personen",
+          "accepted": [
+            "höchstens zwölf Personen"
+          ],
+          "explanation": "O trecho responde à primeira pergunta. Wie viele e ob introduzem duas perguntas indiretas; nur auf die erste Frage mostra que uma informação continua em aberto.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l3-05",
+          "kind": "SPEAK",
+          "context": "E-mail fictício de Jan a uma escola de idiomas",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch wüsste gern, ob es einen Einstufungstest gibt.",
+          "reference": "Ich wüsste gern, ob es einen Einstufungstest gibt.",
+          "speakText": "Ich wüsste gern, ob es einen Einstufungstest gibt.",
+          "accepted": [
+            "Ich wüsste gern, ob es einen Einstufungstest gibt.",
+            "Ich wüsste gern ob es einen Einstufungstest gibt."
+          ],
+          "explanation": "O modelo formula uma pergunta indireta formal. Wie viele e ob introduzem duas perguntas indiretas; nur auf die erste Frage mostra que uma informação continua em aberto.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u12:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Confirmar e esclarecer informações",
+        "summary": "Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.",
+        "notes": [
+          "O modelo oferece uma confirmação. A repetição do pedido serve para confirmar; a correção acrescenta um detalhe que faltava."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u12:de-b1-u12:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo oferece uma confirmação. A repetição do pedido serve para confirmar; a correção acrescenta um detalhe que faltava.",
+            "examples": [
+              [
+                "Darf ich die Bestellung noch einmal wiederholen?",
+                "Confirmação fictícia de um pedido em restaurante"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Confirmação fictícia de um pedido em restaurante\nDer Kellner notiert ____ Änderung.",
+              "options": [
+                "die",
+                "der",
+                "dem",
+                "den"
+              ],
+              "answer": "die",
+              "feedback": "Der Kellner notiert die Änderung.\nNotieren pede objeto no acusativo; Änderung é feminino. A repetição do pedido serve para confirmar; a correção acrescenta um detalhe que faltava."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo oferece uma confirmação. A repetição do pedido serve para confirmar; a correção acrescenta um detalhe que faltava.",
+            "examples": [
+              [
+                "Darf ich die Bestellung noch einmal wiederholen?",
+                "Confirmação fictícia de um pedido em restaurante"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Pedir confirmação e esclarecimentos com perguntas indiretas (ob, wann, wie lange, wie viele), localizando a informação que ainda falta.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1aa956d4eeeeaa5f2ad34a30d8cb3adf4ba78d4932500f50cbf9cf93d39823fb"
+      },
+      "items": [
+        {
+          "id": "de-b1-u12-l4-01",
+          "kind": "CHOICE",
+          "context": "Confirmação fictícia de um pedido em restaurante",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDer Kellner wiederholt die Bestellung: zweimal die Linsensuppe, einmal Salat ohne Zwiebeln. Frau Haas korrigiert: Der Salat soll auch ohne Käse sein. Der Kellner notiert die Änderung.\nQue detalhe foi acrescentado na confirmação?",
+          "reference": "Salada também sem queijo",
+          "accepted": [
+            "Salada também sem queijo"
+          ],
+          "options": [
+            "Sopa sem lentilha",
+            "Salada com cebola",
+            "Três sopas em vez de duas",
+            "Salada também sem queijo"
+          ],
+          "correctIndex": 3,
+          "explanation": "A correção de Frau Haas acrescenta ohne Käse. A repetição do pedido serve para confirmar; a correção acrescenta um detalhe que faltava.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l4-02",
+          "kind": "LISTEN",
+          "context": "Confirmação fictícia de um pedido em restaurante",
+          "locale": "de-DE",
+          "prompt": "Situação: Confirmação fictícia de um pedido em restaurante. Ouça. O que o garçom faz?",
+          "reference": "Der Kellner wiederholt die Bestellung.",
+          "speakText": "Der Kellner wiederholt die Bestellung.",
+          "accepted": [
+            "Repete o pedido"
+          ],
+          "options": [
+            "Repete o pedido",
+            "Recomenda um prato",
+            "Traz a conta",
+            "Cancela o pedido"
+          ],
+          "correctIndex": 0,
+          "explanation": "Wiederholen significa repetir. A repetição do pedido serve para confirmar; a correção acrescenta um detalhe que faltava.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l4-03",
+          "kind": "GAP",
+          "context": "Confirmação fictícia de um pedido em restaurante",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: der · die · dem · den\nDer Kellner notiert ____ Änderung.",
+          "reference": "Der Kellner notiert die Änderung.",
+          "accepted": [
+            "die"
+          ],
+          "explanation": "Notieren pede objeto no acusativo; Änderung é feminino. A repetição do pedido serve para confirmar; a correção acrescenta um detalhe que faltava.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l4-04",
+          "kind": "TEXT",
+          "context": "Confirmação fictícia de um pedido em restaurante",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDer Kellner wiederholt die Bestellung: zweimal die Linsensuppe, einmal Salat ohne Zwiebeln. Frau Haas korrigiert: Der Salat soll auch ohne Käse sein. Der Kellner notiert die Änderung.\nCopie a quantidade e o tipo de sopa pedidos, incluindo o artigo.",
+          "reference": "zweimal die Linsensuppe",
+          "accepted": [
+            "zweimal die Linsensuppe"
+          ],
+          "explanation": "O trecho inicia a lista confirmada. A repetição do pedido serve para confirmar; a correção acrescenta um detalhe que faltava.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-l4-05",
+          "kind": "SPEAK",
+          "context": "Confirmação fictícia de um pedido em restaurante",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDarf ich die Bestellung noch einmal wiederholen?",
+          "reference": "Darf ich die Bestellung noch einmal wiederholen?",
+          "speakText": "Darf ich die Bestellung noch einmal wiederholen?",
+          "accepted": [
+            "Darf ich die Bestellung noch einmal wiederholen?"
+          ],
+          "explanation": "O modelo oferece uma confirmação. A repetição do pedido serve para confirmar; a correção acrescenta um detalhe que faltava.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u12:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B1:de-b1-u12:de-b1-u12:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo usa ob com o verbo no fim. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa.",
+            "examples": [
+              [
+                "Ich möchte fragen, ob mein Termin am Donnerstag noch gilt.",
+                "Ligação fictícia de Emil a um consultório"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ligação fictícia de Emil a um consultório\nEmil fragt, ____ sein Termin noch gilt.",
+              "options": [
+                "ob",
+                "denn",
+                "dass",
+                "sondern"
+              ],
+              "answer": "ob",
+              "feedback": "Emil fragt, ob sein Termin noch gilt.\nDepois de fragen, uma pergunta de sim ou não é introduzida por ob. Ob introduz uma pergunta de sim ou não; bestätigt mostra que a resposta foi afirmativa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u12:de-b1-u12:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo pede informação com cortesia. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma.",
+            "examples": [
+              [
+                "Können Sie mir sagen, wann der nächste Zug abfährt?",
+                "Pergunta fictícia de Sara na estação"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Pergunta fictícia de Sara na estação\nKönnen Sie mir sagen, wann der nächste Zug nach Erfurt ____?",
+              "options": [
+                "abfährt",
+                "abgefahren",
+                "fährt ab",
+                "abfahren"
+              ],
+              "answer": "abfährt",
+              "feedback": "Können Sie mir sagen, wann der nächste Zug nach Erfurt abfährt?\nNa pergunta indireta, o verbo separável fica unido no fim. Wann abre a pergunta indireta, e abfährt fica no fim; a resposta traz horário e plataforma."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b7f78f988b72178e4a2ae2899db1f3049ab87bbb8dea3fe31c8ad45f8d177d43"
+      },
+      "items": [
+        {
+          "id": "de-b1-u12-cp-01",
+          "kind": "CHOICE",
+          "context": "Convite fictício com informação incompleta",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Einladung zum Workshop nennt den Ort, das Gemeindehaus, und den Beginn um 10 Uhr. Es steht aber nicht darin, ob man Material mitbringen muss und wie lange der Workshop geht. Pablo möchte vorher eine kurze Mail schreiben.\nQual mensagem de Pablo é mais adequada?",
+          "reference": "Perguntar se precisa levar material e quanto tempo dura",
+          "accepted": [
+            "Perguntar se precisa levar material e quanto tempo dura"
+          ],
+          "options": [
+            "Afirmar que o material é dispensável",
+            "Perguntar onde é o workshop e a que horas começa",
+            "Perguntar se precisa levar material e quanto tempo dura",
+            "Perguntar apenas o horário de início"
+          ],
+          "correctIndex": 2,
+          "explanation": "Local e início já estão no convite; faltam material e duração. Ob e wie lange marcam as duas lacunas do convite; a mensagem útil pergunta exatamente o que não está informado.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-cp-02",
+          "kind": "LISTEN",
+          "context": "Convite fictício com informação incompleta",
+          "locale": "de-DE",
+          "prompt": "Situação: Convite fictício com informação incompleta. Ouça. O que o convite informa?",
+          "reference": "Der Workshop beginnt um zehn Uhr im Gemeindehaus.",
+          "speakText": "Der Workshop beginnt um zehn Uhr im Gemeindehaus.",
+          "accepted": [
+            "Local e horário de início"
+          ],
+          "options": [
+            "Apenas o nome do professor",
+            "Preço e número de vagas",
+            "Duração e material",
+            "Local e horário de início"
+          ],
+          "correctIndex": 3,
+          "explanation": "A frase traz horário e local. Ob e wie lange marcam as duas lacunas do convite; a mensagem útil pergunta exatamente o que não está informado.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-cp-03",
+          "kind": "GAP",
+          "context": "Convite fictício com informação incompleta",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: gedauert · dauert · dauern · dauerst\nPablo möchte wissen, wie lange der Workshop ____.",
+          "reference": "Pablo möchte wissen, wie lange der Workshop dauert.",
+          "accepted": [
+            "dauert"
+          ],
+          "explanation": "Der Workshop é singular; o verbo vai ao fim da pergunta indireta. Ob e wie lange marcam as duas lacunas do convite; a mensagem útil pergunta exatamente o que não está informado.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-cp-04",
+          "kind": "TEXT",
+          "context": "Convite fictício com informação incompleta",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Einladung zum Workshop nennt den Ort, das Gemeindehaus, und den Beginn um 10 Uhr. Es steht aber nicht darin, ob man Material mitbringen muss und wie lange der Workshop geht. Pablo möchte vorher eine kurze Mail schreiben.\nCopie o local do workshop, com o artigo.",
+          "reference": "das Gemeindehaus",
+          "accepted": [
+            "das Gemeindehaus"
+          ],
+          "explanation": "O trecho aparece como aposto de den Ort. Ob e wie lange marcam as duas lacunas do convite; a mensagem útil pergunta exatamente o que não está informado.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u12-cp-05",
+          "kind": "SPEAK",
+          "context": "Convite fictício com informação incompleta",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nKönnten Sie mir sagen, wie lange der Workshop dauert?",
+          "reference": "Könnten Sie mir sagen, wie lange der Workshop dauert?",
+          "speakText": "Könnten Sie mir sagen, wie lange der Workshop dauert?",
+          "accepted": [
+            "Könnten Sie mir sagen, wie lange der Workshop dauert?",
+            "Könnten Sie mir sagen wie lange der Workshop dauert?"
+          ],
+          "explanation": "O modelo pede a informação que falta. Ob e wie lange marcam as duas lacunas do convite; a mensagem útil pergunta exatamente o que não está informado.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Confirmar e esclarecer informações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

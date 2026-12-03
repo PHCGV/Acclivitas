@@ -1,0 +1,922 @@
+{
+  "id": "es-a1-03",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A1",
+  "title": "Compreender números e quantidades",
+  "objective": "Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+  "description": "Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.\nNúmeros expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Obtaining goods and services; pp. 77–78; faixa A1; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A1; 5. Funciones; 1. Dar y pedir información; números e quantidades"
+    }
+  ],
+  "application": {
+    "prompt": "Faça um pedido de materiais para uma atividade. Informe o item e a quantidade usando números em espanhol.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Necesitamos seis cuadernos y tres lápices para la actividad, por favor.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a1-03:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender números e quantidades",
+        "summary": "Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-03:es-a1-03:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-03:es-a1-03:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "En casa hay tres sillas libres.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: ocho.\nSituação: Trabalho e colaboração\nEn la oficina ____ ocho mesas.",
+              "options": [
+                "tenemos",
+                "hay",
+                "necesitamos",
+                "dos"
+              ],
+              "answer": "tenemos",
+              "feedback": "En la oficina tenemos ocho mesas.\nNúmeros expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9b3e8b198958c777ab36703d2aa72e9bea84c617a9b736e8c93fcaaa5d0157ea"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEn casa hay tres sillas libres.\nQuantas cadeiras estão livres?",
+          "reference": "tres",
+          "accepted": [
+            "tres"
+          ],
+          "options": [
+            "tres",
+            "cinco",
+            "ocho",
+            "dos"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-03:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Para la clase necesitamos cinco cuadernos.",
+          "speakText": "Para la clase necesitamos cinco cuadernos.",
+          "accepted": [
+            "Informar uma quantidade."
+          ],
+          "options": [
+            "Descrever uma lembrança de infância.",
+            "Informar uma quantidade.",
+            "Apresentar uma opinião sobre um filme.",
+            "Pedir desculpas."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-03:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: ocho. Banco: hay · necesitamos · tenemos · dos · hacen\nEn la oficina ____ ocho mesas.",
+          "reference": "En la oficina tenemos ocho mesas.",
+          "accepted": [
+            "tenemos"
+          ],
+          "id": "course:es-a1-03:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nQuiero dos billetes; viajamos dos personas.\nQuantas passagens a pessoa quer?",
+          "reference": "dos",
+          "accepted": [
+            "dos"
+          ],
+          "id": "course:es-a1-03:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEn casa hay tres sillas libres.",
+          "reference": "En casa hay tres sillas libres.",
+          "speakText": "En casa hay tres sillas libres.",
+          "accepted": [
+            "En casa hay tres sillas libres."
+          ],
+          "id": "course:es-a1-03:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-03:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender números e quantidades",
+        "summary": "Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-03:es-a1-03:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-03:es-a1-03:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Para la clase necesitamos cinco cuadernos.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: dos.\nSituação: Viagem e serviços\nQuiero ____ billetes; viajamos dos personas.",
+              "options": [
+                "dos",
+                "hay",
+                "necesitamos",
+                "tenemos"
+              ],
+              "answer": "dos",
+              "feedback": "Quiero dos billetes; viajamos dos personas.\nNúmeros expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f5346654c9274d3001980d80e598d8f9da5cb2fbbe7c5e4a2ab8247b70a0ea56"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nPara la clase necesitamos cinco cuadernos.\nQuantos cadernos são necessários?",
+          "reference": "cinco",
+          "accepted": [
+            "cinco"
+          ],
+          "options": [
+            "tres",
+            "cinco",
+            "ocho",
+            "dos"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-03:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "En la oficina tenemos ocho mesas.",
+          "speakText": "En la oficina tenemos ocho mesas.",
+          "accepted": [
+            "Informar uma quantidade."
+          ],
+          "options": [
+            "Descrever uma lembrança de infância.",
+            "Apresentar uma opinião sobre um filme.",
+            "Informar uma quantidade.",
+            "Pedir desculpas."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-03:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: dos. Banco: hay · necesitamos · tenemos · dos · hacen\nQuiero ____ billetes; viajamos dos personas.",
+          "reference": "Quiero dos billetes; viajamos dos personas.",
+          "accepted": [
+            "dos"
+          ],
+          "id": "course:es-a1-03:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEn casa hay tres sillas libres.\nQuantas cadeiras estão livres?",
+          "reference": "tres",
+          "accepted": [
+            "tres"
+          ],
+          "id": "course:es-a1-03:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nPara la clase necesitamos cinco cuadernos.",
+          "reference": "Para la clase necesitamos cinco cuadernos.",
+          "speakText": "Para la clase necesitamos cinco cuadernos.",
+          "accepted": [
+            "Para la clase necesitamos cinco cuadernos."
+          ],
+          "id": "course:es-a1-03:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-03:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender números e quantidades",
+        "summary": "Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-03:es-a1-03:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-03:es-a1-03:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "En la oficina tenemos ocho mesas.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: tres.\nSituação: Conversa e convivência\nEn casa ____ tres sillas libres.",
+              "options": [
+                "hay",
+                "necesitamos",
+                "tenemos",
+                "dos"
+              ],
+              "answer": "hay",
+              "feedback": "En casa hay tres sillas libres.\nNúmeros expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d7a2abfee6d7acf8ec26170bc532c4911eb5e79d768f632e5fa85ba7ebd2410c"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEn la oficina tenemos ocho mesas.\nQuantas mesas há no escritório?",
+          "reference": "ocho",
+          "accepted": [
+            "ocho"
+          ],
+          "options": [
+            "tres",
+            "cinco",
+            "ocho",
+            "dos"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-03:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Quiero dos billetes; viajamos dos personas.",
+          "speakText": "Quiero dos billetes; viajamos dos personas.",
+          "accepted": [
+            "Informar uma quantidade."
+          ],
+          "options": [
+            "Descrever uma lembrança de infância.",
+            "Apresentar uma opinião sobre um filme.",
+            "Pedir desculpas.",
+            "Informar uma quantidade."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-03:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: tres. Banco: hay · necesitamos · tenemos · dos · hacen\nEn casa ____ tres sillas libres.",
+          "reference": "En casa hay tres sillas libres.",
+          "accepted": [
+            "hay"
+          ],
+          "id": "course:es-a1-03:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPara la clase necesitamos cinco cuadernos.\nQuantos cadernos são necessários?",
+          "reference": "cinco",
+          "accepted": [
+            "cinco"
+          ],
+          "id": "course:es-a1-03:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEn la oficina tenemos ocho mesas.",
+          "reference": "En la oficina tenemos ocho mesas.",
+          "speakText": "En la oficina tenemos ocho mesas.",
+          "accepted": [
+            "En la oficina tenemos ocho mesas."
+          ],
+          "id": "course:es-a1-03:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-03:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender números e quantidades",
+        "summary": "Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-03:es-a1-03:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-03:es-a1-03:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Quiero dos billetes; viajamos dos personas.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: cinco.\nSituação: Estudo e cultura\nPara la clase ____ cinco cuadernos.",
+              "options": [
+                "necesitamos",
+                "hay",
+                "tenemos",
+                "dos"
+              ],
+              "answer": "necesitamos",
+              "feedback": "Para la clase necesitamos cinco cuadernos.\nNúmeros expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "57d23f6354002ea91d06e49b904994b704a22e6deda1fedd36e2566bfee00bf8"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nQuiero dos billetes; viajamos dos personas.\nQuantas passagens a pessoa quer?",
+          "reference": "dos",
+          "accepted": [
+            "dos"
+          ],
+          "options": [
+            "tres",
+            "cinco",
+            "ocho",
+            "dos"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-03:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "En casa hay tres sillas libres.",
+          "speakText": "En casa hay tres sillas libres.",
+          "accepted": [
+            "Informar uma quantidade."
+          ],
+          "options": [
+            "Informar uma quantidade.",
+            "Descrever uma lembrança de infância.",
+            "Apresentar uma opinião sobre um filme.",
+            "Pedir desculpas."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-03:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: cinco. Banco: hay · necesitamos · tenemos · dos · hacen\nPara la clase ____ cinco cuadernos.",
+          "reference": "Para la clase necesitamos cinco cuadernos.",
+          "accepted": [
+            "necesitamos"
+          ],
+          "id": "course:es-a1-03:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEn la oficina tenemos ocho mesas.\nQuantas mesas há no escritório?",
+          "reference": "ocho",
+          "accepted": [
+            "ocho"
+          ],
+          "id": "course:es-a1-03:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nQuiero dos billetes; viajamos dos personas.",
+          "reference": "Quiero dos billetes; viajamos dos personas.",
+          "speakText": "Quiero dos billetes; viajamos dos personas.",
+          "accepted": [
+            "Quiero dos billetes; viajamos dos personas."
+          ],
+          "id": "course:es-a1-03:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-03:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A1:es-a1-03:es-a1-03:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "74051e6e51240dca604b07ae001ca660d2fbee5d69d2bbcd198deb1f90775858"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nPara el taller hacen falta cuatro pinceles.\nQuantos pincéis faltam?",
+          "reference": "cuatro",
+          "accepted": [
+            "cuatro"
+          ],
+          "options": [
+            "cuatro",
+            "tres",
+            "cinco",
+            "ocho"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-03:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Para el taller hacen falta cuatro pinceles.",
+          "speakText": "Para el taller hacen falta cuatro pinceles.",
+          "accepted": [
+            "Informar uma quantidade."
+          ],
+          "options": [
+            "Descrever uma lembrança de infância.",
+            "Informar uma quantidade.",
+            "Apresentar uma opinião sobre um filme.",
+            "Pedir desculpas."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-03:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: cuatro. Banco: hay · necesitamos · tenemos · dos · hacen\nPara el taller ____ falta cuatro pinceles.",
+          "reference": "Para el taller hacen falta cuatro pinceles.",
+          "accepted": [
+            "hacen"
+          ],
+          "id": "course:es-a1-03:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPara el taller hacen falta cuatro pinceles.\nQuantos pincéis faltam?",
+          "reference": "cuatro",
+          "accepted": [
+            "cuatro"
+          ],
+          "id": "course:es-a1-03:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Números expressam quantidade. Hay indica existência e não muda para o plural. Neste exercício, escreva números por extenso em espanhol quando solicitado.\nObjetivo: Compreender números e quantidades com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nPara el taller hacen falta cuatro pinceles.",
+          "reference": "Para el taller hacen falta cuatro pinceles.",
+          "speakText": "Para el taller hacen falta cuatro pinceles.",
+          "accepted": [
+            "Para el taller hacen falta cuatro pinceles."
+          ],
+          "id": "course:es-a1-03:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender números e quantidades",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,960 @@
+{
+  "id": "de-a2-u01",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "A2",
+  "title": "O que aconteceu ontem",
+  "objective": "Relatar acontecimentos cotidianos no Perfekt, distinguindo haben e sein em exemplos contextualizados.",
+  "description": "Relatar acontecimentos cotidianos no Perfekt, distinguindo haben e sein em exemplos contextualizados.\nNo Perfekt, o auxiliar conjugado ocupa a segunda posição e o particípio fecha a oração principal. Arbeiten e kaufen usam haben; chegar e ir, nos sentidos praticados aqui, usam sein. Verbos separáveis como einkaufen formam eingekauft. A escolha do auxiliar depende do verbo e do seu uso, não apenas da presença de movimento.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-a2-u01"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-a2-u01:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "O que aconteceu ontem",
+        "summary": "Relatar acontecimentos cotidianos no Perfekt, distinguindo haben e sein em exemplos contextualizados.",
+        "notes": [
+          "O auxiliar e o particípio enquadram o complemento. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u01:de-a2-u01:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u01:de-a2-u01:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O auxiliar e o particípio enquadram o complemento. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração.",
+            "examples": [
+              [
+                "Gestern habe ich eine Suppe gekocht.",
+                "Recibo guardado por Nora"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Recibo guardado por Nora\nGestern ____ ich Brot gekauft.",
+              "options": [
+                "habe",
+                "hat",
+                "hast",
+                "haben"
+              ],
+              "answer": "habe",
+              "feedback": "Gestern habe ich Brot gekauft.\nO sujeito ich exige habe neste Perfekt. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "137a1683313bc08f829465c9ef68478d49337b05a05b2f2ce0adea7c4aad6553"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nGestern habe ich Brot gekauft. Danach habe ich zu Hause eine Suppe gekocht. Mein Bruder hat den Tisch gedeckt.\nO que Nora fez depois da compra?",
+          "reference": "Cozinhou uma sopa",
+          "accepted": [
+            "Cozinhou uma sopa"
+          ],
+          "options": [
+            "Comprou uma mesa",
+            "Cozinhou uma sopa",
+            "Pôs a mesa",
+            "Visitou o irmão"
+          ],
+          "correctIndex": 1,
+          "explanation": "Danach introduz o preparo da sopa em casa. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração.",
+          "context": "Recibo guardado por Nora",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u01:0",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Recibo guardado por Nora. Ouça. O que Nora comprou?",
+          "reference": "Nora hat gestern Brot gekauft.",
+          "accepted": [
+            "Pão"
+          ],
+          "options": [
+            "Uma mesa",
+            "Um recibo",
+            "Pão",
+            "Sopa"
+          ],
+          "correctIndex": 2,
+          "speakText": "Nora hat gestern Brot gekauft.",
+          "explanation": "Brot é o objeto da compra concluída. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração.",
+          "context": "Recibo guardado por Nora",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u01:1",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: hat · habe · hast · haben\nGestern ____ ich Brot gekauft.",
+          "reference": "Gestern habe ich Brot gekauft.",
+          "accepted": [
+            "habe"
+          ],
+          "explanation": "O sujeito ich exige habe neste Perfekt. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração.",
+          "context": "Recibo guardado por Nora",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u01:2",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nGestern habe ich Brot gekauft. Danach habe ich zu Hause eine Suppe gekocht. Mein Bruder hat den Tisch gedeckt.\nCopie o alimento comprado, de Brot até gekauft.",
+          "reference": "Brot gekauft",
+          "accepted": [
+            "Brot gekauft"
+          ],
+          "explanation": "O trecho liga o alimento ao particípio de kaufen. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração.",
+          "context": "Recibo guardado por Nora",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u01:3",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nGestern habe ich eine Suppe gekocht.",
+          "reference": "Gestern habe ich eine Suppe gekocht.",
+          "accepted": [
+            "Gestern habe ich eine Suppe gekocht."
+          ],
+          "speakText": "Gestern habe ich eine Suppe gekocht.",
+          "explanation": "O auxiliar e o particípio enquadram o complemento. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração.",
+          "context": "Recibo guardado por Nora",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u01:4",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u01:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "O que aconteceu ontem",
+        "summary": "Relatar acontecimentos cotidianos no Perfekt, distinguindo haben e sein em exemplos contextualizados.",
+        "notes": [
+          "Bin angekommen descreve a chegada concluída. Ankommen usa sein neste relato de chegada; abholen e essen aparecem com haben."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u01:de-a2-u01:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u01:de-a2-u01:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Bin angekommen descreve a chegada concluída. Ankommen usa sein neste relato de chegada; abholen e essen aparecem com haben.",
+            "examples": [
+              [
+                "Ich bin am Freitag angekommen.",
+                "Mensagem de viagem de Elias"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem de viagem de Elias\nElias ____ am Freitag in Bonn angekommen.",
+              "options": [
+                "ist",
+                "hat",
+                "haben",
+                "bist"
+              ],
+              "answer": "ist",
+              "feedback": "Elias ist am Freitag in Bonn angekommen.\nAngekommen pede sein; Elias é terceira pessoa singular. Ankommen usa sein neste relato de chegada; abholen e essen aparecem com haben."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f3437ba32332a07689b4c08d7d77388411946e29c67c0b4f249e8bae49022593"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nIch bin am Freitag in Bonn angekommen. Meine Schwester hat mich am Bahnhof abgeholt. Wir haben zusammen zu Abend gegessen.\nQuem buscou Elias?",
+          "reference": "A irmã",
+          "accepted": [
+            "A irmã"
+          ],
+          "options": [
+            "Um amigo",
+            "A irmã",
+            "Ninguém",
+            "O pai"
+          ],
+          "correctIndex": 1,
+          "explanation": "Meine Schwester é o sujeito de hat abgeholt. Ankommen usa sein neste relato de chegada; abholen e essen aparecem com haben.",
+          "context": "Mensagem de viagem de Elias",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u01:5",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Mensagem de viagem de Elias. Ouça. Quando Elias chegou?",
+          "reference": "Elias ist am Freitag angekommen.",
+          "accepted": [
+            "Na sexta"
+          ],
+          "options": [
+            "No sábado",
+            "Na quinta",
+            "No domingo",
+            "Na sexta"
+          ],
+          "correctIndex": 3,
+          "speakText": "Elias ist am Freitag angekommen.",
+          "explanation": "Am Freitag situa a chegada na sexta-feira. Ankommen usa sein neste relato de chegada; abholen e essen aparecem com haben.",
+          "context": "Mensagem de viagem de Elias",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u01:6",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ist · hat · haben · bist\nElias ____ am Freitag in Bonn angekommen.",
+          "reference": "Elias ist am Freitag in Bonn angekommen.",
+          "accepted": [
+            "ist"
+          ],
+          "explanation": "Angekommen pede sein; Elias é terceira pessoa singular. Ankommen usa sein neste relato de chegada; abholen e essen aparecem com haben.",
+          "context": "Mensagem de viagem de Elias",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u01:7",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIch bin am Freitag in Bonn angekommen. Meine Schwester hat mich am Bahnhof abgeholt. Wir haben zusammen zu Abend gegessen.\nCopie a expressão que indica o lugar onde a irmã o buscou.",
+          "reference": "am Bahnhof",
+          "accepted": [
+            "am Bahnhof"
+          ],
+          "explanation": "Am Bahnhof localiza o encontro na estação. Ankommen usa sein neste relato de chegada; abholen e essen aparecem com haben.",
+          "context": "Mensagem de viagem de Elias",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u01:8",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch bin am Freitag angekommen.",
+          "reference": "Ich bin am Freitag angekommen.",
+          "accepted": [
+            "Ich bin am Freitag angekommen."
+          ],
+          "speakText": "Ich bin am Freitag angekommen.",
+          "explanation": "Bin angekommen descreve a chegada concluída. Ankommen usa sein neste relato de chegada; abholen e essen aparecem com haben.",
+          "context": "Mensagem de viagem de Elias",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u01:9",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u01:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "O que aconteceu ontem",
+        "summary": "Relatar acontecimentos cotidianos no Perfekt, distinguindo haben e sein em exemplos contextualizados.",
+        "notes": [
+          "Danach ocupa a primeira posição e habe vem em seguida. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u01:de-a2-u01:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u01:de-a2-u01:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Danach ocupa a primeira posição e habe vem em seguida. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio.",
+            "examples": [
+              [
+                "Danach habe ich die Küche aufgeräumt.",
+                "Lista de tarefas de Cem"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Lista de tarefas de Cem\nAm Samstag habe ich Lebensmittel ____.",
+              "options": [
+                "eingekauft",
+                "einkaufe",
+                "einkaufen",
+                "einkauft"
+              ],
+              "answer": "eingekauft",
+              "feedback": "Am Samstag habe ich Lebensmittel eingekauft.\nHabe exige aqui o particípio eingekauft. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d20ac5840f4e6a23219fd29e22288e66c1b2c1e1aa1d12901b714e3558a32882"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nAm Samstag habe ich eingekauft. Danach habe ich die Küche aufgeräumt. Am Nachmittag hat Lara angerufen.\nO que Cem arrumou?",
+          "reference": "A cozinha",
+          "accepted": [
+            "A cozinha"
+          ],
+          "options": [
+            "A cozinha",
+            "O quarto",
+            "A sala",
+            "O jardim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Die Küche é o objeto de aufgeräumt. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio.",
+          "context": "Lista de tarefas de Cem",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u01:10",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Lista de tarefas de Cem. Ouça. Quando Lara ligou?",
+          "reference": "Lara hat am Nachmittag angerufen.",
+          "accepted": [
+            "À tarde"
+          ],
+          "options": [
+            "Ao meio-dia",
+            "À noite",
+            "À tarde",
+            "De manhã"
+          ],
+          "correctIndex": 2,
+          "speakText": "Lara hat am Nachmittag angerufen.",
+          "explanation": "Am Nachmittag indica o período da tarde. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio.",
+          "context": "Lista de tarefas de Cem",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u01:11",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: einkaufe · eingekauft · einkaufen · einkauft\nAm Samstag habe ich Lebensmittel ____.",
+          "reference": "Am Samstag habe ich Lebensmittel eingekauft.",
+          "accepted": [
+            "eingekauft"
+          ],
+          "explanation": "Habe exige aqui o particípio eingekauft. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio.",
+          "context": "Lista de tarefas de Cem",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u01:12",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAm Samstag habe ich eingekauft. Danach habe ich die Küche aufgeräumt. Am Nachmittag hat Lara angerufen.\nCopie a expressão de tempo ligada à ligação de Lara.",
+          "reference": "Am Nachmittag",
+          "accepted": [
+            "Am Nachmittag"
+          ],
+          "explanation": "A expressão inicia a frase sobre Lara. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio.",
+          "context": "Lista de tarefas de Cem",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u01:13",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDanach habe ich die Küche aufgeräumt.",
+          "reference": "Danach habe ich die Küche aufgeräumt.",
+          "accepted": [
+            "Danach habe ich die Küche aufgeräumt."
+          ],
+          "speakText": "Danach habe ich die Küche aufgeräumt.",
+          "explanation": "Danach ocupa a primeira posição e habe vem em seguida. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio.",
+          "context": "Lista de tarefas de Cem",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u01:14",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u01:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "O que aconteceu ontem",
+        "summary": "Relatar acontecimentos cotidianos no Perfekt, distinguindo haben e sein em exemplos contextualizados.",
+        "notes": [
+          "O modelo nega uma ação passada específica. Nicht nega a venda neste contexto; aber contrapõe duas ações, mantendo a ordem de oração principal."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u01:de-a2-u01:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u01:de-a2-u01:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo nega uma ação passada específica. Nicht nega a venda neste contexto; aber contrapõe duas ações, mantendo a ordem de oração principal.",
+            "examples": [
+              [
+                "Ich habe das Regal nicht verkauft.",
+                "Conversa sobre uma mudança"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa sobre uma mudança\nIch habe die Kartons ____.",
+              "options": [
+                "gepackt",
+                "packen",
+                "packe",
+                "packt"
+              ],
+              "answer": "gepackt",
+              "feedback": "Ich habe die Kartons gepackt.\nDepois de habe, a ação concluída usa o particípio. Nicht nega a venda neste contexto; aber contrapõe duas ações, mantendo a ordem de oração principal."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b9d5a34d7f89ea5e29195fd24380e1adab97fbc7dbe3224f1c61ed7b69088c34"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nIch habe die Kartons gepackt, aber ich habe das Regal nicht verkauft. Das Regal steht jetzt bei meinem Nachbarn.\nO que não foi vendido?",
+          "reference": "A estante",
+          "accepted": [
+            "A estante"
+          ],
+          "options": [
+            "As caixas",
+            "A estante",
+            "A mesa",
+            "A casa"
+          ],
+          "correctIndex": 1,
+          "explanation": "Das Regal nicht verkauft nega a venda da estante. Nicht nega a venda neste contexto; aber contrapõe duas ações, mantendo a ordem de oração principal.",
+          "context": "Conversa sobre uma mudança",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u01:15",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Conversa sobre uma mudança. Ouça. Qual ação é negada?",
+          "reference": "Ich habe das Regal nicht verkauft.",
+          "accepted": [
+            "Vender a estante"
+          ],
+          "options": [
+            "Vender a estante",
+            "Embalar caixas",
+            "Visitar o vizinho",
+            "Montar a estante"
+          ],
+          "correctIndex": 0,
+          "speakText": "Ich habe das Regal nicht verkauft.",
+          "explanation": "Nicht incide sobre a venda mencionada. Nicht nega a venda neste contexto; aber contrapõe duas ações, mantendo a ordem de oração principal.",
+          "context": "Conversa sobre uma mudança",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u01:16",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: packen · packe · packt · gepackt\nIch habe die Kartons ____.",
+          "reference": "Ich habe die Kartons gepackt.",
+          "accepted": [
+            "gepackt"
+          ],
+          "explanation": "Depois de habe, a ação concluída usa o particípio. Nicht nega a venda neste contexto; aber contrapõe duas ações, mantendo a ordem de oração principal.",
+          "context": "Conversa sobre uma mudança",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u01:17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIch habe die Kartons gepackt, aber ich habe das Regal nicht verkauft. Das Regal steht jetzt bei meinem Nachbarn.\nCopie a expressão que indica com quem a estante está agora.",
+          "reference": "bei meinem Nachbarn",
+          "accepted": [
+            "bei meinem Nachbarn"
+          ],
+          "explanation": "Bei meinem Nachbarn localiza a estante com o vizinho. Nicht nega a venda neste contexto; aber contrapõe duas ações, mantendo a ordem de oração principal.",
+          "context": "Conversa sobre uma mudança",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u01:18",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch habe das Regal nicht verkauft.",
+          "reference": "Ich habe das Regal nicht verkauft.",
+          "accepted": [
+            "Ich habe das Regal nicht verkauft."
+          ],
+          "speakText": "Ich habe das Regal nicht verkauft.",
+          "explanation": "O modelo nega uma ação passada específica. Nicht nega a venda neste contexto; aber contrapõe duas ações, mantendo a ordem de oração principal.",
+          "context": "Conversa sobre uma mudança",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u01:19",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u01:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:A2:de-a2-u01:de-a2-u01:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u01:de-a2-u01:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O auxiliar e o particípio enquadram o complemento. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração.",
+            "examples": [
+              [
+                "Gestern habe ich eine Suppe gekocht.",
+                "Recibo guardado por Nora"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Recibo guardado por Nora\nGestern ____ ich Brot gekauft.",
+              "options": [
+                "habe",
+                "hat",
+                "hast",
+                "haben"
+              ],
+              "answer": "habe",
+              "feedback": "Gestern habe ich Brot gekauft.\nO sujeito ich exige habe neste Perfekt. Kaufen forma gekauft; o auxiliar acompanha o sujeito e o particípio fica no fim desta oração."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:A2:de-a2-u01:de-a2-u01:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Danach ocupa a primeira posição e habe vem em seguida. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio.",
+            "examples": [
+              [
+                "Danach habe ich die Küche aufgeräumt.",
+                "Lista de tarefas de Cem"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Lista de tarefas de Cem\nAm Samstag habe ich Lebensmittel ____.",
+              "options": [
+                "eingekauft",
+                "einkaufe",
+                "einkaufen",
+                "einkauft"
+              ],
+              "answer": "eingekauft",
+              "feedback": "Am Samstag habe ich Lebensmittel eingekauft.\nHabe exige aqui o particípio eingekauft. Em einkaufen, aufräumen e anrufen, ge entra depois do prefixo separável no particípio."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ff6c1a265c6c227c00812ad9dd8838c3e46842a9741807d67d431e282461c4b3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nAm Sonntag bin ich zu meiner Tante gefahren. Wir haben einen Kuchen gebacken. Den Kuchen habe ich später zu unseren Nachbarn gebracht.\nO que aconteceu com o bolo?",
+          "reference": "Foi levado aos vizinhos",
+          "accepted": [
+            "Foi levado aos vizinhos"
+          ],
+          "options": [
+            "Foi vendido pela tia",
+            "Foi comprado pelos vizinhos",
+            "Ficou na estação",
+            "Foi levado aos vizinhos"
+          ],
+          "correctIndex": 3,
+          "explanation": "A última frase informa o destino do bolo preparado. Fahren usa sein nesta viagem; backen e bringen usam haben, com os particípios gebacken e gebracht.",
+          "context": "Bilhete de agradecimento de Amira",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u01:20",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Bilhete de agradecimento de Amira. Ouça. Quem Amira visitou?",
+          "reference": "Amira ist am Sonntag zu ihrer Tante gefahren.",
+          "accepted": [
+            "A tia"
+          ],
+          "options": [
+            "A professora",
+            "A vizinha",
+            "A irmã",
+            "A tia"
+          ],
+          "correctIndex": 3,
+          "speakText": "Amira ist am Sonntag zu ihrer Tante gefahren.",
+          "explanation": "Zu ihrer Tante indica a visita à tia. Fahren usa sein nesta viagem; backen e bringen usam haben, com os particípios gebacken e gebracht.",
+          "context": "Bilhete de agradecimento de Amira",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u01:21",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ist · haben · seid · hat\nAm Sonntag ____ Amira zu ihrer Tante gefahren.",
+          "reference": "Am Sonntag ist Amira zu ihrer Tante gefahren.",
+          "accepted": [
+            "ist"
+          ],
+          "explanation": "A viagem de Amira pede ist gefahren neste contexto. Fahren usa sein nesta viagem; backen e bringen usam haben, com os particípios gebacken e gebracht.",
+          "context": "Bilhete de agradecimento de Amira",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u01:22",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAm Sonntag bin ich zu meiner Tante gefahren. Wir haben einen Kuchen gebacken. Den Kuchen habe ich später zu unseren Nachbarn gebracht.\nCopie o destino final do bolo, começando por zu.",
+          "reference": "zu unseren Nachbarn",
+          "accepted": [
+            "zu unseren Nachbarn"
+          ],
+          "explanation": "O trecho é complemento de gebracht na última frase. Fahren usa sein nesta viagem; backen e bringen usam haben, com os particípios gebacken e gebracht.",
+          "context": "Bilhete de agradecimento de Amira",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u01:23",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWir haben einen Kuchen gebacken.",
+          "reference": "Wir haben einen Kuchen gebacken.",
+          "accepted": [
+            "Wir haben einen Kuchen gebacken."
+          ],
+          "speakText": "Wir haben einen Kuchen gebacken.",
+          "explanation": "Gebacken é o particípio usado com haben neste exemplo. Fahren usa sein nesta viagem; backen e bringen usam haben, com os particípios gebacken e gebracht.",
+          "context": "Bilhete de agradecimento de Amira",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u01:24",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "O que aconteceu ontem",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,982 @@
+{
+  "id": "de-a2-u04",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "A2",
+  "title": "Comparar para escolher",
+  "objective": "Comparar opções cotidianas por preço, tamanho e acesso, identificando vantagens sem acrescentar informações ausentes.",
+  "description": "Comparar opções cotidianas por preço, tamanho e acesso, identificando vantagens sem acrescentar informações ausentes.\nO comparativo costuma usar -er: kleiner, günstiger; há formas como besser. Als liga os termos de uma comparação de desigualdade; so… wie marca igualdade. Uma vantagem em um critério não prova superioridade em todos. Nach e mit aparecem nos complementos praticados, sem regra universal para toda comparação.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-a2-u04"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-a2-u04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar para escolher",
+        "summary": "Comparar opções cotidianas por preço, tamanho e acesso, identificando vantagens sem acrescentar informações ausentes.",
+        "notes": [
+          "O comparativo se refere ao preço informado. Günstiger als compara preços; o mesmo horário não implica a mesma localização ou o mesmo filme."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u04:de-a2-u04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u04:de-a2-u04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O comparativo se refere ao preço informado. Günstiger als compara preços; o mesmo horário não implica a mesma localização ou o mesmo filme.",
+            "examples": [
+              [
+                "Die Karte im Kino Nord ist günstiger.",
+                "Tabela fictícia de dois cinemas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Tabela fictícia de dois cinemas\nAcht Euro sind weniger ____ zehn Euro.",
+              "options": [
+                "als",
+                "mit",
+                "für",
+                "wie"
+              ],
+              "answer": "als",
+              "feedback": "Acht Euro sind weniger als zehn Euro.\nWeniger estabelece desigualdade e pede als neste padrão. Günstiger als compara preços; o mesmo horário não implica a mesma localização ou o mesmo filme."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "81bdff4cdf7a459e4385ab0752e4e6a9f2b46d63b3814cac9a59c004a4066f4f"
+      },
+      "items": [
+        {
+          "id": "de-a2-u04-l1-01",
+          "kind": "CHOICE",
+          "context": "Tabela fictícia de dois cinemas",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIm Kino Nord kostet die Karte acht Euro. Im Kino Süd kostet sie zehn Euro. Beide Filme beginnen um achtzehn Uhr.\nQual ingresso é mais barato?",
+          "reference": "O do Kino Nord",
+          "accepted": [
+            "O do Kino Nord"
+          ],
+          "options": [
+            "O texto não informa preços",
+            "O do Kino Nord",
+            "O do Kino Süd",
+            "Os dois custam o mesmo"
+          ],
+          "correctIndex": 1,
+          "explanation": "Oito euros é menos que dez euros nesta tabela fictícia. Günstiger als compara preços; o mesmo horário não implica a mesma localização ou o mesmo filme.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l1-02",
+          "kind": "LISTEN",
+          "context": "Tabela fictícia de dois cinemas",
+          "locale": "de-DE",
+          "prompt": "Situação: Tabela fictícia de dois cinemas. Ouça. Qual critério está sendo comparado?",
+          "reference": "Die Karte im Kino Nord ist günstiger.",
+          "speakText": "Die Karte im Kino Nord ist günstiger.",
+          "accepted": [
+            "Preço"
+          ],
+          "options": [
+            "Tamanho da sala",
+            "Preço",
+            "Duração",
+            "Distância"
+          ],
+          "correctIndex": 1,
+          "explanation": "Günstiger descreve aqui o menor preço. Günstiger als compara preços; o mesmo horário não implica a mesma localização ou o mesmo filme.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l1-03",
+          "kind": "GAP",
+          "context": "Tabela fictícia de dois cinemas",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: mit · für · als · wie\nAcht Euro sind weniger ____ zehn Euro.",
+          "reference": "Acht Euro sind weniger als zehn Euro.",
+          "accepted": [
+            "als"
+          ],
+          "explanation": "Weniger estabelece desigualdade e pede als neste padrão. Günstiger als compara preços; o mesmo horário não implica a mesma localização ou o mesmo filme.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l1-04",
+          "kind": "TEXT",
+          "context": "Tabela fictícia de dois cinemas",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIm Kino Nord kostet die Karte acht Euro. Im Kino Süd kostet sie zehn Euro. Beide Filme beginnen um achtzehn Uhr.\nCopie o horário comum dos filmes, começando por um.",
+          "reference": "um achtzehn Uhr",
+          "accepted": [
+            "um achtzehn Uhr"
+          ],
+          "explanation": "O trecho aparece na frase sobre ambos os filmes. Günstiger als compara preços; o mesmo horário não implica a mesma localização ou o mesmo filme.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l1-05",
+          "kind": "SPEAK",
+          "context": "Tabela fictícia de dois cinemas",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Karte im Kino Nord ist günstiger.",
+          "reference": "Die Karte im Kino Nord ist günstiger.",
+          "speakText": "Die Karte im Kino Nord ist günstiger.",
+          "accepted": [
+            "Die Karte im Kino Nord ist günstiger."
+          ],
+          "explanation": "O comparativo se refere ao preço informado. Günstiger als compara preços; o mesmo horário não implica a mesma localização ou o mesmo filme.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar para escolher",
+        "summary": "Comparar opções cotidianas por preço, tamanho e acesso, identificando vantagens sem acrescentar informações ausentes.",
+        "notes": [
+          "O modelo compara tamanho sem avaliar todos os critérios. Größer e weiter são comparativos; aber introduz uma contrapartida, sem decidir pela pessoa."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u04:de-a2-u04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u04:de-a2-u04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo compara tamanho sem avaliar todos os critérios. Größer e weiter são comparativos; aber introduz uma contrapartida, sem decidir pela pessoa.",
+            "examples": [
+              [
+                "Zimmer A ist größer als Zimmer B.",
+                "Anúncios fictícios de quartos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Anúncios fictícios de quartos\nZimmer A ist größer ____ Zimmer B.",
+              "options": [
+                "als",
+                "von",
+                "bei",
+                "wie"
+              ],
+              "answer": "als",
+              "feedback": "Zimmer A ist größer als Zimmer B.\nO comparativo größer liga os termos com als. Größer e weiter são comparativos; aber introduz uma contrapartida, sem decidir pela pessoa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "02386a5fb85207c765b8c317180a489913e66b0799376e7b4c7fdfba8bd2def4"
+      },
+      "items": [
+        {
+          "id": "de-a2-u04-l2-01",
+          "kind": "CHOICE",
+          "context": "Anúncios fictícios de quartos",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nZimmer A ist größer als Zimmer B, aber es liegt weiter vom Bahnhof entfernt. Zimmer B hat einen Balkon; Zimmer A hat keinen.\nQual vantagem específica tem o quarto B?",
+          "reference": "Uma varanda",
+          "accepted": [
+            "Uma varanda"
+          ],
+          "options": [
+            "Mais espaço",
+            "Maior distância da estação",
+            "O menor aluguel confirmado",
+            "Uma varanda"
+          ],
+          "correctIndex": 3,
+          "explanation": "Só B tem a varanda descrita; o aluguel não é informado. Größer e weiter são comparativos; aber introduz uma contrapartida, sem decidir pela pessoa.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l2-02",
+          "kind": "LISTEN",
+          "context": "Anúncios fictícios de quartos",
+          "locale": "de-DE",
+          "prompt": "Situação: Anúncios fictícios de quartos. Ouça. Qual quarto tem mais espaço?",
+          "reference": "Zimmer A ist größer als Zimmer B.",
+          "speakText": "Zimmer A ist größer als Zimmer B.",
+          "accepted": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "Os dois igualmente",
+            "Nenhum dos dois"
+          ],
+          "correctIndex": 0,
+          "explanation": "Größer atribui maior tamanho ao quarto A. Größer e weiter são comparativos; aber introduz uma contrapartida, sem decidir pela pessoa.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l2-03",
+          "kind": "GAP",
+          "context": "Anúncios fictícios de quartos",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: als · von · bei · wie\nZimmer A ist größer ____ Zimmer B.",
+          "reference": "Zimmer A ist größer als Zimmer B.",
+          "accepted": [
+            "als"
+          ],
+          "explanation": "O comparativo größer liga os termos com als. Größer e weiter são comparativos; aber introduz uma contrapartida, sem decidir pela pessoa.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l2-04",
+          "kind": "TEXT",
+          "context": "Anúncios fictícios de quartos",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nZimmer A ist größer als Zimmer B, aber es liegt weiter vom Bahnhof entfernt. Zimmer B hat einen Balkon; Zimmer A hat keinen.\nCopie a característica que apenas o quarto B tem, incluindo o artigo.",
+          "reference": "einen Balkon",
+          "accepted": [
+            "einen Balkon"
+          ],
+          "explanation": "Einen Balkon aparece como objeto de hat. Größer e weiter são comparativos; aber introduz uma contrapartida, sem decidir pela pessoa.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l2-05",
+          "kind": "SPEAK",
+          "context": "Anúncios fictícios de quartos",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nZimmer A ist größer als Zimmer B.",
+          "reference": "Zimmer A ist größer als Zimmer B.",
+          "speakText": "Zimmer A ist größer als Zimmer B.",
+          "accepted": [
+            "Zimmer A ist größer als Zimmer B."
+          ],
+          "explanation": "O modelo compara tamanho sem avaliar todos os critérios. Größer e weiter são comparativos; aber introduz uma contrapartida, sem decidir pela pessoa.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar para escolher",
+        "summary": "Comparar opções cotidianas por preço, tamanho e acesso, identificando vantagens sem acrescentar informações ausentes.",
+        "notes": [
+          "Beide retoma os dois cursos comparados. So lange wie expressa igualdade de duração; a quantidade de vagas é um critério separado."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u04:de-a2-u04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u04:de-a2-u04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Beide retoma os dois cursos comparados. So lange wie expressa igualdade de duração; a quantidade de vagas é um critério separado.",
+            "examples": [
+              [
+                "Beide Kurse dauern zwei Stunden.",
+                "Escolha de cursos de desenho"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Escolha de cursos de desenho\nDer Montagskurs dauert so lange ____ der Donnerstagskurs.",
+              "options": [
+                "wie",
+                "als",
+                "für",
+                "seit"
+              ],
+              "answer": "wie",
+              "feedback": "Der Montagskurs dauert so lange wie der Donnerstagskurs.\nA construção de igualdade so lange exige wie. So lange wie expressa igualdade de duração; a quantidade de vagas é um critério separado."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1a35804a2a89eff3b735a495c94590a76628ebfcae567e2de588765992cba619"
+      },
+      "items": [
+        {
+          "id": "de-a2-u04-l3-01",
+          "kind": "CHOICE",
+          "context": "Escolha de cursos de desenho",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDer Kurs am Montag dauert so lange wie der Kurs am Donnerstag: zwei Stunden. Am Montag sind zwölf Plätze frei, am Donnerstag nur vier.\nEm que os cursos são iguais?",
+          "reference": "Na duração",
+          "accepted": [
+            "Na duração"
+          ],
+          "options": [
+            "No número de participantes confirmados",
+            "No dia da semana",
+            "Nas vagas disponíveis",
+            "Na duração"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ambos duram duas horas, mas as vagas livres diferem. So lange wie expressa igualdade de duração; a quantidade de vagas é um critério separado.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l3-02",
+          "kind": "LISTEN",
+          "context": "Escolha de cursos de desenho",
+          "locale": "de-DE",
+          "prompt": "Situação: Escolha de cursos de desenho. Ouça. Quanto dura o curso de quinta?",
+          "reference": "Der Kurs am Donnerstag dauert zwei Stunden.",
+          "speakText": "Der Kurs am Donnerstag dauert zwei Stunden.",
+          "accepted": [
+            "Duas horas"
+          ],
+          "options": [
+            "Doze horas",
+            "Quatro horas",
+            "Duas horas",
+            "Uma hora"
+          ],
+          "correctIndex": 2,
+          "explanation": "Zwei Stunden é a duração explicitamente dita. So lange wie expressa igualdade de duração; a quantidade de vagas é um critério separado.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l3-03",
+          "kind": "GAP",
+          "context": "Escolha de cursos de desenho",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: wie · als · für · seit\nDer Montagskurs dauert so lange ____ der Donnerstagskurs.",
+          "reference": "Der Montagskurs dauert so lange wie der Donnerstagskurs.",
+          "accepted": [
+            "wie"
+          ],
+          "explanation": "A construção de igualdade so lange exige wie. So lange wie expressa igualdade de duração; a quantidade de vagas é um critério separado.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l3-04",
+          "kind": "TEXT",
+          "context": "Escolha de cursos de desenho",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDer Kurs am Montag dauert so lange wie der Kurs am Donnerstag: zwei Stunden. Am Montag sind zwölf Plätze frei, am Donnerstag nur vier.\nCopie a duração comum, incluindo o número por extenso.",
+          "reference": "zwei Stunden",
+          "accepted": [
+            "zwei Stunden"
+          ],
+          "explanation": "Zwei Stunden é o trecho literal com a duração. So lange wie expressa igualdade de duração; a quantidade de vagas é um critério separado.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l3-05",
+          "kind": "SPEAK",
+          "context": "Escolha de cursos de desenho",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nBeide Kurse dauern zwei Stunden.",
+          "reference": "Beide Kurse dauern zwei Stunden.",
+          "speakText": "Beide Kurse dauern zwei Stunden.",
+          "accepted": [
+            "Beide Kurse dauern zwei Stunden."
+          ],
+          "explanation": "Beide retoma os dois cursos comparados. So lange wie expressa igualdade de duração; a quantidade de vagas é um critério separado.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar para escolher",
+        "summary": "Comparar opções cotidianas por preço, tamanho e acesso, identificando vantagens sem acrescentar informações ausentes.",
+        "notes": [
+          "Besser qualifica o ajuste descrito neste caso. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u04:de-a2-u04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u04:de-a2-u04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Besser qualifica o ajuste descrito neste caso. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem.",
+            "examples": [
+              [
+                "Der blaue Rucksack passt besser zu meinem Rücken.",
+                "Teste fictício de duas mochilas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Teste fictício de duas mochilas\nDiese Tasche passt gut; jene passt noch ____.",
+              "options": [
+                "besser",
+                "guter",
+                "gutes",
+                "gute"
+              ],
+              "answer": "besser",
+              "feedback": "Diese Tasche passt gut; jene passt noch besser.\nO comparativo de gut usado com passen é besser. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "24bc224134c02b4b1631a814fac6b2ba31ff89db3dc31c46a096e0ad2d89f235"
+      },
+      "items": [
+        {
+          "id": "de-a2-u04-l4-01",
+          "kind": "CHOICE",
+          "context": "Teste fictício de duas mochilas",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDer blaue Rucksack passt besser zu meinem Rücken als der rote. Der rote ist leichter. Für den langen Weg nehme ich trotzdem den blauen.\nPor que a pessoa escolhe a mochila azul?",
+          "reference": "Ajusta-se melhor às costas",
+          "accepted": [
+            "Ajusta-se melhor às costas"
+          ],
+          "options": [
+            "É a mais barata",
+            "Tem a maior capacidade confirmada",
+            "Ajusta-se melhor às costas",
+            "É a mais leve"
+          ],
+          "correctIndex": 2,
+          "explanation": "O ajuste às costas é a vantagem citada da azul. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l4-02",
+          "kind": "LISTEN",
+          "context": "Teste fictício de duas mochilas",
+          "locale": "de-DE",
+          "prompt": "Situação: Teste fictício de duas mochilas. Ouça. Qual mochila pesa menos?",
+          "reference": "Der rote Rucksack ist leichter.",
+          "speakText": "Der rote Rucksack ist leichter.",
+          "accepted": [
+            "A vermelha"
+          ],
+          "options": [
+            "O áudio não compara peso",
+            "A vermelha",
+            "A azul",
+            "As duas têm o mesmo peso"
+          ],
+          "correctIndex": 1,
+          "explanation": "Leichter atribui menor peso à vermelha. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l4-03",
+          "kind": "GAP",
+          "context": "Teste fictício de duas mochilas",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: guter · gutes · gute · besser\nDiese Tasche passt gut; jene passt noch ____.",
+          "reference": "Diese Tasche passt gut; jene passt noch besser.",
+          "accepted": [
+            "besser"
+          ],
+          "explanation": "O comparativo de gut usado com passen é besser. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l4-04",
+          "kind": "TEXT",
+          "context": "Teste fictício de duas mochilas",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDer blaue Rucksack passt besser zu meinem Rücken als der rote. Der rote ist leichter. Für den langen Weg nehme ich trotzdem den blauen.\nCopie a mochila escolhida na última frase, de den até blauen.",
+          "reference": "den blauen",
+          "accepted": [
+            "den blauen"
+          ],
+          "explanation": "Den blauen retoma o masculino Rucksack no acusativo. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-l4-05",
+          "kind": "SPEAK",
+          "context": "Teste fictício de duas mochilas",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDer blaue Rucksack passt besser zu meinem Rücken.",
+          "reference": "Der blaue Rucksack passt besser zu meinem Rücken.",
+          "speakText": "Der blaue Rucksack passt besser zu meinem Rücken.",
+          "accepted": [
+            "Der blaue Rucksack passt besser zu meinem Rücken."
+          ],
+          "explanation": "Besser qualifica o ajuste descrito neste caso. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:A2:de-a2-u04:de-a2-u04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u04:de-a2-u04:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Besser qualifica o ajuste descrito neste caso. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem.",
+            "examples": [
+              [
+                "Der blaue Rucksack passt besser zu meinem Rücken.",
+                "Teste fictício de duas mochilas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Teste fictício de duas mochilas\nDiese Tasche passt gut; jene passt noch ____.",
+              "options": [
+                "besser",
+                "guter",
+                "gutes",
+                "gute"
+              ],
+              "answer": "besser",
+              "feedback": "Diese Tasche passt gut; jene passt noch besser.\nO comparativo de gut usado com passen é besser. Besser é comparativo de gut; leichter compara peso. Trotzdem marca a escolha apesar da desvantagem."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "199ebe8ebdfc61aa49f4ce48f333e5ff57d86682291850a146433ea3affaa25b"
+      },
+      "items": [
+        {
+          "id": "de-a2-u04-cp-01",
+          "kind": "CHOICE",
+          "context": "Dois espaços fictícios para uma reunião",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nRaum A kostet zwanzig Euro und ist nur über eine Treppe erreichbar. Raum B kostet dreißig Euro und ist mit dem Aufzug stufenlos erreichbar. Unsere Gruppe braucht einen stufenlosen Zugang.\nQual escolha atende à necessidade informada?",
+          "reference": "B, porque oferece o acesso sem degraus exigido, embora custe mais",
+          "accepted": [
+            "B, porque oferece o acesso sem degraus exigido, embora custe mais"
+          ],
+          "options": [
+            "A, para priorizar o menor preço apesar do acesso só por escada",
+            "B, porque oferece o acesso sem degraus exigido, embora custe mais",
+            "Nenhum, porque o texto não informa se há entrada sem degraus",
+            "Os dois, porque o texto informa acesso sem degraus nos dois locais"
+          ],
+          "correctIndex": 1,
+          "explanation": "B oferece acesso sem degraus conforme stufenlos erreichbar; a sala A só pode ser alcançada pela escada. Brauchen define uma necessidade; preço menor não satisfaz sozinho o requisito de acesso sem degraus.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-cp-02",
+          "kind": "LISTEN",
+          "context": "Dois espaços fictícios para uma reunião",
+          "locale": "de-DE",
+          "prompt": "Situação: Dois espaços fictícios para uma reunião. Ouça. Que recurso o espaço B oferece?",
+          "reference": "Raum B hat einen Aufzug.",
+          "speakText": "Raum B hat einen Aufzug.",
+          "accepted": [
+            "Elevador"
+          ],
+          "options": [
+            "Escada",
+            "Varanda",
+            "Estacionamento",
+            "Elevador"
+          ],
+          "correctIndex": 3,
+          "explanation": "Aufzug é o recurso de acesso mencionado. Brauchen define uma necessidade; preço menor não satisfaz sozinho o requisito de acesso sem degraus.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-cp-03",
+          "kind": "GAP",
+          "context": "Dois espaços fictícios para uma reunião",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: als · wie · zu · mit\nRaum B kostet mehr ____ Raum A.",
+          "reference": "Raum B kostet mehr als Raum A.",
+          "accepted": [
+            "als"
+          ],
+          "explanation": "Mehr é comparativo de quantidade e usa als neste padrão. Brauchen define uma necessidade; preço menor não satisfaz sozinho o requisito de acesso sem degraus.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-cp-04",
+          "kind": "TEXT",
+          "context": "Dois espaços fictícios para uma reunião",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nRaum A kostet zwanzig Euro und ist nur über eine Treppe erreichbar. Raum B kostet dreißig Euro und ist mit dem Aufzug stufenlos erreichbar. Unsere Gruppe braucht einen stufenlosen Zugang.\nCopie a necessidade do grupo, incluindo o artigo.",
+          "reference": "einen stufenlosen Zugang",
+          "accepted": [
+            "einen stufenlosen Zugang"
+          ],
+          "explanation": "O trecho é o objeto de braucht na última frase. Brauchen define uma necessidade; preço menor não satisfaz sozinho o requisito de acesso sem degraus.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u04-cp-05",
+          "kind": "SPEAK",
+          "context": "Dois espaços fictícios para uma reunião",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nUnsere Gruppe braucht einen stufenlosen Zugang.",
+          "reference": "Unsere Gruppe braucht einen stufenlosen Zugang.",
+          "speakText": "Unsere Gruppe braucht einen stufenlosen Zugang.",
+          "accepted": [
+            "Unsere Gruppe braucht einen stufenlosen Zugang."
+          ],
+          "explanation": "A frase declara o requisito que orienta a comparação. Brauchen define uma necessidade; preço menor não satisfaz sozinho o requisito de acesso sem degraus.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Comparar para escolher",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "id": "en-a1-10",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A1",
+  "title": "Pedir quantidades e reconhecer preços",
+  "objective": "Compreender quantidade e preço em uma troca simples.",
+  "description": "Compreender quantidade e preço em uma troca simples.\nHow many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Obtaining goods and services'; páginas impressas 77–78; descritor-alvo: faixa A1; primeiro descritor do bloco A1; associação editorial: Compreender quantidade e preço em uma troca simples."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: DETERMINERS / Quantity; NOUNS / Plural. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Faça um pedido em inglês com dois itens e suas quantidades. Pode usar um contexto de compras, estudo ou lazer.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "Two notebooks and three pencils, please. I need them for my English class.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-GB"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a1-10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir quantidades e reconhecer preços",
+        "summary": "Compreender quantidade e preço em uma troca simples.",
+        "notes": [
+          "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-10:en-a1-10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-10:en-a1-10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+            "examples": [
+              [
+                "I need three apples for lunch.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'eight' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nWe need ____ chairs for the meeting.",
+              "options": [
+                "eight",
+                "three",
+                "five",
+                "Two"
+              ],
+              "answer": "eight",
+              "feedback": "We need eight chairs for the meeting.\nHow many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e3128d489b8ca984f1f2961a28b1fae3bca53e9dc9247a2d9f417701ea17b038"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantas maçãs são necessárias? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nI need three apples for lunch.\nQuantas maçãs são necessárias?",
+          "reference": "three",
+          "accepted": [
+            "three"
+          ],
+          "options": [
+            "three",
+            "four",
+            "eight",
+            "five"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-10:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantos alunos há no grupo? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Quantos alunos há no grupo?",
+          "reference": "There are five students in this group.",
+          "speakText": "There are five students in this group.",
+          "accepted": [
+            "five"
+          ],
+          "options": [
+            "five",
+            "Two",
+            "eight",
+            "three"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-10:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Complete a lacuna com a expressão 'eight' do banco. Observe como ela funciona na frase. Banco: three · five · eight · Two · four\nWe need ____ chairs for the meeting.",
+          "reference": "We need eight chairs for the meeting.",
+          "accepted": [
+            "eight"
+          ],
+          "id": "course:en-a1-10:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantas passagens são mencionadas? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nTwo tickets cost ten pounds.\nQuantas passagens são mencionadas?",
+          "reference": "Two",
+          "accepted": [
+            "Two"
+          ],
+          "id": "course:en-a1-10:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Repita a frase em inglês.\nI need three apples for lunch.",
+          "reference": "I need three apples for lunch.",
+          "speakText": "I need three apples for lunch.",
+          "accepted": [
+            "I need three apples for lunch."
+          ],
+          "id": "course:en-a1-10:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir quantidades e reconhecer preços",
+        "summary": "Compreender quantidade e preço em uma troca simples.",
+        "notes": [
+          "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-10:en-a1-10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-10:en-a1-10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+            "examples": [
+              [
+                "There are five students in this group.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'Two' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\n____ tickets cost ten pounds.",
+              "options": [
+                "Two",
+                "three",
+                "five",
+                "eight"
+              ],
+              "answer": "Two",
+              "feedback": "Two tickets cost ten pounds.\nHow many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7da0576183904d242c6c83b0a4078debf3e3763d164326ab2c5a1e2a30a7bba1"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantos alunos há no grupo? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThere are five students in this group.\nQuantos alunos há no grupo?",
+          "reference": "five",
+          "accepted": [
+            "five"
+          ],
+          "options": [
+            "five",
+            "Two",
+            "eight",
+            "three"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-10:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantas cadeiras são necessárias? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Quantas cadeiras são necessárias?",
+          "reference": "We need eight chairs for the meeting.",
+          "speakText": "We need eight chairs for the meeting.",
+          "accepted": [
+            "eight"
+          ],
+          "options": [
+            "four",
+            "eight",
+            "three",
+            "Two"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-10:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Complete a lacuna com a expressão 'Two' do banco. Observe como ela funciona na frase. Banco: three · five · eight · Two · four\n____ tickets cost ten pounds.",
+          "reference": "Two tickets cost ten pounds.",
+          "accepted": [
+            "Two"
+          ],
+          "id": "course:en-a1-10:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantas maçãs são necessárias? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nI need three apples for lunch.\nQuantas maçãs são necessárias?",
+          "reference": "three",
+          "accepted": [
+            "three"
+          ],
+          "id": "course:en-a1-10:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Repita a frase em inglês.\nThere are five students in this group.",
+          "reference": "There are five students in this group.",
+          "speakText": "There are five students in this group.",
+          "accepted": [
+            "There are five students in this group."
+          ],
+          "id": "course:en-a1-10:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir quantidades e reconhecer preços",
+        "summary": "Compreender quantidade e preço em uma troca simples.",
+        "notes": [
+          "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-10:en-a1-10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-10:en-a1-10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+            "examples": [
+              [
+                "We need eight chairs for the meeting.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'three' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nI need ____ apples for lunch.",
+              "options": [
+                "three",
+                "five",
+                "eight",
+                "Two"
+              ],
+              "answer": "three",
+              "feedback": "I need three apples for lunch.\nHow many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a7a812203d0bc448842b2fca011cd6c90d0d4ae4ab3350363446422cbec6b950"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantas cadeiras são necessárias? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe need eight chairs for the meeting.\nQuantas cadeiras são necessárias?",
+          "reference": "eight",
+          "accepted": [
+            "eight"
+          ],
+          "options": [
+            "four",
+            "three",
+            "Two",
+            "eight"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a1-10:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantas passagens são mencionadas? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Quantas passagens são mencionadas?",
+          "reference": "Two tickets cost ten pounds.",
+          "speakText": "Two tickets cost ten pounds.",
+          "accepted": [
+            "Two"
+          ],
+          "options": [
+            "three",
+            "Two",
+            "four",
+            "eight"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-10:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Complete a lacuna com a expressão 'three' do banco. Observe como ela funciona na frase. Banco: three · five · eight · Two · four\nI need ____ apples for lunch.",
+          "reference": "I need three apples for lunch.",
+          "accepted": [
+            "three"
+          ],
+          "id": "course:en-a1-10:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantos alunos há no grupo? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThere are five students in this group.\nQuantos alunos há no grupo?",
+          "reference": "five",
+          "accepted": [
+            "five"
+          ],
+          "id": "course:en-a1-10:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Repita a frase em inglês.\nWe need eight chairs for the meeting.",
+          "reference": "We need eight chairs for the meeting.",
+          "speakText": "We need eight chairs for the meeting.",
+          "accepted": [
+            "We need eight chairs for the meeting."
+          ],
+          "id": "course:en-a1-10:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir quantidades e reconhecer preços",
+        "summary": "Compreender quantidade e preço em uma troca simples.",
+        "notes": [
+          "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-10:en-a1-10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-10:en-a1-10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+            "examples": [
+              [
+                "Two tickets cost ten pounds.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'five' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nThere are ____ students in this group.",
+              "options": [
+                "five",
+                "three",
+                "eight",
+                "Two"
+              ],
+              "answer": "five",
+              "feedback": "There are five students in this group.\nHow many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "3ad3e94b28ddde25640e03fbd7c208755a90ae1bb5e4782dcc9c2c131ad27f66"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantas passagens são mencionadas? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nTwo tickets cost ten pounds.\nQuantas passagens são mencionadas?",
+          "reference": "Two",
+          "accepted": [
+            "Two"
+          ],
+          "options": [
+            "three",
+            "Two",
+            "four",
+            "eight"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-10:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantas maçãs são necessárias? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Quantas maçãs são necessárias?",
+          "reference": "I need three apples for lunch.",
+          "speakText": "I need three apples for lunch.",
+          "accepted": [
+            "three"
+          ],
+          "options": [
+            "four",
+            "three",
+            "eight",
+            "five"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-10:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Complete a lacuna com a expressão 'five' do banco. Observe como ela funciona na frase. Banco: three · five · eight · Two · four\nThere are ____ students in this group.",
+          "reference": "There are five students in this group.",
+          "accepted": [
+            "five"
+          ],
+          "id": "course:en-a1-10:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantas cadeiras são necessárias? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe need eight chairs for the meeting.\nQuantas cadeiras são necessárias?",
+          "reference": "eight",
+          "accepted": [
+            "eight"
+          ],
+          "id": "course:en-a1-10:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Repita a frase em inglês.\nTwo tickets cost ten pounds.",
+          "reference": "Two tickets cost ten pounds.",
+          "speakText": "Two tickets cost ten pounds.",
+          "accepted": [
+            "Two tickets cost ten pounds."
+          ],
+          "id": "course:en-a1-10:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A1:en-a1-10:en-a1-10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "87dfe118e6eb4f2eabec3fa65edc6cc319f16e77b793455145eb94e50ba96b71"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantos copos são necessários? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nPlease bring four cups to the picnic.\nQuantos copos são necessários?",
+          "reference": "four",
+          "accepted": [
+            "four"
+          ],
+          "options": [
+            "four",
+            "three",
+            "eight",
+            "five"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-10:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantos copos são necessários? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. Quantos copos são necessários?",
+          "reference": "Please bring four cups to the picnic.",
+          "speakText": "Please bring four cups to the picnic.",
+          "accepted": [
+            "four"
+          ],
+          "options": [
+            "four",
+            "three",
+            "eight",
+            "five"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-10:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Complete a lacuna com a expressão 'four' do banco. Observe como ela funciona na frase. Banco: three · five · eight · Two · four\nPlease bring ____ cups to the picnic.",
+          "reference": "Please bring four cups to the picnic.",
+          "accepted": [
+            "four"
+          ],
+          "id": "course:en-a1-10:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Quantos copos são necessários? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nPlease bring four cups to the picnic.\nQuantos copos são necessários?",
+          "reference": "four",
+          "accepted": [
+            "four"
+          ],
+          "id": "course:en-a1-10:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.\nObjetivo: Compreender quantidade e preço em uma troca simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. How many pergunta quantidade. Números não são intercambiáveis. Nos itens de quantidade, responda com a palavra inglesa usada no texto.",
+          "prompt": "Repita a frase em inglês.\nPlease bring four cups to the picnic.",
+          "reference": "Please bring four cups to the picnic.",
+          "speakText": "Please bring four cups to the picnic.",
+          "accepted": [
+            "Please bring four cups to the picnic."
+          ],
+          "id": "course:en-a1-10:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir quantidades e reconhecer preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

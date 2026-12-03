@@ -1,0 +1,1008 @@
+{
+  "id": "de-a1-u01",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "A1",
+  "title": "Cumprimentos e primeiras apresentações",
+  "objective": "Cumprimentar conforme a hora do dia, dizer o próprio nome, perguntar o de outra pessoa e escolher entre du e Sie.",
+  "description": "Cumprimentar conforme a hora do dia, dizer o próprio nome, perguntar o de outra pessoa e escolher entre du e Sie.\nGuten Morgen, Guten Tag e Guten Abend variam com a hora; Hallo é informal. Ich heiße… e Mein Name ist… apresentam o nome. Com Sie (formal, sempre com maiúscula) o verbo tem a forma do plural: Wie heißen Sie?; com du: Wie heißt du? Na oração principal declarativa, o verbo conjugado ocupa a segunda posição.\nAplicação aberta (reflexão, sem correção automática): Escreva, só para você, como se apresentaria em alemão a uma vizinha nova (Sie) e a um colega de curso (du).\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-a1-u01"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-a1-u01:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cumprimentos e primeiras apresentações",
+        "summary": "Cumprimentar conforme a hora do dia, dizer o próprio nome, perguntar o de outra pessoa e escolher entre du e Sie.",
+        "notes": [
+          "O modelo combina o cumprimento da manhã com a apresentação Mein Name ist. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u01:de-a1-u01:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u01:de-a1-u01:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo combina o cumprimento da manhã com a apresentação Mein Name ist. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie.",
+            "examples": [
+              [
+                "Guten Morgen, mein Name ist Paula Rocha.",
+                "Recepção de uma escola de idiomas em Leipzig"
+              ]
+            ],
+            "vocabulary": [
+              [
+                "Hallo / Guten Morgen",
+                "olá / bom dia"
+              ],
+              [
+                "Mein Name ist",
+                "meu nome é"
+              ],
+              [
+                "Ich heiße",
+                "eu me chamo"
+              ],
+              [
+                "Ich bin",
+                "eu sou"
+              ],
+              [
+                "Danke",
+                "obrigado(a)"
+              ],
+              [
+                "Bitte",
+                "por favor ou de nada, conforme a situação"
+              ],
+              [
+                "Tschüss",
+                "tchau, informal"
+              ],
+              [
+                "Guten Morgen",
+                "bom dia"
+              ],
+              [
+                "mein Name ist Paula Rocha",
+                "meu nome é Paula Rocha"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Recepção de uma escola de idiomas em Leipzig\nGuten Tag, mein ____ ist Paula Rocha.",
+              "options": [
+                "Name",
+                "heiße",
+                "bin",
+                "heißt"
+              ],
+              "answer": "Name",
+              "feedback": "Guten Tag, mein Name ist Paula Rocha.\nDepois de mein entra um substantivo: mein Name ist…; heiße e heißt são formas verbais. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "36148c0c378555f0b2dc474030470b862264528c08bf40b379156839de8710dc"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nGuten Morgen! Mein Name ist Paula Rocha und ich bin neu im Deutschkurs. – Guten Morgen, Frau Rocha. Ich heiße Jonas Weber und arbeite hier am Empfang.\nQuem trabalha na recepção?",
+          "reference": "Jonas Weber",
+          "accepted": [
+            "Jonas Weber"
+          ],
+          "options": [
+            "Ninguém: os dois são alunos novos",
+            "Uma professora do curso",
+            "Paula Rocha",
+            "Jonas Weber"
+          ],
+          "correctIndex": 3,
+          "explanation": "Jonas diz ich … arbeite hier am Empfang; Paula é a aluna nova do curso. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie.",
+          "context": "Recepção de uma escola de idiomas em Leipzig",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u01:0",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Recepção de uma escola de idiomas em Leipzig. Ouça. Em que período do dia acontece a fala?",
+          "reference": "Guten Abend, ich heiße Mia Braun.",
+          "accepted": [
+            "À noite"
+          ],
+          "options": [
+            "De madrugada",
+            "À noite",
+            "De manhã",
+            "Na hora do almoço"
+          ],
+          "correctIndex": 1,
+          "speakText": "Guten Abend, ich heiße Mia Braun.",
+          "explanation": "Guten Abend é o cumprimento usado do fim da tarde em diante. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie.",
+          "context": "Recepção de uma escola de idiomas em Leipzig",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "audio": "assets/audio/de.mp3",
+          "id": "course:de-a1-u01:1",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Name · heiße · bin · heißt\nGuten Tag, mein ____ ist Paula Rocha.",
+          "reference": "Guten Tag, mein Name ist Paula Rocha.",
+          "accepted": [
+            "Name"
+          ],
+          "explanation": "Depois de mein entra um substantivo: mein Name ist…; heiße e heißt são formas verbais. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie.",
+          "context": "Recepção de uma escola de idiomas em Leipzig",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u01:2",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nGuten Morgen! Mein Name ist Paula Rocha und ich bin neu im Deutschkurs. – Guten Morgen, Frau Rocha. Ich heiße Jonas Weber und arbeite hier am Empfang.\nCopie o nome completo da pessoa que trabalha na recepção.",
+          "reference": "Jonas Weber",
+          "accepted": [
+            "Jonas Weber"
+          ],
+          "explanation": "Jonas Weber aparece depois de Ich heiße, na fala de quem trabalha na recepção. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie.",
+          "context": "Recepção de uma escola de idiomas em Leipzig",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u01:3",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nGuten Morgen, mein Name ist Paula Rocha.",
+          "reference": "Guten Morgen, mein Name ist Paula Rocha.",
+          "accepted": [
+            "Guten Morgen, mein Name ist Paula Rocha.",
+            "Guten Morgen mein Name ist Paula Rocha."
+          ],
+          "speakText": "Guten Morgen, mein Name ist Paula Rocha.",
+          "explanation": "O modelo combina o cumprimento da manhã com a apresentação Mein Name ist. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie.",
+          "context": "Recepção de uma escola de idiomas em Leipzig",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u01:4",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u01:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cumprimentos e primeiras apresentações",
+        "summary": "Cumprimentar conforme a hora do dia, dizer o próprio nome, perguntar o de outra pessoa e escolher entre du e Sie.",
+        "notes": [
+          "Ich bin + nome é uma forma simples de se apresentar; wie heißt du? devolve a pergunta. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u01:de-a1-u01:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u01:de-a1-u01:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ich bin + nome é uma forma simples de se apresentar; wie heißt du? devolve a pergunta. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße).",
+            "examples": [
+              [
+                "Hallo, ich bin Lukas. Wie heißt du?",
+                "Primeiro dia de um curso noturno em Bremen"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Primeiro dia de um curso noturno em Bremen\nHallo Ana, wie ____ du?",
+              "options": [
+                "heißt",
+                "heiße",
+                "heißen",
+                "bin"
+              ],
+              "answer": "heißt",
+              "feedback": "Hallo Ana, wie heißt du?\nCom du o verbo heißen termina em -t: du heißt. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5ee74a937519b99a2d24816fc6fd32f6553cc6e4fcc65d434a668b6604871564"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nHallo, ich bin Lukas. Wie heißt du? – Hallo Lukas, ich heiße Ana. Wir sind zusammen im Kurs, oder?\nQue tratamento Lukas e Ana usam?",
+          "reference": "Informal, com du",
+          "accepted": [
+            "Informal, com du"
+          ],
+          "options": [
+            "Formal, com Sie",
+            "Formal, com Herr e Frau",
+            "Nenhum: dizem só o sobrenome",
+            "Informal, com du"
+          ],
+          "correctIndex": 3,
+          "explanation": "Hallo e a pergunta wie heißt du? mostram o tratamento informal entre colegas. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße).",
+          "context": "Primeiro dia de um curso noturno em Bremen",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u01:5",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Primeiro dia de um curso noturno em Bremen. Ouça. O que Tim quer saber?",
+          "reference": "Hallo, ich bin Tim. Wie heißt du?",
+          "accepted": [
+            "O nome da outra pessoa"
+          ],
+          "options": [
+            "O nome da outra pessoa",
+            "A idade da outra pessoa",
+            "De onde a outra pessoa vem",
+            "Onde a outra pessoa mora"
+          ],
+          "correctIndex": 0,
+          "speakText": "Hallo, ich bin Tim. Wie heißt du?",
+          "explanation": "Wie heißt du? pergunta o nome, com tratamento informal. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße).",
+          "context": "Primeiro dia de um curso noturno em Bremen",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a1-u01:6",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: heißt · heiße · heißen · bin\nHallo Ana, wie ____ du?",
+          "reference": "Hallo Ana, wie heißt du?",
+          "accepted": [
+            "heißt"
+          ],
+          "explanation": "Com du o verbo heißen termina em -t: du heißt. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße).",
+          "context": "Primeiro dia de um curso noturno em Bremen",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u01:7",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nHallo, ich bin Lukas. Wie heißt du? – Hallo Lukas, ich heiße Ana. Wir sind zusammen im Kurs, oder?\nCopie a pergunta que Lukas faz a Ana.",
+          "reference": "Wie heißt du?",
+          "accepted": [
+            "Wie heißt du?",
+            "Wie heißt du"
+          ],
+          "explanation": "Wie heißt du? é a pergunta informal sobre o nome. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße).",
+          "context": "Primeiro dia de um curso noturno em Bremen",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u01:8",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nHallo, ich bin Lukas. Wie heißt du?",
+          "reference": "Hallo, ich bin Lukas. Wie heißt du?",
+          "accepted": [
+            "Hallo, ich bin Lukas. Wie heißt du?",
+            "Hallo ich bin Lukas. Wie heißt du?"
+          ],
+          "speakText": "Hallo, ich bin Lukas. Wie heißt du?",
+          "explanation": "Ich bin + nome é uma forma simples de se apresentar; wie heißt du? devolve a pergunta. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße).",
+          "context": "Primeiro dia de um curso noturno em Bremen",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u01:9",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u01:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cumprimentos e primeiras apresentações",
+        "summary": "Cumprimentar conforme a hora do dia, dizer o próprio nome, perguntar o de outra pessoa e escolher entre du e Sie.",
+        "notes": [
+          "Und Ihnen? devolve a pergunta com cortesia no tratamento formal. Wie geht es Ihnen? é a pergunta formal; com du se diz Wie geht's dir? A resposta Es geht indica que a pessoa está mais ou menos."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u01:de-a1-u01:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u01:de-a1-u01:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Und Ihnen? devolve a pergunta com cortesia no tratamento formal. Wie geht es Ihnen? é a pergunta formal; com du se diz Wie geht's dir? A resposta Es geht indica que a pessoa está mais ou menos.",
+            "examples": [
+              [
+                "Danke, gut. Und Ihnen?",
+                "Encontro no corredor de um prédio em Kassel"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Encontro no corredor de um prédio em Kassel\nGuten Tag, Herr Yilmaz! Wie geht es ____?",
+              "options": [
+                "Ihnen",
+                "du",
+                "Sie",
+                "dir"
+              ],
+              "answer": "Ihnen",
+              "feedback": "Guten Tag, Herr Yilmaz! Wie geht es Ihnen?\nCom Herr + sobrenome usa-se o tratamento formal, e depois de wie geht es vem o dativo: Ihnen. Wie geht es Ihnen? é a pergunta formal; com du se diz Wie geht's dir? A resposta Es geht indica que a pessoa está mais ou menos."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "aae214ae413a57e4d3a84e43fa77cb5ffad655e51e78e2575580864f20612b26"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nGuten Tag, Herr Yilmaz! Wie geht es Ihnen? – Danke, gut. Und Ihnen, Frau Schulz? – Es geht, ich bin ein bisschen müde.\nComo Frau Schulz está?",
+          "reference": "Um pouco cansada",
+          "accepted": [
+            "Um pouco cansada"
+          ],
+          "options": [
+            "Um pouco cansada",
+            "Muito bem",
+            "Com pressa",
+            "Sem tempo para conversar"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ela responde Es geht, ich bin ein bisschen müde: está um pouco cansada. Wie geht es Ihnen? é a pergunta formal; com du se diz Wie geht's dir? A resposta Es geht indica que a pessoa está mais ou menos.",
+          "context": "Encontro no corredor de um prédio em Kassel",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u01:10",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Encontro no corredor de um prédio em Kassel. Ouça. Como Sara está?",
+          "reference": "Wie geht's dir, Sara? – Super, danke!",
+          "accepted": [
+            "Muito bem"
+          ],
+          "options": [
+            "Mais ou menos",
+            "Muito bem",
+            "Com fome",
+            "Cansada"
+          ],
+          "correctIndex": 1,
+          "speakText": "Wie geht's dir, Sara? – Super, danke!",
+          "explanation": "Super, danke indica que Sara está muito bem; dir mostra o tratamento informal. Wie geht es Ihnen? é a pergunta formal; com du se diz Wie geht's dir? A resposta Es geht indica que a pessoa está mais ou menos.",
+          "context": "Encontro no corredor de um prédio em Kassel",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a1-u01:11",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: du · Sie · dir · Ihnen\nGuten Tag, Herr Yilmaz! Wie geht es ____?",
+          "reference": "Guten Tag, Herr Yilmaz! Wie geht es Ihnen?",
+          "accepted": [
+            "Ihnen"
+          ],
+          "explanation": "Com Herr + sobrenome usa-se o tratamento formal, e depois de wie geht es vem o dativo: Ihnen. Wie geht es Ihnen? é a pergunta formal; com du se diz Wie geht's dir? A resposta Es geht indica que a pessoa está mais ou menos.",
+          "context": "Encontro no corredor de um prédio em Kassel",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u01:12",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nGuten Tag, Herr Yilmaz! Wie geht es Ihnen? – Danke, gut. Und Ihnen, Frau Schulz? – Es geht, ich bin ein bisschen müde.\nCopie a resposta de Herr Yilmaz antes de ele devolver a pergunta.",
+          "reference": "Danke, gut.",
+          "accepted": [
+            "Danke, gut.",
+            "Danke gut.",
+            "Danke, gut",
+            "Danke gut"
+          ],
+          "explanation": "Danke, gut é a resposta curta de Herr Yilmaz; Und Ihnen? já é a pergunta de volta. Wie geht es Ihnen? é a pergunta formal; com du se diz Wie geht's dir? A resposta Es geht indica que a pessoa está mais ou menos.",
+          "context": "Encontro no corredor de um prédio em Kassel",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u01:13",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDanke, gut. Und Ihnen?",
+          "reference": "Danke, gut. Und Ihnen?",
+          "accepted": [
+            "Danke, gut. Und Ihnen?",
+            "Danke gut. Und Ihnen?"
+          ],
+          "speakText": "Danke, gut. Und Ihnen?",
+          "explanation": "Und Ihnen? devolve a pergunta com cortesia no tratamento formal. Wie geht es Ihnen? é a pergunta formal; com du se diz Wie geht's dir? A resposta Es geht indica que a pessoa está mais ou menos.",
+          "context": "Encontro no corredor de um prédio em Kassel",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u01:14",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u01:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cumprimentos e primeiras apresentações",
+        "summary": "Cumprimentar conforme a hora do dia, dizer o próprio nome, perguntar o de outra pessoa e escolher entre du e Sie.",
+        "notes": [
+          "Auf Wiedersehen é adequado com quem se trata por Sie. Tschüs é a despedida informal; Auf Wiedersehen é neutra ou formal; bis + momento marca o próximo encontro."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u01:de-a1-u01:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u01:de-a1-u01:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Auf Wiedersehen é adequado com quem se trata por Sie. Tschüs é a despedida informal; Auf Wiedersehen é neutra ou formal; bis + momento marca o próximo encontro.",
+            "examples": [
+              [
+                "Auf Wiedersehen, Frau Keller, schönen Abend noch!",
+                "Fim de expediente em uma padaria de Freiburg"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Fim de expediente em uma padaria de Freiburg\nBen verabschiedet sich von Emma: Tschüs, bis ____!",
+              "options": [
+                "morgen",
+                "Wiedersehen",
+                "Abend",
+                "Name"
+              ],
+              "answer": "morgen",
+              "feedback": "Ben verabschiedet sich von Emma: Tschüs, bis morgen!\nBis morgen é a fórmula fixa para até amanhã; Abend sozinho não completa bis. Tschüs é a despedida informal; Auf Wiedersehen é neutra ou formal; bis + momento marca o próximo encontro."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d7bcdb6e635d30b1d9366280698640eb8c0dcc143c32ea6481f430c4b2497c36"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nBen: Tschüs, Emma, bis morgen! Emma: Tschüs, Ben! Auf Wiedersehen, Frau Keller, schönen Abend noch!\nQuando Ben e Emma voltam a se ver?",
+          "reference": "No dia seguinte",
+          "accepted": [
+            "No dia seguinte"
+          ],
+          "options": [
+            "Mais tarde, à noite",
+            "Na próxima semana",
+            "No dia seguinte",
+            "O texto não indica"
+          ],
+          "correctIndex": 2,
+          "explanation": "Bis morgen significa até amanhã. Tschüs é a despedida informal; Auf Wiedersehen é neutra ou formal; bis + momento marca o próximo encontro.",
+          "context": "Fim de expediente em uma padaria de Freiburg",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u01:15",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Fim de expediente em uma padaria de Freiburg. Ouça. Quando quem fala espera ver Herr Lang de novo?",
+          "reference": "Auf Wiedersehen, Herr Lang, bis Montag!",
+          "accepted": [
+            "Na segunda-feira"
+          ],
+          "options": [
+            "Amanhã",
+            "No sábado",
+            "À noite",
+            "Na segunda-feira"
+          ],
+          "correctIndex": 3,
+          "speakText": "Auf Wiedersehen, Herr Lang, bis Montag!",
+          "explanation": "Bis Montag significa até segunda-feira. Tschüs é a despedida informal; Auf Wiedersehen é neutra ou formal; bis + momento marca o próximo encontro.",
+          "context": "Fim de expediente em uma padaria de Freiburg",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a1-u01:16",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Wiedersehen · Abend · morgen · Name\nBen verabschiedet sich von Emma: Tschüs, bis ____!",
+          "reference": "Ben verabschiedet sich von Emma: Tschüs, bis morgen!",
+          "accepted": [
+            "morgen"
+          ],
+          "explanation": "Bis morgen é a fórmula fixa para até amanhã; Abend sozinho não completa bis. Tschüs é a despedida informal; Auf Wiedersehen é neutra ou formal; bis + momento marca o próximo encontro.",
+          "context": "Fim de expediente em uma padaria de Freiburg",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u01:17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBen: Tschüs, Emma, bis morgen! Emma: Tschüs, Ben! Auf Wiedersehen, Frau Keller, schönen Abend noch!\nCopie o que Emma deseja a Frau Keller depois de se despedir.",
+          "reference": "schönen Abend noch",
+          "accepted": [
+            "schönen Abend noch"
+          ],
+          "explanation": "Schönen Abend noch deseja uma boa noite a Frau Keller. Tschüs é a despedida informal; Auf Wiedersehen é neutra ou formal; bis + momento marca o próximo encontro.",
+          "context": "Fim de expediente em uma padaria de Freiburg",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u01:18",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nAuf Wiedersehen, Frau Keller, schönen Abend noch!",
+          "reference": "Auf Wiedersehen, Frau Keller, schönen Abend noch!",
+          "accepted": [
+            "Auf Wiedersehen, Frau Keller, schönen Abend noch!",
+            "Auf Wiedersehen Frau Keller schönen Abend noch!"
+          ],
+          "speakText": "Auf Wiedersehen, Frau Keller, schönen Abend noch!",
+          "explanation": "Auf Wiedersehen é adequado com quem se trata por Sie. Tschüs é a despedida informal; Auf Wiedersehen é neutra ou formal; bis + momento marca o próximo encontro.",
+          "context": "Fim de expediente em uma padaria de Freiburg",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u01:19",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u01:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:A1:de-a1-u01:de-a1-u01:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u01:de-a1-u01:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo combina o cumprimento da manhã com a apresentação Mein Name ist. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie.",
+            "examples": [
+              [
+                "Guten Morgen, mein Name ist Paula Rocha.",
+                "Recepção de uma escola de idiomas em Leipzig"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Recepção de uma escola de idiomas em Leipzig\nGuten Tag, mein ____ ist Paula Rocha.",
+              "options": [
+                "Name",
+                "heiße",
+                "bin",
+                "heißt"
+              ],
+              "answer": "Name",
+              "feedback": "Guten Tag, mein Name ist Paula Rocha.\nDepois de mein entra um substantivo: mein Name ist…; heiße e heißt são formas verbais. Mein Name ist… e Ich heiße… apresentam o nome; Frau e Herr + sobrenome acompanham o tratamento formal com Sie."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:A1:de-a1-u01:de-a1-u01:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Ich bin + nome é uma forma simples de se apresentar; wie heißt du? devolve a pergunta. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße).",
+            "examples": [
+              [
+                "Hallo, ich bin Lukas. Wie heißt du?",
+                "Primeiro dia de um curso noturno em Bremen"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Primeiro dia de um curso noturno em Bremen\nHallo Ana, wie ____ du?",
+              "options": [
+                "heißt",
+                "heiße",
+                "heißen",
+                "bin"
+              ],
+              "answer": "heißt",
+              "feedback": "Hallo Ana, wie heißt du?\nCom du o verbo heißen termina em -t: du heißt. Entre colegas e jovens costuma-se usar du; o verbo heißen termina em -t com du (heißt) e em -e com ich (heiße)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "09b751e4918584d6c72cf533898646e1ad0fd70650c5d1a05084ddc69be134e1"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nGuten Abend! Ich bin Herr Okafor, der Vater von Lina. Sind Sie Frau Berger, die Lehrerin? – Ja, genau. Freut mich, Herr Okafor!\nO que se pode concluir sobre Frau Berger?",
+          "reference": "Ela é a professora e confirma isso",
+          "accepted": [
+            "Ela é a professora e confirma isso"
+          ],
+          "options": [
+            "Ela é a mãe de Lina",
+            "Ela é a professora e confirma isso",
+            "Ela trata Herr Okafor por du",
+            "Ela não conhece Herr Okafor e não responde"
+          ],
+          "correctIndex": 1,
+          "explanation": "Herr Okafor pergunta se ela é die Lehrerin, e ela confirma: Ja, genau. Freut mich responde a uma apresentação; em perguntas de sim ou não o verbo vem no início: Sind Sie…?",
+          "context": "Reunião de pais em uma escola de Mainz",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u01:20",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Reunião de pais em uma escola de Mainz. Ouça. O que a pessoa faz?",
+          "reference": "Freut mich, ich bin Frau Diaz.",
+          "accepted": [
+            "Responde a uma apresentação e diz o nome"
+          ],
+          "options": [
+            "Responde a uma apresentação e diz o nome",
+            "Despede-se até amanhã",
+            "Pergunta como o outro está",
+            "Pede desculpas por um atraso"
+          ],
+          "correctIndex": 0,
+          "speakText": "Freut mich, ich bin Frau Diaz.",
+          "explanation": "Freut mich é a resposta usual ao conhecer alguém, seguida do próprio nome. Freut mich responde a uma apresentação; em perguntas de sim ou não o verbo vem no início: Sind Sie…?",
+          "context": "Reunião de pais em uma escola de Mainz",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a1-u01:21",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: bin · ist · bist · sind\nGuten Abend, ____ Sie Frau Berger?",
+          "reference": "Guten Abend, sind Sie Frau Berger?",
+          "accepted": [
+            "sind"
+          ],
+          "explanation": "Com Sie o verbo sein fica sind, mesmo falando com uma só pessoa. Freut mich responde a uma apresentação; em perguntas de sim ou não o verbo vem no início: Sind Sie…?",
+          "context": "Reunião de pais em uma escola de Mainz",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u01:22",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nGuten Abend! Ich bin Herr Okafor, der Vater von Lina. Sind Sie Frau Berger, die Lehrerin? – Ja, genau. Freut mich, Herr Okafor!\nDe quem Herr Okafor é pai? Copie o nome.",
+          "reference": "Lina",
+          "accepted": [
+            "Lina"
+          ],
+          "explanation": "Der Vater von Lina: Lina é a filha de Herr Okafor. Freut mich responde a uma apresentação; em perguntas de sim ou não o verbo vem no início: Sind Sie…?",
+          "context": "Reunião de pais em uma escola de Mainz",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u01:23",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nFreut mich, Herr Okafor!",
+          "reference": "Freut mich, Herr Okafor!",
+          "accepted": [
+            "Freut mich, Herr Okafor!",
+            "Freut mich Herr Okafor!"
+          ],
+          "speakText": "Freut mich, Herr Okafor!",
+          "explanation": "Freut mich é a forma curta de dizer prazer em conhecer. Freut mich responde a uma apresentação; em perguntas de sim ou não o verbo vem no início: Sind Sie…?",
+          "context": "Reunião de pais em uma escola de Mainz",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u01:24",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Cumprimentos e primeiras apresentações",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

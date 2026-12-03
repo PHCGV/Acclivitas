@@ -21,7 +21,7 @@ function loadData(code, name, filename) {
 const legacy = loadData(fs.readFileSync(path.join(preview, 'learning-content.js'), 'utf8'), 'coursePreviewData', 'learning-content.js');
 const units = {};
 for (const [lang, file] of [['en', 'english_a1_b2.json'], ['es', 'spanish_a1_b2.json']]) {
-  const source = JSON.parse(fs.readFileSync(path.join(root, 'android/app/src/main/assets/course', file), 'utf8'));
+  const source = JSON.parse(fs.readFileSync(path.join(root, 'legacy/android/app/src/main/assets/course', file), 'utf8'));
   units[lang] = {};
   for (const level of ['A1', 'A2', 'B1', 'B2']) {
     const unit = source.units.find(item => item.level === level);

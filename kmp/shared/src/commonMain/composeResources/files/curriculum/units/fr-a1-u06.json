@@ -1,0 +1,1022 @@
+{
+  "id": "fr-a1-u06",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Rotina diária",
+  "objective": "Descrever a rotina com verbos pronominais e verbos em -er no presente, dizer frequência e ordenar ações.",
+  "description": "Descrever a rotina com verbos pronominais e verbos em -er no presente, dizer frequência e ordenar ações.\nVerbos pronominais: je me lève, tu te lèves, il se lève, nous nous levons. Verbos em -er: je parle, nous parlons, vous parlez, ils parlent. Frequência: toujours, souvent, parfois, ne … jamais. Sequência: d'abord, puis, ensuite, enfin. As rotinas são fictícias.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u06"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u06:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Rotina diária",
+        "summary": "Descrever a rotina com verbos pronominais e verbos em -er no presente, dizer frequência e ordenar ações.",
+        "notes": [
+          "Se réveiller = acordar; se lever = levantar-se da cama. Verbos pronominais levam um pronome que concorda com o sujeito: je me lève, tu te lèves, il/elle se lève, nous nous levons."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u06:fr-a1-u06:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u06:fr-a1-u06:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Se réveiller = acordar; se lever = levantar-se da cama. Verbos pronominais levam um pronome que concorda com o sujeito: je me lève, tu te lèves, il/elle se lève, nous nous levons.",
+            "examples": [
+              [
+                "Je me réveille à six heures.",
+                "Rotina de um enfermeiro"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Rotina de um enfermeiro\nLe matin, je ____ douche à six heures et quart.",
+              "options": [
+                "me",
+                "te",
+                "nous",
+                "se"
+              ],
+              "answer": "me",
+              "feedback": "Le matin, je me douche à six heures et quart.\nCom je o pronome é me: je me douche. Te é de tu, se de il/elle e nous de nous. Verbos pronominais levam um pronome que concorda com o sujeito: je me lève, tu te lèves, il/elle se lève, nous nous levons."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ff5a95edb8cb7c38547f988b7d34c28800deacbc9a666a0d3bc58532c0e9d746"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u06-l1-01",
+          "kind": "CHOICE",
+          "context": "Rotina de um enfermeiro",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJe me lève à six heures. Je prends un café, puis je commence le travail à sept heures.\nA que horas ele começa a trabalhar?",
+          "reference": "Às 7h",
+          "accepted": [
+            "Às 7h"
+          ],
+          "options": [
+            "Às 8h",
+            "Às 6h30",
+            "Às 6h",
+            "Às 7h"
+          ],
+          "correctIndex": 3,
+          "explanation": "Je commence le travail à sept heures = começo o trabalho às 7h; às 6h ele só se levanta. Verbos pronominais levam um pronome que concorda com o sujeito: je me lève, tu te lèves, il/elle se lève, nous nous levons.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l1-02",
+          "kind": "LISTEN",
+          "context": "Rotina de um enfermeiro",
+          "locale": "fr-FR",
+          "prompt": "Situação: Rotina de um enfermeiro. Ouça. O que ela faz às sextas?",
+          "reference": "Elle se couche tard le vendredi.",
+          "speakText": "Elle se couche tard le vendredi.",
+          "accepted": [
+            "Deita-se tarde."
+          ],
+          "options": [
+            "Trabalha até tarde.",
+            "Sai cedo.",
+            "Deita-se tarde.",
+            "Acorda cedo."
+          ],
+          "correctIndex": 2,
+          "explanation": "Se coucher = deitar-se; tard = tarde (hora avançada). Verbos pronominais levam um pronome que concorda com o sujeito: je me lève, tu te lèves, il/elle se lève, nous nous levons.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l1-03",
+          "kind": "GAP",
+          "context": "Rotina de um enfermeiro",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: te · me · nous · se\nLe matin, je ____ douche à six heures et quart.",
+          "reference": "Le matin, je me douche à six heures et quart.",
+          "accepted": [
+            "me"
+          ],
+          "explanation": "Com je o pronome é me: je me douche. Te é de tu, se de il/elle e nous de nous. Verbos pronominais levam um pronome que concorda com o sujeito: je me lève, tu te lèves, il/elle se lève, nous nous levons.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l1-04",
+          "kind": "TEXT",
+          "context": "Rotina de um enfermeiro",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nJe me lève à six heures. Je prends un café, puis je commence le travail à sept heures.\nO que ele bebe de manhã? Copie em francês.",
+          "reference": "café",
+          "accepted": [
+            "café"
+          ],
+          "explanation": "Je prends un café: prendre também se usa para bebidas e refeições. Verbos pronominais levam um pronome que concorda com o sujeito: je me lève, tu te lèves, il/elle se lève, nous nous levons.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l1-05",
+          "kind": "SPEAK",
+          "context": "Rotina de um enfermeiro",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe me réveille à six heures.",
+          "reference": "Je me réveille à six heures.",
+          "speakText": "Je me réveille à six heures.",
+          "accepted": [
+            "Je me réveille à six heures."
+          ],
+          "explanation": "Se réveiller = acordar; se lever = levantar-se da cama. Verbos pronominais levam um pronome que concorda com o sujeito: je me lève, tu te lèves, il/elle se lève, nous nous levons.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u06:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Rotina diária",
+        "summary": "Descrever a rotina com verbos pronominais e verbos em -er no presente, dizer frequência e ordenar ações.",
+        "notes": [
+          "Nous + -ons: nous déjeunons. Ensemble = juntos. Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u06:fr-a1-u06:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u06:fr-a1-u06:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Nous + -ons: nous déjeunons. Ensemble = juntos. Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual.",
+            "examples": [
+              [
+                "Nous déjeunons ensemble à midi.",
+                "Rotina de uma estudante"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Rotina de uma estudante\nMes parents ____ dans une banque.",
+              "options": [
+                "travaillent",
+                "travaillons",
+                "travailles",
+                "travaille"
+              ],
+              "answer": "travaillent",
+              "feedback": "Mes parents travaillent dans une banque.\nMes parents = ils: a terminação é -ent, que não se pronuncia. Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ddac1a1b32c4812c4c27bbb0d86b0268f2ec8ca3e6a55d049b89cabefdc54313"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u06-l2-01",
+          "kind": "CHOICE",
+          "context": "Rotina de uma estudante",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nClara habite près de la fac. Elle déjeune à la cantine et elle étudie à la bibliothèque l'après-midi.\nOnde Clara almoça?",
+          "reference": "No refeitório",
+          "accepted": [
+            "No refeitório"
+          ],
+          "options": [
+            "Num café",
+            "Na biblioteca",
+            "No refeitório",
+            "Em casa"
+          ],
+          "correctIndex": 2,
+          "explanation": "Elle déjeune à la cantine = ela almoça no refeitório (da faculdade). Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l2-02",
+          "kind": "LISTEN",
+          "context": "Rotina de uma estudante",
+          "locale": "fr-FR",
+          "prompt": "Situação: Rotina de uma estudante. Ouça. Quando eles assistem a um filme?",
+          "reference": "Nous regardons un film le dimanche soir.",
+          "speakText": "Nous regardons un film le dimanche soir.",
+          "accepted": [
+            "Aos domingos à noite."
+          ],
+          "options": [
+            "Todos os dias.",
+            "Aos domingos de manhã.",
+            "Aos sábados à noite.",
+            "Aos domingos à noite."
+          ],
+          "correctIndex": 3,
+          "explanation": "Nous regardons = nós assistimos; le dimanche soir = aos domingos à noite. Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l2-03",
+          "kind": "GAP",
+          "context": "Rotina de uma estudante",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: travaillent · travaillons · travailles · travaille\nMes parents ____ dans une banque.",
+          "reference": "Mes parents travaillent dans une banque.",
+          "accepted": [
+            "travaillent"
+          ],
+          "explanation": "Mes parents = ils: a terminação é -ent, que não se pronuncia. Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l2-04",
+          "kind": "TEXT",
+          "context": "Rotina de uma estudante",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nClara habite près de la fac. Elle déjeune à la cantine et elle étudie à la bibliothèque l'après-midi.\nQuando Clara estuda na biblioteca? Copie em francês.",
+          "reference": "l'après-midi",
+          "accepted": [
+            "l'après-midi"
+          ],
+          "explanation": "L'après-midi = à tarde; com artigo, indica um hábito. Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l2-05",
+          "kind": "SPEAK",
+          "context": "Rotina de uma estudante",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nNous déjeunons ensemble à midi.",
+          "reference": "Nous déjeunons ensemble à midi.",
+          "speakText": "Nous déjeunons ensemble à midi.",
+          "accepted": [
+            "Nous déjeunons ensemble à midi."
+          ],
+          "explanation": "Nous + -ons: nous déjeunons. Ensemble = juntos. Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u06:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Rotina diária",
+        "summary": "Descrever a rotina com verbos pronominais e verbos em -er no presente, dizer frequência e ordenar ações.",
+        "notes": [
+          "Faire les courses = fazer compras do dia a dia; souvent vem depois do verbo. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u06:fr-a1-u06:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u06:fr-a1-u06:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Faire les courses = fazer compras do dia a dia; souvent vem depois do verbo. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais.",
+            "examples": [
+              [
+                "Je fais souvent les courses le samedi.",
+                "Pesquisa sobre hábitos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Pesquisa sobre hábitos\nIl ne mange ____ de viande : il est végétarien.",
+              "options": [
+                "jamais",
+                "souvent",
+                "parfois",
+                "toujours"
+              ],
+              "answer": "jamais",
+              "feedback": "Il ne mange jamais de viande : il est végétarien.\nNe … jamais = nunca. O motivo (il est végétarien) confirma a negação; os outros advérbios não formam negação com ne. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ef823f2f99327a6e0822c2c9fbca705614a2ed06135eb1b6916b61a7d1809cc5"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u06-l3-01",
+          "kind": "CHOICE",
+          "context": "Pesquisa sobre hábitos",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJe fais toujours du sport le matin. Je cuisine souvent le soir, mais je ne regarde jamais la télé.\nO que a pessoa nunca faz?",
+          "reference": "Ver televisão",
+          "accepted": [
+            "Ver televisão"
+          ],
+          "options": [
+            "Cozinhar",
+            "Ver televisão",
+            "Sair à noite",
+            "Esporte"
+          ],
+          "correctIndex": 1,
+          "explanation": "Je ne regarde jamais la télé = nunca vejo televisão; ne … jamais cerca o verbo. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l3-02",
+          "kind": "LISTEN",
+          "context": "Pesquisa sobre hábitos",
+          "locale": "fr-FR",
+          "prompt": "Situação: Pesquisa sobre hábitos. Ouça. Com que frequência a pessoa vai a pé ao trabalho?",
+          "reference": "Parfois, je vais au travail à pied.",
+          "speakText": "Parfois, je vais au travail à pied.",
+          "accepted": [
+            "Às vezes."
+          ],
+          "options": [
+            "Sempre.",
+            "Nunca.",
+            "Todos os dias.",
+            "Às vezes."
+          ],
+          "correctIndex": 3,
+          "explanation": "Parfois = às vezes; à pied = a pé. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l3-03",
+          "kind": "GAP",
+          "context": "Pesquisa sobre hábitos",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: souvent · parfois · jamais · toujours\nIl ne mange ____ de viande : il est végétarien.",
+          "reference": "Il ne mange jamais de viande : il est végétarien.",
+          "accepted": [
+            "jamais"
+          ],
+          "explanation": "Ne … jamais = nunca. O motivo (il est végétarien) confirma a negação; os outros advérbios não formam negação com ne. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l3-04",
+          "kind": "TEXT",
+          "context": "Pesquisa sobre hábitos",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nJe fais toujours du sport le matin. Je cuisine souvent le soir, mais je ne regarde jamais la télé.\nCom que frequência a pessoa cozinha à noite? Copie em francês.",
+          "reference": "souvent",
+          "accepted": [
+            "souvent"
+          ],
+          "explanation": "Je cuisine souvent le soir: souvent = com frequência. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l3-05",
+          "kind": "SPEAK",
+          "context": "Pesquisa sobre hábitos",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe fais souvent les courses le samedi.",
+          "reference": "Je fais souvent les courses le samedi.",
+          "speakText": "Je fais souvent les courses le samedi.",
+          "accepted": [
+            "Je fais souvent les courses le samedi."
+          ],
+          "explanation": "Faire les courses = fazer compras do dia a dia; souvent vem depois do verbo. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u06:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Rotina diária",
+        "summary": "Descrever a rotina com verbos pronominais e verbos em -er no presente, dizer frequência e ordenar ações.",
+        "notes": [
+          "D'abord e ensuite ordenam ações; faire du sport = praticar esporte. Marcadores de sequência: d'abord (primeiro), puis ou ensuite (depois), enfin (por fim). Eles organizam uma rotina."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u06:fr-a1-u06:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u06:fr-a1-u06:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "D'abord e ensuite ordenam ações; faire du sport = praticar esporte. Marcadores de sequência: d'abord (primeiro), puis ou ensuite (depois), enfin (por fim). Eles organizam uma rotina.",
+            "examples": [
+              [
+                "D'abord je travaille, ensuite je fais du sport.",
+                "Diário de um padeiro"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Diário de um padeiro\n____, je me lève ; ensuite, je m'habille.",
+              "options": [
+                "D'abord",
+                "Enfin",
+                "Jamais",
+                "Hier"
+              ],
+              "answer": "D'abord",
+              "feedback": "D'abord, je me lève ; ensuite, je m'habille.\nD'abord abre a sequência e ensuite a continua; enfin fecharia a lista e jamais é negação. Marcadores de sequência: d'abord (primeiro), puis ou ensuite (depois), enfin (por fim). Eles organizam uma rotina."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5c0ad937ca73d9ffe9efe4b6a9175e39d7f0fb5165813618c8f956b6441ec9e6"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u06-l4-01",
+          "kind": "CHOICE",
+          "context": "Diário de um padeiro",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nD'abord, je prépare la pâte. Ensuite, je cuis le pain. Enfin, j'ouvre la boulangerie à sept heures.\nO que ele faz por último?",
+          "reference": "Abre a padaria",
+          "accepted": [
+            "Abre a padaria"
+          ],
+          "options": [
+            "Assa o pão",
+            "Abre a padaria",
+            "Toma café",
+            "Prepara a massa"
+          ],
+          "correctIndex": 1,
+          "explanation": "Enfin = por fim: j'ouvre la boulangerie = abro a padaria. Marcadores de sequência: d'abord (primeiro), puis ou ensuite (depois), enfin (por fim). Eles organizam uma rotina.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l4-02",
+          "kind": "LISTEN",
+          "context": "Diário de um padeiro",
+          "locale": "fr-FR",
+          "prompt": "Situação: Diário de um padeiro. Ouça. O que a pessoa faz depois de chegar em casa?",
+          "reference": "Je rentre à la maison, puis je prépare le dîner.",
+          "speakText": "Je rentre à la maison, puis je prépare le dîner.",
+          "accepted": [
+            "Prepara o jantar."
+          ],
+          "options": [
+            "Prepara o jantar.",
+            "Vai dormir.",
+            "Sai de novo.",
+            "Toma banho."
+          ],
+          "correctIndex": 0,
+          "explanation": "Puis = depois; je prépare le dîner = preparo o jantar. Marcadores de sequência: d'abord (primeiro), puis ou ensuite (depois), enfin (por fim). Eles organizam uma rotina.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l4-03",
+          "kind": "GAP",
+          "context": "Diário de um padeiro",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Enfin · Jamais · Hier · D'abord\n____, je me lève ; ensuite, je m'habille.",
+          "reference": "D'abord, je me lève ; ensuite, je m'habille.",
+          "accepted": [
+            "D'abord"
+          ],
+          "explanation": "D'abord abre a sequência e ensuite a continua; enfin fecharia a lista e jamais é negação. Marcadores de sequência: d'abord (primeiro), puis ou ensuite (depois), enfin (por fim). Eles organizam uma rotina.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l4-04",
+          "kind": "TEXT",
+          "context": "Diário de um padeiro",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nD'abord, je prépare la pâte. Ensuite, je cuis le pain. Enfin, j'ouvre la boulangerie à sept heures.\nO que ele assa na segunda etapa? Copie o substantivo.",
+          "reference": "pain",
+          "accepted": [
+            "pain"
+          ],
+          "explanation": "Ensuite, je cuis le pain: depois, asso o pão. Marcadores de sequência: d'abord (primeiro), puis ou ensuite (depois), enfin (por fim). Eles organizam uma rotina.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-l4-05",
+          "kind": "SPEAK",
+          "context": "Diário de um padeiro",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nD'abord je travaille, ensuite je fais du sport.",
+          "reference": "D'abord je travaille, ensuite je fais du sport.",
+          "speakText": "D'abord je travaille, ensuite je fais du sport.",
+          "accepted": [
+            "D'abord je travaille, ensuite je fais du sport.",
+            "D'abord je travaille ensuite je fais du sport."
+          ],
+          "explanation": "D'abord e ensuite ordenam ações; faire du sport = praticar esporte. Marcadores de sequência: d'abord (primeiro), puis ou ensuite (depois), enfin (por fim). Eles organizam uma rotina.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u06:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u06:fr-a1-u06:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u06:fr-a1-u06:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Nous + -ons: nous déjeunons. Ensemble = juntos. Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual.",
+            "examples": [
+              [
+                "Nous déjeunons ensemble à midi.",
+                "Rotina de uma estudante"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Rotina de uma estudante\nMes parents ____ dans une banque.",
+              "options": [
+                "travaillent",
+                "travaillons",
+                "travailles",
+                "travaille"
+              ],
+              "answer": "travaillent",
+              "feedback": "Mes parents travaillent dans une banque.\nMes parents = ils: a terminação é -ent, que não se pronuncia. Verbos em -er no presente: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent; -e, -es, -e e -ent soam igual."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A1:fr-a1-u06:fr-a1-u06:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Faire les courses = fazer compras do dia a dia; souvent vem depois do verbo. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais.",
+            "examples": [
+              [
+                "Je fais souvent les courses le samedi.",
+                "Pesquisa sobre hábitos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Pesquisa sobre hábitos\nIl ne mange ____ de viande : il est végétarien.",
+              "options": [
+                "jamais",
+                "souvent",
+                "parfois",
+                "toujours"
+              ],
+              "answer": "jamais",
+              "feedback": "Il ne mange jamais de viande : il est végétarien.\nNe … jamais = nunca. O motivo (il est végétarien) confirma a negação; os outros advérbios não formam negação com ne. Advérbios de frequência vêm em geral depois do verbo: je fais toujours. Jamais pede ne antes do verbo: je ne regarde jamais."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7b2aaae7dd127c73f9c1fe7495021cb2fc6a4aac7dc4e25e6e77bb25e67c732f"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u06-cp-01",
+          "kind": "CHOICE",
+          "context": "Perfil de um colega de apartamento",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nMon coloc Hugo se lève toujours tard. Il travaille le soir dans un restaurant et il rentre souvent à minuit.\nOnde Hugo trabalha?",
+          "reference": "Num restaurante",
+          "accepted": [
+            "Num restaurante"
+          ],
+          "options": [
+            "Numa padaria",
+            "Em casa",
+            "Num hotel",
+            "Num restaurante"
+          ],
+          "correctIndex": 3,
+          "explanation": "Il travaille le soir dans un restaurant = trabalha à noite num restaurante. Retomada: verbos pronominais (il se lève), presente em -er e advérbios de frequência depois do verbo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-cp-02",
+          "kind": "LISTEN",
+          "context": "Perfil de um colega de apartamento",
+          "locale": "fr-FR",
+          "prompt": "Situação: Perfil de um colega de apartamento. Ouça. O que a pessoa pergunta?",
+          "reference": "Vous vous couchez à quelle heure ?",
+          "speakText": "Vous vous couchez à quelle heure ?",
+          "accepted": [
+            "A que horas o outro se deita."
+          ],
+          "options": [
+            "Quando o outro trabalha.",
+            "A que horas o outro se deita.",
+            "A que horas o outro acorda.",
+            "Onde o outro mora."
+          ],
+          "correctIndex": 1,
+          "explanation": "Vous vous couchez = você se deita (forma vous); à quelle heure = a que horas. Retomada: verbos pronominais (il se lève), presente em -er e advérbios de frequência depois do verbo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-cp-03",
+          "kind": "GAP",
+          "context": "Perfil de um colega de apartamento",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: lèvent · lève · levez · levons\nLe dimanche, nous nous ____ à dix heures.",
+          "reference": "Le dimanche, nous nous levons à dix heures.",
+          "accepted": [
+            "levons"
+          ],
+          "explanation": "Com nous a terminação é -ons: nous nous levons; o acento grave some quando a terminação é pronunciada. Retomada: verbos pronominais (il se lève), presente em -er e advérbios de frequência depois do verbo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-cp-04",
+          "kind": "TEXT",
+          "context": "Perfil de um colega de apartamento",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMon coloc Hugo se lève toujours tard. Il travaille le soir dans un restaurant et il rentre souvent à minuit.\nA que horas Hugo costuma voltar para casa? Copie em francês.",
+          "reference": "minuit",
+          "accepted": [
+            "minuit"
+          ],
+          "explanation": "Il rentre souvent à minuit = muitas vezes volta à meia-noite. Retomada: verbos pronominais (il se lève), presente em -er e advérbios de frequência depois do verbo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u06-cp-05",
+          "kind": "SPEAK",
+          "context": "Perfil de um colega de apartamento",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nIl se lève tard et il travaille le soir.",
+          "reference": "Il se lève tard et il travaille le soir.",
+          "speakText": "Il se lève tard et il travaille le soir.",
+          "accepted": [
+            "Il se lève tard et il travaille le soir."
+          ],
+          "explanation": "Il se lève: pronome se com il; le soir = à noite, como hábito. Retomada: verbos pronominais (il se lève), presente em -er e advérbios de frequência depois do verbo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

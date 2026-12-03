@@ -1,0 +1,1027 @@
+{
+  "id": "fr-a2-u05",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Pedir ajuda e favores",
+  "objective": "Pedir favores com educação, aceitar ou recusar com justificativa e usar pronomes de objeto indireto.",
+  "description": "Pedir favores com educação, aceitar ou recusar com justificativa e usar pronomes de objeto indireto.\nPedido educado: pourriez-vous… ?, tu pourrais… ?, ça vous dérangerait de… ? Pronomes indiretos: me, te, lui, nous, vous, leur (parler à quelqu'un → je lui parle). No imperativo afirmativo: dites-lui. Respostas: avec plaisir, pas de souci, désolé(e), ce n'est pas possible. Situações fictícias.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u05"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u05:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir ajuda e favores",
+        "summary": "Pedir favores com educação, aceitar ou recusar com justificativa e usar pronomes de objeto indireto.",
+        "notes": [
+          "Pourriez-vous: pedido educado a um desconhecido. O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u05:fr-a2-u05:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u05:fr-a2-u05:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Pourriez-vous: pedido educado a um desconhecido. O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider.",
+            "examples": [
+              [
+                "Pourriez-vous m'aider, s'il vous plaît ?",
+                "No trem com uma mala pesada"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: No trem com uma mala pesada\n____-vous m'indiquer la sortie, s'il vous plaît ?",
+              "options": [
+                "Pourriez",
+                "Pouvons",
+                "Pourront",
+                "Pourrais"
+              ],
+              "answer": "Pourriez",
+              "feedback": "Pourriez-vous m'indiquer la sortie, s'il vous plaît ?\nCom vous, o condicional de pouvoir é pourriez. O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c9922a9dddb05e9ce33b24c729fb1b8acf1a3f03c1c4c93b38b7374a76828297"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u05-l1-01",
+          "kind": "CHOICE",
+          "context": "No trem com uma mala pesada",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nExcusez-moi, pourriez-vous m'aider à mettre ma valise en haut ? Elle est très lourde. — Bien sûr, pas de problème.\nQual favor a pessoa pede?",
+          "reference": "Ajuda para colocar a mala em cima",
+          "accepted": [
+            "Ajuda para colocar a mala em cima"
+          ],
+          "options": [
+            "Abrir a janela",
+            "Indicar a estação",
+            "Ajuda para colocar a mala em cima",
+            "Trocar de lugar"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pourriez-vous m'aider à mettre ma valise en haut ? = poderia me ajudar a pôr a mala lá em cima? O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l1-02",
+          "kind": "LISTEN",
+          "context": "No trem com uma mala pesada",
+          "locale": "fr-FR",
+          "prompt": "Situação: No trem com uma mala pesada. Ouça. O que a pessoa pede?",
+          "reference": "Tu pourrais fermer la fenêtre, s'il te plaît ?",
+          "speakText": "Tu pourrais fermer la fenêtre, s'il te plaît ?",
+          "accepted": [
+            "Que fechem a janela."
+          ],
+          "options": [
+            "Que fechem a janela.",
+            "Que abram a janela.",
+            "Que fechem a porta.",
+            "Que liguem o ar."
+          ],
+          "correctIndex": 0,
+          "explanation": "Tu pourrais + infinitivo = você poderia; fermer = fechar. O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l1-03",
+          "kind": "GAP",
+          "context": "No trem com uma mala pesada",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Pouvons · Pourront · Pourriez · Pourrais\n____-vous m'indiquer la sortie, s'il vous plaît ?",
+          "reference": "Pourriez-vous m'indiquer la sortie, s'il vous plaît ?",
+          "accepted": [
+            "Pourriez"
+          ],
+          "explanation": "Com vous, o condicional de pouvoir é pourriez. O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l1-04",
+          "kind": "TEXT",
+          "context": "No trem com uma mala pesada",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nExcusez-moi, pourriez-vous m'aider à mettre ma valise en haut ? Elle est très lourde. — Bien sûr, pas de problème.\nComo a outra pessoa responde? Copie a resposta inteira.",
+          "reference": "Bien sûr, pas de problème",
+          "accepted": [
+            "Bien sûr, pas de problème",
+            "Bien sûr pas de problème"
+          ],
+          "explanation": "Bien sûr = claro; pas de problème = sem problema. O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l1-05",
+          "kind": "SPEAK",
+          "context": "No trem com uma mala pesada",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nPourriez-vous m'aider, s'il vous plaît ?",
+          "reference": "Pourriez-vous m'aider, s'il vous plaît ?",
+          "speakText": "Pourriez-vous m'aider, s'il vous plaît ?",
+          "accepted": [
+            "Pourriez-vous m'aider, s'il vous plaît ?",
+            "Pourriez-vous m'aider, s'il vous plaît?",
+            "Pourriez-vous m'aider s'il vous plaît?"
+          ],
+          "explanation": "Pourriez-vous: pedido educado a um desconhecido. O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u05:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir ajuda e favores",
+        "summary": "Pedir favores com educação, aceitar ou recusar com justificativa e usar pronomes de objeto indireto.",
+        "notes": [
+          "Téléphoner à quelqu'un → leur (a eles), antes do verbo. Pronomes indiretos substituem à + pessoa: lui (a ele/ela), leur (a eles/elas), me, te, nous, vous. Vêm antes do verbo: je lui offre."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u05:fr-a2-u05:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u05:fr-a2-u05:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Téléphoner à quelqu'un → leur (a eles), antes do verbo. Pronomes indiretos substituem à + pessoa: lui (a ele/ela), leur (a eles/elas), me, te, nous, vous. Vêm antes do verbo: je lui offre.",
+            "examples": [
+              [
+                "Je leur téléphone tous les dimanches.",
+                "Presentes de aniversário da família"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Presentes de aniversário da família\nTu as parlé à tes parents ? — Oui, je ____ ai parlé hier.",
+              "options": [
+                "leur",
+                "les",
+                "me",
+                "lui"
+              ],
+              "answer": "leur",
+              "feedback": "Tu as parlé à tes parents ? — Oui, je leur ai parlé hier.\nParler à + pessoas no plural → leur. Les é objeto direto e não serve com parler à. Pronomes indiretos substituem à + pessoa: lui (a ele/ela), leur (a eles/elas), me, te, nous, vous. Vêm antes do verbo: je lui offre."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "bdbb55a9e524cd74c214acf66f2ffa0ae0fdab3cb097099cde0d70f29b2ad003"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u05-l2-01",
+          "kind": "CHOICE",
+          "context": "Presentes de aniversário da família",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nPour l'anniversaire de mon père, je lui offre un livre. Mes cousins adorent la musique, alors je leur offre des places de concert.\nO que a pessoa dá aos primos?",
+          "reference": "Ingressos de show",
+          "accepted": [
+            "Ingressos de show"
+          ],
+          "options": [
+            "Ingressos de show",
+            "Um disco",
+            "Dinheiro",
+            "Um livro"
+          ],
+          "correctIndex": 0,
+          "explanation": "Je leur offre des places de concert = dou a eles ingressos de show; leur = a eles. Pronomes indiretos substituem à + pessoa: lui (a ele/ela), leur (a eles/elas), me, te, nous, vous. Vêm antes do verbo: je lui offre.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l2-02",
+          "kind": "LISTEN",
+          "context": "Presentes de aniversário da família",
+          "locale": "fr-FR",
+          "prompt": "Situação: Presentes de aniversário da família. Ouça. O que a pessoa fez?",
+          "reference": "Je lui ai envoyé un message ce matin.",
+          "speakText": "Je lui ai envoyé un message ce matin.",
+          "accepted": [
+            "Mandou uma mensagem para alguém."
+          ],
+          "options": [
+            "Recebeu uma mensagem.",
+            "Mandou uma mensagem para alguém.",
+            "Mandou uma carta.",
+            "Esqueceu de mandar a mensagem."
+          ],
+          "correctIndex": 1,
+          "explanation": "Je lui ai envoyé = mandei para ele ou ela. Pronomes indiretos substituem à + pessoa: lui (a ele/ela), leur (a eles/elas), me, te, nous, vous. Vêm antes do verbo: je lui offre.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l2-03",
+          "kind": "GAP",
+          "context": "Presentes de aniversário da família",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: les · me · leur · lui\nTu as parlé à tes parents ? — Oui, je ____ ai parlé hier.",
+          "reference": "Tu as parlé à tes parents ? — Oui, je leur ai parlé hier.",
+          "accepted": [
+            "leur"
+          ],
+          "explanation": "Parler à + pessoas no plural → leur. Les é objeto direto e não serve com parler à. Pronomes indiretos substituem à + pessoa: lui (a ele/ela), leur (a eles/elas), me, te, nous, vous. Vêm antes do verbo: je lui offre.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l2-04",
+          "kind": "TEXT",
+          "context": "Presentes de aniversário da família",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nPour l'anniversaire de mon père, je lui offre un livre. Mes cousins adorent la musique, alors je leur offre des places de concert.\nO que a pessoa dá ao pai? Copie com o artigo.",
+          "reference": "un livre",
+          "accepted": [
+            "un livre"
+          ],
+          "explanation": "Je lui offre un livre = dou a ele um livro. Pronomes indiretos substituem à + pessoa: lui (a ele/ela), leur (a eles/elas), me, te, nous, vous. Vêm antes do verbo: je lui offre.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l2-05",
+          "kind": "SPEAK",
+          "context": "Presentes de aniversário da família",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe leur téléphone tous les dimanches.",
+          "reference": "Je leur téléphone tous les dimanches.",
+          "speakText": "Je leur téléphone tous les dimanches.",
+          "accepted": [
+            "Je leur téléphone tous les dimanches."
+          ],
+          "explanation": "Téléphoner à quelqu'un → leur (a eles), antes do verbo. Pronomes indiretos substituem à + pessoa: lui (a ele/ela), leur (a eles/elas), me, te, nous, vous. Vêm antes do verbo: je lui offre.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u05:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir ajuda e favores",
+        "summary": "Pedir favores com educação, aceitar ou recusar com justificativa e usar pronomes de objeto indireto.",
+        "notes": [
+          "Recusa com alternativa: je ne peux pas, mais… Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u05:fr-a2-u05:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u05:fr-a2-u05:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Recusa com alternativa: je ne peux pas, mais… Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa.",
+            "examples": [
+              [
+                "Désolé, je ne peux pas, mais je peux t'aider demain.",
+                "Colega pede troca de turno"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Colega pede troca de turno\nDésolé, ce n'est pas ____ : je travaille ce jour-là.",
+              "options": [
+                "possible",
+                "problème",
+                "plaisir",
+                "d'accord"
+              ],
+              "answer": "possible",
+              "feedback": "Désolé, ce n'est pas possible : je travaille ce jour-là.\nCe n'est pas possible = não é possível; je travaille justifica a recusa. Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "fe4b1c6241c71d91d1539392565272b58699730846043df70ace75d839d5c520"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u05-l3-01",
+          "kind": "CHOICE",
+          "context": "Colega pede troca de turno",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nEst-ce que tu pourrais me remplacer samedi ? — Désolée, ce n'est pas possible, je pars chez ma sœur. Mais je peux dimanche.\nO que a colega oferece?",
+          "reference": "Trabalhar no domingo",
+          "accepted": [
+            "Trabalhar no domingo"
+          ],
+          "options": [
+            "Falar com a chefe",
+            "Trabalhar no domingo",
+            "Trabalhar no sábado",
+            "Trocar com a irmã"
+          ],
+          "correctIndex": 1,
+          "explanation": "Mais je peux dimanche = mas posso no domingo. Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l3-02",
+          "kind": "LISTEN",
+          "context": "Colega pede troca de turno",
+          "locale": "fr-FR",
+          "prompt": "Situação: Colega pede troca de turno. Ouça. Como a pessoa responde ao pedido?",
+          "reference": "Avec plaisir, je m'en occupe tout de suite.",
+          "speakText": "Avec plaisir, je m'en occupe tout de suite.",
+          "accepted": [
+            "Aceita e faz imediatamente."
+          ],
+          "options": [
+            "Aceita e faz imediatamente.",
+            "Recusa educadamente.",
+            "Aceita para amanhã.",
+            "Pede ajuda a outra pessoa."
+          ],
+          "correctIndex": 0,
+          "explanation": "Je m'en occupe tout de suite = cuido disso imediatamente. Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l3-03",
+          "kind": "GAP",
+          "context": "Colega pede troca de turno",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: problème · plaisir · possible · d'accord\nDésolé, ce n'est pas ____ : je travaille ce jour-là.",
+          "reference": "Désolé, ce n'est pas possible : je travaille ce jour-là.",
+          "accepted": [
+            "possible"
+          ],
+          "explanation": "Ce n'est pas possible = não é possível; je travaille justifica a recusa. Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l3-04",
+          "kind": "TEXT",
+          "context": "Colega pede troca de turno",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nEst-ce que tu pourrais me remplacer samedi ? — Désolée, ce n'est pas possible, je pars chez ma sœur. Mais je peux dimanche.\nPor que ela não pode no sábado? Copie a justificativa.",
+          "reference": "je pars chez ma sœur",
+          "accepted": [
+            "je pars chez ma sœur"
+          ],
+          "explanation": "Je pars chez ma sœur = vou para a casa da minha irmã. Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l3-05",
+          "kind": "SPEAK",
+          "context": "Colega pede troca de turno",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nDésolé, je ne peux pas, mais je peux t'aider demain.",
+          "reference": "Désolé, je ne peux pas, mais je peux t'aider demain.",
+          "speakText": "Désolé, je ne peux pas, mais je peux t'aider demain.",
+          "accepted": [
+            "Désolé, je ne peux pas, mais je peux t'aider demain.",
+            "Désolé je ne peux pas mais je peux t'aider demain."
+          ],
+          "explanation": "Recusa com alternativa: je ne peux pas, mais… Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u05:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir ajuda e favores",
+        "summary": "Pedir favores com educação, aceitar ou recusar com justificativa e usar pronomes de objeto indireto.",
+        "notes": [
+          "Agradecimento caloroso: c'est très gentil. Ça vous dérangerait de + infinitivo ? = incomodaria…? é um pedido muito educado. Agradecer: merci beaucoup, c'est gentil de votre part."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u05:fr-a2-u05:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u05:fr-a2-u05:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Agradecimento caloroso: c'est très gentil. Ça vous dérangerait de + infinitivo ? = incomodaria…? é um pedido muito educado. Agradecer: merci beaucoup, c'est gentil de votre part.",
+            "examples": [
+              [
+                "Merci beaucoup, c'est très gentil.",
+                "Computador com defeito no escritório"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Computador com defeito no escritório\nÇa vous ____ de m'expliquer encore une fois ?",
+              "options": [
+                "dérangerait",
+                "dérangeraient",
+                "dérangerais",
+                "déranger"
+              ],
+              "answer": "dérangerait",
+              "feedback": "Ça vous dérangerait de m'expliquer encore une fois ?\nÇa tem a forma de il: ça vous dérangerait. Ça vous dérangerait de + infinitivo ? = incomodaria…? é um pedido muito educado. Agradecer: merci beaucoup, c'est gentil de votre part."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "87824384d3edc001102ade54b973c33aa964c36db11a045c96acbc42a9bdca82"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u05-l4-01",
+          "kind": "CHOICE",
+          "context": "Computador com defeito no escritório",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nMon ordinateur ne s'allume plus. Ça vous dérangerait de regarder ? Merci beaucoup, c'est très gentil de votre part.\nQual é o problema?",
+          "reference": "O computador não liga mais",
+          "accepted": [
+            "O computador não liga mais"
+          ],
+          "options": [
+            "O computador não liga mais",
+            "A internet caiu",
+            "A impressora quebrou",
+            "Esqueceu a senha"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ne s'allume plus = não liga mais. Ça vous dérangerait de + infinitivo ? = incomodaria…? é um pedido muito educado. Agradecer: merci beaucoup, c'est gentil de votre part.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l4-02",
+          "kind": "LISTEN",
+          "context": "Computador com defeito no escritório",
+          "locale": "fr-FR",
+          "prompt": "Situação: Computador com defeito no escritório. Ouça. O que a pessoa oferece?",
+          "reference": "Je peux vous montrer comment faire, si vous voulez.",
+          "speakText": "Je peux vous montrer comment faire, si vous voulez.",
+          "accepted": [
+            "Mostrar como fazer."
+          ],
+          "options": [
+            "Chamar um técnico.",
+            "Fazer no lugar do outro.",
+            "Mostrar como fazer.",
+            "Voltar mais tarde."
+          ],
+          "correctIndex": 2,
+          "explanation": "Je peux vous montrer = posso lhe mostrar. Ça vous dérangerait de + infinitivo ? = incomodaria…? é um pedido muito educado. Agradecer: merci beaucoup, c'est gentil de votre part.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l4-03",
+          "kind": "GAP",
+          "context": "Computador com defeito no escritório",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: dérangeraient · dérangerais · dérangerait · déranger\nÇa vous ____ de m'expliquer encore une fois ?",
+          "reference": "Ça vous dérangerait de m'expliquer encore une fois ?",
+          "accepted": [
+            "dérangerait"
+          ],
+          "explanation": "Ça tem a forma de il: ça vous dérangerait. Ça vous dérangerait de + infinitivo ? = incomodaria…? é um pedido muito educado. Agradecer: merci beaucoup, c'est gentil de votre part.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l4-04",
+          "kind": "TEXT",
+          "context": "Computador com defeito no escritório",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nMon ordinateur ne s'allume plus. Ça vous dérangerait de regarder ? Merci beaucoup, c'est très gentil de votre part.\nComo a pessoa agradece? Copie o que vem depois de Merci beaucoup.",
+          "reference": "c'est très gentil de votre part",
+          "accepted": [
+            "c'est très gentil de votre part"
+          ],
+          "explanation": "C'est très gentil de votre part = é muito gentil da sua parte. Ça vous dérangerait de + infinitivo ? = incomodaria…? é um pedido muito educado. Agradecer: merci beaucoup, c'est gentil de votre part.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-l4-05",
+          "kind": "SPEAK",
+          "context": "Computador com defeito no escritório",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nMerci beaucoup, c'est très gentil.",
+          "reference": "Merci beaucoup, c'est très gentil.",
+          "speakText": "Merci beaucoup, c'est très gentil.",
+          "accepted": [
+            "Merci beaucoup, c'est très gentil.",
+            "Merci beaucoup c'est très gentil."
+          ],
+          "explanation": "Agradecimento caloroso: c'est très gentil. Ça vous dérangerait de + infinitivo ? = incomodaria…? é um pedido muito educado. Agradecer: merci beaucoup, c'est gentil de votre part.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u05:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u05:fr-a2-u05:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u05:fr-a2-u05:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Pourriez-vous: pedido educado a um desconhecido. O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider.",
+            "examples": [
+              [
+                "Pourriez-vous m'aider, s'il vous plaît ?",
+                "No trem com uma mala pesada"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: No trem com uma mala pesada\n____-vous m'indiquer la sortie, s'il vous plaît ?",
+              "options": [
+                "Pourriez",
+                "Pouvons",
+                "Pourront",
+                "Pourrais"
+              ],
+              "answer": "Pourriez",
+              "feedback": "Pourriez-vous m'indiquer la sortie, s'il vous plaît ?\nCom vous, o condicional de pouvoir é pourriez. O condicional de pouvoir suaviza o pedido: pourriez-vous… ? (vous), tu pourrais… ? (tu). Antes de vogal, me vira m': m'aider."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A2:fr-a2-u05:fr-a2-u05:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Recusa com alternativa: je ne peux pas, mais… Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa.",
+            "examples": [
+              [
+                "Désolé, je ne peux pas, mais je peux t'aider demain.",
+                "Colega pede troca de turno"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Colega pede troca de turno\nDésolé, ce n'est pas ____ : je travaille ce jour-là.",
+              "options": [
+                "possible",
+                "problème",
+                "plaisir",
+                "d'accord"
+              ],
+              "answer": "possible",
+              "feedback": "Désolé, ce n'est pas possible : je travaille ce jour-là.\nCe n'est pas possible = não é possível; je travaille justifica a recusa. Responder a pedidos: avec plaisir, bien sûr, pas de souci; para recusar, désolé(e), ce n'est pas possible + motivo e, se der, uma alternativa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8f7f7b8adf36c019c42b8c21f28a1ec79071fe6486b5e871651ea973a0a77f5d"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u05-cp-01",
+          "kind": "CHOICE",
+          "context": "Vizinho em viagem pede um favor",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJe pars une semaine. Pourriez-vous arroser mes plantes ? Je vous laisse la clé. Et si le facteur passe, vous pourriez lui dire que je suis absent ?\nO que o vizinho pede?",
+          "reference": "Regar as plantas",
+          "accepted": [
+            "Regar as plantas"
+          ],
+          "options": [
+            "Alimentar o gato",
+            "Regar as plantas",
+            "Limpar a casa",
+            "Receber uma encomenda"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pourriez-vous arroser mes plantes ? = poderia regar minhas plantas? Retomada: pedidos com pourriez-vous e vous pourriez, pronomes lui, leur e vous, e respostas como pas de souci.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-cp-02",
+          "kind": "LISTEN",
+          "context": "Vizinho em viagem pede um favor",
+          "locale": "fr-FR",
+          "prompt": "Situação: Vizinho em viagem pede um favor. Ouça. Com que frequência a pessoa vai regar?",
+          "reference": "Pas de souci, je leur donnerai de l'eau tous les deux jours.",
+          "speakText": "Pas de souci, je leur donnerai de l'eau tous les deux jours.",
+          "accepted": [
+            "A cada dois dias."
+          ],
+          "options": [
+            "Todos os dias.",
+            "A cada dois dias.",
+            "Uma vez por semana.",
+            "Duas vezes por semana."
+          ],
+          "correctIndex": 1,
+          "explanation": "Tous les deux jours = a cada dois dias; leur retoma as plantas. Retomada: pedidos com pourriez-vous e vous pourriez, pronomes lui, leur e vous, e respostas como pas de souci.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-cp-03",
+          "kind": "GAP",
+          "context": "Vizinho em viagem pede um favor",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: lui · leur · le · me\nSi le facteur passe, dites-____ que je suis absent.",
+          "reference": "Si le facteur passe, dites-lui que je suis absent.",
+          "accepted": [
+            "lui"
+          ],
+          "explanation": "Dire à + uma pessoa (le facteur) → lui; no imperativo afirmativo o pronome vem depois: dites-lui. Retomada: pedidos com pourriez-vous e vous pourriez, pronomes lui, leur e vous, e respostas como pas de souci.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-cp-04",
+          "kind": "TEXT",
+          "context": "Vizinho em viagem pede um favor",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJe pars une semaine. Pourriez-vous arroser mes plantes ? Je vous laisse la clé. Et si le facteur passe, vous pourriez lui dire que je suis absent ?\nO que o vizinho deixa? Copie com o artigo.",
+          "reference": "la clé",
+          "accepted": [
+            "la clé"
+          ],
+          "explanation": "Je vous laisse la clé = deixo a chave com você. Retomada: pedidos com pourriez-vous e vous pourriez, pronomes lui, leur e vous, e respostas como pas de souci.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u05-cp-05",
+          "kind": "SPEAK",
+          "context": "Vizinho em viagem pede um favor",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nPourriez-vous lui dire que je suis absent ?",
+          "reference": "Pourriez-vous lui dire que je suis absent ?",
+          "speakText": "Pourriez-vous lui dire que je suis absent ?",
+          "accepted": [
+            "Pourriez-vous lui dire que je suis absent ?",
+            "Pourriez-vous lui dire que je suis absent?"
+          ],
+          "explanation": "Pourriez-vous + dire + lui: pedido educado com pronome indireto. Retomada: pedidos com pourriez-vous e vous pourriez, pronomes lui, leur e vous, e respostas como pas de souci.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Pedir ajuda e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1054 @@
+{
+  "id": "de-b1-u13",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B1",
+  "title": "Descrever processos com a voz passiva",
+  "objective": "Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.",
+  "description": "Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.\nNa passiva de processo, werden conjugado concorda com o sujeito e o particípio vai ao fim: Das Brot wird gebacken. Com modal, usa-se particípio + werden no fim: muss geprüft werden. Von + dativo pode indicar o agente, mas ele costuma ser omitido. A passiva destaca a ação; ela não prova que alguém quis esconder um responsável.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b1-u13"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b1-u13:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever processos com a voz passiva",
+        "summary": "Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.",
+        "notes": [
+          "O modelo descreve uma etapa na passiva. Wird e werden concordam com o sujeito singular ou plural; os particípios no fim descrevem cada etapa."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u13:de-b1-u13:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u13:de-b1-u13:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo descreve uma etapa na passiva. Wird e werden concordam com o sujeito singular ou plural; os particípios no fim descrevem cada etapa.",
+            "examples": [
+              [
+                "Der Teig wird am Abend vorbereitet.",
+                "Processo fictício de uma padaria artesanal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Processo fictício de uma padaria artesanal\nAm Morgen ____ die Brote geformt.",
+              "options": [
+                "werden",
+                "wirst",
+                "werdet",
+                "wird"
+              ],
+              "answer": "werden",
+              "feedback": "Am Morgen werden die Brote geformt.\nDie Brote é plural e pede werden. Wird e werden concordam com o sujeito singular ou plural; os particípios no fim descrevem cada etapa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u13:de-b1-u13:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo descreve uma etapa na passiva. Wird e werden concordam com o sujeito singular ou plural; os particípios no fim descrevem cada etapa.",
+            "examples": [
+              [
+                "Der Teig wird am Abend vorbereitet.",
+                "Processo fictício de uma padaria artesanal"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b7ac2fc1d2e80746d148bd3c91a5441979fe8f4cc8784974610bf07df34244f1"
+      },
+      "items": [
+        {
+          "id": "de-b1-u13-l1-01",
+          "kind": "CHOICE",
+          "context": "Processo fictício de uma padaria artesanal",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDer Teig wird am Abend vorbereitet und über Nacht im Kühlraum gelagert. Am Morgen werden die Brote geformt und ab fünf Uhr gebacken.\nQuando os pães são assados?",
+          "reference": "A partir das cinco da manhã",
+          "accepted": [
+            "A partir das cinco da manhã"
+          ],
+          "options": [
+            "À noite, junto com a massa",
+            "A partir das cinco da manhã",
+            "Antes de a massa ser preparada",
+            "Ao meio-dia"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ab fünf Uhr gebacken situa a última etapa. Wird e werden concordam com o sujeito singular ou plural; os particípios no fim descrevem cada etapa.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l1-02",
+          "kind": "LISTEN",
+          "context": "Processo fictício de uma padaria artesanal",
+          "locale": "de-DE",
+          "prompt": "Situação: Processo fictício de uma padaria artesanal. Ouça. Onde a massa fica durante a noite?",
+          "reference": "Der Teig wird über Nacht im Kühlraum gelagert.",
+          "speakText": "Der Teig wird über Nacht im Kühlraum gelagert.",
+          "accepted": [
+            "Na câmara fria"
+          ],
+          "options": [
+            "No carro de entrega",
+            "Na câmara fria",
+            "No forno",
+            "Na vitrine"
+          ],
+          "correctIndex": 1,
+          "explanation": "Im Kühlraum é o local de descanso. Wird e werden concordam com o sujeito singular ou plural; os particípios no fim descrevem cada etapa.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l1-03",
+          "kind": "GAP",
+          "context": "Processo fictício de uma padaria artesanal",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: wirst · werdet · werden · wird\nAm Morgen ____ die Brote geformt.",
+          "reference": "Am Morgen werden die Brote geformt.",
+          "accepted": [
+            "werden"
+          ],
+          "explanation": "Die Brote é plural e pede werden. Wird e werden concordam com o sujeito singular ou plural; os particípios no fim descrevem cada etapa.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l1-04",
+          "kind": "TEXT",
+          "context": "Processo fictício de uma padaria artesanal",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDer Teig wird am Abend vorbereitet und über Nacht im Kühlraum gelagert. Am Morgen werden die Brote geformt und ab fünf Uhr gebacken.\nCopie quando a massa é preparada.",
+          "reference": "am Abend",
+          "accepted": [
+            "am Abend"
+          ],
+          "explanation": "O trecho situa a primeira etapa. Wird e werden concordam com o sujeito singular ou plural; os particípios no fim descrevem cada etapa.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l1-05",
+          "kind": "SPEAK",
+          "context": "Processo fictício de uma padaria artesanal",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDer Teig wird am Abend vorbereitet.",
+          "reference": "Der Teig wird am Abend vorbereitet.",
+          "speakText": "Der Teig wird am Abend vorbereitet.",
+          "accepted": [
+            "Der Teig wird am Abend vorbereitet."
+          ],
+          "explanation": "O modelo descreve uma etapa na passiva. Wird e werden concordam com o sujeito singular ou plural; os particípios no fim descrevem cada etapa.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u13:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever processos com a voz passiva",
+        "summary": "Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.",
+        "notes": [
+          "O modelo combina modal e passiva. Müssen … gestellt werden é passiva com modal; separat eingesammelt distingue outro tipo de resíduo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u13:de-b1-u13:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u13:de-b1-u13:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo combina modal e passiva. Müssen … gestellt werden é passiva com modal; separat eingesammelt distingue outro tipo de resíduo.",
+            "examples": [
+              [
+                "Die Möbel müssen an die Straße gestellt werden.",
+                "Coleta fictícia de móveis velhos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Coleta fictícia de móveis velhos\nDie Möbel müssen bis sieben Uhr an die Straße gestellt ____.",
+              "options": [
+                "werden",
+                "geworden",
+                "wird",
+                "worden"
+              ],
+              "answer": "werden",
+              "feedback": "Die Möbel müssen bis sieben Uhr an die Straße gestellt werden.\nDepois de müssen, a passiva usa particípio + werden no infinitivo. Müssen … gestellt werden é passiva com modal; separat eingesammelt distingue outro tipo de resíduo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u13:de-b1-u13:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo combina modal e passiva. Müssen … gestellt werden é passiva com modal; separat eingesammelt distingue outro tipo de resíduo.",
+            "examples": [
+              [
+                "Die Möbel müssen an die Straße gestellt werden.",
+                "Coleta fictícia de móveis velhos"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9d58305e2df959412e67dabfecd869df2047d2ec007aa3011dda7fc343726b0c"
+      },
+      "items": [
+        {
+          "id": "de-b1-u13-l2-01",
+          "kind": "CHOICE",
+          "context": "Coleta fictícia de móveis velhos",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nSperrmüll wird nur nach Anmeldung abgeholt. Die Möbel müssen am Abholtag bis sieben Uhr an die Straße gestellt werden. Elektrogeräte werden separat eingesammelt.\nQue condição vale para a coleta de móveis?",
+          "reference": "Precisa ser agendada antes",
+          "accepted": [
+            "Precisa ser agendada antes"
+          ],
+          "options": [
+            "Só ocorre depois das sete da noite",
+            "Precisa ser agendada antes",
+            "É feita sem aviso todos os dias",
+            "Inclui aparelhos elétricos junto"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nur nach Anmeldung condiciona a coleta. Müssen … gestellt werden é passiva com modal; separat eingesammelt distingue outro tipo de resíduo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l2-02",
+          "kind": "LISTEN",
+          "context": "Coleta fictícia de móveis velhos",
+          "locale": "de-DE",
+          "prompt": "Situação: Coleta fictícia de móveis velhos. Ouça. Como os aparelhos elétricos são recolhidos?",
+          "reference": "Elektrogeräte werden separat eingesammelt.",
+          "speakText": "Elektrogeräte werden separat eingesammelt.",
+          "accepted": [
+            "Separadamente"
+          ],
+          "options": [
+            "Não são recolhidos",
+            "Só no centro",
+            "Separadamente",
+            "Junto com os móveis"
+          ],
+          "correctIndex": 2,
+          "explanation": "Separat indica coleta à parte. Müssen … gestellt werden é passiva com modal; separat eingesammelt distingue outro tipo de resíduo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l2-03",
+          "kind": "GAP",
+          "context": "Coleta fictícia de móveis velhos",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: geworden · werden · wird · worden\nDie Möbel müssen bis sieben Uhr an die Straße gestellt ____.",
+          "reference": "Die Möbel müssen bis sieben Uhr an die Straße gestellt werden.",
+          "accepted": [
+            "werden"
+          ],
+          "explanation": "Depois de müssen, a passiva usa particípio + werden no infinitivo. Müssen … gestellt werden é passiva com modal; separat eingesammelt distingue outro tipo de resíduo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l2-04",
+          "kind": "TEXT",
+          "context": "Coleta fictícia de móveis velhos",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nSperrmüll wird nur nach Anmeldung abgeholt. Die Möbel müssen am Abholtag bis sieben Uhr an die Straße gestellt werden. Elektrogeräte werden separat eingesammelt.\nCopie a condição para a coleta, com a preposição.",
+          "reference": "nach Anmeldung",
+          "accepted": [
+            "nach Anmeldung"
+          ],
+          "explanation": "O trecho restringe o serviço. Müssen … gestellt werden é passiva com modal; separat eingesammelt distingue outro tipo de resíduo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l2-05",
+          "kind": "SPEAK",
+          "context": "Coleta fictícia de móveis velhos",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Möbel müssen an die Straße gestellt werden.",
+          "reference": "Die Möbel müssen an die Straße gestellt werden.",
+          "speakText": "Die Möbel müssen an die Straße gestellt werden.",
+          "accepted": [
+            "Die Möbel müssen an die Straße gestellt werden."
+          ],
+          "explanation": "O modelo combina modal e passiva. Müssen … gestellt werden é passiva com modal; separat eingesammelt distingue outro tipo de resíduo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u13:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever processos com a voz passiva",
+        "summary": "Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.",
+        "notes": [
+          "O modelo indica o agente com von. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u13:de-b1-u13:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u13:de-b1-u13:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo indica o agente com von. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos.",
+            "examples": [
+              [
+                "Mein Artikel wird zuerst von einer Kollegin gelesen.",
+                "Revisão fictícia de um jornal escolar"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Revisão fictícia de um jornal escolar\nDanach wird der Artikel von ____ Redaktion gekürzt.",
+              "options": [
+                "der",
+                "das",
+                "die",
+                "den"
+              ],
+              "answer": "der",
+              "feedback": "Danach wird der Artikel von der Redaktion gekürzt.\nVon pede dativo; Redaktion é feminino. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u13:de-b1-u13:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo indica o agente com von. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos.",
+            "examples": [
+              [
+                "Mein Artikel wird zuerst von einer Kollegin gelesen.",
+                "Revisão fictícia de um jornal escolar"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "71e6755333ac6c8aabda9b5a33797900d862677d5307fe560d6b7dc036a8c6f4"
+      },
+      "items": [
+        {
+          "id": "de-b1-u13-l3-01",
+          "kind": "CHOICE",
+          "context": "Revisão fictícia de um jornal escolar",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nJeder Artikel wird zuerst von einer zweiten Person gelesen. Danach wird er von der Redaktion gekürzt, falls er länger als eine Seite ist. Erst dann wird die Ausgabe gedruckt.\nTodo artigo é cortado?",
+          "reference": "Não; só os que passam de uma página",
+          "accepted": [
+            "Não; só os que passam de uma página"
+          ],
+          "options": [
+            "Não; só os que passam de uma página",
+            "Sim; pela segunda pessoa que lê",
+            "Não; nenhum é alterado",
+            "Sim; todos são reduzidos"
+          ],
+          "correctIndex": 0,
+          "explanation": "Falls restringe o corte aos artigos longos. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l3-02",
+          "kind": "LISTEN",
+          "context": "Revisão fictícia de um jornal escolar",
+          "locale": "de-DE",
+          "prompt": "Situação: Revisão fictícia de um jornal escolar. Ouça. Qual é a primeira etapa?",
+          "reference": "Jeder Artikel wird zuerst von einer zweiten Person gelesen.",
+          "speakText": "Jeder Artikel wird zuerst von einer zweiten Person gelesen.",
+          "accepted": [
+            "Leitura por outra pessoa"
+          ],
+          "options": [
+            "Corte pela redação",
+            "Impressão",
+            "Leitura por outra pessoa",
+            "Distribuição"
+          ],
+          "correctIndex": 2,
+          "explanation": "Zuerst marca a leitura inicial. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l3-03",
+          "kind": "GAP",
+          "context": "Revisão fictícia de um jornal escolar",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: das · der · die · den\nDanach wird der Artikel von ____ Redaktion gekürzt.",
+          "reference": "Danach wird der Artikel von der Redaktion gekürzt.",
+          "accepted": [
+            "der"
+          ],
+          "explanation": "Von pede dativo; Redaktion é feminino. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l3-04",
+          "kind": "TEXT",
+          "context": "Revisão fictícia de um jornal escolar",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJeder Artikel wird zuerst von einer zweiten Person gelesen. Danach wird er von der Redaktion gekürzt, falls er länger als eine Seite ist. Erst dann wird die Ausgabe gedruckt.\nCopie o que é impresso no fim, com o artigo.",
+          "reference": "die Ausgabe",
+          "accepted": [
+            "die Ausgabe"
+          ],
+          "explanation": "O trecho é o sujeito da última etapa. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l3-05",
+          "kind": "SPEAK",
+          "context": "Revisão fictícia de um jornal escolar",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nMein Artikel wird zuerst von einer Kollegin gelesen.",
+          "reference": "Mein Artikel wird zuerst von einer Kollegin gelesen.",
+          "speakText": "Mein Artikel wird zuerst von einer Kollegin gelesen.",
+          "accepted": [
+            "Mein Artikel wird zuerst von einer Kollegin gelesen."
+          ],
+          "explanation": "O modelo indica o agente com von. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u13:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever processos com a voz passiva",
+        "summary": "Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.",
+        "notes": [
+          "O modelo descreve a etapa de verificação. Dürfen nicht … abgegeben werden expressa proibição na passiva; a alternativa para livros danificados é indicada."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u13:de-b1-u13:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u13:de-b1-u13:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo descreve a etapa de verificação. Dürfen nicht … abgegeben werden expressa proibição na passiva; a alternativa para livros danificados é indicada.",
+            "examples": [
+              [
+                "Das Buch wird an der Theke geprüft.",
+                "Instrução fictícia para devolver livros"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Instrução fictícia para devolver livros\nBeschädigte Bücher dürfen nicht am Automaten ____ werden.",
+              "options": [
+                "abgegeben",
+                "abgab",
+                "abgeben",
+                "abgibt"
+              ],
+              "answer": "abgegeben",
+              "feedback": "Beschädigte Bücher dürfen nicht am Automaten abgegeben werden.\nA passiva com modal pede o particípio antes de werden. Dürfen nicht … abgegeben werden expressa proibição na passiva; a alternativa para livros danificados é indicada."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u13:de-b1-u13:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo descreve a etapa de verificação. Dürfen nicht … abgegeben werden expressa proibição na passiva; a alternativa para livros danificados é indicada.",
+            "examples": [
+              [
+                "Das Buch wird an der Theke geprüft.",
+                "Instrução fictícia para devolver livros"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Descrever etapas de um processo com Passiv Präsens (werden + particípio) e passiva com modal, identificando quem age quando o texto informa.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "840286bf28475caedde1613c06705806196f431cccd0dfefa4e228b6c3a143dc"
+      },
+      "items": [
+        {
+          "id": "de-b1-u13-l4-01",
+          "kind": "CHOICE",
+          "context": "Instrução fictícia para devolver livros",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIn der Bibliothek werden Bücher am Automaten zurückgegeben. Beschädigte Bücher dürfen dort nicht abgegeben werden; sie werden an der Theke geprüft.\nOnde um livro danificado deve ser entregue?",
+          "reference": "No balcão",
+          "accepted": [
+            "No balcão"
+          ],
+          "options": [
+            "Na caixa do correio",
+            "Em qualquer estante",
+            "No balcão",
+            "Na máquina de devolução"
+          ],
+          "correctIndex": 2,
+          "explanation": "A Theke é o lugar indicado para livros danificados. Dürfen nicht … abgegeben werden expressa proibição na passiva; a alternativa para livros danificados é indicada.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l4-02",
+          "kind": "LISTEN",
+          "context": "Instrução fictícia para devolver livros",
+          "locale": "de-DE",
+          "prompt": "Situação: Instrução fictícia para devolver livros. Ouça. O que acontece no balcão?",
+          "reference": "Beschädigte Bücher werden an der Theke geprüft.",
+          "speakText": "Beschädigte Bücher werden an der Theke geprüft.",
+          "accepted": [
+            "Livros danificados são examinados"
+          ],
+          "options": [
+            "Multas são pagas",
+            "Cartões são emitidos",
+            "Livros danificados são examinados",
+            "Livros novos são vendidos"
+          ],
+          "correctIndex": 2,
+          "explanation": "Geprüft significa examinado. Dürfen nicht … abgegeben werden expressa proibição na passiva; a alternativa para livros danificados é indicada.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l4-03",
+          "kind": "GAP",
+          "context": "Instrução fictícia para devolver livros",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: abgab · abgegeben · abgeben · abgibt\nBeschädigte Bücher dürfen nicht am Automaten ____ werden.",
+          "reference": "Beschädigte Bücher dürfen nicht am Automaten abgegeben werden.",
+          "accepted": [
+            "abgegeben"
+          ],
+          "explanation": "A passiva com modal pede o particípio antes de werden. Dürfen nicht … abgegeben werden expressa proibição na passiva; a alternativa para livros danificados é indicada.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l4-04",
+          "kind": "TEXT",
+          "context": "Instrução fictícia para devolver livros",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIn der Bibliothek werden Bücher am Automaten zurückgegeben. Beschädigte Bücher dürfen dort nicht abgegeben werden; sie werden an der Theke geprüft.\nCopie onde os livros comuns são devolvidos, com a preposição.",
+          "reference": "am Automaten",
+          "accepted": [
+            "am Automaten"
+          ],
+          "explanation": "O trecho indica o procedimento padrão. Dürfen nicht … abgegeben werden expressa proibição na passiva; a alternativa para livros danificados é indicada.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-l4-05",
+          "kind": "SPEAK",
+          "context": "Instrução fictícia para devolver livros",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDas Buch wird an der Theke geprüft.",
+          "reference": "Das Buch wird an der Theke geprüft.",
+          "speakText": "Das Buch wird an der Theke geprüft.",
+          "accepted": [
+            "Das Buch wird an der Theke geprüft."
+          ],
+          "explanation": "O modelo descreve a etapa de verificação. Dürfen nicht … abgegeben werden expressa proibição na passiva; a alternativa para livros danificados é indicada.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u13:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B1:de-b1-u13:de-b1-u13:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u13:de-b1-u13:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo indica o agente com von. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos.",
+            "examples": [
+              [
+                "Mein Artikel wird zuerst von einer Kollegin gelesen.",
+                "Revisão fictícia de um jornal escolar"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Revisão fictícia de um jornal escolar\nDanach wird der Artikel von ____ Redaktion gekürzt.",
+              "options": [
+                "der",
+                "das",
+                "die",
+                "den"
+              ],
+              "answer": "der",
+              "feedback": "Danach wird der Artikel von der Redaktion gekürzt.\nVon pede dativo; Redaktion é feminino. Von + dativo indica quem age em cada etapa; falls limita o corte aos textos longos."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "558094870870c6a07207537562a5ae54e0239263be955d96f03bd24a73bec99d"
+      },
+      "items": [
+        {
+          "id": "de-b1-u13-cp-01",
+          "kind": "CHOICE",
+          "context": "Fluxo fictício de pedidos de uma loja de bicicletas",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nOnline-Bestellungen, die werktags bis 14 Uhr eingehen, werden noch am selben Tag bearbeitet und verschickt. Bestellungen, die später eingehen, werden am nächsten Werktag bearbeitet und verschickt. Als Werktage gelten hier Montag bis Freitag außer Feiertagen; am Wochenende wird nichts verschickt.\nUm pedido feito numa sexta às 16h deve sair quando?",
+          "reference": "No próximo dia útil, segunda se não houver feriado",
+          "accepted": [
+            "No próximo dia útil, segunda se não houver feriado"
+          ],
+          "options": [
+            "No domingo",
+            "No sábado de manhã",
+            "Na própria sexta",
+            "No próximo dia útil, segunda se não houver feriado"
+          ],
+          "correctIndex": 3,
+          "explanation": "Depois das 14h vale o próximo dia útil, e no fim de semana nada é enviado. A passiva descreve regras do processo; o horário e o tipo de dia determinam quando o envio acontece.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-cp-02",
+          "kind": "LISTEN",
+          "context": "Fluxo fictício de pedidos de uma loja de bicicletas",
+          "locale": "de-DE",
+          "prompt": "Situação: Fluxo fictício de pedidos de uma loja de bicicletas. Ouça. O que acontece no fim de semana?",
+          "reference": "Am Wochenende wird nichts verschickt.",
+          "speakText": "Am Wochenende wird nichts verschickt.",
+          "accepted": [
+            "Nada é enviado"
+          ],
+          "options": [
+            "Pedidos são cancelados",
+            "Nada é enviado",
+            "Tudo é enviado",
+            "Só pedidos urgentes saem"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nichts verschickt exclui envios no fim de semana. A passiva descreve regras do processo; o horário e o tipo de dia determinam quando o envio acontece.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-cp-03",
+          "kind": "GAP",
+          "context": "Fluxo fictício de pedidos de uma loja de bicicletas",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: werden · wird · wurde · worden\nBestellungen, die später eingehen, ____ am nächsten Werktag bearbeitet.",
+          "reference": "Bestellungen, die später eingehen, werden am nächsten Werktag bearbeitet.",
+          "accepted": [
+            "werden"
+          ],
+          "explanation": "Bestellungen é plural e pede werden no presente. A passiva descreve regras do processo; o horário e o tipo de dia determinam quando o envio acontece.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-cp-04",
+          "kind": "TEXT",
+          "context": "Fluxo fictício de pedidos de uma loja de bicicletas",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nOnline-Bestellungen, die werktags bis 14 Uhr eingehen, werden noch am selben Tag bearbeitet und verschickt. Bestellungen, die später eingehen, werden am nächsten Werktag bearbeitet und verschickt. Als Werktage gelten hier Montag bis Freitag außer Feiertagen; am Wochenende wird nichts verschickt.\nCopie o horário limite para envio no mesmo dia.",
+          "reference": "bis 14 Uhr",
+          "accepted": [
+            "bis 14 Uhr"
+          ],
+          "explanation": "O trecho fixa o limite diário. A passiva descreve regras do processo; o horário e o tipo de dia determinam quando o envio acontece.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u13-cp-05",
+          "kind": "SPEAK",
+          "context": "Fluxo fictício de pedidos de uma loja de bicicletas",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Bestellung wird am nächsten Werktag bearbeitet.",
+          "reference": "Die Bestellung wird am nächsten Werktag bearbeitet.",
+          "speakText": "Die Bestellung wird am nächsten Werktag bearbeitet.",
+          "accepted": [
+            "Die Bestellung wird am nächsten Werktag bearbeitet."
+          ],
+          "explanation": "O modelo aplica a regra a um caso. A passiva descreve regras do processo; o horário e o tipo de dia determinam quando o envio acontece.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Descrever processos com a voz passiva",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "id": "en-a2-09",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A2",
+  "title": "Descrever pessoas e mudanças",
+  "objective": "Comparar uma situação passada com uma atual usando descrição simples.",
+  "description": "Comparar uma situação passada com uma atual usando descrição simples.\nWas e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.2.1.1; quadro 'Sustained monologue: describing experience'; páginas impressas 62–63; descritor-alvo: bloco inferior da faixa A2, imediatamente acima da faixa A1; primeiro descritor desse bloco, excluindo a subfaixa A2+; associação editorial: Comparar uma situação passada com uma atual usando descrição simples."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: PAST / Past simple; ADJECTIVES / Comparatives. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Descreva em inglês como era um lugar conhecido e como é agora. Dê três detalhes simples.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "Our library was small and dark. Now it is bigger and bright. There are more chairs, and the reading room is quiet.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "en-US"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a2-09:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever pessoas e mudanças",
+        "summary": "Comparar uma situação passada com uma atual usando descrição simples.",
+        "notes": [
+          "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-09:en-a2-09:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-09:en-a2-09:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+            "examples": [
+              [
+                "My hair was long last year. Now it is short.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'quiet' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nOur office was noisy. The new one is ____.",
+              "options": [
+                "quiet",
+                "short",
+                "large",
+                "cheap"
+              ],
+              "answer": "quiet",
+              "feedback": "Our office was noisy. The new one is quiet.\nWas e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "256ac80c45a3bc9620f4eaec93aec939a07f2bbdbb78cd2329cc5399a0b0a7f3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como está o cabelo agora? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nMy hair was long last year. Now it is short.\nComo está o cabelo agora?",
+          "reference": "short",
+          "accepted": [
+            "short"
+          ],
+          "options": [
+            "large",
+            "bright",
+            "short",
+            "cheap"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-09:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como está a turma agora? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Como está a turma agora?",
+          "reference": "Our class was small. Now it is large because ten new students joined.",
+          "speakText": "Our class was small. Now it is large because ten new students joined.",
+          "accepted": [
+            "large"
+          ],
+          "options": [
+            "bright",
+            "short",
+            "cheap",
+            "large"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-09:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Complete a lacuna com a expressão 'quiet' do banco. Observe como ela funciona na frase. Banco: short · large · quiet · cheap · bright\nOur office was noisy. The new one is ____.",
+          "reference": "Our office was noisy. The new one is quiet.",
+          "accepted": [
+            "quiet"
+          ],
+          "id": "course:en-a2-09:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como é este hotel? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe old hotel was expensive. This one is cheap.\nComo é este hotel?",
+          "reference": "cheap",
+          "accepted": [
+            "cheap"
+          ],
+          "id": "course:en-a2-09:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Repita a frase em inglês.\nMy hair was long last year. Now it is short.",
+          "reference": "My hair was long last year. Now it is short.",
+          "speakText": "My hair was long last year. Now it is short.",
+          "accepted": [
+            "My hair was long last year. Now it is short."
+          ],
+          "id": "course:en-a2-09:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-09:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever pessoas e mudanças",
+        "summary": "Comparar uma situação passada com uma atual usando descrição simples.",
+        "notes": [
+          "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-09:en-a2-09:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-09:en-a2-09:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+            "examples": [
+              [
+                "Our class was small. Now it is large because ten new students joined.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'cheap' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nThe old hotel was expensive. This one is ____.",
+              "options": [
+                "cheap",
+                "short",
+                "large",
+                "quiet"
+              ],
+              "answer": "cheap",
+              "feedback": "The old hotel was expensive. This one is cheap.\nWas e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "89029467e43c03fee5a5578e6e5f5ce7a44a68091cc5c2c07ed6b5b8210557dc"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como está a turma agora? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nOur class was small. Now it is large because ten new students joined.\nComo está a turma agora?",
+          "reference": "large",
+          "accepted": [
+            "large"
+          ],
+          "options": [
+            "bright",
+            "short",
+            "large",
+            "cheap"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-09:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como é o novo escritório? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Como é o novo escritório?",
+          "reference": "Our office was noisy. The new one is quiet.",
+          "speakText": "Our office was noisy. The new one is quiet.",
+          "accepted": [
+            "quiet"
+          ],
+          "options": [
+            "quiet",
+            "cheap",
+            "large",
+            "bright"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-09:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Complete a lacuna com a expressão 'cheap' do banco. Observe como ela funciona na frase. Banco: short · large · quiet · cheap · bright\nThe old hotel was expensive. This one is ____.",
+          "reference": "The old hotel was expensive. This one is cheap.",
+          "accepted": [
+            "cheap"
+          ],
+          "id": "course:en-a2-09:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como está o cabelo agora? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nMy hair was long last year. Now it is short.\nComo está o cabelo agora?",
+          "reference": "short",
+          "accepted": [
+            "short"
+          ],
+          "id": "course:en-a2-09:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Repita a frase em inglês.\nOur class was small. Now it is large because ten new students joined.",
+          "reference": "Our class was small. Now it is large because ten new students joined.",
+          "speakText": "Our class was small. Now it is large because ten new students joined.",
+          "accepted": [
+            "Our class was small. Now it is large because ten new students joined."
+          ],
+          "id": "course:en-a2-09:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-09:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever pessoas e mudanças",
+        "summary": "Comparar uma situação passada com uma atual usando descrição simples.",
+        "notes": [
+          "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-09:en-a2-09:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-09:en-a2-09:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+            "examples": [
+              [
+                "Our office was noisy. The new one is quiet.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'short' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nMy hair was long last year. Now it is ____.",
+              "options": [
+                "short",
+                "large",
+                "quiet",
+                "cheap"
+              ],
+              "answer": "short",
+              "feedback": "My hair was long last year. Now it is short.\nWas e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c5b66bd25788753e030e6548bfe2640b1966ebca0eba4f1abe404753cfe4376c"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como é o novo escritório? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nOur office was noisy. The new one is quiet.\nComo é o novo escritório?",
+          "reference": "quiet",
+          "accepted": [
+            "quiet"
+          ],
+          "options": [
+            "cheap",
+            "quiet",
+            "large",
+            "bright"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-09:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como é este hotel? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Como é este hotel?",
+          "reference": "The old hotel was expensive. This one is cheap.",
+          "speakText": "The old hotel was expensive. This one is cheap.",
+          "accepted": [
+            "cheap"
+          ],
+          "options": [
+            "cheap",
+            "quiet",
+            "large",
+            "bright"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-09:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Complete a lacuna com a expressão 'short' do banco. Observe como ela funciona na frase. Banco: short · large · quiet · cheap · bright\nMy hair was long last year. Now it is ____.",
+          "reference": "My hair was long last year. Now it is short.",
+          "accepted": [
+            "short"
+          ],
+          "id": "course:en-a2-09:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como está a turma agora? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nOur class was small. Now it is large because ten new students joined.\nComo está a turma agora?",
+          "reference": "large",
+          "accepted": [
+            "large"
+          ],
+          "id": "course:en-a2-09:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Repita a frase em inglês.\nOur office was noisy. The new one is quiet.",
+          "reference": "Our office was noisy. The new one is quiet.",
+          "speakText": "Our office was noisy. The new one is quiet.",
+          "accepted": [
+            "Our office was noisy. The new one is quiet."
+          ],
+          "id": "course:en-a2-09:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-09:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever pessoas e mudanças",
+        "summary": "Comparar uma situação passada com uma atual usando descrição simples.",
+        "notes": [
+          "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-09:en-a2-09:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-09:en-a2-09:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+            "examples": [
+              [
+                "The old hotel was expensive. This one is cheap.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'large' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nOur class was small. Now it is ____ because ten new students joined.",
+              "options": [
+                "large",
+                "short",
+                "quiet",
+                "cheap"
+              ],
+              "answer": "large",
+              "feedback": "Our class was small. Now it is large because ten new students joined.\nWas e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0f713dbb3ecb4de7447fca1f34a62e65280df24475f297f6eee5b7d2f6828523"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como é este hotel? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe old hotel was expensive. This one is cheap.\nComo é este hotel?",
+          "reference": "cheap",
+          "accepted": [
+            "cheap"
+          ],
+          "options": [
+            "quiet",
+            "large",
+            "cheap",
+            "bright"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-09:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como está o cabelo agora? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Como está o cabelo agora?",
+          "reference": "My hair was long last year. Now it is short.",
+          "speakText": "My hair was long last year. Now it is short.",
+          "accepted": [
+            "short"
+          ],
+          "options": [
+            "large",
+            "short",
+            "bright",
+            "cheap"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-09:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Complete a lacuna com a expressão 'large' do banco. Observe como ela funciona na frase. Banco: short · large · quiet · cheap · bright\nOur class was small. Now it is ____ because ten new students joined.",
+          "reference": "Our class was small. Now it is large because ten new students joined.",
+          "accepted": [
+            "large"
+          ],
+          "id": "course:en-a2-09:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como é o novo escritório? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nOur office was noisy. The new one is quiet.\nComo é o novo escritório?",
+          "reference": "quiet",
+          "accepted": [
+            "quiet"
+          ],
+          "id": "course:en-a2-09:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Repita a frase em inglês.\nThe old hotel was expensive. This one is cheap.",
+          "reference": "The old hotel was expensive. This one is cheap.",
+          "speakText": "The old hotel was expensive. This one is cheap.",
+          "accepted": [
+            "The old hotel was expensive. This one is cheap."
+          ],
+          "id": "course:en-a2-09:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-09:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A2:en-a2-09:en-a2-09:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "bd022d0a46be82e822a7b3859f93b51a1622cf27ef093da488beb3d52000fcc3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como está o parque agora? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe park was dark. With the new lights it is bright.\nComo está o parque agora?",
+          "reference": "bright",
+          "accepted": [
+            "bright"
+          ],
+          "options": [
+            "bright",
+            "large",
+            "short",
+            "cheap"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-09:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como está o parque agora? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. Como está o parque agora?",
+          "reference": "The park was dark. With the new lights it is bright.",
+          "speakText": "The park was dark. With the new lights it is bright.",
+          "accepted": [
+            "bright"
+          ],
+          "options": [
+            "large",
+            "bright",
+            "short",
+            "cheap"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-09:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Complete a lacuna com a expressão 'bright' do banco. Observe como ela funciona na frase. Banco: short · large · quiet · cheap · bright\nThe park was dark. With the new lights it is ____.",
+          "reference": "The park was dark. With the new lights it is bright.",
+          "accepted": [
+            "bright"
+          ],
+          "id": "course:en-a2-09:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Como está o parque agora? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe park was dark. With the new lights it is bright.\nComo está o parque agora?",
+          "reference": "bright",
+          "accepted": [
+            "bright"
+          ],
+          "id": "course:en-a2-09:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.\nObjetivo: Comparar uma situação passada com uma atual usando descrição simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Was e were descrevem o passado; now marca o presente. A mudança pode ser de tamanho, localização ou situação. Preserve o contraste temporal.",
+          "prompt": "Repita a frase em inglês.\nThe park was dark. With the new lights it is bright.",
+          "reference": "The park was dark. With the new lights it is bright.",
+          "speakText": "The park was dark. With the new lights it is bright.",
+          "accepted": [
+            "The park was dark. With the new lights it is bright."
+          ],
+          "id": "course:en-a2-09:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever pessoas e mudanças",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

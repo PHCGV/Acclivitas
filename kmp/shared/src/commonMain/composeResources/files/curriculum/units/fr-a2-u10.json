@@ -1,0 +1,1023 @@
+{
+  "id": "fr-a2-u10",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Serviços do bairro",
+  "objective": "Usar serviços (correios, banco, comércio), descrever lugares com qui e que e usar en com quantidades.",
+  "description": "Usar serviços (correios, banco, comércio), descrever lugares com qui e que e usar en com quantidades.\nServiços: envoyer un colis, ouvrir un compte, un justificatif de domicile. Relativos: qui é sujeito (la boulangerie qui ouvre tôt) e que é objeto (le marché que tout le monde adore). En substitui de + algo e acompanha quantidades: j'en voudrais dix. Quel concorda: quel, quelle, quels, quelles. Serviços fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u10"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços do bairro",
+        "summary": "Usar serviços (correios, banco, comércio), descrever lugares com qui e que e usar en com quantidades.",
+        "notes": [
+          "En recommandé = registrado, com comprovante. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?"
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u10:fr-a2-u10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u10:fr-a2-u10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "En recommandé = registrado, com comprovante. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?",
+            "examples": [
+              [
+                "Je voudrais envoyer ce colis en recommandé.",
+                "Agência dos correios"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agência dos correios\nCombien de temps ____-il pour une lettre en Europe ?",
+              "options": [
+                "faut",
+                "fait",
+                "font",
+                "falloir"
+              ],
+              "answer": "faut",
+              "feedback": "Combien de temps faut-il pour une lettre en Europe ?\nCombien de temps faut-il ? = quanto tempo é preciso; falloir só se conjuga com il. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?"
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "19c6a22816ac808f0b0fc37d579932a77066225fa2aacf1d3028e8937a525296"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u10-l1-01",
+          "kind": "CHOICE",
+          "context": "Agência dos correios",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJe voudrais envoyer ce colis au Brésil. Combien de temps faut-il ? — Environ dix jours. Remplissez cette étiquette, s'il vous plaît.\nQuanto tempo leva o envio?",
+          "reference": "Cerca de dez dias",
+          "accepted": [
+            "Cerca de dez dias"
+          ],
+          "options": [
+            "Cerca de dez dias",
+            "Exatamente uma semana",
+            "Um mês",
+            "Dois dias"
+          ],
+          "correctIndex": 0,
+          "explanation": "Environ dix jours = cerca de dez dias. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l1-02",
+          "kind": "LISTEN",
+          "context": "Agência dos correios",
+          "locale": "fr-FR",
+          "prompt": "Situação: Agência dos correios. Ouça. O que a pessoa precisa?",
+          "reference": "Il me faut des timbres pour trois lettres.",
+          "speakText": "Il me faut des timbres pour trois lettres.",
+          "accepted": [
+            "Selos para três cartas."
+          ],
+          "options": [
+            "Uma caixa grande.",
+            "Selos para três cartas.",
+            "Três envelopes.",
+            "Enviar três pacotes."
+          ],
+          "correctIndex": 1,
+          "explanation": "Il me faut = preciso de; timbres = selos. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l1-03",
+          "kind": "GAP",
+          "context": "Agência dos correios",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: faut · fait · font · falloir\nCombien de temps ____-il pour une lettre en Europe ?",
+          "reference": "Combien de temps faut-il pour une lettre en Europe ?",
+          "accepted": [
+            "faut"
+          ],
+          "explanation": "Combien de temps faut-il ? = quanto tempo é preciso; falloir só se conjuga com il. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l1-04",
+          "kind": "TEXT",
+          "context": "Agência dos correios",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJe voudrais envoyer ce colis au Brésil. Combien de temps faut-il ? — Environ dix jours. Remplissez cette étiquette, s'il vous plaît.\nPara onde vai o pacote? Copie com a preposição.",
+          "reference": "au Brésil",
+          "accepted": [
+            "au Brésil"
+          ],
+          "explanation": "Au Brésil = para o Brasil; país masculino usa au. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l1-05",
+          "kind": "SPEAK",
+          "context": "Agência dos correios",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais envoyer ce colis en recommandé.",
+          "reference": "Je voudrais envoyer ce colis en recommandé.",
+          "speakText": "Je voudrais envoyer ce colis en recommandé.",
+          "accepted": [
+            "Je voudrais envoyer ce colis en recommandé."
+          ],
+          "explanation": "En recommandé = registrado, com comprovante. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços do bairro",
+        "summary": "Usar serviços (correios, banco, comércio), descrever lugares com qui e que e usar en com quantidades.",
+        "notes": [
+          "Qui = sujeito do verbo seguinte (est). Qui é sujeito do verbo seguinte (la boulangerie qui ouvre); que é objeto, e o verbo seguinte tem outro sujeito (le marché que tout le monde adore)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u10:fr-a2-u10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u10:fr-a2-u10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Qui = sujeito do verbo seguinte (est). Qui é sujeito do verbo seguinte (la boulangerie qui ouvre); que é objeto, e o verbo seguinte tem outro sujeito (le marché que tout le monde adore).",
+            "examples": [
+              [
+                "C'est un quartier qui est très animé le soir.",
+                "Guia do bairro para novos moradores"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Guia do bairro para novos moradores\nLe café ____ je préfère est près de la gare.",
+              "options": [
+                "que",
+                "qui",
+                "dont",
+                "où"
+              ],
+              "answer": "que",
+              "feedback": "Le café que je préfère est près de la gare.\nJe é o sujeito de préfère e le café é o objeto: que. Qui é sujeito do verbo seguinte (la boulangerie qui ouvre); que é objeto, e o verbo seguinte tem outro sujeito (le marché que tout le monde adore)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c7b8fcfdd00aa3243b6b7ed33439e42302cb8016e8874876d8c3c972d0c92dba"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u10-l2-01",
+          "kind": "CHOICE",
+          "context": "Guia do bairro para novos moradores",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLa boulangerie qui est en face de l'école ouvre à 6 h. Le marché que tout le monde adore a lieu le jeudi sur la place.\nQuando acontece a feira?",
+          "reference": "Às quintas",
+          "accepted": [
+            "Às quintas"
+          ],
+          "options": [
+            "Todos os dias",
+            "Aos domingos",
+            "Às quintas",
+            "Às 6h"
+          ],
+          "correctIndex": 2,
+          "explanation": "Le marché … a lieu le jeudi = a feira acontece às quintas. Qui é sujeito do verbo seguinte (la boulangerie qui ouvre); que é objeto, e o verbo seguinte tem outro sujeito (le marché que tout le monde adore).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l2-02",
+          "kind": "LISTEN",
+          "context": "Guia do bairro para novos moradores",
+          "locale": "fr-FR",
+          "prompt": "Situação: Guia do bairro para novos moradores. Ouça. Quem recomendou a loja?",
+          "reference": "C'est le pharmacien qui m'a conseillé ce magasin.",
+          "speakText": "C'est le pharmacien qui m'a conseillé ce magasin.",
+          "accepted": [
+            "O farmacêutico."
+          ],
+          "options": [
+            "A padeira.",
+            "A própria pessoa.",
+            "Um vizinho.",
+            "O farmacêutico."
+          ],
+          "correctIndex": 3,
+          "explanation": "Le pharmacien qui m'a conseillé = o farmacêutico que me recomendou; qui é sujeito. Qui é sujeito do verbo seguinte (la boulangerie qui ouvre); que é objeto, e o verbo seguinte tem outro sujeito (le marché que tout le monde adore).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l2-03",
+          "kind": "GAP",
+          "context": "Guia do bairro para novos moradores",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: qui · que · dont · où\nLe café ____ je préfère est près de la gare.",
+          "reference": "Le café que je préfère est près de la gare.",
+          "accepted": [
+            "que"
+          ],
+          "explanation": "Je é o sujeito de préfère e le café é o objeto: que. Qui é sujeito do verbo seguinte (la boulangerie qui ouvre); que é objeto, e o verbo seguinte tem outro sujeito (le marché que tout le monde adore).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l2-04",
+          "kind": "TEXT",
+          "context": "Guia do bairro para novos moradores",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLa boulangerie qui est en face de l'école ouvre à 6 h. Le marché que tout le monde adore a lieu le jeudi sur la place.\nOnde fica a padaria? Copie a expressão.",
+          "reference": "en face de l'école",
+          "accepted": [
+            "en face de l'école"
+          ],
+          "explanation": "En face de l'école = em frente à escola. Qui é sujeito do verbo seguinte (la boulangerie qui ouvre); que é objeto, e o verbo seguinte tem outro sujeito (le marché que tout le monde adore).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l2-05",
+          "kind": "SPEAK",
+          "context": "Guia do bairro para novos moradores",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nC'est un quartier qui est très animé le soir.",
+          "reference": "C'est un quartier qui est très animé le soir.",
+          "speakText": "C'est un quartier qui est très animé le soir.",
+          "accepted": [
+            "C'est un quartier qui est très animé le soir."
+          ],
+          "explanation": "Qui = sujeito do verbo seguinte (est). Qui é sujeito do verbo seguinte (la boulangerie qui ouvre); que é objeto, e o verbo seguinte tem outro sujeito (le marché que tout le monde adore).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços do bairro",
+        "summary": "Usar serviços (correios, banco, comércio), descrever lugares com qui e que e usar en com quantidades.",
+        "notes": [
+          "En + quantidade: j'en voudrais trois. En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u10:fr-a2-u10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u10:fr-a2-u10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "En + quantidade: j'en voudrais trois. En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo.",
+            "examples": [
+              [
+                "J'en voudrais trois, s'il vous plaît.",
+                "Na papelaria do bairro"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na papelaria do bairro\nDu pain ? Oui, j'____ prends une baguette.",
+              "options": [
+                "en",
+                "la",
+                "y",
+                "le"
+              ],
+              "answer": "en",
+              "feedback": "Du pain ? Oui, j'en prends une baguette.\nEn retoma du pain (partitivo): j'en prends. En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0f1f1875c9ce2f11c24c3f4daa2043b0087be36faa62d2b77dbf55b53f1c558a"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u10-l3-01",
+          "kind": "CHOICE",
+          "context": "Na papelaria do bairro",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nVous avez des enveloppes ? — Oui, combien vous en voulez ? — J'en voudrais dix, et aussi un cahier.\nQuantos envelopes a pessoa quer?",
+          "reference": "Dez",
+          "accepted": [
+            "Dez"
+          ],
+          "options": [
+            "Cinco",
+            "Um",
+            "Nenhum",
+            "Dez"
+          ],
+          "correctIndex": 3,
+          "explanation": "J'en voudrais dix = eu queria dez; en retoma des enveloppes. En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l3-02",
+          "kind": "LISTEN",
+          "context": "Na papelaria do bairro",
+          "locale": "fr-FR",
+          "prompt": "Situação: Na papelaria do bairro. Ouça. Quanto a pessoa comprou?",
+          "reference": "Des pommes ? J'en ai acheté deux kilos.",
+          "speakText": "Des pommes ? J'en ai acheté deux kilos.",
+          "accepted": [
+            "Dois quilos de maçãs."
+          ],
+          "options": [
+            "Dez quilos.",
+            "Dois quilos de maçãs.",
+            "Duas maçãs.",
+            "Nenhuma maçã."
+          ],
+          "correctIndex": 1,
+          "explanation": "J'en ai acheté deux kilos = comprei dois quilos (delas). En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l3-03",
+          "kind": "GAP",
+          "context": "Na papelaria do bairro",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: la · en · y · le\nDu pain ? Oui, j'____ prends une baguette.",
+          "reference": "Du pain ? Oui, j'en prends une baguette.",
+          "accepted": [
+            "en"
+          ],
+          "explanation": "En retoma du pain (partitivo): j'en prends. En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l3-04",
+          "kind": "TEXT",
+          "context": "Na papelaria do bairro",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nVous avez des enveloppes ? — Oui, combien vous en voulez ? — J'en voudrais dix, et aussi un cahier.\nO que mais a pessoa compra? Copie com o artigo.",
+          "reference": "un cahier",
+          "accepted": [
+            "un cahier"
+          ],
+          "explanation": "Et aussi un cahier = e também um caderno. En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l3-05",
+          "kind": "SPEAK",
+          "context": "Na papelaria do bairro",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJ'en voudrais trois, s'il vous plaît.",
+          "reference": "J'en voudrais trois, s'il vous plaît.",
+          "speakText": "J'en voudrais trois, s'il vous plaît.",
+          "accepted": [
+            "J'en voudrais trois, s'il vous plaît.",
+            "J'en voudrais trois s'il vous plaît."
+          ],
+          "explanation": "En + quantidade: j'en voudrais trois. En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços do bairro",
+        "summary": "Usar serviços (correios, banco, comércio), descrever lugares com qui e que e usar en com quantidades.",
+        "notes": [
+          "Ouvrir un compte = abrir uma conta. Quel concorda com o substantivo: quel, quelle, quels, quelles. Un justificatif de domicile = comprovante de residência."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u10:fr-a2-u10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u10:fr-a2-u10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ouvrir un compte = abrir uma conta. Quel concorda com o substantivo: quel, quelle, quels, quelles. Un justificatif de domicile = comprovante de residência.",
+            "examples": [
+              [
+                "Je voudrais ouvrir un compte, s'il vous plaît.",
+                "Atendimento numa agência bancária"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Atendimento numa agência bancária\n____ documents faut-il apporter ?",
+              "options": [
+                "Quels",
+                "Quelle",
+                "Quel",
+                "Quelles"
+              ],
+              "answer": "Quels",
+              "feedback": "Quels documents faut-il apporter ?\nDocuments é masculino plural: quels documents. Quel concorda com o substantivo: quel, quelle, quels, quelles. Un justificatif de domicile = comprovante de residência."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4e30d07e32650e928b3dbb6f748a23d4dd8d50f9e84ec8706c101f1cbcdf829a"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u10-l4-01",
+          "kind": "CHOICE",
+          "context": "Atendimento numa agência bancária",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJe voudrais ouvrir un compte. Quels documents faut-il apporter ? — Une pièce d'identité et un justificatif de domicile.\nO que a pessoa quer fazer?",
+          "reference": "Abrir uma conta",
+          "accepted": [
+            "Abrir uma conta"
+          ],
+          "options": [
+            "Pedir um empréstimo",
+            "Abrir uma conta",
+            "Fechar a conta",
+            "Trocar dinheiro"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ouvrir un compte = abrir uma conta. Quel concorda com o substantivo: quel, quelle, quels, quelles. Un justificatif de domicile = comprovante de residência.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l4-02",
+          "kind": "LISTEN",
+          "context": "Atendimento numa agência bancária",
+          "locale": "fr-FR",
+          "prompt": "Situação: Atendimento numa agência bancária. Ouça. Qual é o problema?",
+          "reference": "Ma carte bancaire est bloquée.",
+          "speakText": "Ma carte bancaire est bloquée.",
+          "accepted": [
+            "O cartão está bloqueado."
+          ],
+          "options": [
+            "Perdeu o cartão.",
+            "Esqueceu a senha.",
+            "O cartão está bloqueado.",
+            "O cartão venceu."
+          ],
+          "correctIndex": 2,
+          "explanation": "Bloquée = bloqueada. Quel concorda com o substantivo: quel, quelle, quels, quelles. Un justificatif de domicile = comprovante de residência.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l4-03",
+          "kind": "GAP",
+          "context": "Atendimento numa agência bancária",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Quelle · Quel · Quelles · Quels\n____ documents faut-il apporter ?",
+          "reference": "Quels documents faut-il apporter ?",
+          "accepted": [
+            "Quels"
+          ],
+          "explanation": "Documents é masculino plural: quels documents. Quel concorda com o substantivo: quel, quelle, quels, quelles. Un justificatif de domicile = comprovante de residência.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l4-04",
+          "kind": "TEXT",
+          "context": "Atendimento numa agência bancária",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJe voudrais ouvrir un compte. Quels documents faut-il apporter ? — Une pièce d'identité et un justificatif de domicile.\nQual é o primeiro documento pedido? Copie com o artigo.",
+          "reference": "Une pièce d'identité",
+          "accepted": [
+            "Une pièce d'identité"
+          ],
+          "explanation": "Une pièce d'identité = documento de identidade. Quel concorda com o substantivo: quel, quelle, quels, quelles. Un justificatif de domicile = comprovante de residência.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-l4-05",
+          "kind": "SPEAK",
+          "context": "Atendimento numa agência bancária",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais ouvrir un compte, s'il vous plaît.",
+          "reference": "Je voudrais ouvrir un compte, s'il vous plaît.",
+          "speakText": "Je voudrais ouvrir un compte, s'il vous plaît.",
+          "accepted": [
+            "Je voudrais ouvrir un compte, s'il vous plaît.",
+            "Je voudrais ouvrir un compte s'il vous plaît."
+          ],
+          "explanation": "Ouvrir un compte = abrir uma conta. Quel concorda com o substantivo: quel, quelle, quels, quelles. Un justificatif de domicile = comprovante de residência.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u10:fr-a2-u10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u10:fr-a2-u10:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "En recommandé = registrado, com comprovante. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?",
+            "examples": [
+              [
+                "Je voudrais envoyer ce colis en recommandé.",
+                "Agência dos correios"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agência dos correios\nCombien de temps ____-il pour une lettre en Europe ?",
+              "options": [
+                "faut",
+                "fait",
+                "font",
+                "falloir"
+              ],
+              "answer": "faut",
+              "feedback": "Combien de temps faut-il pour une lettre en Europe ?\nCombien de temps faut-il ? = quanto tempo é preciso; falloir só se conjuga com il. Nos correios: envoyer un colis ou une lettre, un timbre, une étiquette, en recommandé. Combien de temps faut-il ? = quanto tempo leva?"
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A2:fr-a2-u10:fr-a2-u10:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "En + quantidade: j'en voudrais trois. En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo.",
+            "examples": [
+              [
+                "J'en voudrais trois, s'il vous plaît.",
+                "Na papelaria do bairro"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na papelaria do bairro\nDu pain ? Oui, j'____ prends une baguette.",
+              "options": [
+                "en",
+                "la",
+                "y",
+                "le"
+              ],
+              "answer": "en",
+              "feedback": "Du pain ? Oui, j'en prends une baguette.\nEn retoma du pain (partitivo): j'en prends. En substitui de + algo (des, du, de la) e acompanha quantidades: j'en voudrais dix. Fica antes do verbo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "706c1219a1c825b35a88dbd12bb5d700cf51af08332d0ad712fa4f91be8a44c0"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u10-cp-01",
+          "kind": "CHOICE",
+          "context": "Recado sobre a lavanderia do bairro",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLa laverie qui est à côté du marché est fermée lundi. Le pressing que tu m'as conseillé est cher, mais rapide. Des jetons ? J'en ai trois.\nQual é o defeito da lavanderia a seco recomendada?",
+          "reference": "É cara",
+          "accepted": [
+            "É cara"
+          ],
+          "options": [
+            "É lenta",
+            "É cara",
+            "Está fechada",
+            "Fica longe"
+          ],
+          "correctIndex": 1,
+          "explanation": "Le pressing … est cher, mais rapide = é caro, mas rápido. Retomada: qui e que para descrever lugares e serviços e en para quantidades já mencionadas.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-cp-02",
+          "kind": "LISTEN",
+          "context": "Recado sobre a lavanderia do bairro",
+          "locale": "fr-FR",
+          "prompt": "Situação: Recado sobre a lavanderia do bairro. Ouça. Quem é muito gentil?",
+          "reference": "La dame qui travaille à la poste est très gentille.",
+          "speakText": "La dame qui travaille à la poste est très gentille.",
+          "accepted": [
+            "A senhora que trabalha nos correios."
+          ],
+          "options": [
+            "A senhora que trabalha nos correios.",
+            "A atendente do banco.",
+            "A vizinha.",
+            "A dona da lavanderia."
+          ],
+          "correctIndex": 0,
+          "explanation": "La dame qui travaille à la poste = a senhora que trabalha nos correios. Retomada: qui e que para descrever lugares e serviços e en para quantidades já mencionadas.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-cp-03",
+          "kind": "GAP",
+          "context": "Recado sobre a lavanderia do bairro",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: où · qui · que · dont\nLe pressing ____ tu m'as conseillé est cher.",
+          "reference": "Le pressing que tu m'as conseillé est cher.",
+          "accepted": [
+            "que"
+          ],
+          "explanation": "Tu é o sujeito de as conseillé; le pressing é o objeto: que. Retomada: qui e que para descrever lugares e serviços e en para quantidades já mencionadas.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-cp-04",
+          "kind": "TEXT",
+          "context": "Recado sobre a lavanderia do bairro",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nLa laverie qui est à côté du marché est fermée lundi. Le pressing que tu m'as conseillé est cher, mais rapide. Des jetons ? J'en ai trois.\nEm que dia a lavanderia fecha? Copie em francês.",
+          "reference": "lundi",
+          "accepted": [
+            "lundi"
+          ],
+          "explanation": "La laverie … est fermée lundi = está fechada na segunda. Retomada: qui e que para descrever lugares e serviços e en para quantidades já mencionadas.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u10-cp-05",
+          "kind": "SPEAK",
+          "context": "Recado sobre a lavanderia do bairro",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nLa laverie qui est à côté du marché est fermée.",
+          "reference": "La laverie qui est à côté du marché est fermée.",
+          "speakText": "La laverie qui est à côté du marché est fermée.",
+          "accepted": [
+            "La laverie qui est à côté du marché est fermée."
+          ],
+          "explanation": "Qui = sujeito de est; à côté du = ao lado do. Retomada: qui e que para descrever lugares e serviços e en para quantidades já mencionadas.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Serviços do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

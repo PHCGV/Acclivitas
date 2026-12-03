@@ -1,0 +1,1084 @@
+{
+  "id": "de-b1-u11",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B1",
+  "title": "Negociar um acordo",
+  "objective": "Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.",
+  "description": "Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.\nKönnten wir…? e wie wäre es mit + dativo suavizam propostas. Einverstanden e sich einigen auf marcam acordo; lieber indica preferência. Falls e wenn introduzem condições. O acordo final é o que as partes aceitam, não necessariamente a primeira proposta.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b1-u11"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b1-u11:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Negociar um acordo",
+        "summary": "Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.",
+        "notes": [
+          "O modelo propõe com cortesia. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u11:de-b1-u11:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo propõe com cortesia. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final.",
+            "examples": [
+              [
+                "Könnten wir am Samstag die Schicht tauschen?",
+                "Troca fictícia de turnos entre Lars e Mia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Troca fictícia de turnos entre Lars e Mia\nMia würde lieber am Sonntag ____.",
+              "options": [
+                "tauschen",
+                "tauscht",
+                "getauscht",
+                "tauschte"
+              ],
+              "answer": "tauschen",
+              "feedback": "Mia würde lieber am Sonntag tauschen.\nWürde pede o infinitivo no fim. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo propõe com cortesia. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final.",
+            "examples": [
+              [
+                "Könnten wir am Samstag die Schicht tauschen?",
+                "Troca fictícia de turnos entre Lars e Mia"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b2630b9ac075acea563e397dbe229fb51513eab06dcf7481a2b8ef3c56d44a0d"
+      },
+      "items": [
+        {
+          "id": "de-b1-u11-l1-01",
+          "kind": "CHOICE",
+          "context": "Troca fictícia de turnos entre Lars e Mia",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nLars fragt: Könnten wir am Samstag die Schicht tauschen? Mia antwortet, dass sie lieber am Sonntag tauschen würde, weil sie samstags ihre Oma besucht. Lars ist einverstanden.\nEm que dia fica a troca?",
+          "reference": "Domingo",
+          "accepted": [
+            "Domingo"
+          ],
+          "options": [
+            "Segunda",
+            "Sábado",
+            "Domingo",
+            "Não há troca"
+          ],
+          "correctIndex": 2,
+          "explanation": "Lars aceita a contraproposta de domingo. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l1-02",
+          "kind": "LISTEN",
+          "context": "Troca fictícia de turnos entre Lars e Mia",
+          "locale": "de-DE",
+          "prompt": "Situação: Troca fictícia de turnos entre Lars e Mia. Ouça. Por que Mia não troca no sábado?",
+          "reference": "Mia besucht samstags ihre Oma.",
+          "speakText": "Mia besucht samstags ihre Oma.",
+          "accepted": [
+            "Visita a avó"
+          ],
+          "options": [
+            "Trabalha em outro lugar",
+            "Visita a avó",
+            "Estuda",
+            "Viaja"
+          ],
+          "correctIndex": 1,
+          "explanation": "Samstags ihre Oma besuchen é o motivo. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l1-03",
+          "kind": "GAP",
+          "context": "Troca fictícia de turnos entre Lars e Mia",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: tauscht · getauscht · tauschte · tauschen\nMia würde lieber am Sonntag ____.",
+          "reference": "Mia würde lieber am Sonntag tauschen.",
+          "accepted": [
+            "tauschen"
+          ],
+          "explanation": "Würde pede o infinitivo no fim. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l1-04",
+          "kind": "TEXT",
+          "context": "Troca fictícia de turnos entre Lars e Mia",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLars fragt: Könnten wir am Samstag die Schicht tauschen? Mia antwortet, dass sie lieber am Sonntag tauschen würde, weil sie samstags ihre Oma besucht. Lars ist einverstanden.\nCopie a palavra que mostra a aceitação de Lars.",
+          "reference": "einverstanden",
+          "accepted": [
+            "einverstanden"
+          ],
+          "explanation": "A palavra fecha a negociação. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l1-05",
+          "kind": "SPEAK",
+          "context": "Troca fictícia de turnos entre Lars e Mia",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nKönnten wir am Samstag die Schicht tauschen?",
+          "reference": "Könnten wir am Samstag die Schicht tauschen?",
+          "speakText": "Könnten wir am Samstag die Schicht tauschen?",
+          "accepted": [
+            "Könnten wir am Samstag die Schicht tauschen?"
+          ],
+          "explanation": "O modelo propõe com cortesia. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u11:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Negociar um acordo",
+        "summary": "Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.",
+        "notes": [
+          "O modelo apresenta uma proposta aberta. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u11:de-b1-u11:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo apresenta uma proposta aberta. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela.",
+            "examples": [
+              [
+                "Wie wäre es mit einem Putzplan für die Küche?",
+                "Divisão fictícia de tarefas numa casa compartilhada"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Divisão fictícia de tarefas numa casa compartilhada\nWie wäre es mit ____ Putzplan?",
+              "options": [
+                "einem",
+                "einen",
+                "eines",
+                "ein"
+              ],
+              "answer": "einem",
+              "feedback": "Wie wäre es mit einem Putzplan?\nMit pede dativo; Putzplan é masculino. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo apresenta uma proposta aberta. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela.",
+            "examples": [
+              [
+                "Wie wäre es mit einem Putzplan für die Küche?",
+                "Divisão fictícia de tarefas numa casa compartilhada"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1e2f88017cf4a1d2a797891059c31a46ef2f24e37b720c5f5f8c0762b8a03f58"
+      },
+      "items": [
+        {
+          "id": "de-b1-u11-l2-01",
+          "kind": "CHOICE",
+          "context": "Divisão fictícia de tarefas numa casa compartilhada",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nWie wäre es mit einem Putzplan? fragt Tilo. Jede Person übernimmt eine Woche lang die Küche. Falls jemand verreist, tauscht er oder sie die Woche mit einer anderen Person.\nO que acontece se alguém viajar?",
+          "reference": "Troca a semana com outra pessoa",
+          "accepted": [
+            "Troca a semana com outra pessoa"
+          ],
+          "options": [
+            "Troca a semana com outra pessoa",
+            "Fica dispensado sem compensação",
+            "Paga uma faxineira",
+            "A cozinha fica sem limpeza"
+          ],
+          "correctIndex": 0,
+          "explanation": "A oração com falls descreve a troca. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l2-02",
+          "kind": "LISTEN",
+          "context": "Divisão fictícia de tarefas numa casa compartilhada",
+          "locale": "de-DE",
+          "prompt": "Situação: Divisão fictícia de tarefas numa casa compartilhada. Ouça. Por quanto tempo cada pessoa cuida da cozinha?",
+          "reference": "Jede Person übernimmt eine Woche lang die Küche.",
+          "speakText": "Jede Person übernimmt eine Woche lang die Küche.",
+          "accepted": [
+            "Uma semana"
+          ],
+          "options": [
+            "Uma semana",
+            "Duas semanas",
+            "Um mês",
+            "Um dia"
+          ],
+          "correctIndex": 0,
+          "explanation": "Eine Woche lang indica a duração. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l2-03",
+          "kind": "GAP",
+          "context": "Divisão fictícia de tarefas numa casa compartilhada",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: einen · einem · eines · ein\nWie wäre es mit ____ Putzplan?",
+          "reference": "Wie wäre es mit einem Putzplan?",
+          "accepted": [
+            "einem"
+          ],
+          "explanation": "Mit pede dativo; Putzplan é masculino. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l2-04",
+          "kind": "TEXT",
+          "context": "Divisão fictícia de tarefas numa casa compartilhada",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nWie wäre es mit einem Putzplan? fragt Tilo. Jede Person übernimmt eine Woche lang die Küche. Falls jemand verreist, tauscht er oder sie die Woche mit einer anderen Person.\nCopie a palavra que introduz a condição da viagem.",
+          "reference": "Falls",
+          "accepted": [
+            "Falls"
+          ],
+          "explanation": "A palavra abre a exceção prevista. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l2-05",
+          "kind": "SPEAK",
+          "context": "Divisão fictícia de tarefas numa casa compartilhada",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWie wäre es mit einem Putzplan für die Küche?",
+          "reference": "Wie wäre es mit einem Putzplan für die Küche?",
+          "speakText": "Wie wäre es mit einem Putzplan für die Küche?",
+          "accepted": [
+            "Wie wäre es mit einem Putzplan für die Küche?"
+          ],
+          "explanation": "O modelo apresenta uma proposta aberta. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u11:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Negociar um acordo",
+        "summary": "Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.",
+        "notes": [
+          "O modelo formula uma contraproposta. Schlägt vor, dass apresenta a contraproposta; nimmt an mostra que o acordo final difere do pedido inicial."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u11:de-b1-u11:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma contraproposta. Schlägt vor, dass apresenta a contraproposta; nimmt an mostra que o acordo final difere do pedido inicial.",
+            "examples": [
+              [
+                "Ich schlage vor, dass du das erste Kapitel pünktlich abgibst.",
+                "Negociação fictícia de prazo com um professor"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Negociação fictícia de prazo com um professor\nHerr Albers schlägt vor, dass Ruth das erste Kapitel pünktlich ____.",
+              "options": [
+                "abgibt",
+                "abgegeben",
+                "gibt ab",
+                "abgeben"
+              ],
+              "answer": "abgibt",
+              "feedback": "Herr Albers schlägt vor, dass Ruth das erste Kapitel pünktlich abgibt.\nNa oração com dass, o verbo separável fica unido e no fim. Schlägt vor, dass apresenta a contraproposta; nimmt an mostra que o acordo final difere do pedido inicial."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma contraproposta. Schlägt vor, dass apresenta a contraproposta; nimmt an mostra que o acordo final difere do pedido inicial.",
+            "examples": [
+              [
+                "Ich schlage vor, dass du das erste Kapitel pünktlich abgibst.",
+                "Negociação fictícia de prazo com um professor"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "eb1468432e2186c9f0efa574ff805810abce443a14f4e04f2111e22dcb3891ed"
+      },
+      "items": [
+        {
+          "id": "de-b1-u11-l3-01",
+          "kind": "CHOICE",
+          "context": "Negociação fictícia de prazo com um professor",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nRuth bittet Herrn Albers um eine Woche mehr Zeit für ihre Hausarbeit. Er schlägt vor, dass sie das erste Kapitel pünktlich abgibt und den Rest drei Tage später. Ruth nimmt den Vorschlag an.\nQual foi o acordo final?",
+          "reference": "Primeiro capítulo no prazo e o resto três dias depois",
+          "accepted": [
+            "Primeiro capítulo no prazo e o resto três dias depois"
+          ],
+          "options": [
+            "Nenhum prazo adicional",
+            "Uma semana a mais para o trabalho inteiro",
+            "Primeiro capítulo no prazo e o resto três dias depois",
+            "Entrega completa antes do prazo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ruth aceita a proposta do professor, não o próprio pedido. Schlägt vor, dass apresenta a contraproposta; nimmt an mostra que o acordo final difere do pedido inicial.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l3-02",
+          "kind": "LISTEN",
+          "context": "Negociação fictícia de prazo com um professor",
+          "locale": "de-DE",
+          "prompt": "Situação: Negociação fictícia de prazo com um professor. Ouça. Quanto tempo Ruth pediu?",
+          "reference": "Ruth bittet um eine Woche mehr Zeit.",
+          "speakText": "Ruth bittet um eine Woche mehr Zeit.",
+          "accepted": [
+            "Uma semana a mais"
+          ],
+          "options": [
+            "Um mês a mais",
+            "Três dias a mais",
+            "Uma semana a mais",
+            "Um dia a mais"
+          ],
+          "correctIndex": 2,
+          "explanation": "Eine Woche mehr Zeit é o pedido inicial. Schlägt vor, dass apresenta a contraproposta; nimmt an mostra que o acordo final difere do pedido inicial.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l3-03",
+          "kind": "GAP",
+          "context": "Negociação fictícia de prazo com um professor",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: abgegeben · gibt ab · abgeben · abgibt\nHerr Albers schlägt vor, dass Ruth das erste Kapitel pünktlich ____.",
+          "reference": "Herr Albers schlägt vor, dass Ruth das erste Kapitel pünktlich abgibt.",
+          "accepted": [
+            "abgibt"
+          ],
+          "explanation": "Na oração com dass, o verbo separável fica unido e no fim. Schlägt vor, dass apresenta a contraproposta; nimmt an mostra que o acordo final difere do pedido inicial.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l3-04",
+          "kind": "TEXT",
+          "context": "Negociação fictícia de prazo com um professor",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nRuth bittet Herrn Albers um eine Woche mehr Zeit für ihre Hausarbeit. Er schlägt vor, dass sie das erste Kapitel pünktlich abgibt und den Rest drei Tage später. Ruth nimmt den Vorschlag an.\nCopie o prazo extra dado para o restante.",
+          "reference": "drei Tage später",
+          "accepted": [
+            "drei Tage später"
+          ],
+          "explanation": "O trecho delimita a concessão. Schlägt vor, dass apresenta a contraproposta; nimmt an mostra que o acordo final difere do pedido inicial.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l3-05",
+          "kind": "SPEAK",
+          "context": "Negociação fictícia de prazo com um professor",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch schlage vor, dass du das erste Kapitel pünktlich abgibst.",
+          "reference": "Ich schlage vor, dass du das erste Kapitel pünktlich abgibst.",
+          "speakText": "Ich schlage vor, dass du das erste Kapitel pünktlich abgibst.",
+          "accepted": [
+            "Ich schlage vor, dass du das erste Kapitel pünktlich abgibst.",
+            "Ich schlage vor dass du das erste Kapitel pünktlich abgibst."
+          ],
+          "explanation": "O modelo formula uma contraproposta. Schlägt vor, dass apresenta a contraproposta; nimmt an mostra que o acordo final difere do pedido inicial.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u11:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Negociar um acordo",
+        "summary": "Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.",
+        "notes": [
+          "O modelo une preço e condição. Sich einigen auf marca o acordo; wenn introduz a condição que acompanha o preço final."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u11:de-b1-u11:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo une preço e condição. Sich einigen auf marca o acordo; wenn introduz a condição que acompanha o preço final.",
+            "examples": [
+              [
+                "Wir einigen uns auf fünfzig Euro, wenn du das Regal abholst.",
+                "Venda fictícia de uma estante usada"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Venda fictícia de uma estante usada\nKai holt das Regal selbst ____.",
+              "options": [
+                "ab",
+                "an",
+                "auf",
+                "aus"
+              ],
+              "answer": "ab",
+              "feedback": "Kai holt das Regal selbst ab.\nAbholen é o verbo de buscar; a partícula separável vai ao fim. Sich einigen auf marca o acordo; wenn introduz a condição que acompanha o preço final."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo une preço e condição. Sich einigen auf marca o acordo; wenn introduz a condição que acompanha o preço final.",
+            "examples": [
+              [
+                "Wir einigen uns auf fünfzig Euro, wenn du das Regal abholst.",
+                "Venda fictícia de uma estante usada"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Negociar horários, tarefas e preços com propostas em Konjunktiv II, contrapropostas e condições, identificando o acordo final.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ad4a38355da413bc0cf59c71e02036c91075997407d764963165cd6e64608c76"
+      },
+      "items": [
+        {
+          "id": "de-b1-u11-l4-01",
+          "kind": "CHOICE",
+          "context": "Venda fictícia de uma estante usada",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nPaula bietet ihr Regal für 60 Euro an. Kai findet den Preis etwas hoch und bietet 45 Euro. Die beiden einigen sich auf 50 Euro, wenn Kai das Regal selbst abholt.\nQue condição acompanha o preço de 50 euros?",
+          "reference": "Kai busca a estante pessoalmente",
+          "accepted": [
+            "Kai busca a estante pessoalmente"
+          ],
+          "options": [
+            "Paula entrega em casa",
+            "Kai paga em duas vezes",
+            "A estante vem montada",
+            "Kai busca a estante pessoalmente"
+          ],
+          "correctIndex": 3,
+          "explanation": "A oração com wenn fixa a condição. Sich einigen auf marca o acordo; wenn introduz a condição que acompanha o preço final.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l4-02",
+          "kind": "LISTEN",
+          "context": "Venda fictícia de uma estante usada",
+          "locale": "de-DE",
+          "prompt": "Situação: Venda fictícia de uma estante usada. Ouça. Como Kai avalia o preço inicial?",
+          "reference": "Kai findet den Preis etwas hoch.",
+          "speakText": "Kai findet den Preis etwas hoch.",
+          "accepted": [
+            "Um pouco alto"
+          ],
+          "options": [
+            "Um pouco alto",
+            "Muito baixo",
+            "Justo",
+            "Sem importância"
+          ],
+          "correctIndex": 0,
+          "explanation": "Etwas hoch significa um pouco alto. Sich einigen auf marca o acordo; wenn introduz a condição que acompanha o preço final.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l4-03",
+          "kind": "GAP",
+          "context": "Venda fictícia de uma estante usada",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ab · an · auf · aus\nKai holt das Regal selbst ____.",
+          "reference": "Kai holt das Regal selbst ab.",
+          "accepted": [
+            "ab"
+          ],
+          "explanation": "Abholen é o verbo de buscar; a partícula separável vai ao fim. Sich einigen auf marca o acordo; wenn introduz a condição que acompanha o preço final.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l4-04",
+          "kind": "TEXT",
+          "context": "Venda fictícia de uma estante usada",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nPaula bietet ihr Regal für 60 Euro an. Kai findet den Preis etwas hoch und bietet 45 Euro. Die beiden einigen sich auf 50 Euro, wenn Kai das Regal selbst abholt.\nCopie o preço do acordo, com a moeda.",
+          "reference": "50 Euro",
+          "accepted": [
+            "50 Euro"
+          ],
+          "explanation": "O trecho aparece depois de einigen sich auf. Sich einigen auf marca o acordo; wenn introduz a condição que acompanha o preço final.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-l4-05",
+          "kind": "SPEAK",
+          "context": "Venda fictícia de uma estante usada",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWir einigen uns auf fünfzig Euro, wenn du das Regal abholst.",
+          "reference": "Wir einigen uns auf fünfzig Euro, wenn du das Regal abholst.",
+          "speakText": "Wir einigen uns auf fünfzig Euro, wenn du das Regal abholst.",
+          "accepted": [
+            "Wir einigen uns auf fünfzig Euro, wenn du das Regal abholst.",
+            "Wir einigen uns auf fünfzig Euro wenn du das Regal abholst."
+          ],
+          "explanation": "O modelo une preço e condição. Sich einigen auf marca o acordo; wenn introduz a condição que acompanha o preço final.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u11:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B1:de-b1-u11:de-b1-u11:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo propõe com cortesia. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final.",
+            "examples": [
+              [
+                "Könnten wir am Samstag die Schicht tauschen?",
+                "Troca fictícia de turnos entre Lars e Mia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Troca fictícia de turnos entre Lars e Mia\nMia würde lieber am Sonntag ____.",
+              "options": [
+                "tauschen",
+                "tauscht",
+                "getauscht",
+                "tauschte"
+              ],
+              "answer": "tauschen",
+              "feedback": "Mia würde lieber am Sonntag tauschen.\nWürde pede o infinitivo no fim. Könnten wir…? propõe; lieber introduz a contraproposta; einverstanden marca o acordo final."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u11:de-b1-u11:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo apresenta uma proposta aberta. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela.",
+            "examples": [
+              [
+                "Wie wäre es mit einem Putzplan für die Küche?",
+                "Divisão fictícia de tarefas numa casa compartilhada"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Divisão fictícia de tarefas numa casa compartilhada\nWie wäre es mit ____ Putzplan?",
+              "options": [
+                "einem",
+                "einen",
+                "eines",
+                "ein"
+              ],
+              "answer": "einem",
+              "feedback": "Wie wäre es mit einem Putzplan?\nMit pede dativo; Putzplan é masculino. Wie wäre es mit + dativo apresenta a proposta; falls prevê uma exceção e a solução para ela."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "53f0b7d068e888660b6b43daa6990fae21dc49470f0cc635c6a0a12ffdc88205"
+      },
+      "items": [
+        {
+          "id": "de-b1-u11-cp-01",
+          "kind": "CHOICE",
+          "context": "Planejamento fictício de uma festa no pátio",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Nachbarschaft plant ein Hoffest. Frau Demir möchte Musik bis 23 Uhr, Herr Roth wünscht Ruhe ab 21 Uhr, weil seine Kinder früh schlafen. Ein Vorschlag lautet: Musik bis 21 Uhr im Hof, danach leise Gespräche im Gemeinschaftsraum.\nPor que a proposta pode funcionar como compromisso?",
+          "reference": "Respeita o silêncio a partir das 21h e mantém o encontro em outro espaço",
+          "accepted": [
+            "Respeita o silêncio a partir das 21h e mantém o encontro em outro espaço"
+          ],
+          "options": [
+            "Dá a Frau Demir música até 23h no pátio",
+            "Cancela a festa para evitar conflito",
+            "Obriga todos a dormir às 21h",
+            "Respeita o silêncio a partir das 21h e mantém o encontro em outro espaço"
+          ],
+          "correctIndex": 3,
+          "explanation": "A proposta considera o pedido de silêncio às 21h e permite continuar o encontro em outro espaço. A proposta encerra a música no pátio às 21h, considerando o pedido de silêncio, e permite continuar o encontro com conversas baixas em outro espaço.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-cp-02",
+          "kind": "LISTEN",
+          "context": "Planejamento fictício de uma festa no pátio",
+          "locale": "de-DE",
+          "prompt": "Situação: Planejamento fictício de uma festa no pátio. Ouça. O que Herr Roth deseja?",
+          "reference": "Herr Roth wünscht Ruhe ab 21 Uhr.",
+          "speakText": "Herr Roth wünscht Ruhe ab 21 Uhr.",
+          "accepted": [
+            "Silêncio a partir das 21h"
+          ],
+          "options": [
+            "Música até as 23h",
+            "Uma festa maior",
+            "Mais convidados",
+            "Silêncio a partir das 21h"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ruhe ab 21 Uhr é o pedido dele. A proposta encerra a música no pátio às 21h, considerando o pedido de silêncio, e permite continuar o encontro com conversas baixas em outro espaço.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-cp-03",
+          "kind": "GAP",
+          "context": "Planejamento fictício de uma festa no pátio",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: der · dem · den · das\nNach 21 Uhr gehen die Gäste in ____ Gemeinschaftsraum.",
+          "reference": "Nach 21 Uhr gehen die Gäste in den Gemeinschaftsraum.",
+          "accepted": [
+            "den"
+          ],
+          "explanation": "Aqui, gehen in indica o destino; por isso se usa o acusativo: in den Gemeinschaftsraum. A proposta encerra a música no pátio às 21h, considerando o pedido de silêncio, e permite continuar o encontro com conversas baixas em outro espaço.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-cp-04",
+          "kind": "TEXT",
+          "context": "Planejamento fictício de uma festa no pátio",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Nachbarschaft plant ein Hoffest. Frau Demir möchte Musik bis 23 Uhr, Herr Roth wünscht Ruhe ab 21 Uhr, weil seine Kinder früh schlafen. Ein Vorschlag lautet: Musik bis 21 Uhr im Hof, danach leise Gespräche im Gemeinschaftsraum.\nCopie até que horas Frau Demir quer música.",
+          "reference": "bis 23 Uhr",
+          "accepted": [
+            "bis 23 Uhr"
+          ],
+          "explanation": "O trecho mostra o pedido inicial dela. A proposta encerra a música no pátio às 21h, considerando o pedido de silêncio, e permite continuar o encontro com conversas baixas em outro espaço.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u11-cp-05",
+          "kind": "SPEAK",
+          "context": "Planejamento fictício de uma festa no pátio",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWie wäre es mit Musik bis einundzwanzig Uhr und danach Gesprächen drinnen?",
+          "reference": "Wie wäre es mit Musik bis einundzwanzig Uhr und danach Gesprächen drinnen?",
+          "speakText": "Wie wäre es mit Musik bis einundzwanzig Uhr und danach Gesprächen drinnen?",
+          "accepted": [
+            "Wie wäre es mit Musik bis einundzwanzig Uhr und danach Gesprächen drinnen?"
+          ],
+          "explanation": "O modelo propõe um meio-termo. A proposta encerra a música no pátio às 21h, considerando o pedido de silêncio, e permite continuar o encontro com conversas baixas em outro espaço.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Negociar um acordo",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

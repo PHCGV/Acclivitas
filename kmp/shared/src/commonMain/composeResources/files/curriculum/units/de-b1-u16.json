@@ -1,0 +1,1087 @@
+{
+  "id": "de-b1-u16",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B1",
+  "title": "Condições, alternativas e exceções",
+  "objective": "Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.",
+  "description": "Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.\nWenn e falls introduzem condições reais com verbo no fim; falls sublinha que a situação é possível, não certa. Sonst indica a consequência se a condição não for cumprida e traz o verbo logo depois. Es sei denn introduz uma exceção. Cada regra vale apenas para os casos que o texto descreve.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b1-u16"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b1-u16:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Condições, alternativas e exceções",
+        "summary": "Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.",
+        "notes": [
+          "O modelo prevê uma alternativa. Falls apresenta uma condição possível; statt im Park indica o plano substituído."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u16:de-b1-u16:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo prevê uma alternativa. Falls apresenta uma condição possível; statt im Park indica o plano substituído.",
+            "examples": [
+              [
+                "Falls es regnet, treffen wir uns im Café.",
+                "Combinação fictícia de Iris para um piquenique"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Combinação fictícia de Iris para um piquenique\nFalls es am Sonntag ____, treffen wir uns im Café.",
+              "options": [
+                "regnet",
+                "regnest",
+                "regnen",
+                "geregnet"
+              ],
+              "answer": "regnet",
+              "feedback": "Falls es am Sonntag regnet, treffen wir uns im Café.\nEs pede regnet no fim da oração com falls. Falls apresenta uma condição possível; statt im Park indica o plano substituído."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo prevê uma alternativa. Falls apresenta uma condição possível; statt im Park indica o plano substituído.",
+            "examples": [
+              [
+                "Falls es regnet, treffen wir uns im Café.",
+                "Combinação fictícia de Iris para um piquenique"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "cba2ba556196347f20d3f7801c378f21272cec05fbfc4b1ac6cb3d60bc3e1fff"
+      },
+      "items": [
+        {
+          "id": "de-b1-u16-l1-01",
+          "kind": "CHOICE",
+          "context": "Combinação fictícia de Iris para um piquenique",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nFalls es am Sonntag regnet, treffen wir uns im Café am Rathaus statt im Park, schreibt Iris. Bei gutem Wetter bringt jeder etwas zu essen mit.\nOnde o grupo se encontra se chover?",
+          "reference": "No café da prefeitura",
+          "accepted": [
+            "No café da prefeitura"
+          ],
+          "options": [
+            "Na casa de Iris",
+            "Não há encontro",
+            "No café da prefeitura",
+            "No parque"
+          ],
+          "correctIndex": 2,
+          "explanation": "A oração com falls leva ao café como alternativa. Falls apresenta uma condição possível; statt im Park indica o plano substituído.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l1-02",
+          "kind": "LISTEN",
+          "context": "Combinação fictícia de Iris para um piquenique",
+          "locale": "de-DE",
+          "prompt": "Situação: Combinação fictícia de Iris para um piquenique. Ouça. O que acontece com tempo bom?",
+          "reference": "Bei gutem Wetter bringt jeder etwas zu essen mit.",
+          "speakText": "Bei gutem Wetter bringt jeder etwas zu essen mit.",
+          "accepted": [
+            "Cada um leva algo para comer"
+          ],
+          "options": [
+            "Cada um leva algo para comer",
+            "O encontro é cancelado",
+            "Todos vão ao café",
+            "Iris paga o lanche"
+          ],
+          "correctIndex": 0,
+          "explanation": "Jeder bringt etwas mit descreve a combinação. Falls apresenta uma condição possível; statt im Park indica o plano substituído.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l1-03",
+          "kind": "GAP",
+          "context": "Combinação fictícia de Iris para um piquenique",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: regnest · regnen · regnet · geregnet\nFalls es am Sonntag ____, treffen wir uns im Café.",
+          "reference": "Falls es am Sonntag regnet, treffen wir uns im Café.",
+          "accepted": [
+            "regnet"
+          ],
+          "explanation": "Es pede regnet no fim da oração com falls. Falls apresenta uma condição possível; statt im Park indica o plano substituído.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l1-04",
+          "kind": "TEXT",
+          "context": "Combinação fictícia de Iris para um piquenique",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nFalls es am Sonntag regnet, treffen wir uns im Café am Rathaus statt im Park, schreibt Iris. Bei gutem Wetter bringt jeder etwas zu essen mit.\nCopie o local alternativo, incluindo a preposição e a referência à prefeitura.",
+          "reference": "im Café am Rathaus",
+          "accepted": [
+            "im Café am Rathaus"
+          ],
+          "explanation": "O trecho indica o novo ponto de encontro. Falls apresenta uma condição possível; statt im Park indica o plano substituído.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l1-05",
+          "kind": "SPEAK",
+          "context": "Combinação fictícia de Iris para um piquenique",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nFalls es regnet, treffen wir uns im Café.",
+          "reference": "Falls es regnet, treffen wir uns im Café.",
+          "speakText": "Falls es regnet, treffen wir uns im Café.",
+          "accepted": [
+            "Falls es regnet, treffen wir uns im Café.",
+            "Falls es regnet treffen wir uns im Café."
+          ],
+          "explanation": "O modelo prevê uma alternativa. Falls apresenta uma condição possível; statt im Park indica o plano substituído.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u16:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Condições, alternativas e exceções",
+        "summary": "Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.",
+        "notes": [
+          "O modelo usa sonst para a consequência. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u16:de-b1-u16:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa sonst para a consequência. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst.",
+            "examples": [
+              [
+                "Ich verlängere das Buch heute, sonst muss ich eine Gebühr zahlen.",
+                "Lembrete fictício de uma biblioteca"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Lembrete fictício de uma biblioteca\nVerlängern Sie bis Freitag, sonst ____ eine Gebühr an.",
+              "options": [
+                "fällt",
+                "fallen",
+                "fällst",
+                "gefallen"
+              ],
+              "answer": "fällt",
+              "feedback": "Verlängern Sie bis Freitag, sonst fällt eine Gebühr an.\nEine Gebühr é singular; depois de sonst o verbo vem em segundo lugar. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa sonst para a consequência. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst.",
+            "examples": [
+              [
+                "Ich verlängere das Buch heute, sonst muss ich eine Gebühr zahlen.",
+                "Lembrete fictício de uma biblioteca"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f64246d54996ce04ed9a8f67bd105e63b37c3a17fa059ded74703cb6ef119099"
+      },
+      "items": [
+        {
+          "id": "de-b1-u16-l2-01",
+          "kind": "CHOICE",
+          "context": "Lembrete fictício de uma biblioteca",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nBitte verlängern Sie die Ausleihe bis Freitag, sonst fällt eine Gebühr von einem Euro pro Tag an. Eine Verlängerung ist online oder an der Theke möglich.\nO que acontece sem renovação até sexta?",
+          "reference": "Cobra-se uma taxa de um euro por dia",
+          "accepted": [
+            "Cobra-se uma taxa de um euro por dia"
+          ],
+          "options": [
+            "O leitor perde o cartão",
+            "O livro é renovado automaticamente",
+            "Cobra-se uma taxa de um euro por dia",
+            "Nada acontece"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sonst fällt eine Gebühr an expressa a consequência. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l2-02",
+          "kind": "LISTEN",
+          "context": "Lembrete fictício de uma biblioteca",
+          "locale": "de-DE",
+          "prompt": "Situação: Lembrete fictício de uma biblioteca. Ouça. Como se pode renovar?",
+          "reference": "Eine Verlängerung ist online oder an der Theke möglich.",
+          "speakText": "Eine Verlängerung ist online oder an der Theke möglich.",
+          "accepted": [
+            "Online ou no balcão"
+          ],
+          "options": [
+            "Só pessoalmente no sábado",
+            "Por carta",
+            "Online ou no balcão",
+            "Só por telefone"
+          ],
+          "correctIndex": 2,
+          "explanation": "Online oder an der Theke indica as duas vias. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l2-03",
+          "kind": "GAP",
+          "context": "Lembrete fictício de uma biblioteca",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: fällt · fallen · fällst · gefallen\nVerlängern Sie bis Freitag, sonst ____ eine Gebühr an.",
+          "reference": "Verlängern Sie bis Freitag, sonst fällt eine Gebühr an.",
+          "accepted": [
+            "fällt"
+          ],
+          "explanation": "Eine Gebühr é singular; depois de sonst o verbo vem em segundo lugar. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l2-04",
+          "kind": "TEXT",
+          "context": "Lembrete fictício de uma biblioteca",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBitte verlängern Sie die Ausleihe bis Freitag, sonst fällt eine Gebühr von einem Euro pro Tag an. Eine Verlängerung ist online oder an der Theke möglich.\nCopie o valor e a periodicidade da taxa, sem a preposição von.",
+          "reference": "einem Euro pro Tag",
+          "accepted": [
+            "einem Euro pro Tag"
+          ],
+          "explanation": "O trecho quantifica a cobrança. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l2-05",
+          "kind": "SPEAK",
+          "context": "Lembrete fictício de uma biblioteca",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch verlängere das Buch heute, sonst muss ich eine Gebühr zahlen.",
+          "reference": "Ich verlängere das Buch heute, sonst muss ich eine Gebühr zahlen.",
+          "speakText": "Ich verlängere das Buch heute, sonst muss ich eine Gebühr zahlen.",
+          "accepted": [
+            "Ich verlängere das Buch heute, sonst muss ich eine Gebühr zahlen.",
+            "Ich verlängere das Buch heute sonst muss ich eine Gebühr zahlen."
+          ],
+          "explanation": "O modelo usa sonst para a consequência. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u16:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Condições, alternativas e exceções",
+        "summary": "Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.",
+        "notes": [
+          "O modelo formula uma condição real. Es sei denn introduz uma exceção à regra principal; o comprovante permite verificá-la."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u16:de-b1-u16:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma condição real. Es sei denn introduz uma exceção à regra principal; o comprovante permite verificá-la.",
+            "examples": [
+              [
+                "Du darfst allein klettern, wenn du den Kurs abgeschlossen hast.",
+                "Regra fictícia de um ginásio de escalada"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Regra fictícia de um ginásio de escalada\nKinder unter zwölf dürfen nur in Begleitung ____.",
+              "options": [
+                "klettern",
+                "klettert",
+                "geklettert",
+                "kletterten"
+              ],
+              "answer": "klettern",
+              "feedback": "Kinder unter zwölf dürfen nur in Begleitung klettern.\nDürfen pede o infinitivo no fim. Es sei denn introduz uma exceção à regra principal; o comprovante permite verificá-la."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma condição real. Es sei denn introduz uma exceção à regra principal; o comprovante permite verificá-la.",
+            "examples": [
+              [
+                "Du darfst allein klettern, wenn du den Kurs abgeschlossen hast.",
+                "Regra fictícia de um ginásio de escalada"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "91d122e2f6da65dcab886c533e4214bce1ea92cadec43cd7ef9daef0f1d3f631"
+      },
+      "items": [
+        {
+          "id": "de-b1-u16-l3-01",
+          "kind": "CHOICE",
+          "context": "Regra fictícia de um ginásio de escalada",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nKinder unter zwölf Jahren dürfen nur in Begleitung klettern, es sei denn, sie haben den Kinderkurs abgeschlossen. Den Nachweis zeigen sie an der Kasse.\nUma criança de dez anos com o curso infantil concluído pode escalar sem acompanhante?",
+          "reference": "Sim, se mostrar o comprovante",
+          "accepted": [
+            "Sim, se mostrar o comprovante"
+          ],
+          "options": [
+            "Não, em nenhum caso",
+            "Sim, sem nenhum documento",
+            "Só depois dos doze anos, mesmo com o curso",
+            "Sim, se mostrar o comprovante"
+          ],
+          "correctIndex": 3,
+          "explanation": "A exceção vale com o curso concluído e comprovado. Es sei denn introduz uma exceção à regra principal; o comprovante permite verificá-la.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l3-02",
+          "kind": "LISTEN",
+          "context": "Regra fictícia de um ginásio de escalada",
+          "locale": "de-DE",
+          "prompt": "Situação: Regra fictícia de um ginásio de escalada. Ouça. Qual é a regra geral para menores de doze anos?",
+          "reference": "Kinder unter zwölf Jahren dürfen nur in Begleitung klettern.",
+          "speakText": "Kinder unter zwölf Jahren dürfen nur in Begleitung klettern.",
+          "accepted": [
+            "Escalar acompanhados"
+          ],
+          "options": [
+            "Não escalar",
+            "Escalar sozinhos",
+            "Escalar só aos domingos",
+            "Escalar acompanhados"
+          ],
+          "correctIndex": 3,
+          "explanation": "Nur in Begleitung define a regra. Es sei denn introduz uma exceção à regra principal; o comprovante permite verificá-la.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l3-03",
+          "kind": "GAP",
+          "context": "Regra fictícia de um ginásio de escalada",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: klettert · klettern · geklettert · kletterten\nKinder unter zwölf dürfen nur in Begleitung ____.",
+          "reference": "Kinder unter zwölf dürfen nur in Begleitung klettern.",
+          "accepted": [
+            "klettern"
+          ],
+          "explanation": "Dürfen pede o infinitivo no fim. Es sei denn introduz uma exceção à regra principal; o comprovante permite verificá-la.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l3-04",
+          "kind": "TEXT",
+          "context": "Regra fictícia de um ginásio de escalada",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nKinder unter zwölf Jahren dürfen nur in Begleitung klettern, es sei denn, sie haben den Kinderkurs abgeschlossen. Den Nachweis zeigen sie an der Kasse.\nCopie o curso que permite a exceção, com o artigo.",
+          "reference": "den Kinderkurs",
+          "accepted": [
+            "den Kinderkurs"
+          ],
+          "explanation": "O trecho é o objeto de abgeschlossen. Es sei denn introduz uma exceção à regra principal; o comprovante permite verificá-la.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l3-05",
+          "kind": "SPEAK",
+          "context": "Regra fictícia de um ginásio de escalada",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDu darfst allein klettern, wenn du den Kurs abgeschlossen hast.",
+          "reference": "Du darfst allein klettern, wenn du den Kurs abgeschlossen hast.",
+          "speakText": "Du darfst allein klettern, wenn du den Kurs abgeschlossen hast.",
+          "accepted": [
+            "Du darfst allein klettern, wenn du den Kurs abgeschlossen hast.",
+            "Du darfst allein klettern wenn du den Kurs abgeschlossen hast."
+          ],
+          "explanation": "O modelo formula uma condição real. Es sei denn introduz uma exceção à regra principal; o comprovante permite verificá-la.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u16:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Condições, alternativas e exceções",
+        "summary": "Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.",
+        "notes": [
+          "O modelo aplica a condição comum. Wenn introduz o caso comum; a segunda condição começa pelo verbo e leva a outro procedimento."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u16:de-b1-u16:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo aplica a condição comum. Wenn introduz o caso comum; a segunda condição começa pelo verbo e leva a outro procedimento.",
+            "examples": [
+              [
+                "Wenn der Drucker rot blinkt, fülle ich Papier nach.",
+                "Instrução fictícia de uma impressora compartilhada"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Instrução fictícia de uma impressora compartilhada\nBlinkt der Drucker weiter, sollte man ____ Hausmeister informieren.",
+              "options": [
+                "den",
+                "des",
+                "der",
+                "dem"
+              ],
+              "answer": "den",
+              "feedback": "Blinkt der Drucker weiter, sollte man den Hausmeister informieren.\nInformieren pede objeto no acusativo; Hausmeister é masculino. Wenn introduz o caso comum; a segunda condição começa pelo verbo e leva a outro procedimento."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo aplica a condição comum. Wenn introduz o caso comum; a segunda condição começa pelo verbo e leva a outro procedimento.",
+            "examples": [
+              [
+                "Wenn der Drucker rot blinkt, fülle ich Papier nach.",
+                "Instrução fictícia de uma impressora compartilhada"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Expressar condições reais e alternativas com wenn, falls, sonst e es sei denn, identificando o que acontece em cada caso previsto.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c8b3d763cfcb426e587d8051e68f0818356587a84dc0117d8da1eb76a92a7b88"
+      },
+      "items": [
+        {
+          "id": "de-b1-u16-l4-01",
+          "kind": "CHOICE",
+          "context": "Instrução fictícia de uma impressora compartilhada",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nWenn der Drucker rot blinkt, ist meistens das Papierfach leer. Blinkt er auch nach dem Nachfüllen weiter, sollte man den Hausmeister informieren.\nO que fazer se a luz vermelha continuar depois de repor papel?",
+          "reference": "Avisar o zelador",
+          "accepted": [
+            "Avisar o zelador"
+          ],
+          "options": [
+            "Repor papel indefinidamente",
+            "Avisar o zelador",
+            "Desligar a energia do prédio",
+            "Comprar outra impressora"
+          ],
+          "correctIndex": 1,
+          "explanation": "A segunda condição indica avisar o Hausmeister. Wenn introduz o caso comum; a segunda condição começa pelo verbo e leva a outro procedimento.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l4-02",
+          "kind": "LISTEN",
+          "context": "Instrução fictícia de uma impressora compartilhada",
+          "locale": "de-DE",
+          "prompt": "Situação: Instrução fictícia de uma impressora compartilhada. Ouça. Qual é a causa mais comum da luz vermelha?",
+          "reference": "Wenn der Drucker rot blinkt, ist meistens das Papierfach leer.",
+          "speakText": "Wenn der Drucker rot blinkt, ist meistens das Papierfach leer.",
+          "accepted": [
+            "Falta de papel"
+          ],
+          "options": [
+            "Falta de papel",
+            "Falta de tinta",
+            "Falta de energia",
+            "Um vírus"
+          ],
+          "correctIndex": 0,
+          "explanation": "Meistens indica a causa mais frequente, não a única. Wenn introduz o caso comum; a segunda condição começa pelo verbo e leva a outro procedimento.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l4-03",
+          "kind": "GAP",
+          "context": "Instrução fictícia de uma impressora compartilhada",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: des · der · dem · den\nBlinkt der Drucker weiter, sollte man ____ Hausmeister informieren.",
+          "reference": "Blinkt der Drucker weiter, sollte man den Hausmeister informieren.",
+          "accepted": [
+            "den"
+          ],
+          "explanation": "Informieren pede objeto no acusativo; Hausmeister é masculino. Wenn introduz o caso comum; a segunda condição começa pelo verbo e leva a outro procedimento.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l4-04",
+          "kind": "TEXT",
+          "context": "Instrução fictícia de uma impressora compartilhada",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nWenn der Drucker rot blinkt, ist meistens das Papierfach leer. Blinkt er auch nach dem Nachfüllen weiter, sollte man den Hausmeister informieren.\nCopie a palavra que limita a certeza da explicação.",
+          "reference": "meistens",
+          "accepted": [
+            "meistens"
+          ],
+          "explanation": "A palavra indica frequência, não regra absoluta. Wenn introduz o caso comum; a segunda condição começa pelo verbo e leva a outro procedimento.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-l4-05",
+          "kind": "SPEAK",
+          "context": "Instrução fictícia de uma impressora compartilhada",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWenn der Drucker rot blinkt, fülle ich Papier nach.",
+          "reference": "Wenn der Drucker rot blinkt, fülle ich Papier nach.",
+          "speakText": "Wenn der Drucker rot blinkt, fülle ich Papier nach.",
+          "accepted": [
+            "Wenn der Drucker rot blinkt, fülle ich Papier nach.",
+            "Wenn der Drucker rot blinkt fülle ich Papier nach."
+          ],
+          "explanation": "O modelo aplica a condição comum. Wenn introduz o caso comum; a segunda condição começa pelo verbo e leva a outro procedimento.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u16:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B1:de-b1-u16:de-b1-u16:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo prevê uma alternativa. Falls apresenta uma condição possível; statt im Park indica o plano substituído.",
+            "examples": [
+              [
+                "Falls es regnet, treffen wir uns im Café.",
+                "Combinação fictícia de Iris para um piquenique"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Combinação fictícia de Iris para um piquenique\nFalls es am Sonntag ____, treffen wir uns im Café.",
+              "options": [
+                "regnet",
+                "regnest",
+                "regnen",
+                "geregnet"
+              ],
+              "answer": "regnet",
+              "feedback": "Falls es am Sonntag regnet, treffen wir uns im Café.\nEs pede regnet no fim da oração com falls. Falls apresenta uma condição possível; statt im Park indica o plano substituído."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u16:de-b1-u16:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo usa sonst para a consequência. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst.",
+            "examples": [
+              [
+                "Ich verlängere das Buch heute, sonst muss ich eine Gebühr zahlen.",
+                "Lembrete fictício de uma biblioteca"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Lembrete fictício de uma biblioteca\nVerlängern Sie bis Freitag, sonst ____ eine Gebühr an.",
+              "options": [
+                "fällt",
+                "fallen",
+                "fällst",
+                "gefallen"
+              ],
+              "answer": "fällt",
+              "feedback": "Verlängern Sie bis Freitag, sonst fällt eine Gebühr an.\nEine Gebühr é singular; depois de sonst o verbo vem em segundo lugar. Sonst introduz a consequência do não cumprimento; o verbo fällt vem logo depois de sonst."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "60c5a505375fde5a5c6ae710b2dae1e6d684bdcace6537373254ea25cf24450d"
+      },
+      "items": [
+        {
+          "id": "de-b1-u16-cp-01",
+          "kind": "CHOICE",
+          "context": "Regras fictícias de reembolso de um curso de dança",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nWer sich bis sieben Tage vor Kursbeginn abmeldet, bekommt die volle Gebühr zurück. Bei einer späteren Abmeldung wird die Hälfte erstattet, es sei denn, jemand übernimmt den Platz; dann gibt es ebenfalls die volle Gebühr. Nach Kursbeginn ist keine Erstattung möglich.\nAmir cancela três dias antes do início, e uma amiga assume a vaga. O que se aplica?",
+          "reference": "Reembolso integral, pela exceção do substituto",
+          "accepted": [
+            "Reembolso integral, pela exceção do substituto"
+          ],
+          "options": [
+            "Metade do valor, pela regra do cancelamento tardio",
+            "Nenhum reembolso, pois faltam menos de sete dias",
+            "Reembolso integral só se cancelar após o início",
+            "Reembolso integral, pela exceção do substituto"
+          ],
+          "correctIndex": 3,
+          "explanation": "O cancelamento é tardio, mas a substituição ativa a exceção. Cada condição gera uma consequência diferente; a exceção com substituto altera a regra da metade.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-cp-02",
+          "kind": "LISTEN",
+          "context": "Regras fictícias de reembolso de um curso de dança",
+          "locale": "de-DE",
+          "prompt": "Situação: Regras fictícias de reembolso de um curso de dança. Ouça. O que vale depois do início do curso?",
+          "reference": "Nach Kursbeginn ist keine Erstattung möglich.",
+          "speakText": "Nach Kursbeginn ist keine Erstattung möglich.",
+          "accepted": [
+            "Não há reembolso"
+          ],
+          "options": [
+            "Metade do valor",
+            "Troca de turma gratuita",
+            "Não há reembolso",
+            "Reembolso integral"
+          ],
+          "correctIndex": 2,
+          "explanation": "Keine Erstattung exclui devolução. Cada condição gera uma consequência diferente; a exceção com substituto altera a regra da metade.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-cp-03",
+          "kind": "GAP",
+          "context": "Regras fictícias de reembolso de um curso de dança",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: abgemeldet · meldet ab · abmelden · abmeldet\nWer sich bis sieben Tage vorher ____, bekommt alles zurück.",
+          "reference": "Wer sich bis sieben Tage vorher abmeldet, bekommt alles zurück.",
+          "accepted": [
+            "abmeldet"
+          ],
+          "explanation": "Na oração com wer, o verbo separável fica unido no fim e concorda com a terceira pessoa. Cada condição gera uma consequência diferente; a exceção com substituto altera a regra da metade.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-cp-04",
+          "kind": "TEXT",
+          "context": "Regras fictícias de reembolso de um curso de dança",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nWer sich bis sieben Tage vor Kursbeginn abmeldet, bekommt die volle Gebühr zurück. Bei einer späteren Abmeldung wird die Hälfte erstattet, es sei denn, jemand übernimmt den Platz; dann gibt es ebenfalls die volle Gebühr. Nach Kursbeginn ist keine Erstattung möglich.\nCopie o prazo para o reembolso integral, como no texto.",
+          "reference": "bis sieben Tage vor Kursbeginn",
+          "accepted": [
+            "bis sieben Tage vor Kursbeginn"
+          ],
+          "explanation": "O trecho delimita a primeira condição. Cada condição gera uma consequência diferente; a exceção com substituto altera a regra da metade.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u16-cp-05",
+          "kind": "SPEAK",
+          "context": "Regras fictícias de reembolso de um curso de dança",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWer sich rechtzeitig abmeldet, bekommt die volle Gebühr zurück.",
+          "reference": "Wer sich rechtzeitig abmeldet, bekommt die volle Gebühr zurück.",
+          "speakText": "Wer sich rechtzeitig abmeldet, bekommt die volle Gebühr zurück.",
+          "accepted": [
+            "Wer sich rechtzeitig abmeldet, bekommt die volle Gebühr zurück.",
+            "Wer sich rechtzeitig abmeldet bekommt die volle Gebühr zurück."
+          ],
+          "explanation": "O modelo formula uma regra condicional. Cada condição gera uma consequência diferente; a exceção com substituto altera a regra da metade.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Condições, alternativas e exceções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@ NS='http://schemas.android.com/apk/res/android'
 ET.register_namespace('android', NS)
 def attr(k): return '{'+NS+'}'+k
 src=Path('design/acclivitas/assets')
-out=Path('android/app/src/main/res/drawable'); out.mkdir(exist_ok=True)
+out=Path('legacy/android/app/src/main/res/drawable'); out.mkdir(exist_ok=True)
 def convert(path, target):
     svg=ET.parse(path).getroot()
     _,_,w,h=svg.attrib['viewBox'].split()

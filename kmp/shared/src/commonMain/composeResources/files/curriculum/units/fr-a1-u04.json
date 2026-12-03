@@ -1,0 +1,965 @@
+{
+  "id": "fr-a1-u04",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Moradia e objetos",
+  "objective": "Descrever a casa e localizar objetos com il y a, artigos e preposições de lugar.",
+  "description": "Descrever a casa e localizar objetos com il y a, artigos e preposições de lugar.\nIl y a = há. Artigos indefinidos: un, une, des; definidos: le, la, l', les. Na negação, un/une/des viram de: il n'y a pas de parking. Lugar: sur (em cima), sous (embaixo), dans (dentro), devant (na frente), derrière (atrás), à côté de (ao lado). De + le = du: à côté du lit. Os anúncios são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u04"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Moradia e objetos",
+        "summary": "Descrever a casa e localizar objetos com il y a, artigos e preposições de lugar.",
+        "notes": [
+          "Pièce = cômodo. Il y a + número + substantivo descreve a moradia."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u04:fr-a1-u04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u04:fr-a1-u04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Pièce = cômodo. Il y a + número + substantivo descreve a moradia.",
+            "examples": [
+              [
+                "Il y a trois pièces dans mon appartement.",
+                "Descrevendo a casa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Descrevendo o quarto\nDans ma chambre, il y ____ un lit et une armoire.",
+              "options": [
+                "a",
+                "est",
+                "sont",
+                "as"
+              ],
+              "answer": "a",
+              "feedback": "Dans ma chambre, il y a un lit et une armoire.\nIl y a é uma expressão fixa que significa há. Est e sont são formas de être."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9f09f27bf1565c96f754c610382efb05fc4cc856b52f5a87aa13bb8961aa4961"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u04-l1-01",
+          "kind": "CHOICE",
+          "context": "Anúncio de apartamento",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nAppartement à louer : il y a deux chambres, une cuisine et une petite salle de bains.\nQuantos quartos há?",
+          "reference": "Dois",
+          "accepted": [
+            "Dois"
+          ],
+          "options": [
+            "Dois",
+            "Um",
+            "Nenhum",
+            "Três"
+          ],
+          "correctIndex": 0,
+          "explanation": "Il y a deux chambres = há dois quartos. Chambre = quarto de dormir; cuisine = cozinha.",
+          "helpPt": "Chambre é o quarto de dormir.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l1-02",
+          "kind": "LISTEN",
+          "context": "Visita ao apartamento",
+          "locale": "fr-FR",
+          "prompt": "Situação: Visita ao apartamento. Ouça. O que há na sala?",
+          "reference": "Ici, c'est le salon. Il y a un grand canapé et une télévision.",
+          "speakText": "Ici, c'est le salon. Il y a un grand canapé et une télévision.",
+          "accepted": [
+            "Um sofá grande e uma TV."
+          ],
+          "options": [
+            "Um sofá grande e uma TV.",
+            "Uma mesa e cadeiras.",
+            "Uma cama e um armário.",
+            "Um fogão e uma geladeira."
+          ],
+          "correctIndex": 0,
+          "explanation": "Salon = sala de estar. Un grand canapé = um sofá grande; une télévision = uma TV.",
+          "helpPt": "Canapé é um móvel para sentar.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l1-03",
+          "kind": "GAP",
+          "context": "Descrevendo o quarto",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: est · sont · as · a\nDans ma chambre, il y ____ un lit et une armoire.",
+          "reference": "Dans ma chambre, il y a un lit et une armoire.",
+          "accepted": [
+            "a"
+          ],
+          "explanation": "Il y a é uma expressão fixa que significa há. Est e sont são formas de être.",
+          "helpPt": "Complete a expressão que significa há.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l1-04",
+          "kind": "TEXT",
+          "context": "Mensagem sobre o estúdio",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nLe studio est petit mais lumineux. Il y a une grande fenêtre dans la cuisine.\nEm que cômodo está a janela grande?",
+          "reference": "cuisine",
+          "accepted": [
+            "cuisine"
+          ],
+          "explanation": "Dans la cuisine = na cozinha. Lumineux = claro, com bastante luz.",
+          "helpPt": "Procure a palavra depois de dans la.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l1-05",
+          "kind": "SPEAK",
+          "context": "Descrevendo a casa",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nIl y a trois pièces dans mon appartement.",
+          "reference": "Il y a trois pièces dans mon appartement.",
+          "speakText": "Il y a trois pièces dans mon appartement.",
+          "accepted": [
+            "Il y a trois pièces dans mon appartement."
+          ],
+          "explanation": "Pièce = cômodo. Il y a + número + substantivo descreve a moradia.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Moradia e objetos",
+        "summary": "Descrever a casa e localizar objetos com il y a, artigos e preposições de lugar.",
+        "notes": [
+          "À côté de = ao lado de. Com la porte não há contração: à côté de la porte."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u04:fr-a1-u04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u04:fr-a1-u04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "À côté de = ao lado de. Com la porte não há contração: à côté de la porte.",
+            "examples": [
+              [
+                "Le parapluie est à côté de la porte.",
+                "Saindo de casa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Escritório em casa\nLes stylos sont à l'intérieur du tiroir : ils sont rangés ____ le tiroir du bureau.",
+              "options": [
+                "dans",
+                "sur",
+                "sous",
+                "devant"
+              ],
+              "answer": "dans",
+              "feedback": "Les stylos sont à l'intérieur du tiroir : ils sont rangés dans le tiroir du bureau.\nRanger dans = guardar dentro de. Numa gaveta (tiroir), as coisas ficam dentro."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c138680e0bf90f57010206c1aa32227ecfa9ad23b375372a6c03d1682f72954d"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u04-l2-01",
+          "kind": "CHOICE",
+          "context": "Procurando as chaves",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nTes clés ? Elles sont sur la table, à côté du téléphone.\nOnde estão as chaves?",
+          "reference": "Sobre a mesa",
+          "accepted": [
+            "Sobre a mesa"
+          ],
+          "options": [
+            "Embaixo da mesa",
+            "Na bolsa",
+            "Sobre a mesa",
+            "Na gaveta"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sur la table = sobre a mesa. À côté du téléphone = ao lado do telefone (de + le = du).",
+          "helpPt": "Sur indica em cima de.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l2-02",
+          "kind": "LISTEN",
+          "context": "Arrumando o quarto",
+          "locale": "fr-FR",
+          "prompt": "Situação: Arrumando o quarto. Ouça. Onde o gato dorme?",
+          "reference": "Le chat dort sous le lit.",
+          "speakText": "Le chat dort sous le lit.",
+          "accepted": [
+            "Embaixo da cama."
+          ],
+          "options": [
+            "Ao lado da cama.",
+            "Em cima da cama.",
+            "Embaixo da cama.",
+            "Fora de casa."
+          ],
+          "correctIndex": 2,
+          "explanation": "Sous = embaixo de; sur seria em cima. Dort = dorme (verbo dormir).",
+          "helpPt": "Ouça a preposição antes de le lit.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l2-03",
+          "kind": "GAP",
+          "context": "Escritório em casa",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sur · sous · devant · dans\nLes stylos sont à l'intérieur du tiroir : ils sont rangés ____ le tiroir du bureau.",
+          "reference": "Les stylos sont à l'intérieur du tiroir : ils sont rangés dans le tiroir du bureau.",
+          "accepted": [
+            "dans"
+          ],
+          "explanation": "Ranger dans = guardar dentro de. Numa gaveta (tiroir), as coisas ficam dentro.",
+          "helpPt": "Onde se guardam objetos numa gaveta?",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l2-04",
+          "kind": "TEXT",
+          "context": "Bilhete para a colega de casa",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nLa lampe est derrière l'ordinateur et les photos sont devant.\nOnde está a luminária? Copie a preposição.",
+          "reference": "derrière",
+          "accepted": [
+            "derrière"
+          ],
+          "explanation": "Derrière = atrás de. Devant = na frente de, onde estão as fotos.",
+          "helpPt": "Procure a palavra antes de l'ordinateur.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l2-05",
+          "kind": "SPEAK",
+          "context": "Saindo de casa",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nLe parapluie est à côté de la porte.",
+          "reference": "Le parapluie est à côté de la porte.",
+          "speakText": "Le parapluie est à côté de la porte.",
+          "accepted": [
+            "Le parapluie est à côté de la porte."
+          ],
+          "explanation": "À côté de = ao lado de. Com la porte não há contração: à côté de la porte.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Moradia e objetos",
+        "summary": "Descrever a casa e localizar objetos com il y a, artigos e preposições de lugar.",
+        "notes": [
+          "Des = plural indefinido (uns/umas). L'étagère: o artigo vira l' antes de vogal."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u04:fr-a1-u04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u04:fr-a1-u04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Des = plural indefinido (uns/umas). L'étagère: o artigo vira l' antes de vogal.",
+            "examples": [
+              [
+                "Il y a des livres sur l'étagère.",
+                "Arrumando a estante"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Visita a um apartamento\nJ'aime beaucoup ____ cuisine de cet appartement.",
+              "options": [
+                "la",
+                "les",
+                "le",
+                "une"
+              ],
+              "answer": "la",
+              "feedback": "J'aime beaucoup la cuisine de cet appartement.\nCuisine é feminino e específico (a cozinha deste apartamento): la. Le é masculino; les, plural; une não indica algo já conhecido."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9ed4aad2811c9e5b7aed9d44cbf156e43abb6cc281a26a0079e452eeba433cef"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u04-l3-01",
+          "kind": "CHOICE",
+          "context": "Lista de mudança",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJ'ai une table, deux chaises et des étagères. La table est en bois.\nDe que material é a mesa?",
+          "reference": "Madeira",
+          "accepted": [
+            "Madeira"
+          ],
+          "options": [
+            "Madeira",
+            "Metal",
+            "Vidro",
+            "Plástico"
+          ],
+          "correctIndex": 0,
+          "explanation": "En bois = de madeira. Une table apresenta o objeto; la table retoma o objeto já mencionado.",
+          "helpPt": "Procure en depois de la table est.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l3-02",
+          "kind": "LISTEN",
+          "context": "Loja de móveis",
+          "locale": "fr-FR",
+          "prompt": "Situação: Loja de móveis. Ouça. O que a pessoa procura?",
+          "reference": "Je cherche un bureau pour ma chambre.",
+          "speakText": "Je cherche un bureau pour ma chambre.",
+          "accepted": [
+            "Uma escrivaninha."
+          ],
+          "options": [
+            "Um escritório.",
+            "Uma cama.",
+            "Uma estante.",
+            "Uma escrivaninha."
+          ],
+          "correctIndex": 3,
+          "explanation": "Aqui un bureau é o móvel de trabalho, a escrivaninha; pour ma chambre mostra que é algo que cabe no quarto. Je cherche = procuro.",
+          "helpPt": "Pense em algo que se coloca dentro de um quarto.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l3-03",
+          "kind": "GAP",
+          "context": "Visita a um apartamento",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: les · le · la · une\nJ'aime beaucoup ____ cuisine de cet appartement.",
+          "reference": "J'aime beaucoup la cuisine de cet appartement.",
+          "accepted": [
+            "la"
+          ],
+          "explanation": "Cuisine é feminino e específico (a cozinha deste apartamento): la. Le é masculino; les, plural; une não indica algo já conhecido.",
+          "helpPt": "A palavra é feminina e já se sabe de qual cozinha se fala.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l3-04",
+          "kind": "TEXT",
+          "context": "Descrição da sala",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nDans le salon, il y a des plantes, un tapis rouge et une bibliothèque.\nQual é a cor do tapete? Copie em francês.",
+          "reference": "rouge",
+          "accepted": [
+            "rouge"
+          ],
+          "explanation": "Un tapis rouge = um tapete vermelho. Em francês, a cor costuma vir depois do substantivo.",
+          "helpPt": "Depois de tapis, localize a palavra que descreve a cor.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l3-05",
+          "kind": "SPEAK",
+          "context": "Arrumando a estante",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nIl y a des livres sur l'étagère.",
+          "reference": "Il y a des livres sur l'étagère.",
+          "speakText": "Il y a des livres sur l'étagère.",
+          "accepted": [
+            "Il y a des livres sur l'étagère."
+          ],
+          "explanation": "Des = plural indefinido (uns/umas). L'étagère: o artigo vira l' antes de vogal.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Moradia e objetos",
+        "summary": "Descrever a casa e localizar objetos com il y a, artigos e preposições de lugar.",
+        "notes": [
+          "Mais liga duas ideias que contrastam: pequeno, mas muito claro."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u04:fr-a1-u04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u04:fr-a1-u04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Mais liga duas ideias que contrastam: pequeno, mas muito claro.",
+            "examples": [
+              [
+                "Mon appartement est petit mais très lumineux.",
+                "Descrevendo o apartamento"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Falando da rua\nDans ma rue, il n'y a pas ____ parking.",
+              "options": [
+                "de",
+                "un",
+                "du",
+                "le"
+              ],
+              "answer": "de",
+              "feedback": "Dans ma rue, il n'y a pas de parking.\nDepois de uma negação, un/une/des viram de: il n'y a pas de parking = não há estacionamento."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "71c3d707fed36695168b3bc2b567abb0f158508b2a9c82bc55fae87c202a8d26"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u04-l4-01",
+          "kind": "CHOICE",
+          "context": "Mensagem a um amigo",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nMon nouvel appartement est au troisième étage. Il n'y a pas d'ascenseur !\nQual é o problema do apartamento?",
+          "reference": "Não tem elevador.",
+          "accepted": [
+            "Não tem elevador."
+          ],
+          "options": [
+            "Fica no térreo.",
+            "É muito pequeno.",
+            "Não tem elevador.",
+            "Não tem janelas."
+          ],
+          "correctIndex": 2,
+          "explanation": "Il n'y a pas d'ascenseur = não há elevador. Au troisième étage = no terceiro andar.",
+          "helpPt": "Observe a frase com n'y a pas.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l4-02",
+          "kind": "LISTEN",
+          "context": "Ligação à imobiliária",
+          "locale": "fr-FR",
+          "prompt": "Situação: Ligação à imobiliária. Ouça. Qual é o ponto negativo?",
+          "reference": "L'appartement est calme, mais la cuisine est très petite.",
+          "speakText": "L'appartement est calme, mais la cuisine est très petite.",
+          "accepted": [
+            "A cozinha é muito pequena."
+          ],
+          "options": [
+            "O apartamento é barulhento.",
+            "A cozinha é muito pequena.",
+            "A sala é escura.",
+            "O apartamento é caro."
+          ],
+          "correctIndex": 1,
+          "explanation": "Mais (mas) introduz o ponto negativo: la cuisine est très petite. Calme = tranquilo.",
+          "helpPt": "O que vem depois de mais?",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l4-03",
+          "kind": "GAP",
+          "context": "Falando da rua",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: un · du · de · le\nDans ma rue, il n'y a pas ____ parking.",
+          "reference": "Dans ma rue, il n'y a pas de parking.",
+          "accepted": [
+            "de"
+          ],
+          "explanation": "Depois de uma negação, un/une/des viram de: il n'y a pas de parking = não há estacionamento.",
+          "helpPt": "A frase é negativa: il n'y a pas…",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l4-04",
+          "kind": "TEXT",
+          "context": "Anúncio de casa",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nMaison à vendre : quatre pièces, un jardin, un garage. Elle est située près de la gare.\nPerto de onde fica a casa? Copie as palavras.",
+          "reference": "près de la gare",
+          "accepted": [
+            "près de la gare",
+            "la gare"
+          ],
+          "explanation": "Près de = perto de; la gare = a estação. O anúncio é fictício.",
+          "helpPt": "Localize a expressão de proximidade que começa com près de.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-l4-05",
+          "kind": "SPEAK",
+          "context": "Descrevendo o apartamento",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nMon appartement est petit mais très lumineux.",
+          "reference": "Mon appartement est petit mais très lumineux.",
+          "speakText": "Mon appartement est petit mais très lumineux.",
+          "accepted": [
+            "Mon appartement est petit mais très lumineux."
+          ],
+          "explanation": "Mais liga duas ideias que contrastam: pequeno, mas muito claro.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u04:fr-a1-u04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "22005669832427b0aae9c5f73a4273dc1fa42048b9fe48a1879813a08a0a31f0"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u04-cp-01",
+          "kind": "CHOICE",
+          "context": "Anúncio de quarto",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nChambre dans une colocation : il y a un lit, un bureau et une armoire. La salle de bains est à côté de la chambre.\nOnde fica o banheiro?",
+          "reference": "Ao lado do quarto",
+          "accepted": [
+            "Ao lado do quarto"
+          ],
+          "options": [
+            "Ao lado do quarto",
+            "Dentro do quarto",
+            "Longe do quarto",
+            "Embaixo do quarto"
+          ],
+          "correctIndex": 0,
+          "explanation": "À côté de la chambre = ao lado do quarto. Colocation = moradia dividida.",
+          "helpPt": "Localize a posição do banheiro em relação ao quarto.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-cp-02",
+          "kind": "LISTEN",
+          "context": "Primeiro dia na casa nova",
+          "locale": "fr-FR",
+          "prompt": "Situação: Primeiro dia na casa nova. Ouça. O que falta na cozinha?",
+          "reference": "Il n'y a pas de table dans la cuisine, mais il y a deux chaises.",
+          "speakText": "Il n'y a pas de table dans la cuisine, mais il y a deux chaises.",
+          "accepted": [
+            "Uma mesa."
+          ],
+          "options": [
+            "Uma mesa.",
+            "Um fogão.",
+            "Cadeiras.",
+            "Uma geladeira."
+          ],
+          "correctIndex": 0,
+          "explanation": "Il n'y a pas de table = não há mesa. Mais il y a deux chaises = mas há duas cadeiras.",
+          "helpPt": "O que vem logo depois de n'y a pas de?",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-cp-03",
+          "kind": "GAP",
+          "context": "Reclamação sobre o banheiro",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: des · de · une · la\nIl n'y a pas ____ fenêtre dans la salle de bains.",
+          "reference": "Il n'y a pas de fenêtre dans la salle de bains.",
+          "accepted": [
+            "de"
+          ],
+          "explanation": "Na negação, une fenêtre vira de fenêtre: il n'y a pas de fenêtre.",
+          "helpPt": "Lembre o que acontece com un/une/des depois de pas.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem sobre o computador",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMon ordinateur est sur le bureau, à côté de la fenêtre.\nSobre qual móvel está o computador?",
+          "reference": "bureau",
+          "accepted": [
+            "bureau"
+          ],
+          "explanation": "Sur le bureau = sobre a escrivaninha. À côté de la fenêtre indica que ela fica ao lado da janela.",
+          "helpPt": "Procure a palavra depois de sur le.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u04-cp-05",
+          "kind": "SPEAK",
+          "context": "Descrevendo a sala",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nIl y a une lampe sur la table du salon.",
+          "reference": "Il y a une lampe sur la table du salon.",
+          "speakText": "Il y a une lampe sur la table du salon.",
+          "accepted": [
+            "Il y a une lampe sur la table du salon."
+          ],
+          "explanation": "Il y a apresenta o objeto; sur la table o localiza; du salon = de + le salon.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Moradia e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

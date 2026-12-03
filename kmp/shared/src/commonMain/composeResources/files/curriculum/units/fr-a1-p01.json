@@ -1,0 +1,1015 @@
+{
+  "id": "fr-a1-p01",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Primeiros contatos em francês",
+  "objective": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+  "description": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.\nBonjour cumprimenta durante o dia; bonsoir, à noite; salut é informal. Je m'appelle apresenta o nome. Tu é usado entre colegas e amigos; vous, com quem você trata formalmente. S'il vous plaît e merci tornam os pedidos corteses.\nUnidade piloto A1: não representa o nível A1 completo. Conteúdo original ainda sem revisão de um especialista no idioma.",
+  "editorialStatus": "piloto — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-original-2026-11-11",
+      "locator": "fr-a1-p01"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-p01:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Primeiros contatos em francês",
+        "summary": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+        "notes": [
+          "Bonjour cumprimenta durante o dia e je m'appelle + nome apresenta você. Em appelle, o ll soa como um l só."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-p01:fr-a1-p01:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-p01:fr-a1-p01:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Bonjour cumprimenta durante o dia e je m'appelle + nome apresenta você. Em appelle, o ll soa como um l só.",
+            "examples": [
+              [
+                "Bonjour, je m'appelle Paul.",
+                "Apresentação na aula"
+              ]
+            ],
+            "vocabulary": [
+              [
+                "Bonjour / Bonsoir",
+                "bom dia ou olá / boa noite ao chegar"
+              ],
+              [
+                "Salut",
+                "oi, informal"
+              ],
+              [
+                "Je m’appelle",
+                "eu me chamo"
+              ],
+              [
+                "Comment tu t’appelles ?",
+                "como você se chama?"
+              ],
+              [
+                "Au revoir / À demain",
+                "até logo / até amanhã"
+              ],
+              [
+                "Merci",
+                "obrigado(a)"
+              ],
+              [
+                "votre voisin",
+                "seu vizinho"
+              ],
+              [
+                "Bonjour",
+                "olá, bom dia"
+              ],
+              [
+                "je m'appelle Paul",
+                "eu me chamo Paul"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na rua, à noite\n____, madame. Je m'appelle Hugo, votre voisin.",
+              "options": [
+                "Bonsoir",
+                "Merci",
+                "Au revoir",
+                "À demain"
+              ],
+              "answer": "Bonsoir",
+              "feedback": "Bonsoir, madame. Je m'appelle Hugo, votre voisin.\nBonsoir cumprimenta à noite e combina com uma apresentação. Au revoir e à demain são despedidas; merci agradece."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "43b3fa97512dda1249a6667bfcbec2ce3a893c9d84bcb336ab43f792788a2f77"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nBonjour, Julien ! Je m'appelle Claire. Et toi, comment tu t'appelles ?\nQual é o nome de quem fala?",
+          "reference": "Claire",
+          "accepted": [
+            "Claire"
+          ],
+          "options": [
+            "Julien",
+            "Claire",
+            "Sophie",
+            "Marc"
+          ],
+          "correctIndex": 1,
+          "explanation": "Je m'appelle Claire = eu me chamo Claire: o nome de quem fala vem depois de je m'appelle. Julien é a pessoa cumprimentada. Comment tu t'appelles ? pergunta o nome de forma informal.",
+          "context": "Primeiro dia de aula",
+          "locale": "fr-FR",
+          "helpPt": "Procure o nome que aparece logo depois de je m'appelle.",
+          "id": "course:fr-a1-p01:0",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Fim do expediente. Ouça. O que a pessoa faz?",
+          "reference": "Au revoir, Marc ! À demain.",
+          "accepted": [
+            "Despede-se até o dia seguinte."
+          ],
+          "options": [
+            "Despede-se até o dia seguinte.",
+            "Cumprimenta Marc pela manhã.",
+            "Pergunta o nome de Marc.",
+            "Agradece a Marc."
+          ],
+          "correctIndex": 0,
+          "speakText": "Au revoir, Marc ! À demain.",
+          "explanation": "Au revoir é uma despedida; à demain significa até amanhã. Por isso a pessoa se despede até o dia seguinte.",
+          "context": "Fim do expediente",
+          "locale": "fr-FR",
+          "helpPt": "Ouça a primeira e a última expressão e pense no momento em que elas são usadas.",
+          "audio": "assets/audio/fr.mp3",
+          "id": "course:fr-a1-p01:1",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Merci · Au revoir · Bonsoir · À demain\n____, madame. Je m'appelle Hugo, votre voisin.",
+          "reference": "Bonsoir, madame. Je m'appelle Hugo, votre voisin.",
+          "accepted": [
+            "Bonsoir"
+          ],
+          "explanation": "Bonsoir cumprimenta à noite e combina com uma apresentação. Au revoir e à demain são despedidas; merci agradece.",
+          "context": "Na rua, à noite",
+          "locale": "fr-FR",
+          "helpPt": "Hugo está começando a conversa, à noite. Qual expressão abre um encontro?",
+          "id": "course:fr-a1-p01:2",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nSalut ! Moi, c'est Léa. Je suis dans le groupe de français.\nQue palavra informal Léa usa para cumprimentar?",
+          "reference": "Salut",
+          "accepted": [
+            "Salut"
+          ],
+          "explanation": "Salut é um cumprimento informal, comum entre amigos e colegas. Moi, c'est Léa também apresenta o nome de modo informal.",
+          "context": "Mensagem no grupo da turma",
+          "locale": "fr-FR",
+          "helpPt": "Releia o começo da mensagem; maiúsculas e ponto final não contam.",
+          "id": "course:fr-a1-p01:3",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nBonjour, je m'appelle Paul.",
+          "reference": "Bonjour, je m'appelle Paul.",
+          "accepted": [
+            "Bonjour, je m'appelle Paul.",
+            "Bonjour je m'appelle Paul"
+          ],
+          "speakText": "Bonjour, je m'appelle Paul.",
+          "explanation": "Bonjour cumprimenta durante o dia e je m'appelle + nome apresenta você. Em appelle, o ll soa como um l só.",
+          "context": "Apresentação na aula",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-p01:4",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-p01:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Primeiros contatos em francês",
+        "summary": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+        "notes": [
+          "Et liga duas informações: o nome e a cidade de origem. Je viens de + cidade diz de onde você vem."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-p01:fr-a1-p01:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-p01:fr-a1-p01:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Et liga duas informações: o nome e a cidade de origem. Je viens de + cidade diz de onde você vem.",
+            "examples": [
+              [
+                "Je m'appelle Marina et je viens de São Paulo.",
+                "Primeira conversa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa entre colegas\n— Tu ____ d'où ? — De Montréal, au Canada.",
+              "options": [
+                "viens",
+                "appelle",
+                "habite",
+                "parle"
+              ],
+              "answer": "viens",
+              "feedback": "— Tu viens d'où ? — De Montréal, au Canada.\nTu viens d'où ? pergunta a origem de modo informal, comum na fala. Viens é a forma de venir (vir) com tu: je viens, tu viens."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a605387c6ae1e180e34d354c4504d185bc048085aff7c238d37691cb5f10063a"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nJe m'appelle Ana. Je viens du Brésil, de Recife.\nDe que país Ana vem?",
+          "reference": "Do Brasil",
+          "accepted": [
+            "Do Brasil"
+          ],
+          "options": [
+            "Da França",
+            "Do Brasil",
+            "De Portugal",
+            "Da Itália"
+          ],
+          "correctIndex": 1,
+          "explanation": "Je viens du Brésil = venho do Brasil. Du é a junção de de + le, usada antes de le Brésil. De Recife informa a cidade.",
+          "context": "Intercâmbio na universidade",
+          "locale": "fr-FR",
+          "helpPt": "Procure o país que vem depois de je viens.",
+          "id": "course:fr-a1-p01:5",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Recepção de um curso. Ouça. O que a recepcionista pergunta?",
+          "reference": "Bonjour, monsieur. Comment vous appelez-vous ?",
+          "accepted": [
+            "O nome da pessoa."
+          ],
+          "options": [
+            "A idade da pessoa.",
+            "O nome da pessoa.",
+            "De onde a pessoa vem.",
+            "Onde a pessoa mora."
+          ],
+          "correctIndex": 1,
+          "speakText": "Bonjour, monsieur. Comment vous appelez-vous ?",
+          "explanation": "Comment vous appelez-vous ? pergunta o nome com vous, forma usada com quem se trata formalmente. Entre colegas, a mesma pergunta é comment tu t'appelles ?",
+          "context": "Recepção de um curso",
+          "locale": "fr-FR",
+          "helpPt": "A pergunta usa o mesmo verbo de je m'appelle.",
+          "id": "course:fr-a1-p01:6",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: appelle · viens · habite · parle\n— Tu ____ d'où ? — De Montréal, au Canada.",
+          "reference": "— Tu viens d'où ? — De Montréal, au Canada.",
+          "accepted": [
+            "viens"
+          ],
+          "explanation": "Tu viens d'où ? pergunta a origem de modo informal, comum na fala. Viens é a forma de venir (vir) com tu: je viens, tu viens.",
+          "context": "Conversa entre colegas",
+          "locale": "fr-FR",
+          "helpPt": "A resposta informa uma cidade de origem. Qual verbo combina com tu e com d'où?",
+          "id": "course:fr-a1-p01:7",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nJe m'appelle Inès. Je viens de Dakar, au Sénégal.\nDe que cidade Inès vem?",
+          "reference": "Dakar",
+          "accepted": [
+            "Dakar"
+          ],
+          "explanation": "Je viens de + cidade indica a origem: je viens de Dakar = venho de Dakar. Au Sénégal informa o país.",
+          "context": "Ficha de inscrição",
+          "locale": "fr-FR",
+          "helpPt": "A cidade aparece depois de je viens de; o país vem em seguida.",
+          "id": "course:fr-a1-p01:8",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe m'appelle Marina et je viens de São Paulo.",
+          "reference": "Je m'appelle Marina et je viens de São Paulo.",
+          "accepted": [
+            "Je m'appelle Marina et je viens de São Paulo."
+          ],
+          "speakText": "Je m'appelle Marina et je viens de São Paulo.",
+          "explanation": "Et liga duas informações: o nome e a cidade de origem. Je viens de + cidade diz de onde você vem.",
+          "context": "Primeira conversa",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-p01:9",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-p01:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Primeiros contatos em francês",
+        "summary": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+        "notes": [
+          "J'habite à + cidade diz onde você mora; je parle + idioma diz que língua você fala."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-p01:fr-a1-p01:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-p01:fr-a1-p01:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "J'habite à + cidade diz onde você mora; je parle + idioma diz que língua você fala.",
+            "examples": [
+              [
+                "J'habite à Porto Alegre et je parle portugais.",
+                "Apresentação pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no intervalo\nJe ____ espagnol et un peu de français.",
+              "options": [
+                "parle",
+                "habite",
+                "ai",
+                "viens"
+              ],
+              "answer": "parle",
+              "feedback": "Je parle espagnol et un peu de français.\nJe parle + idioma diz que língua você fala: je parle espagnol = falo espanhol. Em francês, nomes de idiomas se escrevem com minúscula."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "47f10f94289989856aaa861672ae63596afc055c0675df7c8b567add892a6602"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nJ'habite à Lyon. J'ai vingt-deux ans. Je parle portugais et anglais.\nQuantos anos a pessoa tem?",
+          "reference": "22 anos",
+          "accepted": [
+            "22 anos"
+          ],
+          "options": [
+            "20 anos",
+            "12 anos",
+            "22 anos",
+            "32 anos"
+          ],
+          "correctIndex": 2,
+          "explanation": "J'ai vingt-deux ans = tenho 22 anos. Em francês, a idade usa o verbo avoir (ter): j'ai … ans.",
+          "context": "Perfil em um aplicativo de intercâmbio",
+          "locale": "fr-FR",
+          "helpPt": "A idade aparece com j'ai e ans. Vingt = 20; deux = 2.",
+          "id": "course:fr-a1-p01:10",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Reunião on-line. Ouça. Em que cidade a pessoa mora?",
+          "reference": "J'habite à Bordeaux, mais je travaille à Paris.",
+          "accepted": [
+            "Bordeaux"
+          ],
+          "options": [
+            "Paris",
+            "Bordeaux",
+            "Lyon",
+            "Nice"
+          ],
+          "correctIndex": 1,
+          "speakText": "J'habite à Bordeaux, mais je travaille à Paris.",
+          "explanation": "J'habite à indica onde a pessoa mora; je travaille à indica onde ela trabalha. Mais (mas) separa as duas informações.",
+          "context": "Reunião on-line",
+          "locale": "fr-FR",
+          "helpPt": "Duas cidades aparecem. Lembre qual verbo informa onde alguém mora.",
+          "id": "course:fr-a1-p01:11",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: habite · parle · ai · viens\nJe ____ espagnol et un peu de français.",
+          "reference": "Je parle espagnol et un peu de français.",
+          "accepted": [
+            "parle"
+          ],
+          "explanation": "Je parle + idioma diz que língua você fala: je parle espagnol = falo espanhol. Em francês, nomes de idiomas se escrevem com minúscula.",
+          "context": "Conversa no intervalo",
+          "locale": "fr-FR",
+          "helpPt": "A frase fala de idiomas. Qual verbo combina com eles?",
+          "id": "course:fr-a1-p01:12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nJe m'appelle Tom. J'ai trente ans. Je parle anglais et allemand.\nQue outro idioma Tom fala, além do inglês?",
+          "reference": "allemand",
+          "accepted": [
+            "allemand"
+          ],
+          "explanation": "Je parle anglais et allemand = falo inglês e alemão. Et (e) liga os dois idiomas.",
+          "context": "Cartão de identificação do curso",
+          "locale": "fr-FR",
+          "helpPt": "Procure os idiomas depois de je parle; anglais é o inglês.",
+          "id": "course:fr-a1-p01:13",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJ'habite à Porto Alegre et je parle portugais.",
+          "reference": "J'habite à Porto Alegre et je parle portugais.",
+          "accepted": [
+            "J'habite à Porto Alegre et je parle portugais."
+          ],
+          "speakText": "J'habite à Porto Alegre et je parle portugais.",
+          "explanation": "J'habite à + cidade diz onde você mora; je parle + idioma diz que língua você fala.",
+          "context": "Apresentação pessoal",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-p01:14",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-p01:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Primeiros contatos em francês",
+        "summary": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+        "notes": [
+          "Je voudrais + o que você quer + s'il vous plaît forma um pedido educado. Un billet = um bilhete ou ingresso."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-p01:fr-a1-p01:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-p01:fr-a1-p01:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Je voudrais + o que você quer + s'il vous plaît forma um pedido educado. Un billet = um bilhete ou ingresso.",
+            "examples": [
+              [
+                "Je voudrais un billet, s'il vous plaît.",
+                "Na bilheteria"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na rua, procurando a estação\n____, où est la gare, s'il vous plaît ?",
+              "options": [
+                "Excusez-moi",
+                "Merci",
+                "De rien",
+                "Au revoir"
+              ],
+              "answer": "Excusez-moi",
+              "feedback": "Excusez-moi, où est la gare, s'il vous plaît ?\nExcusez-moi chama a atenção de alguém com educação antes de uma pergunta. Où est la gare ? = onde fica a estação?"
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6208efff88b8449adbf192674d421509723e5c687f4ca7ff45ee99465c07a40c"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nBonjour. Un café, s'il vous plaît.\nO que a pessoa faz?",
+          "reference": "Pede um café com educação.",
+          "accepted": [
+            "Pede um café com educação."
+          ],
+          "options": [
+            "Agradece por um café.",
+            "Recusa um café.",
+            "Pergunta o preço do café.",
+            "Pede um café com educação."
+          ],
+          "correctIndex": 3,
+          "explanation": "S'il vous plaît = por favor, na forma usada com quem se trata formalmente. Un café, s'il vous plaît é um pedido curto e educado.",
+          "context": "Na cafeteria",
+          "locale": "fr-FR",
+          "helpPt": "Pense no sentido de s'il vous plaît.",
+          "id": "course:fr-a1-p01:15",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Na padaria. Ouça. Como a segunda pessoa responde ao agradecimento?",
+          "reference": "Merci beaucoup ! — De rien.",
+          "accepted": [
+            "Responde que não foi nada."
+          ],
+          "options": [
+            "Pede desculpas.",
+            "Despede-se.",
+            "Responde que não foi nada.",
+            "Cumprimenta a outra pessoa."
+          ],
+          "correctIndex": 2,
+          "speakText": "Merci beaucoup ! — De rien.",
+          "explanation": "Merci beaucoup = muito obrigado(a). De rien = de nada, resposta comum a um agradecimento.",
+          "context": "Na padaria",
+          "locale": "fr-FR",
+          "helpPt": "A primeira pessoa agradece. Ouça a resposta curta que vem depois.",
+          "id": "course:fr-a1-p01:16",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Merci · Excusez-moi · De rien · Au revoir\n____, où est la gare, s'il vous plaît ?",
+          "reference": "Excusez-moi, où est la gare, s'il vous plaît ?",
+          "accepted": [
+            "Excusez-moi"
+          ],
+          "explanation": "Excusez-moi chama a atenção de alguém com educação antes de uma pergunta. Où est la gare ? = onde fica a estação?",
+          "context": "Na rua, procurando a estação",
+          "locale": "fr-FR",
+          "helpPt": "A pessoa vai interromper alguém na rua para perguntar algo.",
+          "id": "course:fr-a1-p01:17",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que dizem o que é pedido.\nBonsoir. Je voudrais une eau minérale, s'il vous plaît.\nO que a cliente pede?",
+          "reference": "une eau minérale",
+          "accepted": [
+            "une eau minérale",
+            "eau minérale"
+          ],
+          "explanation": "Je voudrais = eu gostaria; é uma forma educada de pedir. Une eau minérale = uma água mineral.",
+          "context": "Pedido no restaurante",
+          "locale": "fr-FR",
+          "helpPt": "O pedido vem depois de je voudrais. Copie com o acento.",
+          "id": "course:fr-a1-p01:18",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais un billet, s'il vous plaît.",
+          "reference": "Je voudrais un billet, s'il vous plaît.",
+          "accepted": [
+            "Je voudrais un billet, s'il vous plaît.",
+            "Je voudrais un billet s'il vous plaît"
+          ],
+          "speakText": "Je voudrais un billet, s'il vous plaît.",
+          "explanation": "Je voudrais + o que você quer + s'il vous plaît forma um pedido educado. Un billet = um bilhete ou ingresso.",
+          "context": "Na bilheteria",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-p01:19",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-p01:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-p01:fr-a1-p01:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-p01:fr-a1-p01:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Bonjour cumprimenta durante o dia e je m'appelle + nome apresenta você. Em appelle, o ll soa como um l só.",
+            "examples": [
+              [
+                "Bonjour, je m'appelle Paul.",
+                "Apresentação na aula"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na rua, à noite\n____, madame. Je m'appelle Hugo, votre voisin.",
+              "options": [
+                "Bonsoir",
+                "Merci",
+                "Au revoir",
+                "À demain"
+              ],
+              "answer": "Bonsoir",
+              "feedback": "Bonsoir, madame. Je m'appelle Hugo, votre voisin.\nBonsoir cumprimenta à noite e combina com uma apresentação. Au revoir e à demain são despedidas; merci agradece."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A1:fr-a1-p01:fr-a1-p01:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Et liga duas informações: o nome e a cidade de origem. Je viens de + cidade diz de onde você vem.",
+            "examples": [
+              [
+                "Je m'appelle Marina et je viens de São Paulo.",
+                "Primeira conversa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa entre colegas\n— Tu ____ d'où ? — De Montréal, au Canada.",
+              "options": [
+                "viens",
+                "appelle",
+                "habite",
+                "parle"
+              ],
+              "answer": "viens",
+              "feedback": "— Tu viens d'où ? — De Montréal, au Canada.\nTu viens d'où ? pergunta a origem de modo informal, comum na fala. Viens é a forma de venir (vir) com tu: je viens, tu viens."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c475d53a50389d27c6e9d4cc8dd92539bdb59446beedd31762be3f2a173c5011"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nSalut ! Moi, c'est Nico. Je viens de Lille et j'habite à Nantes.\nOnde Nico mora?",
+          "reference": "Em Nantes",
+          "accepted": [
+            "Em Nantes"
+          ],
+          "options": [
+            "Em Lille",
+            "Em Nantes",
+            "Em Lyon",
+            "Em Paris"
+          ],
+          "correctIndex": 1,
+          "explanation": "Je viens de Lille indica a origem; j'habite à Nantes indica onde Nico mora agora.",
+          "context": "Novo colega de curso",
+          "locale": "fr-FR",
+          "helpPt": "Lembre a diferença entre je viens de e j'habite à.",
+          "id": "course:fr-a1-p01:20",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Café, à noite. Ouça. O que a pessoa pede?",
+          "reference": "Bonsoir. Une eau minérale et un café, s'il vous plaît.",
+          "accepted": [
+            "Uma água mineral e um café."
+          ],
+          "options": [
+            "Só um café.",
+            "Uma água mineral e um café.",
+            "Um café e um bilhete.",
+            "Só uma água mineral."
+          ],
+          "correctIndex": 1,
+          "speakText": "Bonsoir. Une eau minérale et un café, s'il vous plaît.",
+          "explanation": "Et liga os dois pedidos: une eau minérale et un café. S'il vous plaît mantém o pedido educado.",
+          "context": "Café, à noite",
+          "locale": "fr-FR",
+          "helpPt": "Ouça tudo o que vem antes de s'il vous plaît.",
+          "id": "course:fr-a1-p01:21",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: viens · t'appelles · parles · habites\n— Comment tu ____ ? — Je m'appelle Chloé.",
+          "reference": "— Comment tu t'appelles ? — Je m'appelle Chloé.",
+          "accepted": [
+            "t'appelles"
+          ],
+          "explanation": "Comment tu t'appelles ? pergunta o nome de modo informal. A resposta usa je m'appelle + nome.",
+          "context": "Festa da turma",
+          "locale": "fr-FR",
+          "helpPt": "Observe a resposta: ela informa um nome.",
+          "id": "course:fr-a1-p01:22",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nJe m'appelle Emma. J'ai vingt ans. J'habite à Bruxelles et je parle français et portugais.\nEm que cidade Emma mora?",
+          "reference": "Bruxelles",
+          "accepted": [
+            "Bruxelles"
+          ],
+          "explanation": "J'habite à Bruxelles = moro em Bruxelas. J'habite à + cidade informa onde a pessoa mora.",
+          "context": "Ficha do curso",
+          "locale": "fr-FR",
+          "helpPt": "Procure o verbo que informa onde alguém mora.",
+          "id": "course:fr-a1-p01:23",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nMerci beaucoup. Au revoir et à demain.",
+          "reference": "Merci beaucoup. Au revoir et à demain.",
+          "accepted": [
+            "Merci beaucoup. Au revoir et à demain.",
+            "Merci beaucoup, au revoir et à demain.",
+            "Merci beaucoup au revoir et à demain"
+          ],
+          "speakText": "Merci beaucoup. Au revoir et à demain.",
+          "explanation": "Merci beaucoup agradece; au revoir e à demain encerram o encontro até o dia seguinte.",
+          "context": "Saída da aula",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-p01:24",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em francês",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

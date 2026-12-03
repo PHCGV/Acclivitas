@@ -1231,6 +1231,6 @@ def validate(course):
 if __name__ == "__main__":
     course = build()
     validate(course)
-    output = ROOT / "android/app/src/main/assets/course/spanish_a1_b2.json"
+    output = ROOT / "legacy/android/app/src/main/assets/course/spanish_a1_b2.json"
     output.write_text(json.dumps(course, ensure_ascii=False, indent=2) + "\n")
     print(f"{len(course['units'])} unidades; {len(course['units']) * 25} atividades; {len(course['units'])} tarefas abertas")

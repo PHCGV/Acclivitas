@@ -1,0 +1,1024 @@
+{
+  "id": "it-a1-u08",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A1",
+  "title": "Compras, preços, cores e tamanhos",
+  "objective": "Perguntar preços, pedir quantidades, tamanhos e cores, pagar e pedir um desconto simples em lojas e feiras.",
+  "description": "Perguntar preços, pedir quantidades, tamanhos e cores, pagar e pedir um desconto simples em lojas e feiras.\nQuanto costa? (singular) e quanto costano? (plural). Ne retoma algo já citado; a quantidade continua expressa: ne prendo due. Questo indica o que está perto; quello, o que está longe (quel vaso, quella borsa). Blu, rosa e viola não variam. Mi serve / mi servono: preciso de.\nAplicação aberta (reflexão, sem correção automática): Escreva em italiano a lista de três coisas que você precisa comprar, com cor ou tamanho.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a1-u08"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a1-u08:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras, preços, cores e tamanhos",
+        "summary": "Perguntar preços, pedir quantidades, tamanhos e cores, pagar e pedir um desconto simples em lojas e feiras.",
+        "notes": [
+          "Costano está no plural porque pesche é plural. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u08:it-a1-u08:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u08:it-a1-u08:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Costano está no plural porque pesche é plural. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili.",
+            "examples": [
+              [
+                "Quanto costano le pesche?",
+                "Banca de frutas em um mercado de Veneza"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Banca de frutas em um mercado de Veneza\nLe pesche sono buone: ____ prendo due chili.",
+              "options": [
+                "ne",
+                "le",
+                "lo",
+                "ci"
+              ],
+              "answer": "ne",
+              "feedback": "Le pesche sono buone: ne prendo due chili.\nCom uma quantidade (due chili), o pronome que retoma as pesche é ne. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "cba5f856eae20e356d6c5e35846cd9c8aa017d6e1c22f6701782170e5d1a1b85"
+      },
+      "items": [
+        {
+          "id": "it-a1-u08-l1-01",
+          "kind": "CHOICE",
+          "context": "Banca de frutas em um mercado de Veneza",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\n— Quanto costano le pesche? — Tre euro al chilo. — Ne prendo due chili. — Ecco a lei, sono sei euro.\nQuanto a cliente paga?",
+          "reference": "6 euros",
+          "accepted": [
+            "6 euros"
+          ],
+          "options": [
+            "3 euros",
+            "6 euros",
+            "9 euros",
+            "2 euros"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dois quilos a três euros por quilo: sono sei euro. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l1-02",
+          "kind": "LISTEN",
+          "context": "Banca de frutas em um mercado de Veneza",
+          "locale": "it-IT",
+          "prompt": "Situação: Banca de frutas em um mercado de Veneza. Ouça. Quanto custam os morangos?",
+          "reference": "Le fragole costano quattro euro e cinquanta.",
+          "speakText": "Le fragole costano quattro euro e cinquanta.",
+          "accepted": [
+            "4,50 euros"
+          ],
+          "options": [
+            "14,50 euros",
+            "4,50 euros",
+            "4,15 euros",
+            "5,40 euros"
+          ],
+          "correctIndex": 1,
+          "explanation": "Quattro euro e cinquanta: 4,50 euros. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l1-03",
+          "kind": "GAP",
+          "context": "Banca de frutas em um mercado de Veneza",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: le · lo · ci · ne\nLe pesche sono buone: ____ prendo due chili.",
+          "reference": "Le pesche sono buone: ne prendo due chili.",
+          "accepted": [
+            "ne"
+          ],
+          "explanation": "Com uma quantidade (due chili), o pronome que retoma as pesche é ne. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l1-04",
+          "kind": "TEXT",
+          "context": "Banca de frutas em um mercado de Veneza",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\n— Quanto costano le pesche? — Tre euro al chilo. — Ne prendo due chili. — Ecco a lei, sono sei euro.\nQual é o preço por quilo? Copie a expressão completa com al chilo.",
+          "reference": "Tre euro al chilo",
+          "accepted": [
+            "Tre euro al chilo"
+          ],
+          "explanation": "Tre euro al chilo responde à pergunta da cliente. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l1-05",
+          "kind": "SPEAK",
+          "context": "Banca de frutas em um mercado de Veneza",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nQuanto costano le pesche?",
+          "reference": "Quanto costano le pesche?",
+          "speakText": "Quanto costano le pesche?",
+          "accepted": [
+            "Quanto costano le pesche?"
+          ],
+          "explanation": "Costano está no plural porque pesche é plural. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u08:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras, preços, cores e tamanhos",
+        "summary": "Perguntar preços, pedir quantidades, tamanhos e cores, pagar e pedir um desconto simples em lojas e feiras.",
+        "notes": [
+          "Avete é a forma de perguntar se a loja tem algo. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u08:it-a1-u08:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u08:it-a1-u08:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Avete é a forma de perguntar se a loja tem algo. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu.",
+            "examples": [
+              [
+                "Avete una taglia più grande?",
+                "Provador de uma loja de roupas em Milão"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Provador de uma loja de roupas em Milão\nÈ stretta: avete questa giacca in una taglia più ____?",
+              "options": [
+                "grande",
+                "grandi",
+                "corta",
+                "piccola"
+              ],
+              "answer": "grande",
+              "feedback": "È stretta: avete questa giacca in una taglia più grande?\nSe a jaqueta está apertada, pede-se um tamanho maior; taglia é singular. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8fbb496f6383b364c34c4149a5977dd306c1f1d756842671dc9506bebbb3bc4b"
+      },
+      "items": [
+        {
+          "id": "it-a1-u08-l2-01",
+          "kind": "CHOICE",
+          "context": "Provador de uma loja de roupas em Milão",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nQuesta giacca blu è bella, ma è troppo stretta. Avete una taglia più grande? Magari anche in grigio.\nQual é o problema da jaqueta?",
+          "reference": "Está apertada demais",
+          "accepted": [
+            "Está apertada demais"
+          ],
+          "options": [
+            "Está larga demais",
+            "A cor é feia",
+            "É cara demais",
+            "Está apertada demais"
+          ],
+          "correctIndex": 3,
+          "explanation": "È troppo stretta: está apertada demais. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l2-02",
+          "kind": "LISTEN",
+          "context": "Provador de uma loja de roupas em Milão",
+          "locale": "it-IT",
+          "prompt": "Situação: Provador de uma loja de roupas em Milão. Ouça. Qual é o problema da calça?",
+          "reference": "Questi pantaloni sono troppo lunghi.",
+          "speakText": "Questi pantaloni sono troppo lunghi.",
+          "accepted": [
+            "Está comprida demais"
+          ],
+          "options": [
+            "Está curta demais",
+            "Está apertada",
+            "Está suja",
+            "Está comprida demais"
+          ],
+          "correctIndex": 3,
+          "explanation": "Troppo lunghi: compridos demais. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l2-03",
+          "kind": "GAP",
+          "context": "Provador de uma loja de roupas em Milão",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: grandi · grande · corta · piccola\nÈ stretta: avete questa giacca in una taglia più ____?",
+          "reference": "È stretta: avete questa giacca in una taglia più grande?",
+          "accepted": [
+            "grande"
+          ],
+          "explanation": "Se a jaqueta está apertada, pede-se um tamanho maior; taglia é singular. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l2-04",
+          "kind": "TEXT",
+          "context": "Provador de uma loja de roupas em Milão",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nQuesta giacca blu è bella, ma è troppo stretta. Avete una taglia più grande? Magari anche in grigio.\nQue outra cor a cliente aceitaria?",
+          "reference": "in grigio",
+          "accepted": [
+            "in grigio",
+            "grigio"
+          ],
+          "explanation": "Magari anche in grigio: talvez também em cinza. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l2-05",
+          "kind": "SPEAK",
+          "context": "Provador de uma loja de roupas em Milão",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nAvete una taglia più grande?",
+          "reference": "Avete una taglia più grande?",
+          "speakText": "Avete una taglia più grande?",
+          "accepted": [
+            "Avete una taglia più grande?"
+          ],
+          "explanation": "Avete é a forma de perguntar se a loja tem algo. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u08:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras, preços, cores e tamanhos",
+        "summary": "Perguntar preços, pedir quantidades, tamanhos e cores, pagar e pedir um desconto simples em lojas e feiras.",
+        "notes": [
+          "Se possibile suaviza o pedido. Pagare con la carta ou in contanti; mi serve significa preciso de e concorda com a coisa: mi servono due buste."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u08:it-a1-u08:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u08:it-a1-u08:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Se possibile suaviza o pedido. Pagare con la carta ou in contanti; mi serve significa preciso de e concorda com a coisa: mi servono due buste.",
+            "examples": [
+              [
+                "Pago con la carta, se possibile.",
+                "Caixa de uma papelaria em Gênova"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Caixa de uma papelaria em Gênova\nHo tanti quaderni: mi ____ due buste, per favore.",
+              "options": [
+                "servono",
+                "servite",
+                "servo",
+                "serve"
+              ],
+              "answer": "servono",
+              "feedback": "Ho tanti quaderni: mi servono due buste, per favore.\nBuste é plural, então o verbo fica no plural: mi servono. Pagare con la carta ou in contanti; mi serve significa preciso de e concorda com a coisa: mi servono due buste."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "082374389e2b524c2c13855da0a0a6f7c4d081970a61ee30a7f78148657d8404"
+      },
+      "items": [
+        {
+          "id": "it-a1-u08-l3-01",
+          "kind": "CHOICE",
+          "context": "Caixa de uma papelaria em Gênova",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nPago con la carta, se possibile. Ah, mi serve anche una busta: sono tanti quaderni!\nPor que a cliente pede uma sacola?",
+          "reference": "Leva muitos cadernos",
+          "accepted": [
+            "Leva muitos cadernos"
+          ],
+          "options": [
+            "Leva muitos cadernos",
+            "Quer pagar em dinheiro",
+            "A loja exige",
+            "Esqueceu a bolsa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sono tanti quaderni explica a necessidade da sacola. Pagare con la carta ou in contanti; mi serve significa preciso de e concorda com a coisa: mi servono due buste.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l3-02",
+          "kind": "LISTEN",
+          "context": "Caixa de uma papelaria em Gênova",
+          "locale": "it-IT",
+          "prompt": "Situação: Caixa de uma papelaria em Gênova. Ouça. Como a pessoa quer pagar?",
+          "reference": "Posso pagare in contanti?",
+          "speakText": "Posso pagare in contanti?",
+          "accepted": [
+            "Em dinheiro"
+          ],
+          "options": [
+            "Em parcelas",
+            "Pelo celular",
+            "Com cartão",
+            "Em dinheiro"
+          ],
+          "correctIndex": 3,
+          "explanation": "In contanti significa em dinheiro vivo. Pagare con la carta ou in contanti; mi serve significa preciso de e concorda com a coisa: mi servono due buste.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l3-03",
+          "kind": "GAP",
+          "context": "Caixa de uma papelaria em Gênova",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: servono · servite · servo · serve\nHo tanti quaderni: mi ____ due buste, per favore.",
+          "reference": "Ho tanti quaderni: mi servono due buste, per favore.",
+          "accepted": [
+            "servono"
+          ],
+          "explanation": "Buste é plural, então o verbo fica no plural: mi servono. Pagare con la carta ou in contanti; mi serve significa preciso de e concorda com a coisa: mi servono due buste.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l3-04",
+          "kind": "TEXT",
+          "context": "Caixa de uma papelaria em Gênova",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nPago con la carta, se possibile. Ah, mi serve anche una busta: sono tanti quaderni!\nComo a cliente prefere pagar?",
+          "reference": "con la carta",
+          "accepted": [
+            "con la carta"
+          ],
+          "explanation": "Pago con la carta, se possibile. Pagare con la carta ou in contanti; mi serve significa preciso de e concorda com a coisa: mi servono due buste.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l3-05",
+          "kind": "SPEAK",
+          "context": "Caixa de uma papelaria em Gênova",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nPago con la carta, se possibile.",
+          "reference": "Pago con la carta, se possibile.",
+          "speakText": "Pago con la carta, se possibile.",
+          "accepted": [
+            "Pago con la carta, se possibile.",
+            "Pago con la carta se possibile."
+          ],
+          "explanation": "Se possibile suaviza o pedido. Pagare con la carta ou in contanti; mi serve significa preciso de e concorda com a coisa: mi servono due buste.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u08:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras, preços, cores e tamanhos",
+        "summary": "Perguntar preços, pedir quantidades, tamanhos e cores, pagar e pedir um desconto simples em lojas e feiras.",
+        "notes": [
+          "Queste aponta objetos próximos, no feminino plural. Questo indica o que está perto de quem fala; quello, o que está longe. In saldo significa em liquidação."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u08:it-a1-u08:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u08:it-a1-u08:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Queste aponta objetos próximos, no feminino plural. Questo indica o que está perto de quem fala; quello, o que está longe. In saldo significa em liquidação.",
+            "examples": [
+              [
+                "Queste scarpe nere sono in saldo.",
+                "Vitrine de uma sapataria em Florença"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Vitrine de uma sapataria em Florença\nPrima costavano ottanta euro; ora le scarpe nere sono in ____ a quaranta.",
+              "options": [
+                "saldo",
+                "economiche",
+                "scontate",
+                "scontato"
+              ],
+              "answer": "saldo",
+              "feedback": "Prima costavano ottanta euro; ora le scarpe nere sono in saldo a quaranta.\nA locução in saldo indica que os sapatos estão em liquidação neste anúncio. Questo indica o que está perto de quem fala; quello, o que está longe. In saldo significa em liquidação."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ed50d2980e219c9a833050c89bbbf5dcc4053571b3c3dc5f40d664efd4daba8d"
+      },
+      "items": [
+        {
+          "id": "it-a1-u08-l4-01",
+          "kind": "CHOICE",
+          "context": "Vitrine de uma sapataria em Florença",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nQuelle scarpe rosse in vetrina costano ottanta euro. Queste nere, invece, sono in saldo a quaranta.\nQuais sapatos estão em liquidação?",
+          "reference": "Os pretos",
+          "accepted": [
+            "Os pretos"
+          ],
+          "options": [
+            "Os vermelhos",
+            "Os pretos",
+            "Nenhum dos pares",
+            "Os dois pares"
+          ],
+          "correctIndex": 1,
+          "explanation": "Queste nere… sono in saldo. Questo indica o que está perto de quem fala; quello, o que está longe. In saldo significa em liquidação.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l4-02",
+          "kind": "LISTEN",
+          "context": "Vitrine de uma sapataria em Florença",
+          "locale": "it-IT",
+          "prompt": "Situação: Vitrine de uma sapataria em Florença. Ouça. O que a pessoa quer saber?",
+          "reference": "Quella borsa marrone è in pelle?",
+          "speakText": "Quella borsa marrone è in pelle?",
+          "accepted": [
+            "Se a bolsa marrom é de couro"
+          ],
+          "options": [
+            "Se há bolsa preta",
+            "Onde fica a bolsa",
+            "Se a bolsa marrom é de couro",
+            "Quanto custa a bolsa"
+          ],
+          "correctIndex": 2,
+          "explanation": "In pelle significa de couro. Questo indica o que está perto de quem fala; quello, o que está longe. In saldo significa em liquidação.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l4-03",
+          "kind": "GAP",
+          "context": "Vitrine de uma sapataria em Florença",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: economiche · scontate · saldo · scontato\nPrima costavano ottanta euro; ora le scarpe nere sono in ____ a quaranta.",
+          "reference": "Prima costavano ottanta euro; ora le scarpe nere sono in saldo a quaranta.",
+          "accepted": [
+            "saldo"
+          ],
+          "explanation": "A locução in saldo indica que os sapatos estão em liquidação neste anúncio. Questo indica o que está perto de quem fala; quello, o que está longe. In saldo significa em liquidação.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l4-04",
+          "kind": "TEXT",
+          "context": "Vitrine de uma sapataria em Florença",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nQuelle scarpe rosse in vetrina costano ottanta euro. Queste nere, invece, sono in saldo a quaranta.\nQuanto custam os sapatos vermelhos?",
+          "reference": "ottanta euro",
+          "accepted": [
+            "ottanta euro"
+          ],
+          "explanation": "Quelle scarpe rosse… costano ottanta euro. Questo indica o que está perto de quem fala; quello, o que está longe. In saldo significa em liquidação.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-l4-05",
+          "kind": "SPEAK",
+          "context": "Vitrine de uma sapataria em Florença",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nQueste scarpe nere sono in saldo.",
+          "reference": "Queste scarpe nere sono in saldo.",
+          "speakText": "Queste scarpe nere sono in saldo.",
+          "accepted": [
+            "Queste scarpe nere sono in saldo."
+          ],
+          "explanation": "Queste aponta objetos próximos, no feminino plural. Questo indica o que está perto de quem fala; quello, o que está longe. In saldo significa em liquidação.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u08:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A1:it-a1-u08:it-a1-u08:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u08:it-a1-u08:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Costano está no plural porque pesche é plural. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili.",
+            "examples": [
+              [
+                "Quanto costano le pesche?",
+                "Banca de frutas em um mercado de Veneza"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Banca de frutas em um mercado de Veneza\nLe pesche sono buone: ____ prendo due chili.",
+              "options": [
+                "ne",
+                "le",
+                "lo",
+                "ci"
+              ],
+              "answer": "ne",
+              "feedback": "Le pesche sono buone: ne prendo due chili.\nCom uma quantidade (due chili), o pronome que retoma as pesche é ne. Ne retoma algo já citado, aqui os pêssegos; a quantidade continua expressa: ne prendo due chili."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A1:it-a1-u08:it-a1-u08:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Avete é a forma de perguntar se a loja tem algo. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu.",
+            "examples": [
+              [
+                "Avete una taglia più grande?",
+                "Provador de uma loja de roupas em Milão"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Provador de uma loja de roupas em Milão\nÈ stretta: avete questa giacca in una taglia più ____?",
+              "options": [
+                "grande",
+                "grandi",
+                "corta",
+                "piccola"
+              ],
+              "answer": "grande",
+              "feedback": "È stretta: avete questa giacca in una taglia più grande?\nSe a jaqueta está apertada, pede-se um tamanho maior; taglia é singular. Troppo + adjetivo indica excesso; più grande pede um tamanho maior. Blu não varia: giacca blu, pantaloni blu."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "593c1929bf1243959b70dedc01b2bd6d61617b00e61d89a292295b775b34140c"
+      },
+      "items": [
+        {
+          "id": "it-a1-u08-cp-01",
+          "kind": "CHOICE",
+          "context": "Feira de objetos usados no sábado em Mântua",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nCerco un regalo per mia sorella. Quanto costa quel vaso verde? Venti euro è un po' caro: me lo fa a quindici?\nO que a cliente propõe?",
+          "reference": "Pagar 15 euros",
+          "accepted": [
+            "Pagar 15 euros"
+          ],
+          "options": [
+            "Pagar 15 euros",
+            "Comprar dois vasos",
+            "Trocar o vaso",
+            "Pagar 20 euros"
+          ],
+          "correctIndex": 0,
+          "explanation": "Me lo fa a quindici? propõe pagar quinze. Me lo fa a quindici? é um pedido informal de desconto; quel vaso aponta um objeto distante.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-cp-02",
+          "kind": "LISTEN",
+          "context": "Feira de objetos usados no sábado em Mântua",
+          "locale": "it-IT",
+          "prompt": "Situação: Feira de objetos usados no sábado em Mântua. Ouça. Quanto custa o suéter?",
+          "reference": "Questo maglione costa trentacinque euro.",
+          "speakText": "Questo maglione costa trentacinque euro.",
+          "accepted": [
+            "35 euros"
+          ],
+          "options": [
+            "25 euros",
+            "35 euros",
+            "30 euros",
+            "53 euros"
+          ],
+          "correctIndex": 1,
+          "explanation": "Trentacinque é 35. Me lo fa a quindici? é um pedido informal de desconto; quel vaso aponta um objeto distante.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-cp-03",
+          "kind": "GAP",
+          "context": "Feira de objetos usados no sábado em Mântua",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: quel · questa · quella · quello\nQuanto costa ____ vaso verde laggiù?",
+          "reference": "Quanto costa quel vaso verde laggiù?",
+          "accepted": [
+            "quel"
+          ],
+          "explanation": "Laggiù indica distância; vaso é masculino e começa com consoante simples: quel. Me lo fa a quindici? é um pedido informal de desconto; quel vaso aponta um objeto distante.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-cp-04",
+          "kind": "TEXT",
+          "context": "Feira de objetos usados no sábado em Mântua",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nCerco un regalo per mia sorella. Quanto costa quel vaso verde? Venti euro è un po' caro: me lo fa a quindici?\nPara quem é o presente?",
+          "reference": "per mia sorella",
+          "accepted": [
+            "per mia sorella",
+            "mia sorella"
+          ],
+          "explanation": "Cerco un regalo per mia sorella. Me lo fa a quindici? é um pedido informal de desconto; quel vaso aponta um objeto distante.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u08-cp-05",
+          "kind": "SPEAK",
+          "context": "Feira de objetos usados no sábado em Mântua",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nCerco un regalo per mia sorella.",
+          "reference": "Cerco un regalo per mia sorella.",
+          "speakText": "Cerco un regalo per mia sorella.",
+          "accepted": [
+            "Cerco un regalo per mia sorella."
+          ],
+          "explanation": "Cercare significa procurar. Me lo fa a quindici? é um pedido informal de desconto; quel vaso aponta um objeto distante.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Compras, preços, cores e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

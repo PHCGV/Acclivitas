@@ -1,0 +1,922 @@
+{
+  "id": "es-a1-08",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A1",
+  "title": "Localizar algo em um espaço",
+  "objective": "Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+  "description": "Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.\nEstá/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Information exchange; pp. 78–79; faixa A1; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A1; 5. Funciones; 1. Dar y pedir información; localização"
+    }
+  ],
+  "application": {
+    "prompt": "Explique onde está um objeto necessário a uma atividade. Use duas relações espaciais e vocabulário familiar.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "El cuaderno está en la mochila, junto al diccionario.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a1-08:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Localizar algo em um espaço",
+        "summary": "Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-08:es-a1-08:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-08:es-a1-08:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Las llaves están sobre la mesa de la entrada.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: escritorio.\nSituação: Trabalho e colaboração\nLa impresora está ____ al escritorio.",
+              "options": [
+                "junto",
+                "sobre",
+                "en",
+                "dentro"
+              ],
+              "answer": "junto",
+              "feedback": "La impresora está junto al escritorio.\nEstá/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f4c0d2051bfd036d92b6d91bfa84ca54d15f384a4c72011841d41e3c8ff5d4e3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nLas llaves están sobre la mesa de la entrada.\nSobre qual móvel estão as chaves?",
+          "reference": "mesa",
+          "accepted": [
+            "mesa"
+          ],
+          "options": [
+            "mesa",
+            "estantería",
+            "escritorio",
+            "mochila"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-08:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El diccionario está en la estantería del aula.",
+          "speakText": "El diccionario está en la estantería del aula.",
+          "accepted": [
+            "Localizar um objeto."
+          ],
+          "options": [
+            "Apresentar o preço de um serviço.",
+            "Localizar um objeto.",
+            "Agradecer um convite.",
+            "Contar uma experiência."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-08:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: escritorio. Banco: sobre · en · junto · dentro · debajo\nLa impresora está ____ al escritorio.",
+          "reference": "La impresora está junto al escritorio.",
+          "accepted": [
+            "junto"
+          ],
+          "id": "course:es-a1-08:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl pasaporte está dentro de la mochila.\nDentro de qual objeto está o passaporte?",
+          "reference": "mochila",
+          "accepted": [
+            "mochila"
+          ],
+          "id": "course:es-a1-08:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nLas llaves están sobre la mesa de la entrada.",
+          "reference": "Las llaves están sobre la mesa de la entrada.",
+          "speakText": "Las llaves están sobre la mesa de la entrada.",
+          "accepted": [
+            "Las llaves están sobre la mesa de la entrada."
+          ],
+          "id": "course:es-a1-08:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-08:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Localizar algo em um espaço",
+        "summary": "Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-08:es-a1-08:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-08:es-a1-08:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "El diccionario está en la estantería del aula.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: mochila.\nSituação: Viagem e serviços\nEl pasaporte está ____ de la mochila.",
+              "options": [
+                "dentro",
+                "sobre",
+                "en",
+                "junto"
+              ],
+              "answer": "dentro",
+              "feedback": "El pasaporte está dentro de la mochila.\nEstá/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1bb3cfd819290f4f54519aab7de06272fbfe4d7dac8d51e67f1efe65c64aed91"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEl diccionario está en la estantería del aula.\nEm qual móvel está o dicionário?",
+          "reference": "estantería",
+          "accepted": [
+            "estantería"
+          ],
+          "options": [
+            "mesa",
+            "estantería",
+            "escritorio",
+            "mochila"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-08:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La impresora está junto al escritorio.",
+          "speakText": "La impresora está junto al escritorio.",
+          "accepted": [
+            "Localizar um objeto."
+          ],
+          "options": [
+            "Apresentar o preço de um serviço.",
+            "Agradecer um convite.",
+            "Localizar um objeto.",
+            "Contar uma experiência."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-08:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: mochila. Banco: sobre · en · junto · dentro · debajo\nEl pasaporte está ____ de la mochila.",
+          "reference": "El pasaporte está dentro de la mochila.",
+          "accepted": [
+            "dentro"
+          ],
+          "id": "course:es-a1-08:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLas llaves están sobre la mesa de la entrada.\nSobre qual móvel estão as chaves?",
+          "reference": "mesa",
+          "accepted": [
+            "mesa"
+          ],
+          "id": "course:es-a1-08:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEl diccionario está en la estantería del aula.",
+          "reference": "El diccionario está en la estantería del aula.",
+          "speakText": "El diccionario está en la estantería del aula.",
+          "accepted": [
+            "El diccionario está en la estantería del aula."
+          ],
+          "id": "course:es-a1-08:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-08:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Localizar algo em um espaço",
+        "summary": "Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-08:es-a1-08:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-08:es-a1-08:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "La impresora está junto al escritorio.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: mesa.\nSituação: Conversa e convivência\nLas llaves están ____ la mesa de la entrada.",
+              "options": [
+                "sobre",
+                "en",
+                "junto",
+                "dentro"
+              ],
+              "answer": "sobre",
+              "feedback": "Las llaves están sobre la mesa de la entrada.\nEstá/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "63cd0409e41b3aa5f0327f80997da4189a1b27114effae1ada496173b9074161"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nLa impresora está junto al escritorio.\nJunto de qual móvel está a impressora?",
+          "reference": "escritorio",
+          "accepted": [
+            "escritorio"
+          ],
+          "options": [
+            "mesa",
+            "estantería",
+            "escritorio",
+            "mochila"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-08:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El pasaporte está dentro de la mochila.",
+          "speakText": "El pasaporte está dentro de la mochila.",
+          "accepted": [
+            "Localizar um objeto."
+          ],
+          "options": [
+            "Apresentar o preço de um serviço.",
+            "Agradecer um convite.",
+            "Contar uma experiência.",
+            "Localizar um objeto."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-08:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: mesa. Banco: sobre · en · junto · dentro · debajo\nLas llaves están ____ la mesa de la entrada.",
+          "reference": "Las llaves están sobre la mesa de la entrada.",
+          "accepted": [
+            "sobre"
+          ],
+          "id": "course:es-a1-08:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl diccionario está en la estantería del aula.\nEm qual móvel está o dicionário?",
+          "reference": "estantería",
+          "accepted": [
+            "estantería"
+          ],
+          "id": "course:es-a1-08:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nLa impresora está junto al escritorio.",
+          "reference": "La impresora está junto al escritorio.",
+          "speakText": "La impresora está junto al escritorio.",
+          "accepted": [
+            "La impresora está junto al escritorio."
+          ],
+          "id": "course:es-a1-08:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-08:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Localizar algo em um espaço",
+        "summary": "Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-08:es-a1-08:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-08:es-a1-08:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "El pasaporte está dentro de la mochila.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: estantería.\nSituação: Estudo e cultura\nEl diccionario está ____ la estantería del aula.",
+              "options": [
+                "en",
+                "sobre",
+                "junto",
+                "dentro"
+              ],
+              "answer": "en",
+              "feedback": "El diccionario está en la estantería del aula.\nEstá/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7325b4a8f3d4ee71509ff7f372cd86aac359c9793c08d172d8758cbb3f338afb"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEl pasaporte está dentro de la mochila.\nDentro de qual objeto está o passaporte?",
+          "reference": "mochila",
+          "accepted": [
+            "mochila"
+          ],
+          "options": [
+            "mesa",
+            "estantería",
+            "escritorio",
+            "mochila"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-08:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Las llaves están sobre la mesa de la entrada.",
+          "speakText": "Las llaves están sobre la mesa de la entrada.",
+          "accepted": [
+            "Localizar um objeto."
+          ],
+          "options": [
+            "Localizar um objeto.",
+            "Apresentar o preço de um serviço.",
+            "Agradecer um convite.",
+            "Contar uma experiência."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-08:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: estantería. Banco: sobre · en · junto · dentro · debajo\nEl diccionario está ____ la estantería del aula.",
+          "reference": "El diccionario está en la estantería del aula.",
+          "accepted": [
+            "en"
+          ],
+          "id": "course:es-a1-08:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa impresora está junto al escritorio.\nJunto de qual móvel está a impressora?",
+          "reference": "escritorio",
+          "accepted": [
+            "escritorio"
+          ],
+          "id": "course:es-a1-08:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEl pasaporte está dentro de la mochila.",
+          "reference": "El pasaporte está dentro de la mochila.",
+          "speakText": "El pasaporte está dentro de la mochila.",
+          "accepted": [
+            "El pasaporte está dentro de la mochila."
+          ],
+          "id": "course:es-a1-08:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-08:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A1:es-a1-08:es-a1-08:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "88a3af8d916eab6cd073b0a59977113914d1401e215cdec02b46975885ddf54e"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nLos carteles están debajo del banco.\nDebaixo de qual móvel estão os cartazes?",
+          "reference": "banco",
+          "accepted": [
+            "banco"
+          ],
+          "options": [
+            "banco",
+            "mesa",
+            "estantería",
+            "escritorio"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-08:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Los carteles están debajo del banco.",
+          "speakText": "Los carteles están debajo del banco.",
+          "accepted": [
+            "Localizar um objeto."
+          ],
+          "options": [
+            "Apresentar o preço de um serviço.",
+            "Localizar um objeto.",
+            "Agradecer um convite.",
+            "Contar uma experiência."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-08:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: banco. Banco: sobre · en · junto · dentro · debajo\nLos carteles están ____ del banco.",
+          "reference": "Los carteles están debajo del banco.",
+          "accepted": [
+            "debajo"
+          ],
+          "id": "course:es-a1-08:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLos carteles están debajo del banco.\nDebaixo de qual móvel estão os cartazes?",
+          "reference": "banco",
+          "accepted": [
+            "banco"
+          ],
+          "id": "course:es-a1-08:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Está/están localiza algo. Debajo de é debaixo de; encima de é em cima de. A preposição indica a relação espacial, não a propriedade do objeto.\nObjetivo: Localizar algo em um espaço com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nLos carteles están debajo del banco.",
+          "reference": "Los carteles están debajo del banco.",
+          "speakText": "Los carteles están debajo del banco.",
+          "accepted": [
+            "Los carteles están debajo del banco."
+          ],
+          "id": "course:es-a1-08:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Localizar algo em um espaço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

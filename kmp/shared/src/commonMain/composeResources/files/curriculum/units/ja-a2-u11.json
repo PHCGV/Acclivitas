@@ -1,0 +1,950 @@
+{
+  "id": "ja-a2-u11",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A2",
+  "title": "Atrasos, remarcações e avisos",
+  "objective": "Avisar atraso com かもしれません, remarcar com cortesia, entender decisões com ことになりました e recomendações com ように.",
+  "description": "Avisar atraso com かもしれません, remarcar com cortesia, entender decisões com ことになりました e recomendações com ように.\n〜かもしれません = talvez, pode ser que. さきに〜ていてください = pode ir começando. もうしわけないんですが prepara um pedido difícil. Forma de dicionário + ことになりました anuncia que algo ficou decidido ou resultou numa mudança; a construção não identifica, sozinha, quem tomou a decisão. 〜ないように = para não…; 〜ようにしてください = procure fazer. 〜によると〜そうです = segundo…, dizem que (informação ouvida). それで = por isso. Novos kanji: 電車 já visto, 十分 (じゅっぷん), 会場 (かいじょう), 市民 (しみん), 二階 (にかい), 九時 (くじ), 水とう (すいとう), 天気よほう (てんきよほう), 家 (いえ).\nAplicação aberta (reflexão, sem correção automática): Escreva em japonês, só para você, uma mensagem avisando um possível atraso e propondo começar sem você.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a2-u11:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Atrasos, remarcações e avisos",
+        "summary": "Avisar atraso com かもしれません, remarcar com cortesia, entender decisões com ことになりました e recomendações com ように.",
+        "notes": [
+          "Tempo + おくれるかもしれません avisa um atraso possível. かもしれません = talvez. さきに〜ていてください = pode ir começando. ので dá a razão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u11:ja-a2-u11:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u11:ja-a2-u11:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Tempo + おくれるかもしれません avisa um atraso possível. かもしれません = talvez. さきに〜ていてください = pode ir começando. ので dá a razão.",
+            "examples": [
+              [
+                "十分ぐらいおくれるかもしれません。",
+                "Mensagem a um colega antes de uma reunião em Tóquio"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem a um colega antes de uma reunião em Tóquio\n電車がおくれているので、十分ぐらいおくれる____。",
+              "options": [
+                "かもしれません",
+                "てください",
+                "ましょう",
+                "たいです"
+              ],
+              "answer": "かもしれません",
+              "feedback": "電車がおくれているので、十分ぐらいおくれるかもしれません。\nO atraso é uma possibilidade: おくれるかもしれません. かもしれません = talvez. さきに〜ていてください = pode ir começando. ので dá a razão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0b4fc219f0795ed0ddbb19bccb856c3f5d525553878c411dab36195b845a8bd6"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u11-l1-01",
+          "kind": "CHOICE",
+          "context": "Mensagem a um colega antes de uma reunião em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nすみません、電車がおくれているので、十分ぐらいおくれるかもしれません。さきにはじめていてください。\nO que a pessoa sugere?",
+          "reference": "Que comecem sem ela",
+          "accepted": [
+            "Que comecem sem ela"
+          ],
+          "options": [
+            "Que comecem sem ela",
+            "Que mudem o local",
+            "Que esperem uma hora",
+            "Que cancelem a reunião"
+          ],
+          "correctIndex": 0,
+          "explanation": "さきにはじめていてください. かもしれません = talvez. さきに〜ていてください = pode ir começando. ので dá a razão.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l1-02",
+          "kind": "LISTEN",
+          "context": "Mensagem a um colega antes de uma reunião em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mensagem a um colega antes de uma reunião em Tóquio. Ouça. O que a pessoa diz?",
+          "reference": "あしたは雨がふるかもしれません。",
+          "speakText": "あしたは雨がふるかもしれません。",
+          "accepted": [
+            "Que talvez chova amanhã"
+          ],
+          "options": [
+            "Que choveu ontem",
+            "Que não vai chover",
+            "Que talvez chova amanhã",
+            "Que vai chover com certeza"
+          ],
+          "correctIndex": 2,
+          "explanation": "かもしれません = talvez. かもしれません = talvez. さきに〜ていてください = pode ir começando. ので dá a razão.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l1-03",
+          "kind": "GAP",
+          "context": "Mensagem a um colega antes de uma reunião em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: かもしれません · てください · ましょう · たいです\n電車がおくれているので、十分ぐらいおくれる____。",
+          "reference": "電車がおくれているので、十分ぐらいおくれるかもしれません。",
+          "accepted": [
+            "かもしれません"
+          ],
+          "explanation": "O atraso é uma possibilidade: おくれるかもしれません. かもしれません = talvez. さきに〜ていてください = pode ir começando. ので dá a razão.",
+          "helpPt": "Possibilidade: talvez se atrase.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l1-04",
+          "kind": "TEXT",
+          "context": "Mensagem a um colega antes de uma reunião em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nすみません、電車がおくれているので、十分ぐらいおくれるかもしれません。さきにはじめていてください。\nCopie o motivo do possível atraso, sem ので.",
+          "reference": "電車がおくれている",
+          "accepted": [
+            "電車がおくれている"
+          ],
+          "explanation": "電車がおくれているので: o trem está atrasado. かもしれません = talvez. さきに〜ていてください = pode ir começando. ので dá a razão.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l1-05",
+          "kind": "SPEAK",
+          "context": "Mensagem a um colega antes de uma reunião em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n十分ぐらいおくれるかもしれません。",
+          "reference": "十分ぐらいおくれるかもしれません。",
+          "speakText": "十分ぐらいおくれるかもしれません。",
+          "accepted": [
+            "十分ぐらいおくれるかもしれません。"
+          ],
+          "explanation": "Tempo + おくれるかもしれません avisa um atraso possível. かもしれません = talvez. さきに〜ていてください = pode ir começando. ので dá a razão.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u11:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Atrasos, remarcações e avisos",
+        "summary": "Avisar atraso com かもしれません, remarcar com cortesia, entender decisões com ことになりました e recomendações com ように.",
+        "notes": [
+          "Nova data + にかえてもいいですか pede a remarcação. きゅうに = de repente. もうしわけないんですが = sinto muito, mas…, e prepara um pedido."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u11:ja-a2-u11:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u11:ja-a2-u11:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Nova data + にかえてもいいですか pede a remarcação. きゅうに = de repente. もうしわけないんですが = sinto muito, mas…, e prepara um pedido.",
+            "examples": [
+              [
+                "あさってにかえてもいいですか。",
+                "Ligação para remarcar um encontro em Kyoto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ligação para remarcar um encontro em Kyoto\nもうしわけないんです____、あさってにかえてもいいですか。",
+              "options": [
+                "が",
+                "から",
+                "まで",
+                "と"
+              ],
+              "answer": "が",
+              "feedback": "もうしわけないんですが、あさってにかえてもいいですか。\nんですが prepara o pedido com cortesia. きゅうに = de repente. もうしわけないんですが = sinto muito, mas…, e prepara um pedido."
+            },
+            "readingAid": "ですか · desu ka",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1a4852301984e536f283a6346187cb3f8fe0411bd506f9a25c91a5f897a85436"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u11-l2-01",
+          "kind": "CHOICE",
+          "context": "Ligação para remarcar um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nあしたのやくそくですが、きゅうにしごとが入ってしまいました。もうしわけないんですが、あさってにかえてもいいですか。\nO que a pessoa pede?",
+          "reference": "Mudar o encontro para depois de amanhã",
+          "accepted": [
+            "Mudar o encontro para depois de amanhã"
+          ],
+          "options": [
+            "Adiantar para hoje",
+            "Mudar o lugar",
+            "Mudar o encontro para depois de amanhã",
+            "Cancelar de vez"
+          ],
+          "correctIndex": 2,
+          "explanation": "あさってにかえてもいいですか. きゅうに = de repente. もうしわけないんですが = sinto muito, mas…, e prepara um pedido.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l2-02",
+          "kind": "LISTEN",
+          "context": "Ligação para remarcar um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Situação: Ligação para remarcar um encontro em Kyoto. Ouça. O que mudou?",
+          "reference": "かいぎが三時から四時にかわりました。",
+          "speakText": "かいぎが三時から四時にかわりました。",
+          "accepted": [
+            "O horário da reunião, das 3 para as 4"
+          ],
+          "options": [
+            "A reunião foi cancelada",
+            "A data da reunião",
+            "O local da reunião",
+            "O horário da reunião, das 3 para as 4"
+          ],
+          "correctIndex": 3,
+          "explanation": "三時から四時にかわりました. きゅうに = de repente. もうしわけないんですが = sinto muito, mas…, e prepara um pedido.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l2-03",
+          "kind": "GAP",
+          "context": "Ligação para remarcar um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: が · から · まで · と\nもうしわけないんです____、あさってにかえてもいいですか。",
+          "reference": "もうしわけないんですが、あさってにかえてもいいですか。",
+          "accepted": [
+            "が"
+          ],
+          "explanation": "んですが prepara o pedido com cortesia. きゅうに = de repente. もうしわけないんですが = sinto muito, mas…, e prepara um pedido.",
+          "helpPt": "Introdução educada que prepara um pedido.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l2-04",
+          "kind": "TEXT",
+          "context": "Ligação para remarcar um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nあしたのやくそくですが、きゅうにしごとが入ってしまいました。もうしわけないんですが、あさってにかえてもいいですか。\nCopie o que aconteceu de repente, sem きゅうに.",
+          "reference": "しごとが入ってしまいました",
+          "accepted": [
+            "しごとが入ってしまいました"
+          ],
+          "explanation": "きゅうにしごとが入ってしまいました. きゅうに = de repente. もうしわけないんですが = sinto muito, mas…, e prepara um pedido.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l2-05",
+          "kind": "SPEAK",
+          "context": "Ligação para remarcar um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nあさってにかえてもいいですか。",
+          "reference": "あさってにかえてもいいですか。",
+          "speakText": "あさってにかえてもいいですか。",
+          "accepted": [
+            "あさってにかえてもいいですか。"
+          ],
+          "explanation": "Nova data + にかえてもいいですか pede a remarcação. きゅうに = de repente. もうしわけないんですが = sinto muito, mas…, e prepara um pedido.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u11:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Atrasos, remarcações e avisos",
+        "summary": "Avisar atraso com かもしれません, remarcar com cortesia, entender decisões com ことになりました e recomendações com ように.",
+        "notes": [
+          "〜ことになりました anuncia uma decisão. Forma de dicionário + ことになりました = ficou decidido. 会場 = local do evento."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u11:ja-a2-u11:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u11:ja-a2-u11:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "〜ことになりました anuncia uma decisão. Forma de dicionário + ことになりました = ficou decidido. 会場 = local do evento.",
+            "examples": [
+              [
+                "会場がかわることになりました。",
+                "Aviso de um clube de leitura em Nagoya"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Aviso de um clube de leitura em Nagoya\n会場が市民センターにかわる____になりました。",
+              "options": [
+                "こと",
+                "ほう",
+                "もの",
+                "ため"
+              ],
+              "answer": "こと",
+              "feedback": "会場が市民センターにかわることになりました。\nDecisão anunciada: forma de dicionário + ことになりました. Forma de dicionário + ことになりました = ficou decidido. 会場 = local do evento."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "05fcbfa6e3a12eedf4539acda0084dddd0a6d9947c8cf9bbad71dd95d2510364"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u11-l3-01",
+          "kind": "CHOICE",
+          "context": "Aviso de um clube de leitura em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\n来月から、会場がとしょかんの二階から市民センターにかわることになりました。時間はかわりません。\nO que não muda?",
+          "reference": "O horário",
+          "accepted": [
+            "O horário"
+          ],
+          "options": [
+            "O clube",
+            "O horário",
+            "O local",
+            "O mês de início"
+          ],
+          "correctIndex": 1,
+          "explanation": "時間はかわりません afirma que o horário permanece igual; a mudança anunciada é a do local para o centro comunitário. Forma de dicionário + ことになりました = ficou decidido. 会場 = local do evento.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l3-02",
+          "kind": "LISTEN",
+          "context": "Aviso de um clube de leitura em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Situação: Aviso de um clube de leitura em Nagoya. Ouça. O que aconteceu?",
+          "reference": "らいげつ、おおさかにてんきんすることになりました。",
+          "speakText": "らいげつ、おおさかにてんきんすることになりました。",
+          "accepted": [
+            "Ficou decidido que a pessoa será transferida para Osaka"
+          ],
+          "options": [
+            "A pessoa decidiu tirar férias em Osaka",
+            "Ficou decidido que a pessoa será transferida para Osaka",
+            "A pessoa recusou ir a Osaka",
+            "A pessoa voltou de Osaka"
+          ],
+          "correctIndex": 1,
+          "explanation": "てんきん = transferência; ことになりました = ficou decidido. Forma de dicionário + ことになりました = ficou decidido. 会場 = local do evento.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l3-03",
+          "kind": "GAP",
+          "context": "Aviso de um clube de leitura em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ほう · こと · もの · ため\n会場が市民センターにかわる____になりました。",
+          "reference": "会場が市民センターにかわることになりました。",
+          "accepted": [
+            "こと"
+          ],
+          "explanation": "Decisão anunciada: forma de dicionário + ことになりました. Forma de dicionário + ことになりました = ficou decidido. 会場 = local do evento.",
+          "helpPt": "Decisão tomada: forma de dicionário + … + になりました.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l3-04",
+          "kind": "TEXT",
+          "context": "Aviso de um clube de leitura em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\n来月から、会場がとしょかんの二階から市民センターにかわることになりました。時間はかわりません。\nCopie o novo local.",
+          "reference": "市民センター",
+          "accepted": [
+            "市民センター"
+          ],
+          "explanation": "市民センターにかわることになりました. Forma de dicionário + ことになりました = ficou decidido. 会場 = local do evento.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l3-05",
+          "kind": "SPEAK",
+          "context": "Aviso de um clube de leitura em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n会場がかわることになりました。",
+          "reference": "会場がかわることになりました。",
+          "speakText": "会場がかわることになりました。",
+          "accepted": [
+            "会場がかわることになりました。"
+          ],
+          "explanation": "〜ことになりました anuncia uma decisão. Forma de dicionário + ことになりました = ficou decidido. 会場 = local do evento.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u11:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Atrasos, remarcações e avisos",
+        "summary": "Avisar atraso com かもしれません, remarcar com cortesia, entender decisões com ことになりました e recomendações com ように.",
+        "notes": [
+          "〜ないようにしてください pede cuidado para evitar algo. 〜ないように = para não…; 〜ようにしてください = procure fazer ou não fazer."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u11:ja-a2-u11:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u11:ja-a2-u11:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "〜ないようにしてください pede cuidado para evitar algo. 〜ないように = para não…; 〜ようにしてください = procure fazer ou não fazer.",
+            "examples": [
+              [
+                "水とうをわすれないようにしてください。",
+                "Lembrete de um treinador de futebol infantil"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Lembrete de um treinador de futebol infantil\nおくれない____、八時半までにあつまってください。",
+              "options": [
+                "ように",
+                "ような",
+                "よう",
+                "ようを"
+              ],
+              "answer": "ように",
+              "feedback": "おくれないように、八時半までにあつまってください。\nFinalidade negativa: おくれないように = para não se atrasar. 〜ないように = para não…; 〜ようにしてください = procure fazer ou não fazer."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "3279ae2b4264cef44c06f51e66c118fd3f5a858258a92fd693b50ed53aace300"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u11-l4-01",
+          "kind": "CHOICE",
+          "context": "Lembrete de um treinador de futebol infantil",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nあしたのしあいは九時からです。おくれないように、八時半までにあつまってください。水とうをわすれないようにしてください。\nPor que devem chegar às 8h30?",
+          "reference": "Para não se atrasar para o jogo",
+          "accepted": [
+            "Para não se atrasar para o jogo"
+          ],
+          "options": [
+            "Porque o jogo começa às 8h30",
+            "Para não se atrasar para o jogo",
+            "Para pegar o ônibus",
+            "Para treinar antes"
+          ],
+          "correctIndex": 1,
+          "explanation": "おくれないように、八時半までにあつまってください. 〜ないように = para não…; 〜ようにしてください = procure fazer ou não fazer.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l4-02",
+          "kind": "LISTEN",
+          "context": "Lembrete de um treinador de futebol infantil",
+          "locale": "ja-JP",
+          "prompt": "Situação: Lembrete de um treinador de futebol infantil. Ouça. O que a pessoa recomenda?",
+          "reference": "わすれないように、てちょうにかいてください。",
+          "speakText": "わすれないように、てちょうにかいてください。",
+          "accepted": [
+            "Anotar na agenda para não esquecer"
+          ],
+          "options": [
+            "Comprar uma agenda nova",
+            "Apagar a anotação da agenda",
+            "Anotar na agenda para não esquecer",
+            "Entregar a agenda ao professor"
+          ],
+          "correctIndex": 2,
+          "explanation": "わすれないように expressa a finalidade de não esquecer; てちょうにかいてください pede para anotar na agenda. 〜ないように = para não…; 〜ようにしてください = procure fazer ou não fazer.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l4-03",
+          "kind": "GAP",
+          "context": "Lembrete de um treinador de futebol infantil",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ような · ように · よう · ようを\nおくれない____、八時半までにあつまってください。",
+          "reference": "おくれないように、八時半までにあつまってください。",
+          "accepted": [
+            "ように"
+          ],
+          "explanation": "Finalidade negativa: おくれないように = para não se atrasar. 〜ないように = para não…; 〜ようにしてください = procure fazer ou não fazer.",
+          "helpPt": "Finalidade negativa: para não se atrasar.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l4-04",
+          "kind": "TEXT",
+          "context": "Lembrete de um treinador de futebol infantil",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nあしたのしあいは九時からです。おくれないように、八時半までにあつまってください。水とうをわすれないようにしてください。\nCopie o que não se deve esquecer.",
+          "reference": "水とう",
+          "accepted": [
+            "水とう"
+          ],
+          "explanation": "水とうをわすれないようにしてください. 〜ないように = para não…; 〜ようにしてください = procure fazer ou não fazer.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-l4-05",
+          "kind": "SPEAK",
+          "context": "Lembrete de um treinador de futebol infantil",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n水とうをわすれないようにしてください。",
+          "reference": "水とうをわすれないようにしてください。",
+          "speakText": "水とうをわすれないようにしてください。",
+          "accepted": [
+            "水とうをわすれないようにしてください。"
+          ],
+          "explanation": "〜ないようにしてください pede cuidado para evitar algo. 〜ないように = para não…; 〜ようにしてください = procure fazer ou não fazer.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u11:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A2:ja-a2-u11:ja-a2-u11:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "35b8d418f9fe40e45e545c2e62536d554207030e44ba450eeee4fab425cb5e81"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u11-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem em um grupo de amigos sobre um piquenique",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nあしたのピクニックですが、天気よほうによると、ごごから雨がふるかもしれないそうです。それで、場所をこうえんからユミさんの家にかえることになりました。じかんはそのままで、十一時にあつまりましょう。\nPor que o local mudou?",
+          "reference": "Porque talvez chova à tarde",
+          "accepted": [
+            "Porque talvez chova à tarde"
+          ],
+          "options": [
+            "Porque talvez chova à tarde",
+            "Porque o parque fechou",
+            "Porque Yumi pediu",
+            "Porque o horário mudou"
+          ],
+          "correctIndex": 0,
+          "explanation": "ごごから雨がふるかもしれないそうです。それで…. 〜によると〜そうです = segundo…, dizem que. それで = por isso. そのまま = como está. 場所 se lê ばしょ e significa lugar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem em um grupo de amigos sobre um piquenique",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mensagem em um grupo de amigos sobre um piquenique. Ouça. O que a pessoa informa?",
+          "reference": "ニュースによると、でんしゃがとまっているそうです。",
+          "speakText": "ニュースによると、でんしゃがとまっているそうです。",
+          "accepted": [
+            "Que, segundo o noticiário, os trens estão parados"
+          ],
+          "options": [
+            "Que viu os trens pararem",
+            "Que, segundo o noticiário, os trens estão parados",
+            "Que vai pegar o trem",
+            "Que os trens vão voltar"
+          ],
+          "correctIndex": 1,
+          "explanation": "〜によると〜そうです = segundo…, dizem que. 〜によると〜そうです = segundo…, dizem que. それで = por isso. そのまま = como está. 場所 se lê ばしょ e significa lugar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem em um grupo de amigos sobre um piquenique",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: が · を · で · に\n天気よほう____よると、雨がふるかもしれないそうです。",
+          "reference": "天気よほうによると、雨がふるかもしれないそうです。",
+          "accepted": [
+            "に"
+          ],
+          "explanation": "Fonte da informação: 〜によると. 〜によると〜そうです = segundo…, dizem que. それで = por isso. そのまま = como está. 場所 se lê ばしょ e significa lugar.",
+          "helpPt": "Fonte da informação: … + よると.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem em um grupo de amigos sobre um piquenique",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nあしたのピクニックですが、天気よほうによると、ごごから雨がふるかもしれないそうです。それで、場所をこうえんからユミさんの家にかえることになりました。じかんはそのままで、十一時にあつまりましょう。\nCopie o novo local do piquenique.",
+          "reference": "ユミさんの家",
+          "accepted": [
+            "ユミさんの家"
+          ],
+          "explanation": "ユミさんの家にかえることになりました. 〜によると〜そうです = segundo…, dizem que. それで = por isso. そのまま = como está. 場所 se lê ばしょ e significa lugar.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u11-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem em um grupo de amigos sobre um piquenique",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n十一時にあつまりましょう。",
+          "reference": "十一時にあつまりましょう。",
+          "speakText": "十一時にあつまりましょう。",
+          "accepted": [
+            "十一時にあつまりましょう。"
+          ],
+          "explanation": "Hora + にあつまりましょう marca o encontro. 〜によると〜そうです = segundo…, dizem que. それで = por isso. そのまま = como está. 場所 se lê ばしょ e significa lugar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Atrasos, remarcações e avisos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

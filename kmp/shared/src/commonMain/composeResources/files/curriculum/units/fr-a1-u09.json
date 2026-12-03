@@ -1,0 +1,1025 @@
+{
+  "id": "fr-a1-u09",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Cidade e direções",
+  "objective": "Perguntar onde ficam lugares, entender e dar direções com o imperativo e usar à e de com artigos.",
+  "description": "Perguntar onde ficam lugares, entender e dar direções com o imperativo e usar à e de com artigos.\nOù est… ? / il y a … près d'ici ? Localização: à côté de, en face de, près de, loin de (de + le = du). Imperativo: prenez, tournez, continuez (vous); prends, tourne (tu). Destino: au marché, à la piscine, à l'hôpital, aux Halles. Ruas e lugares são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u09"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u09:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cidade e direções",
+        "summary": "Perguntar onde ficam lugares, entender e dar direções com o imperativo e usar à e de com artigos.",
+        "notes": [
+          "Excusez-moi abre a pergunta com educação; où est… ? = onde fica…? Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u09:fr-a1-u09:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u09:fr-a1-u09:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Excusez-moi abre a pergunta com educação; où est… ? = onde fica…? Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc.",
+            "examples": [
+              [
+                "Excusez-moi, où est la gare, s'il vous plaît ?",
+                "Turista na praça"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Turista na praça\nLa banque est en face ____ cinéma.",
+              "options": [
+                "du",
+                "au",
+                "des",
+                "de la"
+              ],
+              "answer": "du",
+              "feedback": "La banque est en face du cinéma.\nEn face de + le cinéma = en face du cinéma: de + le vira du. Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ed579d9495ed79eb0c12c64b9d651bc86c847dba8900200968183e713f62a827"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u09-l1-01",
+          "kind": "CHOICE",
+          "context": "Turista na praça",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nExcusez-moi, où est la poste ? — C'est tout près : à côté de la pharmacie, en face du parc.\nOnde fica o correio?",
+          "reference": "Ao lado da farmácia",
+          "accepted": [
+            "Ao lado da farmácia"
+          ],
+          "options": [
+            "Ao lado da farmácia",
+            "Dentro do parque",
+            "Longe do centro",
+            "Atrás do parque"
+          ],
+          "correctIndex": 0,
+          "explanation": "À côté de la pharmacie = ao lado da farmácia; en face du parc = em frente ao parque. Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l1-02",
+          "kind": "LISTEN",
+          "context": "Turista na praça",
+          "locale": "fr-FR",
+          "prompt": "Situação: Turista na praça. Ouça. O que a pessoa procura?",
+          "reference": "Il y a une boulangerie près d'ici ?",
+          "speakText": "Il y a une boulangerie près d'ici ?",
+          "accepted": [
+            "Uma padaria perto dali."
+          ],
+          "options": [
+            "Uma farmácia aberta.",
+            "O ponto de ônibus.",
+            "Uma padaria perto dali.",
+            "Um banco no centro."
+          ],
+          "correctIndex": 2,
+          "explanation": "Il y a … près d'ici ? = há … perto daqui? Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l1-03",
+          "kind": "GAP",
+          "context": "Turista na praça",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: au · des · de la · du\nLa banque est en face ____ cinéma.",
+          "reference": "La banque est en face du cinéma.",
+          "accepted": [
+            "du"
+          ],
+          "explanation": "En face de + le cinéma = en face du cinéma: de + le vira du. Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l1-04",
+          "kind": "TEXT",
+          "context": "Turista na praça",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nExcusez-moi, où est la poste ? — C'est tout près : à côté de la pharmacie, en face du parc.\nCopie a expressão que significa muito perto.",
+          "reference": "tout près",
+          "accepted": [
+            "tout près"
+          ],
+          "explanation": "C'est tout près = é bem perto; tout reforça près. Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l1-05",
+          "kind": "SPEAK",
+          "context": "Turista na praça",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nExcusez-moi, où est la gare, s'il vous plaît ?",
+          "reference": "Excusez-moi, où est la gare, s'il vous plaît ?",
+          "speakText": "Excusez-moi, où est la gare, s'il vous plaît ?",
+          "accepted": [
+            "Excusez-moi, où est la gare, s'il vous plaît ?",
+            "Excusez-moi, où est la gare, s'il vous plaît?",
+            "Excusez-moi où est la gare s'il vous plaît?"
+          ],
+          "explanation": "Excusez-moi abre a pergunta com educação; où est… ? = onde fica…? Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u09:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cidade e direções",
+        "summary": "Perguntar onde ficam lugares, entender e dar direções com o imperativo e usar à e de com artigos.",
+        "notes": [
+          "Imperativo com vous: traversez, tournez, sem sujeito. O imperativo dá instruções sem sujeito: prenez, tournez, continuez (vous). À gauche, à droite, tout droit = em frente."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u09:fr-a1-u09:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u09:fr-a1-u09:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Imperativo com vous: traversez, tournez, sem sujeito. O imperativo dá instruções sem sujeito: prenez, tournez, continuez (vous). À gauche, à droite, tout droit = em frente.",
+            "examples": [
+              [
+                "Traversez la place et tournez à gauche.",
+                "Rota até o museu"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Rota até o museu\nPour aller à la gare, ____ tout droit pendant cinq minutes.",
+              "options": [
+                "continuez",
+                "prenez",
+                "tournez",
+                "traversez"
+              ],
+              "answer": "continuez",
+              "feedback": "Pour aller à la gare, continuez tout droit pendant cinq minutes.\nTout droit (em frente) combina com continuez; tourner pede à gauche ou à droite e prendre pede um objeto, como la rue. O imperativo dá instruções sem sujeito: prenez, tournez, continuez (vous). À gauche, à droite, tout droit = em frente."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "75a4e212c22c9002bab0e5b8f4e4e33fe7d260b3f55a7a2872810f14170c173f"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u09-l2-01",
+          "kind": "CHOICE",
+          "context": "Rota até o museu",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nPrenez la deuxième rue à gauche, puis continuez tout droit. Le musée est au bout de la rue.\nQual rua a pessoa deve pegar?",
+          "reference": "A segunda à esquerda",
+          "accepted": [
+            "A segunda à esquerda"
+          ],
+          "options": [
+            "A segunda à direita",
+            "A primeira à esquerda",
+            "A primeira à direita",
+            "A segunda à esquerda"
+          ],
+          "correctIndex": 3,
+          "explanation": "La deuxième rue à gauche = a segunda rua à esquerda. O imperativo dá instruções sem sujeito: prenez, tournez, continuez (vous). À gauche, à droite, tout droit = em frente.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l2-02",
+          "kind": "LISTEN",
+          "context": "Rota até o museu",
+          "locale": "fr-FR",
+          "prompt": "Situação: Rota até o museu. Ouça. O que se deve fazer depois da ponte?",
+          "reference": "Tournez à droite après le pont.",
+          "speakText": "Tournez à droite après le pont.",
+          "accepted": [
+            "Virar à direita."
+          ],
+          "options": [
+            "Virar à direita.",
+            "Virar à esquerda.",
+            "Seguir em frente.",
+            "Atravessar a ponte."
+          ],
+          "correctIndex": 0,
+          "explanation": "Tournez à droite = vire à direita; après le pont = depois da ponte. O imperativo dá instruções sem sujeito: prenez, tournez, continuez (vous). À gauche, à droite, tout droit = em frente.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l2-03",
+          "kind": "GAP",
+          "context": "Rota até o museu",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: prenez · tournez · continuez · traversez\nPour aller à la gare, ____ tout droit pendant cinq minutes.",
+          "reference": "Pour aller à la gare, continuez tout droit pendant cinq minutes.",
+          "accepted": [
+            "continuez"
+          ],
+          "explanation": "Tout droit (em frente) combina com continuez; tourner pede à gauche ou à droite e prendre pede um objeto, como la rue. O imperativo dá instruções sem sujeito: prenez, tournez, continuez (vous). À gauche, à droite, tout droit = em frente.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l2-04",
+          "kind": "TEXT",
+          "context": "Rota até o museu",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nPrenez la deuxième rue à gauche, puis continuez tout droit. Le musée est au bout de la rue.\nOnde fica o museu? Copie a expressão.",
+          "reference": "au bout de la rue",
+          "accepted": [
+            "au bout de la rue"
+          ],
+          "explanation": "Au bout de la rue = no fim da rua. O imperativo dá instruções sem sujeito: prenez, tournez, continuez (vous). À gauche, à droite, tout droit = em frente.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l2-05",
+          "kind": "SPEAK",
+          "context": "Rota até o museu",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nTraversez la place et tournez à gauche.",
+          "reference": "Traversez la place et tournez à gauche.",
+          "speakText": "Traversez la place et tournez à gauche.",
+          "accepted": [
+            "Traversez la place et tournez à gauche."
+          ],
+          "explanation": "Imperativo com vous: traversez, tournez, sem sujeito. O imperativo dá instruções sem sujeito: prenez, tournez, continuez (vous). À gauche, à droite, tout droit = em frente.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u09:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cidade e direções",
+        "summary": "Perguntar onde ficam lugares, entender e dar direções com o imperativo e usar à e de com artigos.",
+        "notes": [
+          "À la (feminino) e au (à + le, masculino). À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u09:fr-a1-u09:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u09:fr-a1-u09:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "À la (feminino) e au (à + le, masculino). À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché.",
+            "examples": [
+              [
+                "Je vais à la boulangerie et au parc.",
+                "Planos de sábado na cidade"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Planos de sábado na cidade\nCe soir, nous allons ____ cinéma.",
+              "options": [
+                "au",
+                "à l'",
+                "aux",
+                "à la"
+              ],
+              "answer": "au",
+              "feedback": "Ce soir, nous allons au cinéma.\nCinéma é masculino e começa por consoante: à + le = au. À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "dc02594cd52bfd60b28e96e05a64b7ac5c23f998ea8c8dc25334ee47a4b7e276"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u09-l3-01",
+          "kind": "CHOICE",
+          "context": "Planos de sábado na cidade",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nSamedi, je vais au marché le matin, à la piscine l'après-midi et aux Halles le soir avec des amis.\nAonde a pessoa vai à tarde?",
+          "reference": "À piscina",
+          "accepted": [
+            "À piscina"
+          ],
+          "options": [
+            "À piscina",
+            "Ao cinema",
+            "Ao parque",
+            "Ao mercado"
+          ],
+          "correctIndex": 0,
+          "explanation": "À la piscine l'après-midi = à piscina, à tarde. À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l3-02",
+          "kind": "LISTEN",
+          "context": "Planos de sábado na cidade",
+          "locale": "fr-FR",
+          "prompt": "Situação: Planos de sábado na cidade. Ouça. Aonde a pessoa vai?",
+          "reference": "Je vais à l'hôpital voir ma tante.",
+          "speakText": "Je vais à l'hôpital voir ma tante.",
+          "accepted": [
+            "Ao hospital."
+          ],
+          "options": [
+            "Ao hotel.",
+            "Ao hospital.",
+            "À casa da tia.",
+            "À escola."
+          ],
+          "correctIndex": 1,
+          "explanation": "À l'hôpital = ao hospital; ela vai visitar a tia lá. À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l3-03",
+          "kind": "GAP",
+          "context": "Planos de sábado na cidade",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: à l' · aux · à la · au\nCe soir, nous allons ____ cinéma.",
+          "reference": "Ce soir, nous allons au cinéma.",
+          "accepted": [
+            "au"
+          ],
+          "explanation": "Cinéma é masculino e começa por consoante: à + le = au. À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l3-04",
+          "kind": "TEXT",
+          "context": "Planos de sábado na cidade",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nSamedi, je vais au marché le matin, à la piscine l'après-midi et aux Halles le soir avec des amis.\nAonde a pessoa vai de manhã? Copie com a preposição.",
+          "reference": "au marché",
+          "accepted": [
+            "au marché"
+          ],
+          "explanation": "Au marché = ao mercado; au = à + le. À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l3-05",
+          "kind": "SPEAK",
+          "context": "Planos de sábado na cidade",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe vais à la boulangerie et au parc.",
+          "reference": "Je vais à la boulangerie et au parc.",
+          "speakText": "Je vais à la boulangerie et au parc.",
+          "accepted": [
+            "Je vais à la boulangerie et au parc."
+          ],
+          "explanation": "À la (feminino) e au (à + le, masculino). À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u09:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cidade e direções",
+        "summary": "Perguntar onde ficam lugares, entender e dar direções com o imperativo e usar à e de com artigos.",
+        "notes": [
+          "Pergunta curta e útil: é longe daqui? Distância: être à + tempo ou medida (à dix minutes, à 500 mètres); à pied = a pé; loin e près = longe e perto."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u09:fr-a1-u09:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u09:fr-a1-u09:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Pergunta curta e útil: é longe daqui? Distância: être à + tempo ou medida (à dix minutes, à 500 mètres); à pied = a pé; loin e près = longe e perto.",
+            "examples": [
+              [
+                "C'est loin d'ici ?",
+                "Recepção do albergue"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Recepção do albergue\nLe supermarché n'est pas ____ : il est à deux minutes.",
+              "options": [
+                "loin",
+                "près",
+                "grand",
+                "ouvert"
+              ],
+              "answer": "loin",
+              "feedback": "Le supermarché n'est pas loin : il est à deux minutes.\nÀ deux minutes mostra que é perto, então a negação é n'est pas loin. Distância: être à + tempo ou medida (à dix minutes, à 500 mètres); à pied = a pé; loin e près = longe e perto."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d8e5f00dba4f1517af506b6c6df092f8bca23b9faf0b656b90eb63709e000288"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u09-l4-01",
+          "kind": "CHOICE",
+          "context": "Recepção do albergue",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLe centre-ville est à dix minutes à pied. Le stade est loin : prenez plutôt le tram.\nO que a recepcionista recomenda para ir ao estádio?",
+          "reference": "Pegar o bonde",
+          "accepted": [
+            "Pegar o bonde"
+          ],
+          "options": [
+            "Pegar um táxi",
+            "Pegar o bonde",
+            "Ir a pé",
+            "Ir de bicicleta"
+          ],
+          "correctIndex": 1,
+          "explanation": "Le stade est loin : prenez plutôt le tram = o estádio é longe; melhor pegar o bonde. Distância: être à + tempo ou medida (à dix minutes, à 500 mètres); à pied = a pé; loin e près = longe e perto.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l4-02",
+          "kind": "LISTEN",
+          "context": "Recepção do albergue",
+          "locale": "fr-FR",
+          "prompt": "Situação: Recepção do albergue. Ouça. A que distância fica a praia?",
+          "reference": "La plage est à cinq cents mètres de l'hôtel.",
+          "speakText": "La plage est à cinq cents mètres de l'hôtel.",
+          "accepted": [
+            "A 500 metros."
+          ],
+          "options": [
+            "A 50 metros.",
+            "A 15 minutos.",
+            "A 500 metros.",
+            "A 5 quilômetros."
+          ],
+          "correctIndex": 2,
+          "explanation": "Cinq cents mètres = 500 metros; être à + distância. Distância: être à + tempo ou medida (à dix minutes, à 500 mètres); à pied = a pé; loin e près = longe e perto.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l4-03",
+          "kind": "GAP",
+          "context": "Recepção do albergue",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: près · grand · ouvert · loin\nLe supermarché n'est pas ____ : il est à deux minutes.",
+          "reference": "Le supermarché n'est pas loin : il est à deux minutes.",
+          "accepted": [
+            "loin"
+          ],
+          "explanation": "À deux minutes mostra que é perto, então a negação é n'est pas loin. Distância: être à + tempo ou medida (à dix minutes, à 500 mètres); à pied = a pé; loin e près = longe e perto.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l4-04",
+          "kind": "TEXT",
+          "context": "Recepção do albergue",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLe centre-ville est à dix minutes à pied. Le stade est loin : prenez plutôt le tram.\nQuanto tempo leva a pé até o centro? Copie em francês.",
+          "reference": "dix minutes",
+          "accepted": [
+            "dix minutes"
+          ],
+          "explanation": "À dix minutes à pied = a dez minutos a pé. Distância: être à + tempo ou medida (à dix minutes, à 500 mètres); à pied = a pé; loin e près = longe e perto.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-l4-05",
+          "kind": "SPEAK",
+          "context": "Recepção do albergue",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nC'est loin d'ici ?",
+          "reference": "C'est loin d'ici ?",
+          "speakText": "C'est loin d'ici ?",
+          "accepted": [
+            "C'est loin d'ici ?",
+            "C'est loin d'ici?"
+          ],
+          "explanation": "Pergunta curta e útil: é longe daqui? Distância: être à + tempo ou medida (à dix minutes, à 500 mètres); à pied = a pé; loin e près = longe e perto.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u09:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u09:fr-a1-u09:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u09:fr-a1-u09:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Excusez-moi abre a pergunta com educação; où est… ? = onde fica…? Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc.",
+            "examples": [
+              [
+                "Excusez-moi, où est la gare, s'il vous plaît ?",
+                "Turista na praça"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Turista na praça\nLa banque est en face ____ cinéma.",
+              "options": [
+                "du",
+                "au",
+                "des",
+                "de la"
+              ],
+              "answer": "du",
+              "feedback": "La banque est en face du cinéma.\nEn face de + le cinéma = en face du cinéma: de + le vira du. Para localizar: à côté de, en face de, près de, loin de. De + le = du e de + les = des: en face du parc."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A1:fr-a1-u09:fr-a1-u09:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "À la (feminino) e au (à + le, masculino). À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché.",
+            "examples": [
+              [
+                "Je vais à la boulangerie et au parc.",
+                "Planos de sábado na cidade"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Planos de sábado na cidade\nCe soir, nous allons ____ cinéma.",
+              "options": [
+                "au",
+                "à l'",
+                "aux",
+                "à la"
+              ],
+              "answer": "au",
+              "feedback": "Ce soir, nous allons au cinéma.\nCinéma é masculino e começa por consoante: à + le = au. À + le = au e à + les = aux; à la e à l' não mudam. Aller à indica o destino: je vais au marché."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "24e09888a6cd8c7b9d9a00901c74f1e9ddefe4f7fe7f57a17e080b111019553f"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u09-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem com o caminho para a festa",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nDescends du bus place Victor-Hugo, traverse le pont et prends la première rue à droite. J'habite au numéro 8, en face de l'école.\nEm frente a que fica a casa?",
+          "reference": "À escola",
+          "accepted": [
+            "À escola"
+          ],
+          "options": [
+            "Ao ponto de ônibus",
+            "À praça",
+            "À escola",
+            "À ponte"
+          ],
+          "correctIndex": 2,
+          "explanation": "En face de l'école = em frente à escola. Retomada: imperativo com tu (traverse, prends) e com vous (prenez), preposições de lugar e à droite, à gauche, tout droit.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem com o caminho para a festa",
+          "locale": "fr-FR",
+          "prompt": "Situação: Mensagem com o caminho para a festa. Ouça. Até onde a pessoa deve seguir em frente?",
+          "reference": "Va tout droit jusqu'au feu rouge.",
+          "speakText": "Va tout droit jusqu'au feu rouge.",
+          "accepted": [
+            "Até o semáforo."
+          ],
+          "options": [
+            "Até a praça.",
+            "Até a escola.",
+            "Até o semáforo.",
+            "Até a ponte."
+          ],
+          "correctIndex": 2,
+          "explanation": "Jusqu'au feu rouge = até o semáforo; va é o imperativo de aller com tu. Retomada: imperativo com tu (traverse, prends) e com vous (prenez), preposições de lugar e à droite, à gauche, tout droit.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem com o caminho para a festa",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: droit · droite · côté · devant\nAprès le pont, prends la première rue à ____.",
+          "reference": "Après le pont, prends la première rue à droite.",
+          "accepted": [
+            "droite"
+          ],
+          "explanation": "À droite = à direita. Tout droit (em frente) não leva à; devant e côté não completam a direção. Retomada: imperativo com tu (traverse, prends) e com vous (prenez), preposições de lugar e à droite, à gauche, tout droit.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem com o caminho para a festa",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDescends du bus place Victor-Hugo, traverse le pont et prends la première rue à droite. J'habite au numéro 8, en face de l'école.\nEm que número a pessoa mora? Copie em francês.",
+          "reference": "au numéro 8",
+          "accepted": [
+            "au numéro 8",
+            "numéro 8"
+          ],
+          "explanation": "J'habite au numéro 8 = moro no número 8. Retomada: imperativo com tu (traverse, prends) e com vous (prenez), preposições de lugar e à droite, à gauche, tout droit.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u09-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem com o caminho para a festa",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nTraverse le pont et prends la première rue à droite.",
+          "reference": "Traverse le pont et prends la première rue à droite.",
+          "speakText": "Traverse le pont et prends la première rue à droite.",
+          "accepted": [
+            "Traverse le pont et prends la première rue à droite."
+          ],
+          "explanation": "Imperativo com tu: traverse (sem -s nos verbos em -er) e prends. Retomada: imperativo com tu (traverse, prends) e com vous (prenez), preposições de lugar e à droite, à gauche, tout droit.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "id": "en-a2-06",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A2",
+  "title": "Distinguir regras e sugestões",
+  "objective": "Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+  "description": "Reconhecer obrigação e conselho em situações cotidianas previsíveis.\nHave to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Information exchange'; páginas impressas 78–79; descritor-alvo: bloco inferior da faixa A2, imediatamente acima da faixa A1; primeiro descritor desse bloco, excluindo a subfaixa A2+; associação editorial: Reconhecer obrigação e conselho em situações cotidianas previsíveis."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: MODALITY / Have (got) to; Should. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Dê em inglês uma regra, um conselho e algo que não é necessário para uma atividade familiar.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "We have to bring a ticket. We should arrive early. We don't have to bring food because there is a café.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "en-GB"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a2-06:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Distinguir regras e sugestões",
+        "summary": "Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+        "notes": [
+          "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-06:en-a2-06:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-06:en-a2-06:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+            "examples": [
+              [
+                "You should take a coat. It is cold outside.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'don't have to' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nYou ____ work late today. The office closes early.",
+              "options": [
+                "don't have to",
+                "should",
+                "have to",
+                "must"
+              ],
+              "answer": "don't have to",
+              "feedback": "You don't have to work late today. The office closes early.\nHave to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "36144c81afeca58567c1e0b4347fc72fbe684cc79199dbda14c0a7899977fc6d"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Qual item a pessoa recomenda? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nYou should take a coat. It is cold outside.\nQual item a pessoa recomenda?",
+          "reference": "a coat",
+          "accepted": [
+            "a coat"
+          ],
+          "options": [
+            "a short survey",
+            "a coat",
+            "work late",
+            "our notebooks"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-06:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que os alunos precisam trazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. O que os alunos precisam trazer?",
+          "reference": "We have to bring our notebooks to the lesson. It is a class rule.",
+          "speakText": "We have to bring our notebooks to the lesson. It is a class rule.",
+          "accepted": [
+            "our notebooks"
+          ],
+          "options": [
+            "our notebooks",
+            "read",
+            "rubbish",
+            "a coat"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-06:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Complete a lacuna com a expressão 'don't have to' do banco. Observe como ela funciona na frase. Banco: should · have to · don't have to · must · shouldn't\nYou ____ work late today. The office closes early.",
+          "reference": "You don't have to work late today. The office closes early.",
+          "accepted": [
+            "don't have to"
+          ],
+          "id": "course:en-a2-06:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que o passageiro deve mostrar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nYou must show your ticket before you get on this train.\nO que o passageiro deve mostrar?",
+          "reference": "your ticket",
+          "accepted": [
+            "your ticket"
+          ],
+          "id": "course:en-a2-06:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Repita a frase em inglês.\nYou should take a coat. It is cold outside.",
+          "reference": "You should take a coat. It is cold outside.",
+          "speakText": "You should take a coat. It is cold outside.",
+          "accepted": [
+            "You should take a coat. It is cold outside."
+          ],
+          "id": "course:en-a2-06:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-06:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Distinguir regras e sugestões",
+        "summary": "Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+        "notes": [
+          "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-06:en-a2-06:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-06:en-a2-06:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+            "examples": [
+              [
+                "We have to bring our notebooks to the lesson. It is a class rule.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'must' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nYou ____ show your ticket before you get on this train.",
+              "options": [
+                "must",
+                "should",
+                "have to",
+                "don't have to"
+              ],
+              "answer": "must",
+              "feedback": "You must show your ticket before you get on this train.\nHave to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "95031f6d61ca2d20dc8ee1cb7684bd8e54ca4845d56c102ae4a2a7dbe40353c7"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que os alunos precisam trazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe have to bring our notebooks to the lesson. It is a class rule.\nO que os alunos precisam trazer?",
+          "reference": "our notebooks",
+          "accepted": [
+            "our notebooks"
+          ],
+          "options": [
+            "read",
+            "rubbish",
+            "a coat",
+            "our notebooks"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-06:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que não é necessário hoje? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. O que não é necessário hoje?",
+          "reference": "You don't have to work late today. The office closes early.",
+          "speakText": "You don't have to work late today. The office closes early.",
+          "accepted": [
+            "work late"
+          ],
+          "options": [
+            "the art museum",
+            "work late",
+            "nationality",
+            "a coat"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-06:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Complete a lacuna com a expressão 'must' do banco. Observe como ela funciona na frase. Banco: should · have to · don't have to · must · shouldn't\nYou ____ show your ticket before you get on this train.",
+          "reference": "You must show your ticket before you get on this train.",
+          "accepted": [
+            "must"
+          ],
+          "id": "course:en-a2-06:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Qual item a pessoa recomenda? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nYou should take a coat. It is cold outside.\nQual item a pessoa recomenda?",
+          "reference": "a coat",
+          "accepted": [
+            "a coat"
+          ],
+          "id": "course:en-a2-06:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Repita a frase em inglês.\nWe have to bring our notebooks to the lesson. It is a class rule.",
+          "reference": "We have to bring our notebooks to the lesson. It is a class rule.",
+          "speakText": "We have to bring our notebooks to the lesson. It is a class rule.",
+          "accepted": [
+            "We have to bring our notebooks to the lesson. It is a class rule."
+          ],
+          "id": "course:en-a2-06:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-06:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Distinguir regras e sugestões",
+        "summary": "Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+        "notes": [
+          "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-06:en-a2-06:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-06:en-a2-06:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+            "examples": [
+              [
+                "You don't have to work late today. The office closes early.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'should' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nYou ____ take a coat. It is cold outside.",
+              "options": [
+                "should",
+                "have to",
+                "don't have to",
+                "must"
+              ],
+              "answer": "should",
+              "feedback": "You should take a coat. It is cold outside.\nHave to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "845b63a5ef430210757a367abb2a8c80c2753f56548ec4d5e5d3d29f98d10fba"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que não é necessário hoje? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nYou don't have to work late today. The office closes early.\nO que não é necessário hoje?",
+          "reference": "work late",
+          "accepted": [
+            "work late"
+          ],
+          "options": [
+            "the art museum",
+            "nationality",
+            "a coat",
+            "work late"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-06:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que o passageiro deve mostrar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. O que o passageiro deve mostrar?",
+          "reference": "You must show your ticket before you get on this train.",
+          "speakText": "You must show your ticket before you get on this train.",
+          "accepted": [
+            "your ticket"
+          ],
+          "options": [
+            "your ticket",
+            "collect",
+            "buy",
+            "the receipt"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-06:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Complete a lacuna com a expressão 'should' do banco. Observe como ela funciona na frase. Banco: should · have to · don't have to · must · shouldn't\nYou ____ take a coat. It is cold outside.",
+          "reference": "You should take a coat. It is cold outside.",
+          "accepted": [
+            "should"
+          ],
+          "id": "course:en-a2-06:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que os alunos precisam trazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe have to bring our notebooks to the lesson. It is a class rule.\nO que os alunos precisam trazer?",
+          "reference": "our notebooks",
+          "accepted": [
+            "our notebooks"
+          ],
+          "id": "course:en-a2-06:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Repita a frase em inglês.\nYou don't have to work late today. The office closes early.",
+          "reference": "You don't have to work late today. The office closes early.",
+          "speakText": "You don't have to work late today. The office closes early.",
+          "accepted": [
+            "You don't have to work late today. The office closes early."
+          ],
+          "id": "course:en-a2-06:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-06:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Distinguir regras e sugestões",
+        "summary": "Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+        "notes": [
+          "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-06:en-a2-06:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-06:en-a2-06:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+            "examples": [
+              [
+                "You must show your ticket before you get on this train.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'have to' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nWe ____ bring our notebooks to the lesson. It is a class rule.",
+              "options": [
+                "have to",
+                "should",
+                "don't have to",
+                "must"
+              ],
+              "answer": "have to",
+              "feedback": "We have to bring our notebooks to the lesson. It is a class rule.\nHave to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9160ebb8e9a9d2584520d322b8039e814beaca08daec832999f831cbcc8ee3fb"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que o passageiro deve mostrar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nYou must show your ticket before you get on this train.\nO que o passageiro deve mostrar?",
+          "reference": "your ticket",
+          "accepted": [
+            "your ticket"
+          ],
+          "options": [
+            "collect",
+            "buy",
+            "the receipt",
+            "your ticket"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-06:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Qual item a pessoa recomenda? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Qual item a pessoa recomenda?",
+          "reference": "You should take a coat. It is cold outside.",
+          "speakText": "You should take a coat. It is cold outside.",
+          "accepted": [
+            "a coat"
+          ],
+          "options": [
+            "a coat",
+            "a short survey",
+            "work late",
+            "our notebooks"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-06:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Complete a lacuna com a expressão 'have to' do banco. Observe como ela funciona na frase. Banco: should · have to · don't have to · must · shouldn't\nWe ____ bring our notebooks to the lesson. It is a class rule.",
+          "reference": "We have to bring our notebooks to the lesson. It is a class rule.",
+          "accepted": [
+            "have to"
+          ],
+          "id": "course:en-a2-06:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que não é necessário hoje? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nYou don't have to work late today. The office closes early.\nO que não é necessário hoje?",
+          "reference": "work late",
+          "accepted": [
+            "work late"
+          ],
+          "id": "course:en-a2-06:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Repita a frase em inglês.\nYou must show your ticket before you get on this train.",
+          "reference": "You must show your ticket before you get on this train.",
+          "speakText": "You must show your ticket before you get on this train.",
+          "accepted": [
+            "You must show your ticket before you get on this train."
+          ],
+          "id": "course:en-a2-06:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-06:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A2:en-a2-06:en-a2-06:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "6130882fdcf545a54fd25f895b32604d8edb1d9967e4a2021550e4e9ee058119"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que as pessoas devem evitar deixar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe shouldn't leave rubbish in the park. Let's use the bins.\nO que as pessoas devem evitar deixar?",
+          "reference": "rubbish",
+          "accepted": [
+            "rubbish"
+          ],
+          "options": [
+            "their grandparents",
+            "rubbish",
+            "doing the same work twice",
+            "my bag"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-06:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que as pessoas devem evitar deixar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. O que as pessoas devem evitar deixar?",
+          "reference": "We shouldn't leave rubbish in the park. Let's use the bins.",
+          "speakText": "We shouldn't leave rubbish in the park. Let's use the bins.",
+          "accepted": [
+            "rubbish"
+          ],
+          "options": [
+            "their grandparents",
+            "rubbish",
+            "doing the same work twice",
+            "my bag"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-06:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Complete a lacuna com a expressão 'shouldn't' do banco. Observe como ela funciona na frase. Banco: should · have to · don't have to · must · shouldn't\nWe ____ leave rubbish in the park. Let's use the bins.",
+          "reference": "We shouldn't leave rubbish in the park. Let's use the bins.",
+          "accepted": [
+            "shouldn't"
+          ],
+          "id": "course:en-a2-06:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "O que as pessoas devem evitar deixar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe shouldn't leave rubbish in the park. Let's use the bins.\nO que as pessoas devem evitar deixar?",
+          "reference": "rubbish",
+          "accepted": [
+            "rubbish"
+          ],
+          "id": "course:en-a2-06:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.\nObjetivo: Reconhecer obrigação e conselho em situações cotidianas previsíveis.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Have to indica uma obrigação no contexto. Should apresenta conselho. Don't have to indica falta de necessidade; não é proibição.",
+          "prompt": "Repita a frase em inglês.\nWe shouldn't leave rubbish in the park. Let's use the bins.",
+          "reference": "We shouldn't leave rubbish in the park. Let's use the bins.",
+          "speakText": "We shouldn't leave rubbish in the park. Let's use the bins.",
+          "accepted": [
+            "We shouldn't leave rubbish in the park. Let's use the bins."
+          ],
+          "id": "course:en-a2-06:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Distinguir regras e sugestões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

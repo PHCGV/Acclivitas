@@ -1,0 +1,1084 @@
+{
+  "id": "de-b1-u14",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B1",
+  "title": "Resumir o essencial de um texto",
+  "objective": "Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.",
+  "description": "Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.\nEs geht um + acusativo apresenta o tema; im Text wird beschrieben introduz o conteúdo. Kurz gesagt e zusammenfassend sinalizam síntese. Um resumo mantém a ideia central e as relações de causa ou contraste, sem acrescentar opinião nem conclusões que o texto não sustenta.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b1-u14"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b1-u14:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Resumir o essencial de um texto",
+        "summary": "Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.",
+        "notes": [
+          "O modelo apresenta o tema do texto. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u14:de-b1-u14:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo apresenta o tema do texto. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo.",
+            "examples": [
+              [
+                "Es geht um die Sperrung der Brücke über den Kanal.",
+                "Notícia fictícia sobre uma ponte de pedestres"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Notícia fictícia sobre uma ponte de pedestres\nEs geht um ____ Sperrung der Fußgängerbrücke.",
+              "options": [
+                "die",
+                "den",
+                "der",
+                "dem"
+              ],
+              "answer": "die",
+              "feedback": "Es geht um die Sperrung der Fußgängerbrücke.\nUm pede acusativo; Sperrung é feminino. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo apresenta o tema do texto. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo.",
+            "examples": [
+              [
+                "Es geht um die Sperrung der Brücke über den Kanal.",
+                "Notícia fictícia sobre uma ponte de pedestres"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5fa913d8f23687350ebcdceb6a38919c2f02338d85358c398b4ad85b0029129d"
+      },
+      "items": [
+        {
+          "id": "de-b1-u14-l1-01",
+          "kind": "CHOICE",
+          "context": "Notícia fictícia sobre uma ponte de pedestres",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Fußgängerbrücke über den Kanal bleibt ab Juni drei Monate gesperrt, weil das Geländer erneuert wird. Fußgänger sollen in dieser Zeit die Brücke an der Mühlenstraße nutzen.\nQual resumo é mais fiel?",
+          "reference": "A ponte fecha três meses a partir de junho para trocar o guarda-corpo; há outra ponte como alternativa",
+          "accepted": [
+            "A ponte fecha três meses a partir de junho para trocar o guarda-corpo; há outra ponte como alternativa"
+          ],
+          "options": [
+            "A ponte foi demolida por falta de uso",
+            "A ponte fecha três meses a partir de junho para trocar o guarda-corpo; há outra ponte como alternativa",
+            "Pedestres não podem mais atravessar o canal",
+            "O canal fica fechado para barcos em junho"
+          ],
+          "correctIndex": 1,
+          "explanation": "O resumo correto mantém duração, motivo e alternativa. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l1-02",
+          "kind": "LISTEN",
+          "context": "Notícia fictícia sobre uma ponte de pedestres",
+          "locale": "de-DE",
+          "prompt": "Situação: Notícia fictícia sobre uma ponte de pedestres. Ouça. Por quanto tempo a ponte fica fechada?",
+          "reference": "Die Brücke bleibt ab Juni drei Monate gesperrt.",
+          "speakText": "Die Brücke bleibt ab Juni drei Monate gesperrt.",
+          "accepted": [
+            "Três meses"
+          ],
+          "options": [
+            "Um ano",
+            "Até junho",
+            "Três meses",
+            "Três semanas"
+          ],
+          "correctIndex": 2,
+          "explanation": "Drei Monate é a duração. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l1-03",
+          "kind": "GAP",
+          "context": "Notícia fictícia sobre uma ponte de pedestres",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: den · der · die · dem\nEs geht um ____ Sperrung der Fußgängerbrücke.",
+          "reference": "Es geht um die Sperrung der Fußgängerbrücke.",
+          "accepted": [
+            "die"
+          ],
+          "explanation": "Um pede acusativo; Sperrung é feminino. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l1-04",
+          "kind": "TEXT",
+          "context": "Notícia fictícia sobre uma ponte de pedestres",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Fußgängerbrücke über den Kanal bleibt ab Juni drei Monate gesperrt, weil das Geländer erneuert wird. Fußgänger sollen in dieser Zeit die Brücke an der Mühlenstraße nutzen.\nCopie a ponte alternativa indicada, com o artigo e a preposição.",
+          "reference": "die Brücke an der Mühlenstraße",
+          "accepted": [
+            "die Brücke an der Mühlenstraße"
+          ],
+          "explanation": "O trecho é o objeto de nutzen. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l1-05",
+          "kind": "SPEAK",
+          "context": "Notícia fictícia sobre uma ponte de pedestres",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nEs geht um die Sperrung der Brücke über den Kanal.",
+          "reference": "Es geht um die Sperrung der Brücke über den Kanal.",
+          "speakText": "Es geht um die Sperrung der Brücke über den Kanal.",
+          "accepted": [
+            "Es geht um die Sperrung der Brücke über den Kanal."
+          ],
+          "explanation": "O modelo apresenta o tema do texto. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u14:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Resumir o essencial de um texto",
+        "summary": "Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.",
+        "notes": [
+          "O modelo introduz um resumo. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u14:de-b1-u14:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo introduz um resumo. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita.",
+            "examples": [
+              [
+                "Im Text wird beschrieben, was im Reparaturcafé passiert ist.",
+                "Relato fictício de um café de consertos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Relato fictício de um café de consertos\nFreiwillige ____ vor allem Lampen und Toaster.",
+              "options": [
+                "reparierten",
+                "repariertet",
+                "repariertest",
+                "reparierte"
+              ],
+              "answer": "reparierten",
+              "feedback": "Freiwillige reparierten vor allem Lampen und Toaster.\nFreiwillige é plural e pede reparierten no passado. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo introduz um resumo. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita.",
+            "examples": [
+              [
+                "Im Text wird beschrieben, was im Reparaturcafé passiert ist.",
+                "Relato fictício de um café de consertos"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7d06620df626417a46e87b42076f0ddd5419451ef09c10a439c7ced2006e072c"
+      },
+      "items": [
+        {
+          "id": "de-b1-u14-l2-01",
+          "kind": "CHOICE",
+          "context": "Relato fictício de um café de consertos",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIns Reparaturcafé kamen am Samstag 30 Besucherinnen und Besucher. Freiwillige reparierten vor allem Lampen und Toaster. Ein Laptop konnte nicht repariert werden, weil ein Ersatzteil fehlte.\nQue informação é central num resumo do evento?",
+          "reference": "Voluntários consertaram sobretudo luminárias e torradeiras para cerca de 30 visitantes",
+          "accepted": [
+            "Voluntários consertaram sobretudo luminárias e torradeiras para cerca de 30 visitantes"
+          ],
+          "options": [
+            "Um laptop foi consertado com uma peça nova",
+            "Voluntários consertaram sobretudo luminárias e torradeiras para cerca de 30 visitantes",
+            "Os voluntários consertaram todos os aparelhos",
+            "O café vendeu bolos no sábado"
+          ],
+          "correctIndex": 1,
+          "explanation": "A frase central reúne público e principais consertos. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l2-02",
+          "kind": "LISTEN",
+          "context": "Relato fictício de um café de consertos",
+          "locale": "de-DE",
+          "prompt": "Situação: Relato fictício de um café de consertos. Ouça. O que não pôde ser consertado?",
+          "reference": "Ein Laptop konnte nicht repariert werden.",
+          "speakText": "Ein Laptop konnte nicht repariert werden.",
+          "accepted": [
+            "Um laptop"
+          ],
+          "options": [
+            "Uma luminária",
+            "Um laptop",
+            "Uma bicicleta",
+            "Uma torradeira"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ein Laptop é a exceção citada. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l2-03",
+          "kind": "GAP",
+          "context": "Relato fictício de um café de consertos",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: reparierten · repariertet · repariertest · reparierte\nFreiwillige ____ vor allem Lampen und Toaster.",
+          "reference": "Freiwillige reparierten vor allem Lampen und Toaster.",
+          "accepted": [
+            "reparierten"
+          ],
+          "explanation": "Freiwillige é plural e pede reparierten no passado. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l2-04",
+          "kind": "TEXT",
+          "context": "Relato fictício de um café de consertos",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIns Reparaturcafé kamen am Samstag 30 Besucherinnen und Besucher. Freiwillige reparierten vor allem Lampen und Toaster. Ein Laptop konnte nicht repariert werden, weil ein Ersatzteil fehlte.\nCopie o motivo de o laptop não ser consertado.",
+          "reference": "weil ein Ersatzteil fehlte",
+          "accepted": [
+            "weil ein Ersatzteil fehlte"
+          ],
+          "explanation": "O trecho explica a exceção. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l2-05",
+          "kind": "SPEAK",
+          "context": "Relato fictício de um café de consertos",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIm Text wird beschrieben, was im Reparaturcafé passiert ist.",
+          "reference": "Im Text wird beschrieben, was im Reparaturcafé passiert ist.",
+          "speakText": "Im Text wird beschrieben, was im Reparaturcafé passiert ist.",
+          "accepted": [
+            "Im Text wird beschrieben, was im Reparaturcafé passiert ist.",
+            "Im Text wird beschrieben was im Reparaturcafé passiert ist."
+          ],
+          "explanation": "O modelo introduz um resumo. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u14:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Resumir o essencial de um texto",
+        "summary": "Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.",
+        "notes": [
+          "O modelo nomeia o tema sem avaliar. O resumo liga horta, atividade das crianças e uso do dinheiro; o texto não traz adjetivos de avaliação."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u14:de-b1-u14:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo nomeia o tema sem avaliar. O resumo liga horta, atividade das crianças e uso do dinheiro; o texto não traz adjetivos de avaliação.",
+            "examples": [
+              [
+                "Im Text geht es um einen Schulgarten.",
+                "Artigo fictício sobre uma horta escolar"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Artigo fictício sobre uma horta escolar\nMit dem Geld werden neue Werkzeuge ____.",
+              "options": [
+                "gekauft",
+                "kaufte",
+                "kauft",
+                "kaufen"
+              ],
+              "answer": "gekauft",
+              "feedback": "Mit dem Geld werden neue Werkzeuge gekauft.\nWerden + particípio forma a passiva. O resumo liga horta, atividade das crianças e uso do dinheiro; o texto não traz adjetivos de avaliação."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo nomeia o tema sem avaliar. O resumo liga horta, atividade das crianças e uso do dinheiro; o texto não traz adjetivos de avaliação.",
+            "examples": [
+              [
+                "Im Text geht es um einen Schulgarten.",
+                "Artigo fictício sobre uma horta escolar"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "737260d1045c3e2825a7e68d47584153a5ee783c91c0a81b90094b58fb54d88b"
+      },
+      "items": [
+        {
+          "id": "de-b1-u14-l3-01",
+          "kind": "CHOICE",
+          "context": "Artigo fictício sobre uma horta escolar",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Schule am Lindenplatz hat einen Garten angelegt. Die Kinder pflegen die Beete im Unterricht und verkaufen im Herbst Kürbisse auf dem Schulfest. Mit dem Geld werden neue Werkzeuge gekauft.\nQual frase resume o texto sem acrescentar opinião?",
+          "reference": "Uma escola criou uma horta; as crianças cuidam dela e vendem abóboras para comprar ferramentas",
+          "accepted": [
+            "Uma escola criou uma horta; as crianças cuidam dela e vendem abóboras para comprar ferramentas"
+          ],
+          "options": [
+            "A horta é o melhor projeto da cidade",
+            "As crianças trabalham demais na horta",
+            "A escola vende ferramentas no outono",
+            "Uma escola criou uma horta; as crianças cuidam dela e vendem abóboras para comprar ferramentas"
+          ],
+          "correctIndex": 3,
+          "explanation": "Só a primeira opção se limita aos fatos do texto. O resumo liga horta, atividade das crianças e uso do dinheiro; o texto não traz adjetivos de avaliação.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l3-02",
+          "kind": "LISTEN",
+          "context": "Artigo fictício sobre uma horta escolar",
+          "locale": "de-DE",
+          "prompt": "Situação: Artigo fictício sobre uma horta escolar. Ouça. O que as crianças vendem no outono?",
+          "reference": "Die Kinder verkaufen im Herbst Kürbisse.",
+          "speakText": "Die Kinder verkaufen im Herbst Kürbisse.",
+          "accepted": [
+            "Abóboras"
+          ],
+          "options": [
+            "Flores",
+            "Ferramentas",
+            "Abóboras",
+            "Livros"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kürbisse são abóboras. O resumo liga horta, atividade das crianças e uso do dinheiro; o texto não traz adjetivos de avaliação.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l3-03",
+          "kind": "GAP",
+          "context": "Artigo fictício sobre uma horta escolar",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: kaufte · kauft · kaufen · gekauft\nMit dem Geld werden neue Werkzeuge ____.",
+          "reference": "Mit dem Geld werden neue Werkzeuge gekauft.",
+          "accepted": [
+            "gekauft"
+          ],
+          "explanation": "Werden + particípio forma a passiva. O resumo liga horta, atividade das crianças e uso do dinheiro; o texto não traz adjetivos de avaliação.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l3-04",
+          "kind": "TEXT",
+          "context": "Artigo fictício sobre uma horta escolar",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Schule am Lindenplatz hat einen Garten angelegt. Die Kinder pflegen die Beete im Unterricht und verkaufen im Herbst Kürbisse auf dem Schulfest. Mit dem Geld werden neue Werkzeuge gekauft.\nCopie o nome da escola, incluindo o artigo inicial.",
+          "reference": "Die Schule am Lindenplatz",
+          "accepted": [
+            "Die Schule am Lindenplatz"
+          ],
+          "explanation": "O trecho abre o artigo. O resumo liga horta, atividade das crianças e uso do dinheiro; o texto não traz adjetivos de avaliação.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l3-05",
+          "kind": "SPEAK",
+          "context": "Artigo fictício sobre uma horta escolar",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIm Text geht es um einen Schulgarten.",
+          "reference": "Im Text geht es um einen Schulgarten.",
+          "speakText": "Im Text geht es um einen Schulgarten.",
+          "accepted": [
+            "Im Text geht es um einen Schulgarten."
+          ],
+          "explanation": "O modelo nomeia o tema sem avaliar. O resumo liga horta, atividade das crianças e uso do dinheiro; o texto não traz adjetivos de avaliação.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u14:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Resumir o essencial de um texto",
+        "summary": "Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.",
+        "notes": [
+          "O modelo resume a mudança. Kurz gesagt sinaliza a parte essencial; o comentário sobre a semana é contexto dispensável no resumo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u14:de-b1-u14:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo resume a mudança. Kurz gesagt sinaliza a parte essencial; o comentário sobre a semana é contexto dispensável no resumo.",
+            "examples": [
+              [
+                "Kurz gesagt: Die Präsentation wird verschoben.",
+                "Mensagem fictícia de uma colega à equipe"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem fictícia de uma colega à equipe\nDie Präsentation wird von Dienstag auf Donnerstag ____.",
+              "options": [
+                "verschoben",
+                "verschieben",
+                "verschob",
+                "verschiebt"
+              ],
+              "answer": "verschoben",
+              "feedback": "Die Präsentation wird von Dienstag auf Donnerstag verschoben.\nWird + particípio forma a passiva. Kurz gesagt sinaliza a parte essencial; o comentário sobre a semana é contexto dispensável no resumo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo resume a mudança. Kurz gesagt sinaliza a parte essencial; o comentário sobre a semana é contexto dispensável no resumo.",
+            "examples": [
+              [
+                "Kurz gesagt: Die Präsentation wird verschoben.",
+                "Mensagem fictícia de uma colega à equipe"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Resumir textos curtos identificando tema, ideia principal e detalhes dispensáveis, com expressões como es geht um e im Text wird beschrieben.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1ad5b496c1ed66b0eddaf8514a20c30b34da258abdc6e363b62dabdc3d7a2c45"
+      },
+      "items": [
+        {
+          "id": "de-b1-u14-l4-01",
+          "kind": "CHOICE",
+          "context": "Mensagem fictícia de uma colega à equipe",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nHallo Team, wie ihr wisst, war die letzte Woche stressig. Kurz gesagt: Die Präsentation für den Kunden wird von Dienstag auf Donnerstag verschoben, weil die Zahlen noch fehlen. Bitte schickt mir eure Folien bis Mittwochmittag.\nQual é a informação essencial da mensagem?",
+          "reference": "A apresentação passou para quinta, e os slides devem chegar até quarta ao meio-dia",
+          "accepted": [
+            "A apresentação passou para quinta, e os slides devem chegar até quarta ao meio-dia"
+          ],
+          "options": [
+            "A apresentação passou para quinta, e os slides devem chegar até quarta ao meio-dia",
+            "Os números já foram enviados",
+            "O cliente cancelou a apresentação",
+            "A semana passada foi estressante"
+          ],
+          "correctIndex": 0,
+          "explanation": "A parte depois de kurz gesagt e o pedido final são o essencial. Kurz gesagt sinaliza a parte essencial; o comentário sobre a semana é contexto dispensável no resumo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l4-02",
+          "kind": "LISTEN",
+          "context": "Mensagem fictícia de uma colega à equipe",
+          "locale": "de-DE",
+          "prompt": "Situação: Mensagem fictícia de uma colega à equipe. Ouça. Para quando a apresentação foi adiada?",
+          "reference": "Die Präsentation wird auf Donnerstag verschoben.",
+          "speakText": "Die Präsentation wird auf Donnerstag verschoben.",
+          "accepted": [
+            "Quinta-feira"
+          ],
+          "options": [
+            "Terça-feira",
+            "Quinta-feira",
+            "Sexta-feira",
+            "Quarta-feira"
+          ],
+          "correctIndex": 1,
+          "explanation": "Auf Donnerstag indica o novo dia. Kurz gesagt sinaliza a parte essencial; o comentário sobre a semana é contexto dispensável no resumo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l4-03",
+          "kind": "GAP",
+          "context": "Mensagem fictícia de uma colega à equipe",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: verschieben · verschoben · verschob · verschiebt\nDie Präsentation wird von Dienstag auf Donnerstag ____.",
+          "reference": "Die Präsentation wird von Dienstag auf Donnerstag verschoben.",
+          "accepted": [
+            "verschoben"
+          ],
+          "explanation": "Wird + particípio forma a passiva. Kurz gesagt sinaliza a parte essencial; o comentário sobre a semana é contexto dispensável no resumo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l4-04",
+          "kind": "TEXT",
+          "context": "Mensagem fictícia de uma colega à equipe",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nHallo Team, wie ihr wisst, war die letzte Woche stressig. Kurz gesagt: Die Präsentation für den Kunden wird von Dienstag auf Donnerstag verschoben, weil die Zahlen noch fehlen. Bitte schickt mir eure Folien bis Mittwochmittag.\nCopie a expressão que introduz a parte essencial.",
+          "reference": "Kurz gesagt",
+          "accepted": [
+            "Kurz gesagt"
+          ],
+          "explanation": "A expressão sinaliza a síntese. Kurz gesagt sinaliza a parte essencial; o comentário sobre a semana é contexto dispensável no resumo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-l4-05",
+          "kind": "SPEAK",
+          "context": "Mensagem fictícia de uma colega à equipe",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nKurz gesagt: Die Präsentation wird verschoben.",
+          "reference": "Kurz gesagt: Die Präsentation wird verschoben.",
+          "speakText": "Kurz gesagt: Die Präsentation wird verschoben.",
+          "accepted": [
+            "Kurz gesagt: Die Präsentation wird verschoben."
+          ],
+          "explanation": "O modelo resume a mudança. Kurz gesagt sinaliza a parte essencial; o comentário sobre a semana é contexto dispensável no resumo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u14:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B1:de-b1-u14:de-b1-u14:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo apresenta o tema do texto. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo.",
+            "examples": [
+              [
+                "Es geht um die Sperrung der Brücke über den Kanal.",
+                "Notícia fictícia sobre uma ponte de pedestres"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Notícia fictícia sobre uma ponte de pedestres\nEs geht um ____ Sperrung der Fußgängerbrücke.",
+              "options": [
+                "die",
+                "den",
+                "der",
+                "dem"
+              ],
+              "answer": "die",
+              "feedback": "Es geht um die Sperrung der Fußgängerbrücke.\nUm pede acusativo; Sperrung é feminino. O núcleo é fechamento, duração, motivo e alternativa; opiniões ou detalhes não citados não pertencem ao resumo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u14:de-b1-u14:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo introduz um resumo. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita.",
+            "examples": [
+              [
+                "Im Text wird beschrieben, was im Reparaturcafé passiert ist.",
+                "Relato fictício de um café de consertos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Relato fictício de um café de consertos\nFreiwillige ____ vor allem Lampen und Toaster.",
+              "options": [
+                "reparierten",
+                "repariertet",
+                "repariertest",
+                "reparierte"
+              ],
+              "answer": "reparierten",
+              "feedback": "Freiwillige reparierten vor allem Lampen und Toaster.\nFreiwillige é plural e pede reparierten no passado. Vor allem indica o que foi mais comum; o caso do laptop é exceção com causa explícita."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5867929ae702d3b927bc2d2d706a9aadff81161e2ac61604c4689b820d2e2f86"
+      },
+      "items": [
+        {
+          "id": "de-b1-u14-cp-01",
+          "kind": "CHOICE",
+          "context": "Texto fictício sobre empréstimo de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIn der Siedlung Talblick gibt es seit einem Jahr eine Werkzeugbox. Nachbarn leihen dort Bohrmaschinen und Leitern aus, statt sie selbst zu kaufen. Laut Vereinsliste wurde die Box 140 Mal genutzt; zwei Geräte gingen kaputt und wurden ersetzt.\nQual resumo respeita os limites do texto?",
+          "reference": "Uma caixa de ferramentas emprestadas foi usada 140 vezes em um ano; dois aparelhos quebraram e foram substituídos",
+          "accepted": [
+            "Uma caixa de ferramentas emprestadas foi usada 140 vezes em um ano; dois aparelhos quebraram e foram substituídos"
+          ],
+          "options": [
+            "Todos os vizinhos economizaram dinheiro com a caixa",
+            "Uma caixa de ferramentas emprestadas foi usada 140 vezes em um ano; dois aparelhos quebraram e foram substituídos",
+            "Os vizinhos compram furadeiras novas para a caixa todo mês",
+            "A caixa fracassou porque aparelhos quebraram"
+          ],
+          "correctIndex": 1,
+          "explanation": "A primeira opção reproduz os dados sem extrapolar. Um resumo útil mantém função, dado de uso e problema; ele não conclui que todos economizaram, pois o texto não mede gastos individuais.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-cp-02",
+          "kind": "LISTEN",
+          "context": "Texto fictício sobre empréstimo de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Situação: Texto fictício sobre empréstimo de ferramentas. Ouça. Quantas vezes a caixa foi usada?",
+          "reference": "Die Box wurde laut Vereinsliste 140 Mal genutzt.",
+          "speakText": "Die Box wurde laut Vereinsliste 140 Mal genutzt.",
+          "accepted": [
+            "140"
+          ],
+          "options": [
+            "40",
+            "14",
+            "140",
+            "1.400"
+          ],
+          "correctIndex": 2,
+          "explanation": "Hundertvierzig Mal é o registro. Um resumo útil mantém função, dado de uso e problema; ele não conclui que todos economizaram, pois o texto não mede gastos individuais.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-cp-03",
+          "kind": "GAP",
+          "context": "Texto fictício sobre empréstimo de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: kauften · gekauft · kauft · kaufen\nNachbarn leihen dort Bohrmaschinen aus, statt sie selbst zu ____.",
+          "reference": "Nachbarn leihen dort Bohrmaschinen aus, statt sie selbst zu kaufen.",
+          "accepted": [
+            "kaufen"
+          ],
+          "explanation": "Statt … zu pede o infinitivo. Um resumo útil mantém função, dado de uso e problema; ele não conclui que todos economizaram, pois o texto não mede gastos individuais.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-cp-04",
+          "kind": "TEXT",
+          "context": "Texto fictício sobre empréstimo de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIn der Siedlung Talblick gibt es seit einem Jahr eine Werkzeugbox. Nachbarn leihen dort Bohrmaschinen und Leitern aus, statt sie selbst zu kaufen. Laut Vereinsliste wurde die Box 140 Mal genutzt; zwei Geräte gingen kaputt und wurden ersetzt.\nCopie há quanto tempo existe a caixa.",
+          "reference": "seit einem Jahr",
+          "accepted": [
+            "seit einem Jahr"
+          ],
+          "explanation": "O trecho delimita o período dos dados. Um resumo útil mantém função, dado de uso e problema; ele não conclui que todos economizaram, pois o texto não mede gastos individuais.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u14-cp-05",
+          "kind": "SPEAK",
+          "context": "Texto fictício sobre empréstimo de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nZusammenfassend lässt sich sagen, dass die Box oft genutzt wird.",
+          "reference": "Zusammenfassend lässt sich sagen, dass die Box oft genutzt wird.",
+          "speakText": "Zusammenfassend lässt sich sagen, dass die Box oft genutzt wird.",
+          "accepted": [
+            "Zusammenfassend lässt sich sagen, dass die Box oft genutzt wird.",
+            "Zusammenfassend lässt sich sagen dass die Box oft genutzt wird."
+          ],
+          "explanation": "O modelo introduz uma síntese. Um resumo útil mantém função, dado de uso e problema; ele não conclui que todos economizaram, pois o texto não mede gastos individuais.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Resumir o essencial de um texto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "id": "de:A1:foundations:progressive-v2",
+  "checkpoint": false,
+  "entries": [
+    {
+      "id": "de:A1:foundations:progressive-v2:0",
+      "phase": "guided",
+      "title": "Cumprimente com Hallo",
+      "note": "Use Hallo para dizer “olá” ao encontrar alguém. Guten Tag é uma alternativa mais formal durante o dia.",
+      "examples": [
+        [
+          "Hallo",
+          "olá"
+        ],
+        [
+          "Guten Tag",
+          "bom dia/boa tarde, cumprimento mais formal"
+        ]
+      ],
+      "question": {
+        "prompt": "O que Hallo comunica neste exemplo?",
+        "options": [
+          "olá",
+          "um número",
+          "um pedido de desculpas"
+        ],
+        "answer": "olá",
+        "feedback": "Hallo é usado como cumprimento aqui."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:1",
+      "phase": "transfer",
+      "title": "Cumprimente com Hallo",
+      "note": "Use Hallo para dizer “olá” ao encontrar alguém. Guten Tag é uma alternativa mais formal durante o dia.",
+      "examples": [
+        [
+          "Hallo",
+          "olá"
+        ],
+        [
+          "Guten Tag",
+          "bom dia/boa tarde, cumprimento mais formal"
+        ]
+      ],
+      "question": {
+        "prompt": "Você acabou de encontrar alguém. Qual expressão abre a conversa?",
+        "options": [
+          "Hallo",
+          "42",
+          "Ana"
+        ],
+        "answer": "Hallo",
+        "feedback": "Use o cumprimento que acabou de aprender."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:2",
+      "phase": "guided",
+      "title": "Diga seu nome",
+      "note": "Ich heiße significa “eu me chamo”. Ich é “eu”; heiße informa como essa pessoa se chama. Use a expressão seguida do nome: Ich heiße Ana.",
+      "examples": [
+        [
+          "Ich heiße",
+          "eu me chamo"
+        ],
+        [
+          "Ich heiße Ana.",
+          "Eu me chamo Ana."
+        ]
+      ],
+      "question": {
+        "prompt": "Na frase Ich heiße Ana., qual é o nome da pessoa?",
+        "options": [
+          "Ana",
+          "Hallo",
+          "Ich heiße"
+        ],
+        "answer": "Ana",
+        "feedback": "Nesta frase, o nome é Ana. Ele vem depois da expressão de apresentação."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:3",
+      "phase": "transfer",
+      "title": "Diga seu nome",
+      "note": "Ich heiße significa “eu me chamo”. Ich é “eu”; heiße informa como essa pessoa se chama. Use a expressão seguida do nome: Ich heiße Ana.",
+      "examples": [
+        [
+          "Ich heiße",
+          "eu me chamo"
+        ],
+        [
+          "Ich heiße Ana.",
+          "Eu me chamo Ana."
+        ]
+      ],
+      "question": {
+        "prompt": "Qual expressão você usa antes do seu nome?",
+        "options": [
+          "Ich heiße",
+          "Hallo",
+          "Ana"
+        ],
+        "answer": "Ich heiße",
+        "feedback": "Ich heiße significa “eu me chamo”."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:4",
+      "phase": "guided",
+      "title": "Ü e u",
+      "note": "Faça a língua de “i” e arredonde os lábios para o ü de Tür. Em tut, o u se aproxima do “u” português.",
+      "examples": [
+        [
+          "Tür",
+          "porta"
+        ],
+        [
+          "tut",
+          "faz"
+        ],
+        [
+          "müde",
+          "cansado(a)"
+        ]
+      ],
+      "question": {
+        "prompt": "Em qual palavra a vogal tem trema?",
+        "options": [
+          "Tür",
+          "tut",
+          "Buch"
+        ],
+        "answer": "Tür",
+        "feedback": "Tür escreve-se com ü."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:5",
+      "phase": "transfer",
+      "title": "Ü e u",
+      "note": "Faça a língua de “i” e arredonde os lábios para o ü de Tür. Em tut, o u se aproxima do “u” português.",
+      "examples": [
+        [
+          "Tür",
+          "porta"
+        ],
+        [
+          "tut",
+          "faz"
+        ],
+        [
+          "müde",
+          "cansado(a)"
+        ]
+      ],
+      "question": {
+        "prompt": "Qual palavra significa cansado(a) e tem ü?",
+        "options": [
+          "müde",
+          "tut",
+          "Buch"
+        ],
+        "answer": "müde",
+        "feedback": "Müde descreve alguém cansado."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:6",
+      "phase": "guided",
+      "title": "Ch e ß",
+      "note": "Em ich, o ch é um sopro com a língua perto do céu da boca. Em Buch o sopro vem mais atrás. ß, como em Straße, tem som de s.",
+      "examples": [
+        [
+          "ich",
+          "eu"
+        ],
+        [
+          "Buch",
+          "livro"
+        ],
+        [
+          "Straße",
+          "rua"
+        ]
+      ],
+      "question": {
+        "prompt": "Qual palavra é escrita com ß?",
+        "options": [
+          "Straße",
+          "ich",
+          "Buch"
+        ],
+        "answer": "Straße",
+        "feedback": "Straße usa ß para o som de s depois de vogal longa."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:7",
+      "phase": "transfer",
+      "title": "Ch e ß",
+      "note": "Em ich, o ch é um sopro com a língua perto do céu da boca. Em Buch o sopro vem mais atrás. ß, como em Straße, tem som de s.",
+      "examples": [
+        [
+          "ich",
+          "eu"
+        ],
+        [
+          "Buch",
+          "livro"
+        ],
+        [
+          "Straße",
+          "rua"
+        ]
+      ],
+      "question": {
+        "prompt": "Qual palavra é livro e termina em ch?",
+        "options": [
+          "Buch",
+          "Straße",
+          "ich"
+        ],
+        "answer": "Buch",
+        "feedback": "Buch termina no ch produzido mais atrás."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:8",
+      "phase": "guided",
+      "title": "Uma palavra para maçã",
+      "note": "ein Apfel significa “maçã”. Use ao falar da fruta, por exemplo para pedir ou comprar uma maçã.",
+      "examples": [
+        [
+          "ein Apfel",
+          "maçã"
+        ]
+      ],
+      "question": {
+        "prompt": "Que objeto esta palavra nomeia?",
+        "options": [
+          "maçã",
+          "água",
+          "livro"
+        ],
+        "answer": "maçã",
+        "feedback": "ein Apfel quer dizer maçã."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:9",
+      "phase": "transfer",
+      "title": "Uma palavra para maçã",
+      "note": "ein Apfel significa “maçã”. Use ao falar da fruta, por exemplo para pedir ou comprar uma maçã.",
+      "examples": [
+        [
+          "ein Apfel",
+          "maçã"
+        ]
+      ],
+      "question": {
+        "prompt": "Qual destas expressões quer dizer “maçã”?",
+        "options": [
+          "ein Apfel",
+          "Wasser",
+          "ein Buch"
+        ],
+        "answer": "ein Apfel",
+        "feedback": "ein Apfel é maçã."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:10",
+      "phase": "guided",
+      "title": "Uma palavra para água",
+      "note": "Wasser significa “água”. Use ao pedir água ou falar sobre o que vai beber.",
+      "examples": [
+        [
+          "Wasser",
+          "água"
+        ]
+      ],
+      "question": {
+        "prompt": "Que objeto esta palavra nomeia?",
+        "options": [
+          "água",
+          "maçã",
+          "livro"
+        ],
+        "answer": "água",
+        "feedback": "Wasser quer dizer água."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:11",
+      "phase": "transfer",
+      "title": "Uma palavra para água",
+      "note": "Wasser significa “água”. Use ao pedir água ou falar sobre o que vai beber.",
+      "examples": [
+        [
+          "Wasser",
+          "água"
+        ]
+      ],
+      "question": {
+        "prompt": "Qual destas expressões quer dizer “água”?",
+        "options": [
+          "Wasser",
+          "ein Apfel",
+          "ein Buch"
+        ],
+        "answer": "Wasser",
+        "feedback": "Wasser é água."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:12",
+      "phase": "guided",
+      "title": "Uma palavra para livro",
+      "note": "ein Buch significa “livro”. Use ao falar de um livro que você lê, procura ou quer comprar.",
+      "examples": [
+        [
+          "ein Buch",
+          "livro"
+        ]
+      ],
+      "question": {
+        "prompt": "Que objeto esta palavra nomeia?",
+        "options": [
+          "livro",
+          "maçã",
+          "água"
+        ],
+        "answer": "livro",
+        "feedback": "ein Buch quer dizer livro."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    },
+    {
+      "id": "de:A1:foundations:progressive-v2:13",
+      "phase": "transfer",
+      "title": "Uma palavra para livro",
+      "note": "ein Buch significa “livro”. Use ao falar de um livro que você lê, procura ou quer comprar.",
+      "examples": [
+        [
+          "ein Buch",
+          "livro"
+        ]
+      ],
+      "question": {
+        "prompt": "Qual destas expressões quer dizer “livro”?",
+        "options": [
+          "ein Buch",
+          "ein Apfel",
+          "Wasser"
+        ],
+        "answer": "ein Buch",
+        "feedback": "ein Buch é livro."
+      },
+      "productionPrompt": null,
+      "composition": [],
+      "writingStage": null,
+      "writingAlphabet": false,
+      "exploration": null
+    }
+  ],
+  "version": "289c5b857d99a3de7935109468407ed9fb9dc454e58715c80cd96f6c3de58b7e",
+  "practice": []
+}

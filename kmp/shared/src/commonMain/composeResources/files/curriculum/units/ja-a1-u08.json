@@ -1,0 +1,1015 @@
+{
+  "id": "ja-a1-u08",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A1",
+  "title": "Caminhos, lugares e referências",
+  "objective": "Perguntar onde fica um lugar, entender instruções de caminho com referências e dizer onde está.",
+  "description": "Perguntar onde fica um lugar, entender instruções de caminho com referências e dizer onde está.\nNovos kanji: 右 (みぎ, direita), 左 (ひだり, esquerda), 駅 (えき, estação). 〜はどこですか pergunta onde fica. Instruções educadas usam a forma て + ください: まがってください (vire), まっていてください (fique esperando). Várias ações em sequência se ligam pela forma て: いって (vá e…), でて (saia e…). Posições: まえ (frente), うしろ (atrás), となり (ao lado), むかい (do outro lado, em frente), かど (esquina). Direção + に + まがってください. あるいて = a pé; ぐらい = aproximadamente (duração); ちかい = perto, とおい = longe. Saídas de estação: きたぐち (norte), みなみぐち (sul).\nAplicação aberta (reflexão, sem correção automática): Escreva em japonês, só para você, como chegar da estação mais próxima à sua casa em duas instruções.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a1-u08:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Caminhos, lugares e referências",
+        "summary": "Perguntar onde fica um lugar, entender instruções de caminho com referências e dizer onde está.",
+        "notes": [
+          "Lugar + はどこですか é a pergunta básica de localização. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u08:ja-a1-u08:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u08:ja-a1-u08:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Lugar + はどこですか é a pergunta básica de localização. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda.",
+            "examples": [
+              [
+                "ゆうびんきょくはどこですか。",
+                "Turista pergunta o caminho em uma rua de Kamakura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Turista pergunta o caminho em uma rua de Kamakura\nふたつめのかどを右____まがってください。",
+              "options": [
+                "に",
+                "で",
+                "を",
+                "が"
+              ],
+              "answer": "に",
+              "feedback": "ふたつめのかどを右にまがってください。\nA direção para onde se vira recebe に: 右にまがる. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda."
+            },
+            "readingAid": "ですか · desu ka",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6cca2d3e49b1c658a21b9ebc0b8cf693cf51f1c0ddeb9c6f6a2b787623a98bdc"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u08-l1-01",
+          "kind": "CHOICE",
+          "context": "Turista pergunta o caminho em uma rua de Kamakura",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：すみません、ゆうびんきょくはどこですか。B：このみちをまっすぐいって、ふたつめのかどを右にまがってください。\nEm qual esquina e para que lado a pessoa deve virar?",
+          "reference": "Na segunda, à direita",
+          "accepted": [
+            "Na segunda, à direita"
+          ],
+          "options": [
+            "Na primeira, à direita",
+            "Na segunda, à direita",
+            "Em nenhuma: deve seguir reto",
+            "Na segunda, à esquerda"
+          ],
+          "correctIndex": 1,
+          "explanation": "ふたつめのかどを右に: na segunda esquina, à direita. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l1-02",
+          "kind": "LISTEN",
+          "context": "Turista pergunta o caminho em uma rua de Kamakura",
+          "locale": "ja-JP",
+          "prompt": "Situação: Turista pergunta o caminho em uma rua de Kamakura. Ouça. O que a pessoa deve fazer?",
+          "reference": "つぎのしんごうを左にまがってください。",
+          "speakText": "つぎのしんごうを左にまがってください。",
+          "accepted": [
+            "Virar à esquerda no próximo semáforo"
+          ],
+          "options": [
+            "Seguir reto depois do semáforo",
+            "Virar à direita no próximo semáforo",
+            "Virar à esquerda no próximo semáforo",
+            "Parar no semáforo"
+          ],
+          "correctIndex": 2,
+          "explanation": "左 = esquerda; つぎのしんごう = o próximo semáforo; まがってください = vire. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l1-03",
+          "kind": "GAP",
+          "context": "Turista pergunta o caminho em uma rua de Kamakura",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: で · を · に · が\nふたつめのかどを右____まがってください。",
+          "reference": "ふたつめのかどを右にまがってください。",
+          "accepted": [
+            "に"
+          ],
+          "explanation": "A direção para onde se vira recebe に: 右にまがる. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda.",
+          "helpPt": "Direção para onde se vira: escolha a partícula de destino.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l1-04",
+          "kind": "TEXT",
+          "context": "Turista pergunta o caminho em uma rua de Kamakura",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：すみません、ゆうびんきょくはどこですか。B：このみちをまっすぐいって、ふたつめのかどを右にまがってください。\nCopie o nome do lugar que A procura.",
+          "reference": "ゆうびんきょく",
+          "accepted": [
+            "ゆうびんきょく"
+          ],
+          "explanation": "ゆうびんきょくはどこですか: A procura os correios. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l1-05",
+          "kind": "SPEAK",
+          "context": "Turista pergunta o caminho em uma rua de Kamakura",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nゆうびんきょくはどこですか。",
+          "reference": "ゆうびんきょくはどこですか。",
+          "speakText": "ゆうびんきょくはどこですか。",
+          "accepted": [
+            "ゆうびんきょくはどこですか。"
+          ],
+          "explanation": "Lugar + はどこですか é a pergunta básica de localização. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u08:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Caminhos, lugares e referências",
+        "summary": "Perguntar onde fica um lugar, entender instruções de caminho com referências e dizer onde está.",
+        "notes": [
+          "Lugar + は + referência + のまえです localiza algo pelo que está atrás. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u08:ja-a1-u08:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u08:ja-a1-u08:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Lugar + は + referência + のまえです localiza algo pelo que está atrás. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica.",
+            "examples": [
+              [
+                "としょかんは駅のまえです。",
+                "Mapa do bairro em um centro comunitário de Kanazawa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mapa do bairro em um centro comunitário de Kanazawa\nびょういんはとしょかんのとなり____あります。",
+              "options": [
+                "に",
+                "を",
+                "が",
+                "へ"
+              ],
+              "answer": "に",
+              "feedback": "びょういんはとしょかんのとなりにあります。\nLugar onde algo fica + に + あります. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e5b70d78c08e243b72bb729edba0f9452501181dc7ef99521e303faa1637beab"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u08-l2-01",
+          "kind": "CHOICE",
+          "context": "Mapa do bairro em um centro comunitário de Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nとしょかんは駅のまえです。びょういんはとしょかんのとなりにあります。スーパーは駅のうしろです。\nOnde fica o hospital?",
+          "reference": "Ao lado da biblioteca",
+          "accepted": [
+            "Ao lado da biblioteca"
+          ],
+          "options": [
+            "Ao lado da biblioteca",
+            "Ao lado do supermercado",
+            "Atrás da estação",
+            "Na frente da estação"
+          ],
+          "correctIndex": 0,
+          "explanation": "びょういんはとしょかんのとなりにあります. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l2-02",
+          "kind": "LISTEN",
+          "context": "Mapa do bairro em um centro comunitário de Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mapa do bairro em um centro comunitário de Kanazawa. Ouça. Onde fica a loja de conveniência?",
+          "reference": "コンビニはぎんこうのむかいです。",
+          "speakText": "コンビニはぎんこうのむかいです。",
+          "accepted": [
+            "Em frente ao banco, do lado oposto"
+          ],
+          "options": [
+            "Dentro do banco",
+            "Atrás do banco",
+            "Ao lado do banco",
+            "Em frente ao banco, do lado oposto"
+          ],
+          "correctIndex": 3,
+          "explanation": "むかい = do outro lado, em frente; ぎんこう = banco. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l2-03",
+          "kind": "GAP",
+          "context": "Mapa do bairro em um centro comunitário de Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: を · が · へ · に\nびょういんはとしょかんのとなり____あります。",
+          "reference": "びょういんはとしょかんのとなりにあります。",
+          "accepted": [
+            "に"
+          ],
+          "explanation": "Lugar onde algo fica + に + あります. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica.",
+          "helpPt": "Lugar de existência + あります.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l2-04",
+          "kind": "TEXT",
+          "context": "Mapa do bairro em um centro comunitário de Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nとしょかんは駅のまえです。びょういんはとしょかんのとなりにあります。スーパーは駅のうしろです。\nCopie o trecho entre スーパーは e です, sem incluir essas partes.",
+          "reference": "駅のうしろ",
+          "accepted": [
+            "駅のうしろ"
+          ],
+          "explanation": "スーパーは駅のうしろです: atrás da estação. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l2-05",
+          "kind": "SPEAK",
+          "context": "Mapa do bairro em um centro comunitário de Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nとしょかんは駅のまえです。",
+          "reference": "としょかんは駅のまえです。",
+          "speakText": "としょかんは駅のまえです。",
+          "accepted": [
+            "としょかんは駅のまえです。"
+          ],
+          "explanation": "Lugar + は + referência + のまえです localiza algo pelo que está atrás. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u08:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Caminhos, lugares e referências",
+        "summary": "Perguntar onde fica um lugar, entender instruções de caminho com referências e dizer onde está.",
+        "notes": [
+          "Ponto de partida + から + あるいて + duração informa a distância a pé. あるいて = a pé; ぐらい = mais ou menos, para quantidades e durações; ここから = daqui. バスなら = se for de ônibus."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u08:ja-a1-u08:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u08:ja-a1-u08:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ponto de partida + から + あるいて + duração informa a distância a pé. あるいて = a pé; ぐらい = mais ou menos, para quantidades e durações; ここから = daqui. バスなら = se for de ônibus.",
+            "examples": [
+              [
+                "ここからあるいて10分ぐらいです。",
+                "Recepção de um hotel em Hakone"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Recepção de um hotel em Hakone\nここからあるいて10分____です。",
+              "options": [
+                "ぐらい",
+                "まで",
+                "から",
+                "ごろ"
+              ],
+              "answer": "ぐらい",
+              "feedback": "ここからあるいて10分ぐらいです。\n10分 é uma duração; ぐらい a torna aproximada. ごろ serve para hora marcada, não para duração. あるいて = a pé; ぐらい = mais ou menos, para quantidades e durações; ここから = daqui. バスなら = se for de ônibus."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "64e9c95b09879a3dc9ee5ff2067d26995ae3f7ab6c0e26653beb68baeda125ad"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u08-l3-01",
+          "kind": "CHOICE",
+          "context": "Recepção de um hotel em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nきゃく：びじゅつかんはちかいですか。フロント：はい、ここからあるいて10分ぐらいです。バスなら3分です。\nQuanto tempo leva a pé até o museu?",
+          "reference": "Cerca de 10 minutos",
+          "accepted": [
+            "Cerca de 10 minutos"
+          ],
+          "options": [
+            "3 minutos",
+            "Cerca de 10 minutos",
+            "Uma hora",
+            "30 minutos"
+          ],
+          "correctIndex": 1,
+          "explanation": "あるいて10分ぐらい: cerca de dez minutos a pé; 3 minutos é de ônibus. あるいて = a pé; ぐらい = mais ou menos, para quantidades e durações; ここから = daqui. バスなら = se for de ônibus.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l3-02",
+          "kind": "LISTEN",
+          "context": "Recepção de um hotel em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Situação: Recepção de um hotel em Hakone. Ouça. Como é a estação?",
+          "reference": "えきはとおいです。タクシーで15分かかります。",
+          "speakText": "えきはとおいです。タクシーで15分かかります。",
+          "accepted": [
+            "Longe, a 15 minutos de táxi"
+          ],
+          "options": [
+            "Perto, a 15 minutos a pé",
+            "Longe, a 15 minutos de táxi",
+            "Longe, a 50 minutos de táxi",
+            "Perto, a 5 minutos"
+          ],
+          "correctIndex": 1,
+          "explanation": "とおい = longe; タクシーで15分かかります = leva 15 minutos de táxi. あるいて = a pé; ぐらい = mais ou menos, para quantidades e durações; ここから = daqui. バスなら = se for de ônibus.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l3-03",
+          "kind": "GAP",
+          "context": "Recepção de um hotel em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: まで · から · ごろ · ぐらい\nここからあるいて10分____です。",
+          "reference": "ここからあるいて10分ぐらいです。",
+          "accepted": [
+            "ぐらい"
+          ],
+          "explanation": "10分 é uma duração; ぐらい a torna aproximada. ごろ serve para hora marcada, não para duração. あるいて = a pé; ぐらい = mais ou menos, para quantidades e durações; ここから = daqui. バスなら = se for de ônibus.",
+          "helpPt": "Indique duração aproximada; uma opção serve só para hora marcada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l3-04",
+          "kind": "TEXT",
+          "context": "Recepção de um hotel em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nきゃく：びじゅつかんはちかいですか。フロント：はい、ここからあるいて10分ぐらいです。バスなら3分です。\nCopie quanto tempo leva de ônibus.",
+          "reference": "3分",
+          "accepted": [
+            "3分"
+          ],
+          "explanation": "バスなら3分です: de ônibus são 3 minutos. あるいて = a pé; ぐらい = mais ou menos, para quantidades e durações; ここから = daqui. バスなら = se for de ônibus.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l3-05",
+          "kind": "SPEAK",
+          "context": "Recepção de um hotel em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nここからあるいて10分ぐらいです。",
+          "reference": "ここからあるいて10分ぐらいです。",
+          "speakText": "ここからあるいて10分ぐらいです。",
+          "accepted": [
+            "ここからあるいて10分ぐらいです。"
+          ],
+          "explanation": "Ponto de partida + から + あるいて + duração informa a distância a pé. あるいて = a pé; ぐらい = mais ou menos, para quantidades e durações; ここから = daqui. バスなら = se for de ônibus.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u08:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Caminhos, lugares e referências",
+        "summary": "Perguntar onde fica um lugar, entender instruções de caminho com referências e dizer onde está.",
+        "notes": [
+          "Lugar + で + まっていてください pede que alguém espere ali. Para pessoas, onde está se pergunta com どこにいますか. まっていてください = fique esperando; すぐ = logo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u08:ja-a1-u08:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u08:ja-a1-u08:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Lugar + で + まっていてください pede que alguém espere ali. Para pessoas, onde está se pergunta com どこにいますか. まっていてください = fique esperando; すぐ = logo.",
+            "examples": [
+              [
+                "そこでまっていてください。",
+                "Ligação de um amigo perto de uma estação em Yokohama"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ligação de um amigo perto de uma estação em Yokohama\nいま____にいますか。",
+              "options": [
+                "どこ",
+                "だれ",
+                "いくら",
+                "なに"
+              ],
+              "answer": "どこ",
+              "feedback": "いまどこにいますか。\nA pergunta é sobre lugar: どこにいますか. Para pessoas, onde está se pergunta com どこにいますか. まっていてください = fique esperando; すぐ = logo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e0fde4a61a8ed0a0f499eea78c78f98ffcb68f6a8e3159584854414a7b09be70"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u08-l4-01",
+          "kind": "CHOICE",
+          "context": "Ligação de um amigo perto de uma estação em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：いまどこにいますか。B：駅のきたぐちです。まえにあかいビルがあります。A：じゃあ、そこでまっていてください。すぐいきます。\nO que A pede para B fazer?",
+          "reference": "Esperar onde está",
+          "accepted": [
+            "Esperar onde está"
+          ],
+          "options": [
+            "Voltar para dentro da estação",
+            "Esperar onde está",
+            "Ir até o prédio vermelho",
+            "Pegar um táxi"
+          ],
+          "correctIndex": 1,
+          "explanation": "そこでまっていてください: espere aí. Para pessoas, onde está se pergunta com どこにいますか. まっていてください = fique esperando; すぐ = logo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l4-02",
+          "kind": "LISTEN",
+          "context": "Ligação de um amigo perto de uma estação em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Situação: Ligação de um amigo perto de uma estação em Yokohama. Ouça. Onde a pessoa está?",
+          "reference": "いま、こうえんのいりぐちにいます。",
+          "speakText": "いま、こうえんのいりぐちにいます。",
+          "accepted": [
+            "Na entrada do parque"
+          ],
+          "options": [
+            "No meio do parque",
+            "Na saída da estação",
+            "Na entrada do parque",
+            "Atrás do parque"
+          ],
+          "correctIndex": 2,
+          "explanation": "こうえん = parque; いりぐち = entrada. Para pessoas, onde está se pergunta com どこにいますか. まっていてください = fique esperando; すぐ = logo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l4-03",
+          "kind": "GAP",
+          "context": "Ligação de um amigo perto de uma estação em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: どこ · だれ · いくら · なに\nいま____にいますか。",
+          "reference": "いまどこにいますか。",
+          "accepted": [
+            "どこ"
+          ],
+          "explanation": "A pergunta é sobre lugar: どこにいますか. Para pessoas, onde está se pergunta com どこにいますか. まっていてください = fique esperando; すぐ = logo.",
+          "helpPt": "A pergunta é sobre lugar.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l4-04",
+          "kind": "TEXT",
+          "context": "Ligação de um amigo perto de uma estação em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：いまどこにいますか。B：駅のきたぐちです。まえにあかいビルがあります。A：じゃあ、そこでまっていてください。すぐいきます。\nCopie o que há na frente de B.",
+          "reference": "あかいビル",
+          "accepted": [
+            "あかいビル"
+          ],
+          "explanation": "まえにあかいビルがあります: um prédio vermelho. Para pessoas, onde está se pergunta com どこにいますか. まっていてください = fique esperando; すぐ = logo.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-l4-05",
+          "kind": "SPEAK",
+          "context": "Ligação de um amigo perto de uma estação em Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nそこでまっていてください。",
+          "reference": "そこでまっていてください。",
+          "speakText": "そこでまっていてください。",
+          "accepted": [
+            "そこでまっていてください。"
+          ],
+          "explanation": "Lugar + で + まっていてください pede que alguém espere ali. Para pessoas, onde está se pergunta com どこにいますか. まっていてください = fique esperando; すぐ = logo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u08:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A1:ja-a1-u08:ja-a1-u08:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u08:ja-a1-u08:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Lugar + はどこですか é a pergunta básica de localização. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda.",
+            "examples": [
+              [
+                "ゆうびんきょくはどこですか。",
+                "Turista pergunta o caminho em uma rua de Kamakura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Turista pergunta o caminho em uma rua de Kamakura\nふたつめのかどを右____まがってください。",
+              "options": [
+                "に",
+                "で",
+                "を",
+                "が"
+              ],
+              "answer": "に",
+              "feedback": "ふたつめのかどを右にまがってください。\nA direção para onde se vira recebe に: 右にまがる. いって liga instruções em sequência (vá e…); 右にまがってください = vire à direita, por favor. ふたつめ = a segunda."
+            },
+            "readingAid": "ですか · desu ka",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A1:ja-a1-u08:ja-a1-u08:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Lugar + は + referência + のまえです localiza algo pelo que está atrás. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica.",
+            "examples": [
+              [
+                "としょかんは駅のまえです。",
+                "Mapa do bairro em um centro comunitário de Kanazawa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mapa do bairro em um centro comunitário de Kanazawa\nびょういんはとしょかんのとなり____あります。",
+              "options": [
+                "に",
+                "を",
+                "が",
+                "へ"
+              ],
+              "answer": "に",
+              "feedback": "びょういんはとしょかんのとなりにあります。\nLugar onde algo fica + に + あります. まえ = na frente, うしろ = atrás, となり = ao lado. 駅 se lê えき. Lugar + です ou lugar + にあります dizem onde algo fica."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6eb9f9031832ccc65c96cf295a95bbfb1fa0f7e1babb798be5b45160f3cb63d7"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u08-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem com instruções para chegar a uma festa em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\n駅のみなみぐちをでて、まっすぐ5分あるいてください。コンビニのかどを左にまがってください。わたしのいえはパンやのとなりです。\nOnde fica a casa?",
+          "reference": "Ao lado da padaria",
+          "accepted": [
+            "Ao lado da padaria"
+          ],
+          "options": [
+            "Ao lado da loja de conveniência",
+            "Na saída sul da estação",
+            "Na esquina, à direita",
+            "Ao lado da padaria"
+          ],
+          "correctIndex": 3,
+          "explanation": "わたしのいえはパンやのとなりです. A forma て encadeia ações: でて = saia e…. Referências como コンビニのかど e パンやのとなり tornam o caminho claro.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem com instruções para chegar a uma festa em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mensagem com instruções para chegar a uma festa em Kobe. Ouça. O que a pessoa deve fazer primeiro?",
+          "reference": "きたぐちをでて、右にいってください。",
+          "speakText": "きたぐちをでて、右にいってください。",
+          "accepted": [
+            "Sair pela saída norte"
+          ],
+          "options": [
+            "Entrar na estação",
+            "Virar à esquerda",
+            "Sair pela saída norte",
+            "Seguir pela saída sul"
+          ],
+          "correctIndex": 2,
+          "explanation": "きたぐちをでて: primeiro sair pela saída norte; depois ir à direita. A forma て encadeia ações: でて = saia e…. Referências como コンビニのかど e パンやのとなり tornam o caminho claro.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem com instruções para chegar a uma festa em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: あるいて · まがって · まって · たべて\n駅をでて、まっすぐ5分____ください。",
+          "reference": "駅をでて、まっすぐ5分あるいてください。",
+          "accepted": [
+            "あるいて"
+          ],
+          "explanation": "まっすぐ e 5分 descrevem um deslocamento: あるいてください. A forma て encadeia ações: でて = saia e…. Referências como コンビニのかど e パンやのとなり tornam o caminho claro.",
+          "helpPt": "まっすぐ e 5分 descrevem um deslocamento.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem com instruções para chegar a uma festa em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\n駅のみなみぐちをでて、まっすぐ5分あるいてください。コンビニのかどを左にまがってください。わたしのいえはパンやのとなりです。\nCopie o trecho imediatamente antes de を左にまがってください, sem incluir essas palavras.",
+          "reference": "コンビニのかど",
+          "accepted": [
+            "コンビニのかど"
+          ],
+          "explanation": "コンビニのかどを左にまがってください: a esquina da loja de conveniência. A forma て encadeia ações: でて = saia e…. Referências como コンビニのかど e パンやのとなり tornam o caminho claro.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u08-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem com instruções para chegar a uma festa em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nコンビニのかどを左にまがってください。",
+          "reference": "コンビニのかどを左にまがってください。",
+          "speakText": "コンビニのかどを左にまがってください。",
+          "accepted": [
+            "コンビニのかどを左にまがってください。"
+          ],
+          "explanation": "Referência + を + direção + にまがってください dá uma instrução clara. A forma て encadeia ações: でて = saia e…. Referências como コンビニのかど e パンやのとなり tornam o caminho claro.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Caminhos, lugares e referências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

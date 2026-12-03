@@ -1,0 +1,998 @@
+{
+  "id": "fr-a1-u07",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Comida e pedidos",
+  "objective": "Pedir no café e no restaurante, usar partitivos e falar de gostos alimentares.",
+  "description": "Pedir no café e no restaurante, usar partitivos e falar de gostos alimentares.\nJe voudrais = eu gostaria (pedido educado). Partitivo para porção: du pain, de la salade, de l'eau, des fruits. Depois de aimer, adorer e détester usa-se o artigo definido: j'aime le fromage. No restaurante: comme entrée, comme plat, l'addition. Cardápios e preços são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u07"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u07:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida e pedidos",
+        "summary": "Pedir no café e no restaurante, usar partitivos e falar de gostos alimentares.",
+        "notes": [
+          "Je voudrais + produto + s'il vous plaît: o pedido educado completo. Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u07:fr-a1-u07:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u07:fr-a1-u07:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Je voudrais + produto + s'il vous plaît: o pedido educado completo. Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar.",
+            "examples": [
+              [
+                "Je voudrais un jus d'orange, s'il vous plaît.",
+                "Balcão de um café"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de um café\nBonjour, je ____ un thé au citron, s'il vous plaît.",
+              "options": [
+                "voudrais",
+                "vouloir",
+                "voudrions",
+                "voudrait"
+              ],
+              "answer": "voudrais",
+              "feedback": "Bonjour, je voudrais un thé au citron, s'il vous plaît.\nCom je a forma é je voudrais; voudrait é de il/elle, voudrions de nous e vouloir é o infinitivo. Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0bda041ec0fa0ff43257be5e0fa9740bf957c20caef1875f0e8166c0f68de5af"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u07-l1-01",
+          "kind": "CHOICE",
+          "context": "Balcão de um café",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nBonjour, je voudrais un café crème et un croissant, s'il vous plaît. — Sur place ou à emporter ?\nO que o atendente pergunta?",
+          "reference": "Se é para consumir ali ou para levar",
+          "accepted": [
+            "Se é para consumir ali ou para levar"
+          ],
+          "options": [
+            "Se o cliente quer um copo grande",
+            "Se é para consumir ali ou para levar",
+            "Se o cliente quer açúcar",
+            "Como o cliente vai pagar"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sur place ou à emporter ? = para consumir aqui ou para levar? Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l1-02",
+          "kind": "LISTEN",
+          "context": "Balcão de um café",
+          "locale": "fr-FR",
+          "prompt": "Situação: Balcão de um café. Ouça. O que o cliente pede?",
+          "reference": "Je voudrais une bouteille d'eau, s'il vous plaît.",
+          "speakText": "Je voudrais une bouteille d'eau, s'il vous plaît.",
+          "accepted": [
+            "Uma garrafa de água."
+          ],
+          "options": [
+            "Um copo de suco.",
+            "Um café com leite.",
+            "Uma garrafa de vinho.",
+            "Uma garrafa de água."
+          ],
+          "correctIndex": 3,
+          "explanation": "Une bouteille d'eau = uma garrafa de água, pedida com je voudrais. Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l1-03",
+          "kind": "GAP",
+          "context": "Balcão de um café",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: voudrais · vouloir · voudrions · voudrait\nBonjour, je ____ un thé au citron, s'il vous plaît.",
+          "reference": "Bonjour, je voudrais un thé au citron, s'il vous plaît.",
+          "accepted": [
+            "voudrais"
+          ],
+          "explanation": "Com je a forma é je voudrais; voudrait é de il/elle, voudrions de nous e vouloir é o infinitivo. Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l1-04",
+          "kind": "TEXT",
+          "context": "Balcão de um café",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBonjour, je voudrais un café crème et un croissant, s'il vous plaît. — Sur place ou à emporter ?\nO que o cliente pede para comer? Copie em francês.",
+          "reference": "un croissant",
+          "accepted": [
+            "un croissant",
+            "croissant"
+          ],
+          "explanation": "O cliente pede un café crème para beber e un croissant para comer. Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l1-05",
+          "kind": "SPEAK",
+          "context": "Balcão de um café",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais un jus d'orange, s'il vous plaît.",
+          "reference": "Je voudrais un jus d'orange, s'il vous plaît.",
+          "speakText": "Je voudrais un jus d'orange, s'il vous plaît.",
+          "accepted": [
+            "Je voudrais un jus d'orange, s'il vous plaît.",
+            "Je voudrais un jus d'orange s'il vous plaît."
+          ],
+          "explanation": "Je voudrais + produto + s'il vous plaît: o pedido educado completo. Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u07:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida e pedidos",
+        "summary": "Pedir no café e no restaurante, usar partitivos e falar de gostos alimentares.",
+        "notes": [
+          "Soupe é feminino: de la soupe = (uma porção de) sopa. O partitivo indica uma quantidade não definida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u07:fr-a1-u07:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u07:fr-a1-u07:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Soupe é feminino: de la soupe = (uma porção de) sopa. O partitivo indica uma quantidade não definida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+            "examples": [
+              [
+                "Je mange de la soupe le soir.",
+                "Lista de compras do jantar"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Lista de compras do jantar\nLe matin, je bois ____ lait avec mon café.",
+              "options": [
+                "du",
+                "une",
+                "des",
+                "de la"
+              ],
+              "answer": "du",
+              "feedback": "Le matin, je bois du lait avec mon café.\nLait é masculino e não contável: du lait. De la serviria para femininos, como de la confiture. O partitivo indica uma quantidade não definida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "bc6f8f24e6f436b6e7d486c27a1322afa3dc17ac86441674b2b507cc50d8ef3e"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u07-l2-01",
+          "kind": "CHOICE",
+          "context": "Lista de compras do jantar",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nPour ce soir, il faut du riz, de la salade, de l'huile et des tomates.\nQual item NÃO está na lista?",
+          "reference": "Queijo",
+          "accepted": [
+            "Queijo"
+          ],
+          "options": [
+            "Óleo",
+            "Salada",
+            "Arroz",
+            "Queijo"
+          ],
+          "correctIndex": 3,
+          "explanation": "A lista tem riz, salade, huile e tomates; fromage (queijo) não aparece. O partitivo indica uma quantidade não definida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l2-02",
+          "kind": "LISTEN",
+          "context": "Lista de compras do jantar",
+          "locale": "fr-FR",
+          "prompt": "Situação: Lista de compras do jantar. Ouça. O que a pessoa oferece?",
+          "reference": "Tu veux du fromage avec le pain ?",
+          "speakText": "Tu veux du fromage avec le pain ?",
+          "accepted": [
+            "Queijo."
+          ],
+          "options": [
+            "Presunto.",
+            "Manteiga.",
+            "Queijo.",
+            "Geleia."
+          ],
+          "correctIndex": 2,
+          "explanation": "Du fromage = um pouco de queijo; du é o partitivo masculino. O partitivo indica uma quantidade não definida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l2-03",
+          "kind": "GAP",
+          "context": "Lista de compras do jantar",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: une · des · de la · du\nLe matin, je bois ____ lait avec mon café.",
+          "reference": "Le matin, je bois du lait avec mon café.",
+          "accepted": [
+            "du"
+          ],
+          "explanation": "Lait é masculino e não contável: du lait. De la serviria para femininos, como de la confiture. O partitivo indica uma quantidade não definida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l2-04",
+          "kind": "TEXT",
+          "context": "Lista de compras do jantar",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nPour ce soir, il faut du riz, de la salade, de l'huile et des tomates.\nQue alimento da lista está no plural? Copie com o artigo.",
+          "reference": "des tomates",
+          "accepted": [
+            "des tomates"
+          ],
+          "explanation": "Des tomates: des é o artigo plural. O partitivo indica uma quantidade não definida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l2-05",
+          "kind": "SPEAK",
+          "context": "Lista de compras do jantar",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe mange de la soupe le soir.",
+          "reference": "Je mange de la soupe le soir.",
+          "speakText": "Je mange de la soupe le soir.",
+          "accepted": [
+            "Je mange de la soupe le soir."
+          ],
+          "explanation": "Soupe é feminino: de la soupe = (uma porção de) sopa. O partitivo indica uma quantidade não definida: du (masculino), de la (feminino), de l' (antes de vogal), des (plural).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u07:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida e pedidos",
+        "summary": "Pedir no café e no restaurante, usar partitivos e falar de gostos alimentares.",
+        "notes": [
+          "Gostos levam artigo definido: les fruits, le lait; je n'aime pas = não gosto. Depois de aimer, adorer, préférer e détester usa-se le, la, les: é o gosto em geral. Para comer uma porção, usa-se o partitivo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u07:fr-a1-u07:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u07:fr-a1-u07:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Gostos levam artigo definido: les fruits, le lait; je n'aime pas = não gosto. Depois de aimer, adorer, préférer e détester usa-se le, la, les: é o gosto em geral. Para comer uma porção, usa-se o partitivo.",
+            "examples": [
+              [
+                "J'adore les fruits mais je n'aime pas le lait.",
+                "Conversa sobre comida preferida"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa sobre comida preferida\nElle aime beaucoup ____ chocolat noir.",
+              "options": [
+                "le",
+                "de",
+                "du",
+                "un"
+              ],
+              "answer": "le",
+              "feedback": "Elle aime beaucoup le chocolat noir.\nCom verbos de gosto usa-se o artigo definido: aimer le chocolat. Du é para porção (manger du chocolat). Depois de aimer, adorer, préférer e détester usa-se le, la, les: é o gosto em geral. Para comer uma porção, usa-se o partitivo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ba83d49a3bf6552de3c82654d5586d639ecbe55e7866978cb92a4afea422d4c0"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u07-l3-01",
+          "kind": "CHOICE",
+          "context": "Conversa sobre comida preferida",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJ'adore le poisson, j'aime bien les légumes, mais je déteste le café sans sucre.\nO que a pessoa detesta?",
+          "reference": "Café sem açúcar",
+          "accepted": [
+            "Café sem açúcar"
+          ],
+          "options": [
+            "Café sem açúcar",
+            "Legumes",
+            "Peixe",
+            "Açúcar"
+          ],
+          "correctIndex": 0,
+          "explanation": "Je déteste le café sans sucre = detesto café sem açúcar. Depois de aimer, adorer, préférer e détester usa-se le, la, les: é o gosto em geral. Para comer uma porção, usa-se o partitivo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l3-02",
+          "kind": "LISTEN",
+          "context": "Conversa sobre comida preferida",
+          "locale": "fr-FR",
+          "prompt": "Situação: Conversa sobre comida preferida. Ouça. Do que o filho não gosta?",
+          "reference": "Mon fils n'aime pas les champignons.",
+          "speakText": "Mon fils n'aime pas les champignons.",
+          "accepted": [
+            "De cogumelos."
+          ],
+          "options": [
+            "De tomate.",
+            "De cogumelos.",
+            "De cebola.",
+            "De peixe."
+          ],
+          "correctIndex": 1,
+          "explanation": "N'aime pas les champignons = não gosta de cogumelos; ne … pas cerca o verbo. Depois de aimer, adorer, préférer e détester usa-se le, la, les: é o gosto em geral. Para comer uma porção, usa-se o partitivo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l3-03",
+          "kind": "GAP",
+          "context": "Conversa sobre comida preferida",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: de · le · du · un\nElle aime beaucoup ____ chocolat noir.",
+          "reference": "Elle aime beaucoup le chocolat noir.",
+          "accepted": [
+            "le"
+          ],
+          "explanation": "Com verbos de gosto usa-se o artigo definido: aimer le chocolat. Du é para porção (manger du chocolat). Depois de aimer, adorer, préférer e détester usa-se le, la, les: é o gosto em geral. Para comer uma porção, usa-se o partitivo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l3-04",
+          "kind": "TEXT",
+          "context": "Conversa sobre comida preferida",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJ'adore le poisson, j'aime bien les légumes, mais je déteste le café sans sucre.\nDo que a pessoa gosta bastante? Copie com o artigo.",
+          "reference": "les légumes",
+          "accepted": [
+            "les légumes"
+          ],
+          "explanation": "J'aime bien les légumes = gosto bastante de legumes. Depois de aimer, adorer, préférer e détester usa-se le, la, les: é o gosto em geral. Para comer uma porção, usa-se o partitivo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l3-05",
+          "kind": "SPEAK",
+          "context": "Conversa sobre comida preferida",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJ'adore les fruits mais je n'aime pas le lait.",
+          "reference": "J'adore les fruits mais je n'aime pas le lait.",
+          "speakText": "J'adore les fruits mais je n'aime pas le lait.",
+          "accepted": [
+            "J'adore les fruits mais je n'aime pas le lait."
+          ],
+          "explanation": "Gostos levam artigo definido: les fruits, le lait; je n'aime pas = não gosto. Depois de aimer, adorer, préférer e détester usa-se le, la, les: é o gosto em geral. Para comer uma porção, usa-se o partitivo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u07:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida e pedidos",
+        "summary": "Pedir no café e no restaurante, usar partitivos e falar de gostos alimentares.",
+        "notes": [
+          "Pour moi = para mim; é um jeito simples de fazer o pedido. No restaurante: comme entrée, comme plat, comme dessert; je prends ou je vais prendre para escolher; l'addition = a conta."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u07:fr-a1-u07:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u07:fr-a1-u07:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Pour moi = para mim; é um jeito simples de fazer o pedido. No restaurante: comme entrée, comme plat, comme dessert; je prends ou je vais prendre para escolher; l'addition = a conta.",
+            "examples": [
+              [
+                "Pour moi, le poisson du jour, s'il vous plaît.",
+                "Jantar num restaurante"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Jantar num restaurante\nNous avons fini et nous voudrions payer : l'____, s'il vous plaît.",
+              "options": [
+                "addition",
+                "eau",
+                "assiette",
+                "entrée"
+              ],
+              "answer": "addition",
+              "feedback": "Nous avons fini et nous voudrions payer : l'addition, s'il vous plaît.\nQuem quer pagar pede l'addition (a conta); entrée, assiette e eau não servem para pagar. No restaurante: comme entrée, comme plat, comme dessert; je prends ou je vais prendre para escolher; l'addition = a conta."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c441d55e5ee6b1c0e4b42fc44c9e7715b2d403d68a2b59560c31769543d286a3"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u07-l4-01",
+          "kind": "CHOICE",
+          "context": "Jantar num restaurante",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nComme entrée, je prends la soupe à l'oignon. Comme plat, le poulet avec des frites. Et l'addition, s'il vous plaît !\nO que a pessoa escolhe como prato principal?",
+          "reference": "Frango com batatas fritas",
+          "accepted": [
+            "Frango com batatas fritas"
+          ],
+          "options": [
+            "Só batatas fritas",
+            "Peixe com salada",
+            "Frango com batatas fritas",
+            "Sopa de cebola"
+          ],
+          "correctIndex": 2,
+          "explanation": "Comme plat, le poulet avec des frites = como prato, frango com fritas. No restaurante: comme entrée, comme plat, comme dessert; je prends ou je vais prendre para escolher; l'addition = a conta.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l4-02",
+          "kind": "LISTEN",
+          "context": "Jantar num restaurante",
+          "locale": "fr-FR",
+          "prompt": "Situação: Jantar num restaurante. Ouça. O que o cliente escolhe?",
+          "reference": "Vous avez choisi ? — Oui, je vais prendre le menu du jour.",
+          "speakText": "Vous avez choisi ? — Oui, je vais prendre le menu du jour.",
+          "accepted": [
+            "O menu do dia."
+          ],
+          "options": [
+            "A conta.",
+            "Uma salada.",
+            "Só a sobremesa.",
+            "O menu do dia."
+          ],
+          "correctIndex": 3,
+          "explanation": "Le menu du jour = o menu do dia; je vais prendre = vou pedir. No restaurante: comme entrée, comme plat, comme dessert; je prends ou je vais prendre para escolher; l'addition = a conta.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l4-03",
+          "kind": "GAP",
+          "context": "Jantar num restaurante",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: eau · assiette · entrée · addition\nNous avons fini et nous voudrions payer : l'____, s'il vous plaît.",
+          "reference": "Nous avons fini et nous voudrions payer : l'addition, s'il vous plaît.",
+          "accepted": [
+            "addition"
+          ],
+          "explanation": "Quem quer pagar pede l'addition (a conta); entrée, assiette e eau não servem para pagar. No restaurante: comme entrée, comme plat, comme dessert; je prends ou je vais prendre para escolher; l'addition = a conta.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l4-04",
+          "kind": "TEXT",
+          "context": "Jantar num restaurante",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nComme entrée, je prends la soupe à l'oignon. Comme plat, le poulet avec des frites. Et l'addition, s'il vous plaît !\nO que a pessoa pede como entrada? Copie em francês.",
+          "reference": "la soupe à l'oignon",
+          "accepted": [
+            "la soupe à l'oignon",
+            "soupe à l'oignon"
+          ],
+          "explanation": "Comme entrée, je prends la soupe à l'oignon: a entrada é a sopa de cebola. No restaurante: comme entrée, comme plat, comme dessert; je prends ou je vais prendre para escolher; l'addition = a conta.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-l4-05",
+          "kind": "SPEAK",
+          "context": "Jantar num restaurante",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nPour moi, le poisson du jour, s'il vous plaît.",
+          "reference": "Pour moi, le poisson du jour, s'il vous plaît.",
+          "speakText": "Pour moi, le poisson du jour, s'il vous plaît.",
+          "accepted": [
+            "Pour moi, le poisson du jour, s'il vous plaît.",
+            "Pour moi le poisson du jour s'il vous plaît."
+          ],
+          "explanation": "Pour moi = para mim; é um jeito simples de fazer o pedido. No restaurante: comme entrée, comme plat, comme dessert; je prends ou je vais prendre para escolher; l'addition = a conta.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u07:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u07:fr-a1-u07:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u07:fr-a1-u07:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Je voudrais + produto + s'il vous plaît: o pedido educado completo. Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar.",
+            "examples": [
+              [
+                "Je voudrais un jus d'orange, s'il vous plaît.",
+                "Balcão de um café"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de um café\nBonjour, je ____ un thé au citron, s'il vous plaît.",
+              "options": [
+                "voudrais",
+                "vouloir",
+                "voudrions",
+                "voudrait"
+              ],
+              "answer": "voudrais",
+              "feedback": "Bonjour, je voudrais un thé au citron, s'il vous plaît.\nCom je a forma é je voudrais; voudrait é de il/elle, voudrions de nous e vouloir é o infinitivo. Je voudrais é a forma educada de pedir; s'il vous plaît fecha o pedido. Sur place = para consumir aqui; à emporter = para levar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9da717835e5aa63f3bec6c77649fe57995ada3a8d203e49e0e95b177589d3993"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u07-cp-01",
+          "kind": "CHOICE",
+          "context": "Piquenique com amigos",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nPour le pique-nique, Paul apporte du pain et du fromage. Léa n'aime pas le fromage, alors elle apporte des fruits.\nPor que Léa leva frutas?",
+          "reference": "Porque não gosta de queijo",
+          "accepted": [
+            "Porque não gosta de queijo"
+          ],
+          "options": [
+            "Porque Paul pediu",
+            "Porque não gosta de queijo",
+            "Porque é vegetariana",
+            "Porque não há pão"
+          ],
+          "correctIndex": 1,
+          "explanation": "Léa n'aime pas le fromage, alors elle apporte des fruits: alors = então, por isso. Retomada: je voudrais para pedir, partitivos (du, de la, de l', des) para porções e artigo definido depois de aimer.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-cp-02",
+          "kind": "LISTEN",
+          "context": "Piquenique com amigos",
+          "locale": "fr-FR",
+          "prompt": "Situação: Piquenique com amigos. Ouça. O que aconteceu com a limonada?",
+          "reference": "Il reste de la limonade ? — Non, désolé, il n'y en a plus.",
+          "speakText": "Il reste de la limonade ? — Non, désolé, il n'y en a plus.",
+          "accepted": [
+            "Acabou."
+          ],
+          "options": [
+            "Está na geladeira.",
+            "Acabou.",
+            "Está gelada.",
+            "Ainda há muita."
+          ],
+          "correctIndex": 1,
+          "explanation": "Il n'y en a plus = não há mais; en retoma de la limonade. Retomada: je voudrais para pedir, partitivos (du, de la, de l', des) para porções e artigo definido depois de aimer.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-cp-03",
+          "kind": "GAP",
+          "context": "Piquenique com amigos",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: du · de la · des · de l'\nTu veux ____ jus de pomme ?",
+          "reference": "Tu veux du jus de pomme ?",
+          "accepted": [
+            "du"
+          ],
+          "explanation": "Jus é masculino e começa por consoante: du jus. De l' só antes de vogal. Retomada: je voudrais para pedir, partitivos (du, de la, de l', des) para porções e artigo definido depois de aimer.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-cp-04",
+          "kind": "TEXT",
+          "context": "Piquenique com amigos",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nPour le pique-nique, Paul apporte du pain et du fromage. Léa n'aime pas le fromage, alors elle apporte des fruits.\nO que Paul leva? Copie os dois alimentos com os artigos.",
+          "reference": "du pain et du fromage",
+          "accepted": [
+            "du pain et du fromage"
+          ],
+          "explanation": "Paul apporte du pain et du fromage: o partitivo masculino du aparece duas vezes. Retomada: je voudrais para pedir, partitivos (du, de la, de l', des) para porções e artigo definido depois de aimer.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u07-cp-05",
+          "kind": "SPEAK",
+          "context": "Piquenique com amigos",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais de l'eau et du pain, s'il vous plaît.",
+          "reference": "Je voudrais de l'eau et du pain, s'il vous plaît.",
+          "speakText": "Je voudrais de l'eau et du pain, s'il vous plaît.",
+          "accepted": [
+            "Je voudrais de l'eau et du pain, s'il vous plaît.",
+            "Je voudrais de l'eau et du pain s'il vous plaît."
+          ],
+          "explanation": "De l'eau (antes de vogal) e du pain (masculino), com o pedido educado je voudrais. Retomada: je voudrais para pedir, partitivos (du, de la, de l', des) para porções e artigo definido depois de aimer.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comida e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

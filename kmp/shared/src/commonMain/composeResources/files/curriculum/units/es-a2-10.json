@@ -1,0 +1,918 @@
+{
+  "id": "es-a2-10",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Escrever um recado com propósito",
+  "objective": "Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+  "description": "Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.\nUm recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.2; Correspondence; pp. 82–83; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 5. Relacionarse socialmente; mensagens e contato"
+    }
+  ],
+  "application": {
+    "prompt": "Escreva um recado para alterar um compromisso. Informe o compromisso, a mudança e uma alternativa simples.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Hola, Elena. No puedo ir a nuestra reunión del viernes porque tengo que trabajar. ¿Podemos vernos el sábado por la mañana en el mismo café?",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever um recado com propósito",
+        "summary": "Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-10:es-a2-10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-10:es-a2-10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Lo siento, no puedo ir el lunes; podemos cenar el martes.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Trabalho e colaboração”?",
+              "options": [
+                "Tengo otra tarea mañana; podemos reunirnos el jueves.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Tengo otra tarea mañana; podemos reunirnos el jueves.",
+              "feedback": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4fd92a93dbc503542f0a660b409019db348557b1276339f88982caa8a6643130"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nLo siento, no puedo ir el lunes; podemos cenar el martes.\nPara qual dia se propõe mudar o jantar?",
+          "reference": "martes",
+          "accepted": [
+            "martes"
+          ],
+          "options": [
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-10:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La biblioteca cierra hoy; podemos estudiar el miércoles.",
+          "speakText": "La biblioteca cierra hoy; podemos estudiar el miércoles.",
+          "accepted": [
+            "Comunicar uma mudança em um compromisso."
+          ],
+          "options": [
+            "Pedir a descrição de uma pessoa.",
+            "Comunicar uma mudança em um compromisso.",
+            "Expressar dúvida sobre uma notícia.",
+            "Apresentar um produto à venda."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-10:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: jueves. Banco: podemos\nTengo otra tarea mañana; ____ reunirnos el jueves.",
+          "reference": "Tengo otra tarea mañana; podemos reunirnos el jueves.",
+          "accepted": [
+            "podemos"
+          ],
+          "id": "course:es-a2-10:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl viaje cambia de fecha; podemos salir el viernes.\nPara qual dia se propõe a saída?",
+          "reference": "viernes",
+          "accepted": [
+            "viernes"
+          ],
+          "id": "course:es-a2-10:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nLo siento, no puedo ir el lunes; podemos cenar el martes.",
+          "reference": "Lo siento, no puedo ir el lunes; podemos cenar el martes.",
+          "speakText": "Lo siento, no puedo ir el lunes; podemos cenar el martes.",
+          "accepted": [
+            "Lo siento, no puedo ir el lunes; podemos cenar el martes."
+          ],
+          "id": "course:es-a2-10:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever um recado com propósito",
+        "summary": "Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-10:es-a2-10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-10:es-a2-10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "La biblioteca cierra hoy; podemos estudiar el miércoles.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Viagem e serviços”?",
+              "options": [
+                "El viaje cambia de fecha; podemos salir el viernes.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "El viaje cambia de fecha; podemos salir el viernes.",
+              "feedback": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "23df974f1dff75086911fa41a1eff78fd282f97776876426fc48814653df793b"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nLa biblioteca cierra hoy; podemos estudiar el miércoles.\nQual é o novo dia sugerido para estudar?",
+          "reference": "miércoles",
+          "accepted": [
+            "miércoles"
+          ],
+          "options": [
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-10:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Tengo otra tarea mañana; podemos reunirnos el jueves.",
+          "speakText": "Tengo otra tarea mañana; podemos reunirnos el jueves.",
+          "accepted": [
+            "Comunicar uma mudança em um compromisso."
+          ],
+          "options": [
+            "Pedir a descrição de uma pessoa.",
+            "Expressar dúvida sobre uma notícia.",
+            "Comunicar uma mudança em um compromisso.",
+            "Apresentar um produto à venda."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-10:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: viernes. Banco: podemos\nEl viaje cambia de fecha; ____ salir el viernes.",
+          "reference": "El viaje cambia de fecha; podemos salir el viernes.",
+          "accepted": [
+            "podemos"
+          ],
+          "id": "course:es-a2-10:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLo siento, no puedo ir el lunes; podemos cenar el martes.\nPara qual dia se propõe mudar o jantar?",
+          "reference": "martes",
+          "accepted": [
+            "martes"
+          ],
+          "id": "course:es-a2-10:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nLa biblioteca cierra hoy; podemos estudiar el miércoles.",
+          "reference": "La biblioteca cierra hoy; podemos estudiar el miércoles.",
+          "speakText": "La biblioteca cierra hoy; podemos estudiar el miércoles.",
+          "accepted": [
+            "La biblioteca cierra hoy; podemos estudiar el miércoles."
+          ],
+          "id": "course:es-a2-10:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever um recado com propósito",
+        "summary": "Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-10:es-a2-10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-10:es-a2-10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Tengo otra tarea mañana; podemos reunirnos el jueves.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Conversa e convivência”?",
+              "options": [
+                "Lo siento, no puedo ir el lunes; podemos cenar el martes.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Lo siento, no puedo ir el lunes; podemos cenar el martes.",
+              "feedback": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b7e8f3761087db6967d47247256a29fa721929e47ec136054ed46e8ed9549328"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nTengo otra tarea mañana; podemos reunirnos el jueves.\nQual é o novo dia sugerido para a reunião?",
+          "reference": "jueves",
+          "accepted": [
+            "jueves"
+          ],
+          "options": [
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-10:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El viaje cambia de fecha; podemos salir el viernes.",
+          "speakText": "El viaje cambia de fecha; podemos salir el viernes.",
+          "accepted": [
+            "Comunicar uma mudança em um compromisso."
+          ],
+          "options": [
+            "Pedir a descrição de uma pessoa.",
+            "Expressar dúvida sobre uma notícia.",
+            "Apresentar um produto à venda.",
+            "Comunicar uma mudança em um compromisso."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-10:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: martes. Banco: podemos\nLo siento, no puedo ir el lunes; ____ cenar el martes.",
+          "reference": "Lo siento, no puedo ir el lunes; podemos cenar el martes.",
+          "accepted": [
+            "podemos"
+          ],
+          "id": "course:es-a2-10:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa biblioteca cierra hoy; podemos estudiar el miércoles.\nQual é o novo dia sugerido para estudar?",
+          "reference": "miércoles",
+          "accepted": [
+            "miércoles"
+          ],
+          "id": "course:es-a2-10:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nTengo otra tarea mañana; podemos reunirnos el jueves.",
+          "reference": "Tengo otra tarea mañana; podemos reunirnos el jueves.",
+          "speakText": "Tengo otra tarea mañana; podemos reunirnos el jueves.",
+          "accepted": [
+            "Tengo otra tarea mañana; podemos reunirnos el jueves."
+          ],
+          "id": "course:es-a2-10:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever um recado com propósito",
+        "summary": "Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-10:es-a2-10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-10:es-a2-10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "El viaje cambia de fecha; podemos salir el viernes.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Estudo e cultura”?",
+              "options": [
+                "La biblioteca cierra hoy; podemos estudiar el miércoles.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "La biblioteca cierra hoy; podemos estudiar el miércoles.",
+              "feedback": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2758a00d45dc14d227e9cccc0b4327d97c3f4e49cba0ba9a9185302fa1dd2724"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEl viaje cambia de fecha; podemos salir el viernes.\nPara qual dia se propõe a saída?",
+          "reference": "viernes",
+          "accepted": [
+            "viernes"
+          ],
+          "options": [
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-10:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Lo siento, no puedo ir el lunes; podemos cenar el martes.",
+          "speakText": "Lo siento, no puedo ir el lunes; podemos cenar el martes.",
+          "accepted": [
+            "Comunicar uma mudança em um compromisso."
+          ],
+          "options": [
+            "Comunicar uma mudança em um compromisso.",
+            "Pedir a descrição de uma pessoa.",
+            "Expressar dúvida sobre uma notícia.",
+            "Apresentar um produto à venda."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-10:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: miércoles. Banco: podemos\nLa biblioteca cierra hoy; ____ estudiar el miércoles.",
+          "reference": "La biblioteca cierra hoy; podemos estudiar el miércoles.",
+          "accepted": [
+            "podemos"
+          ],
+          "id": "course:es-a2-10:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nTengo otra tarea mañana; podemos reunirnos el jueves.\nQual é o novo dia sugerido para a reunião?",
+          "reference": "jueves",
+          "accepted": [
+            "jueves"
+          ],
+          "id": "course:es-a2-10:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEl viaje cambia de fecha; podemos salir el viernes.",
+          "reference": "El viaje cambia de fecha; podemos salir el viernes.",
+          "speakText": "El viaje cambia de fecha; podemos salir el viernes.",
+          "accepted": [
+            "El viaje cambia de fecha; podemos salir el viernes."
+          ],
+          "id": "course:es-a2-10:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-10:es-a2-10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "f7f50796b85e2e35f9e312ad74af0c5b37e333f5f8d524057cf32949a0c55095"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nFaltan materiales; podemos hacer el taller el sábado.\nQual é o novo dia proposto para o encontro?",
+          "reference": "sábado",
+          "accepted": [
+            "sábado"
+          ],
+          "options": [
+            "sábado",
+            "martes",
+            "miércoles",
+            "jueves"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-10:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Faltan materiales; podemos hacer el taller el sábado.",
+          "speakText": "Faltan materiales; podemos hacer el taller el sábado.",
+          "accepted": [
+            "Comunicar uma mudança em um compromisso."
+          ],
+          "options": [
+            "Pedir a descrição de uma pessoa.",
+            "Comunicar uma mudança em um compromisso.",
+            "Expressar dúvida sobre uma notícia.",
+            "Apresentar um produto à venda."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-10:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: sábado. Banco: podemos\nFaltan materiales; ____ hacer el taller el sábado.",
+          "reference": "Faltan materiales; podemos hacer el taller el sábado.",
+          "accepted": [
+            "podemos"
+          ],
+          "id": "course:es-a2-10:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nFaltan materiales; podemos hacer el taller el sábado.\nQual é o novo dia proposto para o encontro?",
+          "reference": "sábado",
+          "accepted": [
+            "sábado"
+          ],
+          "id": "course:es-a2-10:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Um recado claro informa o que mudou e o que o destinatário precisa saber. Lo siento pode acompanhar uma mudança ou atraso, mas não substitui a informação prática.\nObjetivo: Escrever um recado com propósito em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nFaltan materiales; podemos hacer el taller el sábado.",
+          "reference": "Faltan materiales; podemos hacer el taller el sábado.",
+          "speakText": "Faltan materiales; podemos hacer el taller el sábado.",
+          "accepted": [
+            "Faltan materiales; podemos hacer el taller el sábado."
+          ],
+          "id": "course:es-a2-10:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever um recado com propósito",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

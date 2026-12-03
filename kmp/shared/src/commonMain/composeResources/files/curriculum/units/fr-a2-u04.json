@@ -1,0 +1,965 @@
+{
+  "id": "fr-a2-u04",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Comparar opções",
+  "objective": "Comparar qualidades e quantidades, usar meilleur e mieux e o superlativo para justificar uma escolha.",
+  "description": "Comparar qualidades e quantidades, usar meilleur e mieux e o superlativo para justificar uma escolha.\nPlus … que, moins … que, aussi … que (com adjetivos); plus de, moins de, autant de (com substantivos). Bon → meilleur; bien → mieux. Superlativo: le plus ancien de la ville, la moins chère. Produtos, cafés e preços são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u04"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar opções",
+        "summary": "Comparar qualidades e quantidades, usar meilleur e mieux e o superlativo para justificar uma escolha.",
+        "notes": [
+          "Plus + adjetivo + que; grande concorda com Paris (cidade). Comparação: plus … que (mais … que), moins … que (menos … que), aussi … que (tão … quanto). O adjetivo concorda com o primeiro elemento."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u04:fr-a2-u04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u04:fr-a2-u04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Plus + adjetivo + que; grande concorda com Paris (cidade). Comparação: plus … que (mais … que), moins … que (menos … que), aussi … que (tão … quanto). O adjetivo concorda com o primeiro elemento.",
+            "examples": [
+              [
+                "Paris est plus grande que Lyon.",
+                "Escolha entre dois apartamentos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Escolha entre dois apartamentos\nCe vélo coûte 200 euros et l'autre 300 : il est ____ cher.",
+              "options": [
+                "moins",
+                "plus",
+                "autant",
+                "aussi"
+              ],
+              "answer": "moins",
+              "feedback": "Ce vélo coûte 200 euros et l'autre 300 : il est moins cher.\n200 é menos que 300: ce vélo est moins cher. Autant não acompanha adjetivo. Comparação: plus … que (mais … que), moins … que (menos … que), aussi … que (tão … quanto). O adjetivo concorda com o primeiro elemento."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "626d5e792860afd45d5536d374d914a749a8a39b876a65c03d5af9149772b38a"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u04-l1-01",
+          "kind": "CHOICE",
+          "context": "Escolha entre dois apartamentos",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nL'appartement A est plus grand que l'appartement B, mais il est aussi plus cher. Le B est moins lumineux, mais il est près du métro.\nQual é a vantagem do apartamento B?",
+          "reference": "Fica perto do metrô",
+          "accepted": [
+            "Fica perto do metrô"
+          ],
+          "options": [
+            "É mais claro",
+            "É maior",
+            "É mais caro",
+            "Fica perto do metrô"
+          ],
+          "correctIndex": 3,
+          "explanation": "Il est près du métro = fica perto do metrô; moins lumineux = menos claro. Comparação: plus … que (mais … que), moins … que (menos … que), aussi … que (tão … quanto). O adjetivo concorda com o primeiro elemento.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l1-02",
+          "kind": "LISTEN",
+          "context": "Escolha entre dois apartamentos",
+          "locale": "fr-FR",
+          "prompt": "Situação: Escolha entre dois apartamentos. Ouça. O que a pessoa diz sobre o trem?",
+          "reference": "Le train est aussi rapide que l'avion pour aller à Lyon.",
+          "speakText": "Le train est aussi rapide que l'avion pour aller à Lyon.",
+          "accepted": [
+            "É tão rápido quanto o avião."
+          ],
+          "options": [
+            "É mais rápido que o avião.",
+            "É tão rápido quanto o avião.",
+            "É mais barato que o avião.",
+            "É mais lento que o avião."
+          ],
+          "correctIndex": 1,
+          "explanation": "Aussi rapide que = tão rápido quanto. Comparação: plus … que (mais … que), moins … que (menos … que), aussi … que (tão … quanto). O adjetivo concorda com o primeiro elemento.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l1-03",
+          "kind": "GAP",
+          "context": "Escolha entre dois apartamentos",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: plus · moins · autant · aussi\nCe vélo coûte 200 euros et l'autre 300 : il est ____ cher.",
+          "reference": "Ce vélo coûte 200 euros et l'autre 300 : il est moins cher.",
+          "accepted": [
+            "moins"
+          ],
+          "explanation": "200 é menos que 300: ce vélo est moins cher. Autant não acompanha adjetivo. Comparação: plus … que (mais … que), moins … que (menos … que), aussi … que (tão … quanto). O adjetivo concorda com o primeiro elemento.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l1-04",
+          "kind": "TEXT",
+          "context": "Escolha entre dois apartamentos",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nL'appartement A est plus grand que l'appartement B, mais il est aussi plus cher. Le B est moins lumineux, mais il est près du métro.\nCopie a comparação de tamanho usada para o apartamento A.",
+          "reference": "plus grand que",
+          "accepted": [
+            "plus grand que"
+          ],
+          "explanation": "Plus grand que = maior que. Comparação: plus … que (mais … que), moins … que (menos … que), aussi … que (tão … quanto). O adjetivo concorda com o primeiro elemento.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l1-05",
+          "kind": "SPEAK",
+          "context": "Escolha entre dois apartamentos",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nParis est plus grande que Lyon.",
+          "reference": "Paris est plus grande que Lyon.",
+          "speakText": "Paris est plus grande que Lyon.",
+          "accepted": [
+            "Paris est plus grande que Lyon."
+          ],
+          "explanation": "Plus + adjetivo + que; grande concorda com Paris (cidade). Comparação: plus … que (mais … que), moins … que (menos … que), aussi … que (tão … quanto). O adjetivo concorda com o primeiro elemento.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar opções",
+        "summary": "Comparar qualidades e quantidades, usar meilleur e mieux e o superlativo para justificar uma escolha.",
+        "notes": [
+          "Se sentir mieux = sentir-se melhor; mieux modifica o verbo. Bon (adjetivo) → meilleur; bien (advérbio) → mieux. La meilleure pizzeria; on mange mieux."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u04:fr-a2-u04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u04:fr-a2-u04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Se sentir mieux = sentir-se melhor; mieux modifica o verbo. Bon (adjetivo) → meilleur; bien (advérbio) → mieux. La meilleure pizzeria; on mange mieux.",
+            "examples": [
+              [
+                "Je me sens mieux aujourd'hui.",
+                "Avaliação de duas pizzarias"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Avaliação de duas pizzarias\nCe gâteau est ____ que celui d'hier.",
+              "options": [
+                "meilleur",
+                "plus bon",
+                "mieux",
+                "bon"
+              ],
+              "answer": "meilleur",
+              "feedback": "Ce gâteau est meilleur que celui d'hier.\nCom o adjetivo bon a comparação é meilleur; mieux modifica verbos e plus bon não se usa. Bon (adjetivo) → meilleur; bien (advérbio) → mieux. La meilleure pizzeria; on mange mieux."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ff1a957287fb2fa1d426d4b5338d506551f1ea9369398c2d2652728a68743568"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u04-l2-01",
+          "kind": "CHOICE",
+          "context": "Avaliação de duas pizzarias",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLa pizzeria Rosa est meilleure que la pizzeria Nino. Le service est plus lent, mais on mange mieux.\nQual é o defeito da pizzaria Rosa?",
+          "reference": "O serviço é mais lento",
+          "accepted": [
+            "O serviço é mais lento"
+          ],
+          "options": [
+            "Fica longe",
+            "A comida é pior",
+            "O serviço é mais lento",
+            "É mais cara"
+          ],
+          "correctIndex": 2,
+          "explanation": "Le service est plus lent = o serviço é mais lento. Bon (adjetivo) → meilleur; bien (advérbio) → mieux. La meilleure pizzeria; on mange mieux.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l2-02",
+          "kind": "LISTEN",
+          "context": "Avaliação de duas pizzarias",
+          "locale": "fr-FR",
+          "prompt": "Situação: Avaliação de duas pizzarias. Ouça. O que a pessoa diz?",
+          "reference": "Elle parle mieux l'anglais que moi.",
+          "speakText": "Elle parle mieux l'anglais que moi.",
+          "accepted": [
+            "A outra fala inglês melhor."
+          ],
+          "options": [
+            "A outra fala inglês melhor.",
+            "Ela não fala inglês.",
+            "As duas falam igual.",
+            "Ela fala inglês pior."
+          ],
+          "correctIndex": 0,
+          "explanation": "Mieux = melhor (advérbio, modifica parle). Bon (adjetivo) → meilleur; bien (advérbio) → mieux. La meilleure pizzeria; on mange mieux.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l2-03",
+          "kind": "GAP",
+          "context": "Avaliação de duas pizzarias",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: plus bon · meilleur · mieux · bon\nCe gâteau est ____ que celui d'hier.",
+          "reference": "Ce gâteau est meilleur que celui d'hier.",
+          "accepted": [
+            "meilleur"
+          ],
+          "explanation": "Com o adjetivo bon a comparação é meilleur; mieux modifica verbos e plus bon não se usa. Bon (adjetivo) → meilleur; bien (advérbio) → mieux. La meilleure pizzeria; on mange mieux.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l2-04",
+          "kind": "TEXT",
+          "context": "Avaliação de duas pizzarias",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nLa pizzeria Rosa est meilleure que la pizzeria Nino. Le service est plus lent, mais on mange mieux.\nQue palavra diz que se come melhor na Rosa? Copie.",
+          "reference": "mieux",
+          "accepted": [
+            "mieux"
+          ],
+          "explanation": "On mange mieux = come-se melhor; mieux modifica manger. Bon (adjetivo) → meilleur; bien (advérbio) → mieux. La meilleure pizzeria; on mange mieux.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l2-05",
+          "kind": "SPEAK",
+          "context": "Avaliação de duas pizzarias",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe me sens mieux aujourd'hui.",
+          "reference": "Je me sens mieux aujourd'hui.",
+          "speakText": "Je me sens mieux aujourd'hui.",
+          "accepted": [
+            "Je me sens mieux aujourd'hui."
+          ],
+          "explanation": "Se sentir mieux = sentir-se melhor; mieux modifica o verbo. Bon (adjetivo) → meilleur; bien (advérbio) → mieux. La meilleure pizzeria; on mange mieux.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar opções",
+        "summary": "Comparar qualidades e quantidades, usar meilleur e mieux e o superlativo para justificar uma escolha.",
+        "notes": [
+          "Superlativo de bon: le meilleur; de l'année = do ano. Superlativo: le/la/les + plus ou moins + adjetivo + de (le plus ancien de la ville). Bon → le meilleur, la meilleure."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u04:fr-a2-u04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u04:fr-a2-u04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Superlativo de bon: le meilleur; de l'année = do ano. Superlativo: le/la/les + plus ou moins + adjetivo + de (le plus ancien de la ville). Bon → le meilleur, la meilleure.",
+            "examples": [
+              [
+                "C'est le meilleur film de l'année.",
+                "Ranking de cafés da cidade"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ranking de cafés da cidade\nC'est le restaurant le ____ cher du quartier : seulement dix euros le menu.",
+              "options": [
+                "moins",
+                "plus",
+                "mieux",
+                "meilleur"
+              ],
+              "answer": "moins",
+              "feedback": "C'est le restaurant le moins cher du quartier : seulement dix euros le menu.\nDez euros é barato: le moins cher. Meilleur e mieux não se combinam com cher. Superlativo: le/la/les + plus ou moins + adjetivo + de (le plus ancien de la ville). Bon → le meilleur, la meilleure."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "39822661d355f59a165bd23cfcdf4b534694b9eebfeeb9abc73d2be39596b3ab"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u04-l3-01",
+          "kind": "CHOICE",
+          "context": "Ranking de cafés da cidade",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLe Café du Port est le plus ancien de la ville. Le Café Lune est le moins cher, et le Café Vert a la meilleure terrasse.\nQual café é o mais barato?",
+          "reference": "Café Lune",
+          "accepted": [
+            "Café Lune"
+          ],
+          "options": [
+            "Café Lune",
+            "Café Vert",
+            "Nenhum",
+            "Café du Port"
+          ],
+          "correctIndex": 0,
+          "explanation": "Le Café Lune est le moins cher = é o menos caro, ou seja, o mais barato. Superlativo: le/la/les + plus ou moins + adjetivo + de (le plus ancien de la ville). Bon → le meilleur, la meilleure.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l3-02",
+          "kind": "LISTEN",
+          "context": "Ranking de cafés da cidade",
+          "locale": "fr-FR",
+          "prompt": "Situação: Ranking de cafés da cidade. Ouça. O que a pessoa diz sobre a praia?",
+          "reference": "C'est la plus belle plage de la région.",
+          "speakText": "C'est la plus belle plage de la région.",
+          "accepted": [
+            "É a mais bonita da região."
+          ],
+          "options": [
+            "É a única da região.",
+            "É a menos bonita.",
+            "É a maior da região.",
+            "É a mais bonita da região."
+          ],
+          "correctIndex": 3,
+          "explanation": "La plus belle = a mais bonita. Superlativo: le/la/les + plus ou moins + adjetivo + de (le plus ancien de la ville). Bon → le meilleur, la meilleure.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l3-03",
+          "kind": "GAP",
+          "context": "Ranking de cafés da cidade",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: plus · moins · mieux · meilleur\nC'est le restaurant le ____ cher du quartier : seulement dix euros le menu.",
+          "reference": "C'est le restaurant le moins cher du quartier : seulement dix euros le menu.",
+          "accepted": [
+            "moins"
+          ],
+          "explanation": "Dez euros é barato: le moins cher. Meilleur e mieux não se combinam com cher. Superlativo: le/la/les + plus ou moins + adjetivo + de (le plus ancien de la ville). Bon → le meilleur, la meilleure.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l3-04",
+          "kind": "TEXT",
+          "context": "Ranking de cafés da cidade",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLe Café du Port est le plus ancien de la ville. Le Café Lune est le moins cher, et le Café Vert a la meilleure terrasse.\nQue café tem o melhor terraço? Copie o nome.",
+          "reference": "Café Vert",
+          "accepted": [
+            "Café Vert",
+            "le Café Vert"
+          ],
+          "explanation": "Le Café Vert a la meilleure terrasse. Superlativo: le/la/les + plus ou moins + adjetivo + de (le plus ancien de la ville). Bon → le meilleur, la meilleure.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l3-05",
+          "kind": "SPEAK",
+          "context": "Ranking de cafés da cidade",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nC'est le meilleur film de l'année.",
+          "reference": "C'est le meilleur film de l'année.",
+          "speakText": "C'est le meilleur film de l'année.",
+          "accepted": [
+            "C'est le meilleur film de l'année."
+          ],
+          "explanation": "Superlativo de bon: le meilleur; de l'année = do ano. Superlativo: le/la/les + plus ou moins + adjetivo + de (le plus ancien de la ville). Bon → le meilleur, la meilleure.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar opções",
+        "summary": "Comparar qualidades e quantidades, usar meilleur e mieux e o superlativo para justificar uma escolha.",
+        "notes": [
+          "Plus de + substantivo compara quantidades. Quantidades: plus de, moins de, autant de + substantivo, sem artigo. Com adjetivos usa-se plus, moins, aussi."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u04:fr-a2-u04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u04:fr-a2-u04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Plus de + substantivo compara quantidades. Quantidades: plus de, moins de, autant de + substantivo, sem artigo. Com adjetivos usa-se plus, moins, aussi.",
+            "examples": [
+              [
+                "Il y a plus de bruit en ville.",
+                "Comparação de dois planos de celular"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Comparação de dois planos de celular\nJ'ai lu ____ livres que toi : cinq chacun.",
+              "options": [
+                "autant de",
+                "plus de",
+                "moins de",
+                "aussi"
+              ],
+              "answer": "autant de",
+              "feedback": "J'ai lu autant de livres que toi : cinq chacun.\nCinco cada um = mesma quantidade: autant de + substantivo. Quantidades: plus de, moins de, autant de + substantivo, sem artigo. Com adjetivos usa-se plus, moins, aussi."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "26b8afd1436a8b3a6a688a775297f2662b23530bcde881f59adb66c04423285e"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u04-l4-01",
+          "kind": "CHOICE",
+          "context": "Comparação de dois planos de celular",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLe forfait Bleu a plus de données que le forfait Rouge, mais il a moins de minutes d'appel. Les deux ont autant de SMS.\nO que o plano Rouge tem a mais?",
+          "reference": "Minutos de chamada",
+          "accepted": [
+            "Minutos de chamada"
+          ],
+          "options": [
+            "Nada",
+            "Dados",
+            "Minutos de chamada",
+            "SMS"
+          ],
+          "correctIndex": 2,
+          "explanation": "O Bleu tem moins de minutes; logo, o Rouge tem mais minutos. Quantidades: plus de, moins de, autant de + substantivo, sem artigo. Com adjetivos usa-se plus, moins, aussi.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l4-02",
+          "kind": "LISTEN",
+          "context": "Comparação de dois planos de celular",
+          "locale": "fr-FR",
+          "prompt": "Situação: Comparação de dois planos de celular. Ouça. O que a pessoa diz sobre a terça?",
+          "reference": "Il y a moins de monde le mardi.",
+          "speakText": "Il y a moins de monde le mardi.",
+          "accepted": [
+            "Há menos gente."
+          ],
+          "options": [
+            "Há menos gente.",
+            "Há mais gente.",
+            "Está fechado.",
+            "Há a mesma quantidade de gente."
+          ],
+          "correctIndex": 0,
+          "explanation": "Moins de monde = menos gente. Quantidades: plus de, moins de, autant de + substantivo, sem artigo. Com adjetivos usa-se plus, moins, aussi.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l4-03",
+          "kind": "GAP",
+          "context": "Comparação de dois planos de celular",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: plus de · moins de · aussi · autant de\nJ'ai lu ____ livres que toi : cinq chacun.",
+          "reference": "J'ai lu autant de livres que toi : cinq chacun.",
+          "accepted": [
+            "autant de"
+          ],
+          "explanation": "Cinco cada um = mesma quantidade: autant de + substantivo. Quantidades: plus de, moins de, autant de + substantivo, sem artigo. Com adjetivos usa-se plus, moins, aussi.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l4-04",
+          "kind": "TEXT",
+          "context": "Comparação de dois planos de celular",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLe forfait Bleu a plus de données que le forfait Rouge, mais il a moins de minutes d'appel. Les deux ont autant de SMS.\nEm que os dois planos são iguais? Copie com o determinante.",
+          "reference": "autant de SMS",
+          "accepted": [
+            "autant de SMS"
+          ],
+          "explanation": "Autant de SMS = a mesma quantidade de SMS. Quantidades: plus de, moins de, autant de + substantivo, sem artigo. Com adjetivos usa-se plus, moins, aussi.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-l4-05",
+          "kind": "SPEAK",
+          "context": "Comparação de dois planos de celular",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nIl y a plus de bruit en ville.",
+          "reference": "Il y a plus de bruit en ville.",
+          "speakText": "Il y a plus de bruit en ville.",
+          "accepted": [
+            "Il y a plus de bruit en ville."
+          ],
+          "explanation": "Plus de + substantivo compara quantidades. Quantidades: plus de, moins de, autant de + substantivo, sem artigo. Com adjetivos usa-se plus, moins, aussi.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u04:fr-a2-u04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "01a0beeae20d7a6d524806cda882312c9b1df8941aa3e6687a56a977c92fab46"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u04-cp-01",
+          "kind": "CHOICE",
+          "context": "Escolha de um curso de idiomas",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLe cours du soir est moins cher que le cours intensif, mais il est plus long : six mois au lieu de deux. Le cours intensif est le meilleur pour moi.\nPor que o curso noturno não foi escolhido?",
+          "reference": "É mais longo",
+          "accepted": [
+            "É mais longo"
+          ],
+          "options": [
+            "É pior",
+            "É de manhã",
+            "É mais caro",
+            "É mais longo"
+          ],
+          "correctIndex": 3,
+          "explanation": "Il est plus long : six mois au lieu de deux = é mais longo, seis meses em vez de dois. Retomada: plus, moins e aussi com adjetivos, meilleur e o superlativo para justificar uma escolha; au lieu de = em vez de.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-cp-02",
+          "kind": "LISTEN",
+          "context": "Escolha de um curso de idiomas",
+          "locale": "fr-FR",
+          "prompt": "Situação: Escolha de um curso de idiomas. Ouça. Qual é a desvantagem do bairro?",
+          "reference": "Ce quartier est plus calme, mais il a moins de magasins.",
+          "speakText": "Ce quartier est plus calme, mais il a moins de magasins.",
+          "accepted": [
+            "Tem menos lojas."
+          ],
+          "options": [
+            "Tem menos lojas.",
+            "É mais barulhento.",
+            "É mais caro.",
+            "Fica mais longe."
+          ],
+          "correctIndex": 0,
+          "explanation": "Moins de magasins = menos lojas; plus calme = mais tranquilo. Retomada: plus, moins e aussi com adjetivos, meilleur e o superlativo para justificar uma escolha; au lieu de = em vez de.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-cp-03",
+          "kind": "GAP",
+          "context": "Escolha de um curso de idiomas",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: aussi · moins · plus · autant\nLe cours intensif dure deux mois, le cours du soir six mois : le cours intensif est ____ court.",
+          "reference": "Le cours intensif dure deux mois, le cours du soir six mois : le cours intensif est plus court.",
+          "accepted": [
+            "plus"
+          ],
+          "explanation": "Dois meses contra seis: o intensivo é plus court (mais curto). Retomada: plus, moins e aussi com adjetivos, meilleur e o superlativo para justificar uma escolha; au lieu de = em vez de.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-cp-04",
+          "kind": "TEXT",
+          "context": "Escolha de um curso de idiomas",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLe cours du soir est moins cher que le cours intensif, mais il est plus long : six mois au lieu de deux. Le cours intensif est le meilleur pour moi.\nQuanto dura o curso noturno? Copie em francês.",
+          "reference": "six mois",
+          "accepted": [
+            "six mois"
+          ],
+          "explanation": "Six mois au lieu de deux = seis meses em vez de dois. Retomada: plus, moins e aussi com adjetivos, meilleur e o superlativo para justificar uma escolha; au lieu de = em vez de.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u04-cp-05",
+          "kind": "SPEAK",
+          "context": "Escolha de um curso de idiomas",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nLe cours intensif est plus court et plus cher.",
+          "reference": "Le cours intensif est plus court et plus cher.",
+          "speakText": "Le cours intensif est plus court et plus cher.",
+          "accepted": [
+            "Le cours intensif est plus court et plus cher."
+          ],
+          "explanation": "Duas comparações com plus ligadas por et. Retomada: plus, moins e aussi com adjetivos, meilleur e o superlativo para justificar uma escolha; au lieu de = em vez de.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Comparar opções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

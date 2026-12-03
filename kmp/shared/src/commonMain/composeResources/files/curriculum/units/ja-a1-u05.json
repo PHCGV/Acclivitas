@@ -1,0 +1,1011 @@
+{
+  "id": "ja-a1-u05",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A1",
+  "title": "Horas, dias e rotina diária",
+  "objective": "Dizer e perguntar as horas, contar a rotina com verbos em ます e indicar início, fim e frequência de atividades.",
+  "description": "Dizer e perguntar as horas, contar a rotina com verbos em ます e indicar início, fim e frequência de atividades.\nNovos kanji: 時 (じ, hora), 分 (ふん ou ぷん, minuto), 何 (なん, que), 半 (はん, meia). Hora + に marca o momento exato: 7時におきます; ごろ indica hora aproximada: 4時ごろ. から e まで marcam início e fim. Verbos em ます são a forma educada para hábitos e ações futuras: おきます (acordar), たべます (comer), ねます (dormir), はたらきます (trabalhar); ません é a negação. で marca o lugar de uma ação: プールでおよぎます. Frequência: まいにち (todo dia), ときどき (às vezes), たいてい (geralmente), あまり + negação (quase não). Dias da semana terminam em ようび: げつようび, かようび, すいようび, もくようび, きんようび, どようび, にちようび. ごぜん indica antes do meio-dia (a.m.); ごご indica depois do meio-dia (p.m.), incluindo tarde e noite. Leituras de horas usadas aqui: 4時 よじ, 7時 しちじ, 9時 くじ. Leitura de minutos: 5分 ごふん, 10分 じゅっぷん, 15分 じゅうごふん, 20分 にじゅっぷん.\nAplicação aberta (reflexão, sem correção automática): Escreva em japonês, só para você, três horários da sua rotina de amanhã com に.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a1-u05:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e rotina diária",
+        "summary": "Dizer e perguntar as horas, contar a rotina com verbos em ます e indicar início, fim e frequência de atividades.",
+        "notes": [
+          "Hora + に + objeto + を + verbo em ます narra um hábito com educação. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u05:ja-a1-u05:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u05:ja-a1-u05:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Hora + に + objeto + を + verbo em ます narra um hábito com educação. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます).",
+            "examples": [
+              [
+                "7時にあさごはんをたべます。",
+                "Agenda de um estudante em Sendai"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agenda de um estudante em Sendai\n7時____あさごはんをたべます。",
+              "options": [
+                "に",
+                "が",
+                "で",
+                "を"
+              ],
+              "answer": "に",
+              "feedback": "7時にあさごはんをたべます。\nHora exata em que algo acontece recebe に. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4ca5fdfbad6da2bcb76110c49e9170f59642250acaeca7672acada3276a53360"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u05-l1-01",
+          "kind": "CHOICE",
+          "context": "Agenda de um estudante em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nわたしはまいあさ6時半におきます。7時にあさごはんをたべます。8時15分にいえをでます。\nA que horas a pessoa sai de casa?",
+          "reference": "Às 8h15",
+          "accepted": [
+            "Às 8h15"
+          ],
+          "options": [
+            "Às 7h00",
+            "Às 8h30",
+            "Às 8h15",
+            "Às 6h30"
+          ],
+          "correctIndex": 2,
+          "explanation": "8時15分にいえをでます: sai de casa às 8h15. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l1-02",
+          "kind": "LISTEN",
+          "context": "Agenda de um estudante em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Situação: Agenda de um estudante em Sendai. Ouça. O que a pessoa faz às 11 horas?",
+          "reference": "まいばん11時にねます。",
+          "speakText": "まいばん11時にねます。",
+          "accepted": [
+            "Dorme"
+          ],
+          "options": [
+            "Sai de casa",
+            "Janta",
+            "Acorda",
+            "Dorme"
+          ],
+          "correctIndex": 3,
+          "explanation": "まいばん = toda noite; ねます = dormir; 11時に marca a hora. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l1-03",
+          "kind": "GAP",
+          "context": "Agenda de um estudante em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: に · が · で · を\n7時____あさごはんをたべます。",
+          "reference": "7時にあさごはんをたべます。",
+          "accepted": [
+            "に"
+          ],
+          "explanation": "Hora exata em que algo acontece recebe に. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます).",
+          "helpPt": "Hora exata recebe a partícula que marca o momento.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l1-04",
+          "kind": "TEXT",
+          "context": "Agenda de um estudante em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nわたしはまいあさ6時半におきます。7時にあさごはんをたべます。8時15分にいえをでます。\nCopie a hora em que a pessoa acorda, como está escrita.",
+          "reference": "6時半",
+          "accepted": [
+            "6時半"
+          ],
+          "explanation": "まいあさ6時半におきます: 6時半 é seis e meia. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます).",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l1-05",
+          "kind": "SPEAK",
+          "context": "Agenda de um estudante em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n7時にあさごはんをたべます。",
+          "reference": "7時にあさごはんをたべます。",
+          "speakText": "7時にあさごはんをたべます。",
+          "accepted": [
+            "7時にあさごはんをたべます。"
+          ],
+          "explanation": "Hora + に + objeto + を + verbo em ます narra um hábito com educação. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u05:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e rotina diária",
+        "summary": "Dizer e perguntar as horas, contar a rotina com verbos em ます e indicar início, fim e frequência de atividades.",
+        "notes": [
+          "Início + から e fim + まで descrevem um horário fixo. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u05:ja-a1-u05:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u05:ja-a1-u05:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Início + から e fim + まで descrevem um horário fixo. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso.",
+            "examples": [
+              [
+                "しごとは9時から5時までです。",
+                "Conversa entre colegas de uma loja em Osaka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa entre colegas de uma loja em Osaka\n9時から5時____はたらきます。",
+              "options": [
+                "まで",
+                "へ",
+                "に",
+                "から"
+              ],
+              "answer": "まで",
+              "feedback": "9時から5時まではたらきます。\nDepois do início com から falta o fim do período: まで. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "bb54850bc1e3316482ad948a5c6ea56b5c9be9daf3066445f4bdc12e4f44d056"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u05-l2-01",
+          "kind": "CHOICE",
+          "context": "Conversa entre colegas de uma loja em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nしごとはげつようびからきんようびまでです。9時から5時まではたらきます。どようびとにちようびはやすみです。\nQuando a pessoa folga?",
+          "reference": "Sábado e domingo",
+          "accepted": [
+            "Sábado e domingo"
+          ],
+          "options": [
+            "Todos os dias depois das 5",
+            "Sábado e domingo",
+            "Segunda e sexta",
+            "Só domingo"
+          ],
+          "correctIndex": 1,
+          "explanation": "どようびとにちようびはやすみです: sábado e domingo são folga. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l2-02",
+          "kind": "LISTEN",
+          "context": "Conversa entre colegas de uma loja em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Situação: Conversa entre colegas de uma loja em Osaka. Ouça. Até que horas o hospital funciona?",
+          "reference": "びょういんはごぜん9時からごご6時までです。",
+          "speakText": "びょういんはごぜん9時からごご6時までです。",
+          "accepted": [
+            "Até as 18h"
+          ],
+          "options": [
+            "Até as 18h",
+            "Até as 9h",
+            "Até as 16h",
+            "Até as 21h"
+          ],
+          "correctIndex": 0,
+          "explanation": "ごご6時まで: até as 6 da tarde; ごぜん9時 é a abertura. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l2-03",
+          "kind": "GAP",
+          "context": "Conversa entre colegas de uma loja em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: まで · へ · に · から\n9時から5時____はたらきます。",
+          "reference": "9時から5時まではたらきます。",
+          "accepted": [
+            "まで"
+          ],
+          "explanation": "Depois do início com から falta o fim do período: まで. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso.",
+          "helpPt": "Depois do início com から, falta marcar o fim.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l2-04",
+          "kind": "TEXT",
+          "context": "Conversa entre colegas de uma loja em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nしごとはげつようびからきんようびまでです。9時から5時まではたらきます。どようびとにちようびはやすみです。\nCopie os dois dias de folga, ligados por と.",
+          "reference": "どようびとにちようび",
+          "accepted": [
+            "どようびとにちようび"
+          ],
+          "explanation": "どようびとにちようびはやすみです: と liga sábado e domingo. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l2-05",
+          "kind": "SPEAK",
+          "context": "Conversa entre colegas de uma loja em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nしごとは9時から5時までです。",
+          "reference": "しごとは9時から5時までです。",
+          "speakText": "しごとは9時から5時までです。",
+          "accepted": [
+            "しごとは9時から5時までです。"
+          ],
+          "explanation": "Início + から e fim + まで descrevem um horário fixo. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u05:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e rotina diária",
+        "summary": "Dizer e perguntar as horas, contar a rotina com verbos em ます e indicar início, fim e frequência de atividades.",
+        "notes": [
+          "すみません chama a atenção com educação antes da pergunta. 何時 (なんじ) pergunta a hora. 分 se lê ふん ou ぷん conforme o número: 50分 se lê ごじゅっぷん. でんしゃ = trem."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u05:ja-a1-u05:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u05:ja-a1-u05:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "すみません chama a atenção com educação antes da pergunta. 何時 (なんじ) pergunta a hora. 分 se lê ふん ou ぷん conforme o número: 50分 se lê ごじゅっぷん. でんしゃ = trem.",
+            "examples": [
+              [
+                "すみません、いま何時ですか。",
+                "Plataforma de uma estação em Nagoya"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Plataforma de uma estação em Nagoya\nすみません、いま____時ですか。",
+              "options": [
+                "何",
+                "いつ",
+                "どこ",
+                "だれ"
+              ],
+              "answer": "何",
+              "feedback": "すみません、いま何時ですか。\n何 antes de 時 forma 何時, a pergunta pelas horas; いつ, どこ e だれ não se juntam a 時. 何時 (なんじ) pergunta a hora. 分 se lê ふん ou ぷん conforme o número: 50分 se lê ごじゅっぷん. でんしゃ = trem."
+            },
+            "readingAid": "すみません · sumimasen / ですか · desu ka",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "229ed3837badba2dd8d74db76023c75e277e4f74c06aa32aef5d0a87e95e21c4"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u05-l3-01",
+          "kind": "CHOICE",
+          "context": "Plataforma de uma estação em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：すみません、いま何時ですか。B：9時50分です。A：ありがとうございます。でんしゃは10時です。\nQuanto tempo falta para o trem de A?",
+          "reference": "Dez minutos",
+          "accepted": [
+            "Dez minutos"
+          ],
+          "options": [
+            "Uma hora",
+            "Cinco minutos",
+            "Dez minutos",
+            "Cinquenta minutos"
+          ],
+          "correctIndex": 2,
+          "explanation": "Agora são 9時50分 e o trem é às 10時: faltam dez minutos. 何時 (なんじ) pergunta a hora. 分 se lê ふん ou ぷん conforme o número: 50分 se lê ごじゅっぷん. でんしゃ = trem.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l3-02",
+          "kind": "LISTEN",
+          "context": "Plataforma de uma estação em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Situação: Plataforma de uma estação em Nagoya. Ouça. Que horas são?",
+          "reference": "いまごご3時20分です。",
+          "speakText": "いまごご3時20分です。",
+          "accepted": [
+            "15h20"
+          ],
+          "options": [
+            "15h20",
+            "3h20 da manhã",
+            "15h02",
+            "13h20"
+          ],
+          "correctIndex": 0,
+          "explanation": "ごご = tarde; 3時20分 à tarde corresponde a 15h20. 何時 (なんじ) pergunta a hora. 分 se lê ふん ou ぷん conforme o número: 50分 se lê ごじゅっぷん. でんしゃ = trem.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l3-03",
+          "kind": "GAP",
+          "context": "Plataforma de uma estação em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 何 · いつ · どこ · だれ\nすみません、いま____時ですか。",
+          "reference": "すみません、いま何時ですか。",
+          "accepted": [
+            "何"
+          ],
+          "explanation": "何 antes de 時 forma 何時, a pergunta pelas horas; いつ, どこ e だれ não se juntam a 時. 何時 (なんじ) pergunta a hora. 分 se lê ふん ou ぷん conforme o número: 50分 se lê ごじゅっぷん. でんしゃ = trem.",
+          "helpPt": "Procure a palavra interrogativa que se lê なん antes de 時.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l3-04",
+          "kind": "TEXT",
+          "context": "Plataforma de uma estação em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：すみません、いま何時ですか。B：9時50分です。A：ありがとうございます。でんしゃは10時です。\nCopie a hora que B diz.",
+          "reference": "9時50分",
+          "accepted": [
+            "9時50分"
+          ],
+          "explanation": "B responde 9時50分です; a hora vem antes de です. 何時 (なんじ) pergunta a hora. 分 se lê ふん ou ぷん conforme o número: 50分 se lê ごじゅっぷん. でんしゃ = trem.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l3-05",
+          "kind": "SPEAK",
+          "context": "Plataforma de uma estação em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nすみません、いま何時ですか。",
+          "reference": "すみません、いま何時ですか。",
+          "speakText": "すみません、いま何時ですか。",
+          "accepted": [
+            "すみません、いま何時ですか。"
+          ],
+          "explanation": "すみません chama a atenção com educação antes da pergunta. 何時 (なんじ) pergunta a hora. 分 se lê ふん ou ぷん conforme o número: 50分 se lê ごじゅっぷん. でんしゃ = trem.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u05:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e rotina diária",
+        "summary": "Dizer e perguntar as horas, contar a rotina com verbos em ます e indicar início, fim e frequência de atividades.",
+        "notes": [
+          "Frequência + lugar + で + objeto + を + verbo descreve um hábito. で marca o lugar onde a ação acontece: プールでおよぎます. ときどき = às vezes; たいてい = geralmente; あまり com verbo negativo = quase não."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u05:ja-a1-u05:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u05:ja-a1-u05:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Frequência + lugar + で + objeto + を + verbo descreve um hábito. で marca o lugar onde a ação acontece: プールでおよぎます. ときどき = às vezes; たいてい = geralmente; あまり com verbo negativo = quase não.",
+            "examples": [
+              [
+                "よるはたいていうちでほんをよみます。",
+                "Formulário de hábitos de uma academia em Kobe"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Formulário de hábitos de uma academia em Kobe\nときどきプール____およぎます。",
+              "options": [
+                "で",
+                "へ",
+                "と",
+                "が"
+              ],
+              "answer": "で",
+              "feedback": "ときどきプールでおよぎます。\nA piscina é o lugar onde a ação de nadar acontece, por isso で. で marca o lugar onde a ação acontece: プールでおよぎます. ときどき = às vezes; たいてい = geralmente; あまり com verbo negativo = quase não."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a3c512d8a1bfc2d28379442660e8c01eb5e5fa32dc6eafeaf3bdbaff9a060a7a"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u05-l4-01",
+          "kind": "CHOICE",
+          "context": "Formulário de hábitos de uma academia em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nわたしはときどきプールでおよぎます。よるはたいていうちでほんをよみます。テレビはあまりみません。\nO que a pessoa quase não faz?",
+          "reference": "Ver televisão",
+          "accepted": [
+            "Ver televisão"
+          ],
+          "options": [
+            "Nadar",
+            "Ficar em casa à noite",
+            "Ver televisão",
+            "Ler livros"
+          ],
+          "correctIndex": 2,
+          "explanation": "テレビはあまりみません: あまり + negação indica que quase não vê TV. で marca o lugar onde a ação acontece: プールでおよぎます. ときどき = às vezes; たいてい = geralmente; あまり com verbo negativo = quase não.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l4-02",
+          "kind": "LISTEN",
+          "context": "Formulário de hábitos de uma academia em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Situação: Formulário de hábitos de uma academia em Kobe. Ouça. Onde a pessoa corre?",
+          "reference": "まいにちこうえんではしります。",
+          "speakText": "まいにちこうえんではしります。",
+          "accepted": [
+            "No parque"
+          ],
+          "options": [
+            "Na escola",
+            "Em casa",
+            "Na piscina",
+            "No parque"
+          ],
+          "correctIndex": 3,
+          "explanation": "こうえんではしります: こうえん (parque) + で marca onde a corrida acontece. で marca o lugar onde a ação acontece: プールでおよぎます. ときどき = às vezes; たいてい = geralmente; あまり com verbo negativo = quase não.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l4-03",
+          "kind": "GAP",
+          "context": "Formulário de hábitos de uma academia em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: へ · で · と · が\nときどきプール____およぎます。",
+          "reference": "ときどきプールでおよぎます。",
+          "accepted": [
+            "で"
+          ],
+          "explanation": "A piscina é o lugar onde a ação de nadar acontece, por isso で. で marca o lugar onde a ação acontece: プールでおよぎます. ときどき = às vezes; たいてい = geralmente; あまり com verbo negativo = quase não.",
+          "helpPt": "A piscina é onde a ação acontece; escolha a partícula de lugar da ação.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l4-04",
+          "kind": "TEXT",
+          "context": "Formulário de hábitos de uma academia em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nわたしはときどきプールでおよぎます。よるはたいていうちでほんをよみます。テレビはあまりみません。\nCopie a palavra que indica onde a pessoa costuma ler à noite, sem で.",
+          "reference": "うち",
+          "accepted": [
+            "うち"
+          ],
+          "explanation": "よるはたいていうちでほんをよみます: うち (casa) vem antes de で. で marca o lugar onde a ação acontece: プールでおよぎます. ときどき = às vezes; たいてい = geralmente; あまり com verbo negativo = quase não.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-l4-05",
+          "kind": "SPEAK",
+          "context": "Formulário de hábitos de uma academia em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nよるはたいていうちでほんをよみます。",
+          "reference": "よるはたいていうちでほんをよみます。",
+          "speakText": "よるはたいていうちでほんをよみます。",
+          "accepted": [
+            "よるはたいていうちでほんをよみます。"
+          ],
+          "explanation": "Frequência + lugar + で + objeto + を + verbo descreve um hábito. で marca o lugar onde a ação acontece: プールでおよぎます. ときどき = às vezes; たいてい = geralmente; あまり com verbo negativo = quase não.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u05:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A1:ja-a1-u05:ja-a1-u05:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u05:ja-a1-u05:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Hora + に + objeto + を + verbo em ます narra um hábito com educação. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます).",
+            "examples": [
+              [
+                "7時にあさごはんをたべます。",
+                "Agenda de um estudante em Sendai"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agenda de um estudante em Sendai\n7時____あさごはんをたべます。",
+              "options": [
+                "に",
+                "が",
+                "で",
+                "を"
+              ],
+              "answer": "に",
+              "feedback": "7時にあさごはんをたべます。\nHora exata em que algo acontece recebe に. Hora + に marca o momento exato da ação. を marca o objeto (あさごはんをたべます) e também o lugar de onde se sai (いえをでます)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A1:ja-a1-u05:ja-a1-u05:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Início + から e fim + まで descrevem um horário fixo. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso.",
+            "examples": [
+              [
+                "しごとは9時から5時までです。",
+                "Conversa entre colegas de uma loja em Osaka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa entre colegas de uma loja em Osaka\n9時から5時____はたらきます。",
+              "options": [
+                "まで",
+                "へ",
+                "に",
+                "から"
+              ],
+              "answer": "まで",
+              "feedback": "9時から5時まではたらきます。\nDepois do início com から falta o fim do período: まで. から marca o início e まで o fim de um período: 9時から5時まで. やすみ = folga ou dia de descanso."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "db5ce4c7ffd073b86fb9e34c813585dcf7ca2d8a5bf9fde08880c53308080f40"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u05-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem de um novo colega de quarto em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nぼくはびょういんではたらいています。しごとはよる10時からあさ6時までです。だから、ひるはねます。ごご4時ごろおきます。\nPor que o colega dorme durante o dia?",
+          "reference": "Porque trabalha à noite",
+          "accepted": [
+            "Porque trabalha à noite"
+          ],
+          "options": [
+            "Porque acorda às 6h",
+            "Porque está doente",
+            "Porque trabalha à noite",
+            "Porque estuda de manhã"
+          ],
+          "correctIndex": 2,
+          "explanation": "Trabalha das 22h às 6h, e だから (por isso) dorme durante o dia. だから = por isso, liga causa e consequência. ごろ indica hora aproximada e dispensa に. ぼく é um eu usado sobretudo por homens em situações informais ou neutras.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem de um novo colega de quarto em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mensagem de um novo colega de quarto em Fukuoka. Ouça. Quando a reunião termina?",
+          "reference": "かいぎは2時ごろおわります。",
+          "speakText": "かいぎは2時ごろおわります。",
+          "accepted": [
+            "Por volta das 2 horas"
+          ],
+          "options": [
+            "Exatamente às 2 horas",
+            "Por volta das 2 horas",
+            "Depois das 12 horas",
+            "Antes do meio-dia"
+          ],
+          "correctIndex": 1,
+          "explanation": "ごろ indica horário aproximado: por volta das 2. だから = por isso, liga causa e consequência. ごろ indica hora aproximada e dispensa に. ぼく é um eu usado sobretudo por homens em situações informais ou neutras.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem de um novo colega de quarto em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: まで · から · ごろ · だから\nしごとはよるです。____、ひるはねます。",
+          "reference": "しごとはよるです。だから、ひるはねます。",
+          "accepted": [
+            "だから"
+          ],
+          "explanation": "Dormir de dia é consequência de trabalhar à noite: だから. だから = por isso, liga causa e consequência. ごろ indica hora aproximada e dispensa に. ぼく é um eu usado sobretudo por homens em situações informais ou neutras.",
+          "helpPt": "A segunda frase é consequência da primeira.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem de um novo colega de quarto em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nぼくはびょういんではたらいています。しごとはよる10時からあさ6時までです。だから、ひるはねます。ごご4時ごろおきます。\nCopie o horário de trabalho completo, do início ao fim.",
+          "reference": "よる10時からあさ6時まで",
+          "accepted": [
+            "よる10時からあさ6時まで"
+          ],
+          "explanation": "しごとはよる10時からあさ6時までです: o período vai de から até まで. だから = por isso, liga causa e consequência. ごろ indica hora aproximada e dispensa に. ぼく é um eu usado sobretudo por homens em situações informais ou neutras.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u05-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem de um novo colega de quarto em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nごご4時ごろおきます。",
+          "reference": "ごご4時ごろおきます。",
+          "speakText": "ごご4時ごろおきます。",
+          "accepted": [
+            "ごご4時ごろおきます。"
+          ],
+          "explanation": "Hora + ごろ indica um horário aproximado; に pode ser omitido, mas ごろに também é possível. だから = por isso, liga causa e consequência. ごろ indica hora aproximada e dispensa に. ぼく é um eu usado sobretudo por homens em situações informais ou neutras.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Horas, dias e rotina diária",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

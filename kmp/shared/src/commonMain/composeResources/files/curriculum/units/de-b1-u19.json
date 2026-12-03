@@ -1,0 +1,1087 @@
+{
+  "id": "de-b1-u19",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B1",
+  "title": "Vida em comunidade e orações relativas",
+  "objective": "Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.",
+  "description": "Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.\nO pronome relativo concorda em gênero e número com o termo de referência, mas o caso depende da função dentro da relativa: der Junge, dem ich helfe (dativo de helfen). Com preposição, ela vem antes do relativo: der Raum, in dem… Deren e dessen indicam posse. O verbo conjugado vai ao fim da relativa.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b1-u19"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b1-u19:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Vida em comunidade e orações relativas",
+        "summary": "Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.",
+        "notes": [
+          "O modelo insere uma relativa no meio da frase. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u19:de-b1-u19:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo insere uma relativa no meio da frase. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa.",
+            "examples": [
+              [
+                "Der Verein, der neue Mitglieder sucht, besteht seit 1998.",
+                "Apresentação fictícia de um clube de jardinagem"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Apresentação fictícia de um clube de jardinagem\nDie Beete, ____ frei sind, liegen neben dem Spielplatz.",
+              "options": [
+                "die",
+                "der",
+                "den",
+                "das"
+              ],
+              "answer": "die",
+              "feedback": "Die Beete, die frei sind, liegen neben dem Spielplatz.\nBeete é plural e sujeito da relativa. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo insere uma relativa no meio da frase. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa.",
+            "examples": [
+              [
+                "Der Verein, der neue Mitglieder sucht, besteht seit 1998.",
+                "Apresentação fictícia de um clube de jardinagem"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5b84a7c849e42e156aed6798738ebd34e0bd93724c5cdc606736a8ea73cac9b9"
+      },
+      "items": [
+        {
+          "id": "de-b1-u19-l1-01",
+          "kind": "CHOICE",
+          "context": "Apresentação fictícia de um clube de jardinagem",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDer Gartenverein, der seit 1998 besteht, sucht neue Mitglieder. Die Beete, die frei sind, liegen direkt neben dem Spielplatz.\nOnde ficam os canteiros livres?",
+          "reference": "Ao lado do parquinho",
+          "accepted": [
+            "Ao lado do parquinho"
+          ],
+          "options": [
+            "O texto não os localiza",
+            "Atrás da escola",
+            "Na sede do clube",
+            "Ao lado do parquinho"
+          ],
+          "correctIndex": 3,
+          "explanation": "Neben dem Spielplatz localiza os canteiros. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l1-02",
+          "kind": "LISTEN",
+          "context": "Apresentação fictícia de um clube de jardinagem",
+          "locale": "de-DE",
+          "prompt": "Situação: Apresentação fictícia de um clube de jardinagem. Ouça. Desde quando existe o clube?",
+          "reference": "Der Gartenverein besteht seit 1998.",
+          "speakText": "Der Gartenverein besteht seit 1998.",
+          "accepted": [
+            "Desde 1998"
+          ],
+          "options": [
+            "Desde o ano passado",
+            "Desde 1998",
+            "Desde 1989",
+            "Desde 2008"
+          ],
+          "correctIndex": 1,
+          "explanation": "Seit neunzehnhundertachtundneunzig indica 1998. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l1-03",
+          "kind": "GAP",
+          "context": "Apresentação fictícia de um clube de jardinagem",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: der · die · den · das\nDie Beete, ____ frei sind, liegen neben dem Spielplatz.",
+          "reference": "Die Beete, die frei sind, liegen neben dem Spielplatz.",
+          "accepted": [
+            "die"
+          ],
+          "explanation": "Beete é plural e sujeito da relativa. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l1-04",
+          "kind": "TEXT",
+          "context": "Apresentação fictícia de um clube de jardinagem",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDer Gartenverein, der seit 1998 besteht, sucht neue Mitglieder. Die Beete, die frei sind, liegen direkt neben dem Spielplatz.\nCopie o que o clube procura, com o adjetivo.",
+          "reference": "neue Mitglieder",
+          "accepted": [
+            "neue Mitglieder"
+          ],
+          "explanation": "O trecho é o objeto de sucht. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l1-05",
+          "kind": "SPEAK",
+          "context": "Apresentação fictícia de um clube de jardinagem",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDer Verein, der neue Mitglieder sucht, besteht seit 1998.",
+          "reference": "Der Verein, der neue Mitglieder sucht, besteht seit 1998.",
+          "speakText": "Der Verein, der neue Mitglieder sucht, besteht seit 1998.",
+          "accepted": [
+            "Der Verein, der neue Mitglieder sucht, besteht seit 1998.",
+            "Der Verein der neue Mitglieder sucht besteht seit 1998."
+          ],
+          "explanation": "O modelo insere uma relativa no meio da frase. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u19:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Vida em comunidade e orações relativas",
+        "summary": "Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.",
+        "notes": [
+          "O modelo usa relativa no dativo. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u19:de-b1-u19:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa relativa no dativo. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken.",
+            "examples": [
+              [
+                "Das ist der Junge, dem ich beim Umzug geholfen habe.",
+                "Visita fictícia de um vizinho a Frau Petrović"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Visita fictícia de um vizinho a Frau Petrović\nDas ist der Junge, ____ sie beim Umzug geholfen hat.",
+              "options": [
+                "dem",
+                "dessen",
+                "der",
+                "den"
+              ],
+              "answer": "dem",
+              "feedback": "Das ist der Junge, dem sie beim Umzug geholfen hat.\nHelfen pede dativo; o relativo masculino no dativo é dem. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa relativa no dativo. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken.",
+            "examples": [
+              [
+                "Das ist der Junge, dem ich beim Umzug geholfen habe.",
+                "Visita fictícia de um vizinho a Frau Petrović"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "40da99643231a6c65b1454500705685961fc0afe9eadff75d560cd9cde862990"
+      },
+      "items": [
+        {
+          "id": "de-b1-u19-l2-01",
+          "kind": "CHOICE",
+          "context": "Visita fictícia de um vizinho a Frau Petrović",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nFrau Petrović bekommt einen Kuchen von dem Jungen, dem sie beim Umzug geholfen hat. Der Kuchen, den er selbst gebacken hat, ist noch warm.\nQual relação explica o bolo?",
+          "reference": "Ela ajudou o rapaz na mudança",
+          "accepted": [
+            "Ela ajudou o rapaz na mudança"
+          ],
+          "options": [
+            "Ele vende bolos",
+            "Ela ajudou o rapaz na mudança",
+            "Ele faz aniversário",
+            "Ela encomendou o bolo"
+          ],
+          "correctIndex": 1,
+          "explanation": "A relativa com dem retoma a ajuda que ela deu. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l2-02",
+          "kind": "LISTEN",
+          "context": "Visita fictícia de um vizinho a Frau Petrović",
+          "locale": "de-DE",
+          "prompt": "Situação: Visita fictícia de um vizinho a Frau Petrović. Ouça. Como está o bolo?",
+          "reference": "Der Kuchen ist noch warm.",
+          "speakText": "Der Kuchen ist noch warm.",
+          "accepted": [
+            "Ainda quente"
+          ],
+          "options": [
+            "Frio",
+            "Ainda quente",
+            "Sem açúcar",
+            "Queimado"
+          ],
+          "correctIndex": 1,
+          "explanation": "Noch warm significa ainda quente. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l2-03",
+          "kind": "GAP",
+          "context": "Visita fictícia de um vizinho a Frau Petrović",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: dessen · der · den · dem\nDas ist der Junge, ____ sie beim Umzug geholfen hat.",
+          "reference": "Das ist der Junge, dem sie beim Umzug geholfen hat.",
+          "accepted": [
+            "dem"
+          ],
+          "explanation": "Helfen pede dativo; o relativo masculino no dativo é dem. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l2-04",
+          "kind": "TEXT",
+          "context": "Visita fictícia de um vizinho a Frau Petrović",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nFrau Petrović bekommt einen Kuchen von dem Jungen, dem sie beim Umzug geholfen hat. Der Kuchen, den er selbst gebacken hat, ist noch warm.\nCopie de quem Frau Petrović recebe o bolo, com a preposição.",
+          "reference": "von dem Jungen",
+          "accepted": [
+            "von dem Jungen"
+          ],
+          "explanation": "O trecho indica a origem do presente. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l2-05",
+          "kind": "SPEAK",
+          "context": "Visita fictícia de um vizinho a Frau Petrović",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDas ist der Junge, dem ich beim Umzug geholfen habe.",
+          "reference": "Das ist der Junge, dem ich beim Umzug geholfen habe.",
+          "speakText": "Das ist der Junge, dem ich beim Umzug geholfen habe.",
+          "accepted": [
+            "Das ist der Junge, dem ich beim Umzug geholfen habe.",
+            "Das ist der Junge dem ich beim Umzug geholfen habe."
+          ],
+          "explanation": "O modelo usa relativa no dativo. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u19:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Vida em comunidade e orações relativas",
+        "summary": "Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.",
+        "notes": [
+          "O modelo usa preposição com relativo. In dem e mit denen mostram a preposição antes do relativo; denen é a forma dativa plural."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u19:de-b1-u19:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa preposição com relativo. In dem e mit denen mostram a preposição antes do relativo; denen é a forma dativa plural.",
+            "examples": [
+              [
+                "Im Raum, in dem der Chor probt, gibt es mittwochs ein Sprachcafé.",
+                "Folheto fictício de um centro de bairro"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Folheto fictício de um centro de bairro\nDie Ehrenamtlichen, mit ____ man spricht, kommen aus sechs Ländern.",
+              "options": [
+                "denen",
+                "dem",
+                "die",
+                "den"
+              ],
+              "answer": "denen",
+              "feedback": "Die Ehrenamtlichen, mit denen man spricht, kommen aus sechs Ländern.\nMit pede dativo; no plural o relativo é denen. In dem e mit denen mostram a preposição antes do relativo; denen é a forma dativa plural."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa preposição com relativo. In dem e mit denen mostram a preposição antes do relativo; denen é a forma dativa plural.",
+            "examples": [
+              [
+                "Im Raum, in dem der Chor probt, gibt es mittwochs ein Sprachcafé.",
+                "Folheto fictício de um centro de bairro"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c3c8aefc0b422c0400c016d0ac7739ab55656b4e7552f4e9573b64126b9fa714"
+      },
+      "items": [
+        {
+          "id": "de-b1-u19-l3-01",
+          "kind": "CHOICE",
+          "context": "Folheto fictício de um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIm Raum, in dem montags der Chor probt, findet mittwochs ein Sprachcafé statt. Die Ehrenamtlichen, mit denen man dort spricht, kommen aus sechs Ländern.\nO que acontece às quartas na sala do coral?",
+          "reference": "Um café de idiomas",
+          "accepted": [
+            "Um café de idiomas"
+          ],
+          "options": [
+            "Uma reunião de condomínio",
+            "Um café de idiomas",
+            "Um ensaio do coral",
+            "Uma aula de dança"
+          ],
+          "correctIndex": 1,
+          "explanation": "Mittwochs ein Sprachcafé identifica a atividade. In dem e mit denen mostram a preposição antes do relativo; denen é a forma dativa plural.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l3-02",
+          "kind": "LISTEN",
+          "context": "Folheto fictício de um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Situação: Folheto fictício de um centro de bairro. Ouça. De quantos países vêm os voluntários?",
+          "reference": "Die Ehrenamtlichen kommen aus sechs Ländern.",
+          "speakText": "Die Ehrenamtlichen kommen aus sechs Ländern.",
+          "accepted": [
+            "Seis"
+          ],
+          "options": [
+            "Dezesseis",
+            "Dois",
+            "Seis",
+            "Sete"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sechs Ländern indica seis países. In dem e mit denen mostram a preposição antes do relativo; denen é a forma dativa plural.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l3-03",
+          "kind": "GAP",
+          "context": "Folheto fictício de um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: denen · dem · die · den\nDie Ehrenamtlichen, mit ____ man spricht, kommen aus sechs Ländern.",
+          "reference": "Die Ehrenamtlichen, mit denen man spricht, kommen aus sechs Ländern.",
+          "accepted": [
+            "denen"
+          ],
+          "explanation": "Mit pede dativo; no plural o relativo é denen. In dem e mit denen mostram a preposição antes do relativo; denen é a forma dativa plural.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l3-04",
+          "kind": "TEXT",
+          "context": "Folheto fictício de um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIm Raum, in dem montags der Chor probt, findet mittwochs ein Sprachcafé statt. Die Ehrenamtlichen, mit denen man dort spricht, kommen aus sechs Ländern.\nCopie quando o coral ensaia.",
+          "reference": "montags",
+          "accepted": [
+            "montags"
+          ],
+          "explanation": "A palavra aparece na relativa sobre a sala. In dem e mit denen mostram a preposição antes do relativo; denen é a forma dativa plural.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l3-05",
+          "kind": "SPEAK",
+          "context": "Folheto fictício de um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIm Raum, in dem der Chor probt, gibt es mittwochs ein Sprachcafé.",
+          "reference": "Im Raum, in dem der Chor probt, gibt es mittwochs ein Sprachcafé.",
+          "speakText": "Im Raum, in dem der Chor probt, gibt es mittwochs ein Sprachcafé.",
+          "accepted": [
+            "Im Raum, in dem der Chor probt, gibt es mittwochs ein Sprachcafé.",
+            "Im Raum in dem der Chor probt gibt es mittwochs ein Sprachcafé."
+          ],
+          "explanation": "O modelo usa preposição com relativo. In dem e mit denen mostram a preposição antes do relativo; denen é a forma dativa plural.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u19:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Vida em comunidade e orações relativas",
+        "summary": "Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.",
+        "notes": [
+          "O modelo identifica a lista por uma relativa. Die retoma Bohrmaschine como objeto de verleiht; a segunda relativa identifica qual lista usar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u19:de-b1-u19:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo identifica a lista por uma relativa. Die retoma Bohrmaschine como objeto de verleiht; a segunda relativa identifica qual lista usar.",
+            "examples": [
+              [
+                "Die Liste, die an der Haustür hängt, ist für alle.",
+                "Quadro fictício de avisos de um prédio"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Quadro fictício de avisos de um prédio\nMan trägt sich in die Liste ein, ____ an der Haustür hängt.",
+              "options": [
+                "die",
+                "der",
+                "den",
+                "das"
+              ],
+              "answer": "die",
+              "feedback": "Man trägt sich in die Liste ein, die an der Haustür hängt.\nListe é feminino e sujeito da relativa. Die retoma Bohrmaschine como objeto de verleiht; a segunda relativa identifica qual lista usar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo identifica a lista por uma relativa. Die retoma Bohrmaschine como objeto de verleiht; a segunda relativa identifica qual lista usar.",
+            "examples": [
+              [
+                "Die Liste, die an der Haustür hängt, ist für alle.",
+                "Quadro fictício de avisos de um prédio"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Identificar pessoas, grupos e lugares de uma comunidade com orações relativas (der, die, dem, denen, deren), ligando cada informação ao termo certo.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7876ae2ed82b2646fc345ab6d935b77e9022bb080e4832b9eaee28311d203ceb"
+      },
+      "items": [
+        {
+          "id": "de-b1-u19-l4-01",
+          "kind": "CHOICE",
+          "context": "Quadro fictício de avisos de um prédio",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Bohrmaschine, die Herr Yilmaz verleiht, liegt im Keller. Wer sie ausleihen möchte, trägt sich in die Liste ein, die an der Haustür hängt.\nO que é preciso fazer para pegar a furadeira?",
+          "reference": "Inscrever-se na lista da porta de entrada",
+          "accepted": [
+            "Inscrever-se na lista da porta de entrada"
+          ],
+          "options": [
+            "Comprar uma furadeira nova",
+            "Pagar uma taxa no porão",
+            "Ligar para Herr Yilmaz à noite",
+            "Inscrever-se na lista da porta de entrada"
+          ],
+          "correctIndex": 3,
+          "explanation": "A lista indicada na relativa é o procedimento. Die retoma Bohrmaschine como objeto de verleiht; a segunda relativa identifica qual lista usar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l4-02",
+          "kind": "LISTEN",
+          "context": "Quadro fictício de avisos de um prédio",
+          "locale": "de-DE",
+          "prompt": "Situação: Quadro fictício de avisos de um prédio. Ouça. Onde está a furadeira?",
+          "reference": "Die Bohrmaschine liegt im Keller.",
+          "speakText": "Die Bohrmaschine liegt im Keller.",
+          "accepted": [
+            "No porão"
+          ],
+          "options": [
+            "Na porta de entrada",
+            "Com o síndico",
+            "Na garagem do vizinho",
+            "No porão"
+          ],
+          "correctIndex": 3,
+          "explanation": "Im Keller indica o porão. Die retoma Bohrmaschine como objeto de verleiht; a segunda relativa identifica qual lista usar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l4-03",
+          "kind": "GAP",
+          "context": "Quadro fictício de avisos de um prédio",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: der · die · den · das\nMan trägt sich in die Liste ein, ____ an der Haustür hängt.",
+          "reference": "Man trägt sich in die Liste ein, die an der Haustür hängt.",
+          "accepted": [
+            "die"
+          ],
+          "explanation": "Liste é feminino e sujeito da relativa. Die retoma Bohrmaschine como objeto de verleiht; a segunda relativa identifica qual lista usar.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l4-04",
+          "kind": "TEXT",
+          "context": "Quadro fictício de avisos de um prédio",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Bohrmaschine, die Herr Yilmaz verleiht, liegt im Keller. Wer sie ausleihen möchte, trägt sich in die Liste ein, die an der Haustür hängt.\nCopie quem empresta a furadeira.",
+          "reference": "Herr Yilmaz",
+          "accepted": [
+            "Herr Yilmaz"
+          ],
+          "explanation": "O nome é o sujeito de verleiht. Die retoma Bohrmaschine como objeto de verleiht; a segunda relativa identifica qual lista usar.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-l4-05",
+          "kind": "SPEAK",
+          "context": "Quadro fictício de avisos de um prédio",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Liste, die an der Haustür hängt, ist für alle.",
+          "reference": "Die Liste, die an der Haustür hängt, ist für alle.",
+          "speakText": "Die Liste, die an der Haustür hängt, ist für alle.",
+          "accepted": [
+            "Die Liste, die an der Haustür hängt, ist für alle.",
+            "Die Liste die an der Haustür hängt ist für alle."
+          ],
+          "explanation": "O modelo identifica a lista por uma relativa. Die retoma Bohrmaschine como objeto de verleiht; a segunda relativa identifica qual lista usar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u19:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B1:de-b1-u19:de-b1-u19:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo insere uma relativa no meio da frase. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa.",
+            "examples": [
+              [
+                "Der Verein, der neue Mitglieder sucht, besteht seit 1998.",
+                "Apresentação fictícia de um clube de jardinagem"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Apresentação fictícia de um clube de jardinagem\nDie Beete, ____ frei sind, liegen neben dem Spielplatz.",
+              "options": [
+                "die",
+                "der",
+                "den",
+                "das"
+              ],
+              "answer": "die",
+              "feedback": "Die Beete, die frei sind, liegen neben dem Spielplatz.\nBeete é plural e sujeito da relativa. Der retoma Gartenverein como sujeito; die retoma Beete no plural. O verbo fica no fim de cada relativa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u19:de-b1-u19:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo usa relativa no dativo. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken.",
+            "examples": [
+              [
+                "Das ist der Junge, dem ich beim Umzug geholfen habe.",
+                "Visita fictícia de um vizinho a Frau Petrović"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Visita fictícia de um vizinho a Frau Petrović\nDas ist der Junge, ____ sie beim Umzug geholfen hat.",
+              "options": [
+                "dem",
+                "dessen",
+                "der",
+                "den"
+              ],
+              "answer": "dem",
+              "feedback": "Das ist der Junge, dem sie beim Umzug geholfen hat.\nHelfen pede dativo; o relativo masculino no dativo é dem. Dem é dativo porque helfen pede dativo; den é acusativo, objeto de gebacken."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7f2eadcde9f523952dc4f8a286d1564ed39c1bf3238b7d1c50c6e6508ec581bb"
+      },
+      "items": [
+        {
+          "id": "de-b1-u19-cp-01",
+          "kind": "CHOICE",
+          "context": "Ata fictícia de uma reunião de moradores",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Hausgemeinschaft hat beschlossen, den Innenhof gemeinsam zu bepflanzen. Die Pflanzen, für die der Verein Geld gesammelt hat, kommen im April. Die Bewohnerin, deren Balkon zum Hof zeigt, gießt im Sommer, wenn andere verreist sind.\nQuem rega as plantas no verão quando outros viajam?",
+          "reference": "A moradora cuja varanda dá para o pátio",
+          "accepted": [
+            "A moradora cuja varanda dá para o pátio"
+          ],
+          "options": [
+            "Todos os moradores em rodízio",
+            "Uma empresa de jardinagem",
+            "A moradora cuja varanda dá para o pátio",
+            "O clube que juntou dinheiro"
+          ],
+          "correctIndex": 2,
+          "explanation": "A relativa com deren identifica a moradora responsável. Für die e deren ligam informações a termos específicos; deren indica posse e retoma die Bewohnerin.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-cp-02",
+          "kind": "LISTEN",
+          "context": "Ata fictícia de uma reunião de moradores",
+          "locale": "de-DE",
+          "prompt": "Situação: Ata fictícia de uma reunião de moradores. Ouça. Quando chegam as plantas?",
+          "reference": "Die Pflanzen kommen im April.",
+          "speakText": "Die Pflanzen kommen im April.",
+          "accepted": [
+            "Em abril"
+          ],
+          "options": [
+            "No verão",
+            "Em agosto",
+            "Em abril",
+            "Já chegaram"
+          ],
+          "correctIndex": 2,
+          "explanation": "Im April indica o mês de chegada. Für die e deren ligam informações a termos específicos; deren indica posse e retoma die Bewohnerin.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-cp-03",
+          "kind": "GAP",
+          "context": "Ata fictícia de uma reunião de moradores",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: deren · die · der · dessen\nDie Bewohnerin, ____ Balkon zum Hof zeigt, gießt im Sommer.",
+          "reference": "Die Bewohnerin, deren Balkon zum Hof zeigt, gießt im Sommer.",
+          "accepted": [
+            "deren"
+          ],
+          "explanation": "Deren expressa posse e retoma um termo feminino. Für die e deren ligam informações a termos específicos; deren indica posse e retoma die Bewohnerin.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-cp-04",
+          "kind": "TEXT",
+          "context": "Ata fictícia de uma reunião de moradores",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Hausgemeinschaft hat beschlossen, den Innenhof gemeinsam zu bepflanzen. Die Pflanzen, für die der Verein Geld gesammelt hat, kommen im April. Die Bewohnerin, deren Balkon zum Hof zeigt, gießt im Sommer, wenn andere verreist sind.\nCopie para o que o clube arrecadou dinheiro, com o artigo.",
+          "reference": "Die Pflanzen",
+          "accepted": [
+            "Die Pflanzen"
+          ],
+          "explanation": "O trecho é retomado por für die. Für die e deren ligam informações a termos específicos; deren indica posse e retoma die Bewohnerin.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u19-cp-05",
+          "kind": "SPEAK",
+          "context": "Ata fictícia de uma reunião de moradores",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Pflanzen, für die wir gesammelt haben, kommen im April.",
+          "reference": "Die Pflanzen, für die wir gesammelt haben, kommen im April.",
+          "speakText": "Die Pflanzen, für die wir gesammelt haben, kommen im April.",
+          "accepted": [
+            "Die Pflanzen, für die wir gesammelt haben, kommen im April.",
+            "Die Pflanzen für die wir gesammelt haben kommen im April."
+          ],
+          "explanation": "O modelo usa preposição com relativo. Für die e deren ligam informações a termos específicos; deren indica posse e retoma die Bewohnerin.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Vida em comunidade e orações relativas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1023 @@
+{
+  "id": "fr-a1-u03",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Família e pessoas próximas",
+  "objective": "Apresentar familiares, usar possessivos (mon, ma, mes, son, sa, ses) e dizer idade e estado civil.",
+  "description": "Apresentar familiares, usar possessivos (mon, ma, mes, son, sa, ses) e dizer idade e estado civil.\nO possessivo concorda com o que se possui: mon frère, ma sœur, mes parents; son/sa/ses = dele ou dela. Antes de vogal usa-se mon também no feminino: mon amie. Idade usa avoir: il a dix ans. Estado civil usa être: je suis marié(e), célibataire. As famílias são fictícias.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u03"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u03:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Família e pessoas próximas",
+        "summary": "Apresentar familiares, usar possessivos (mon, ma, mes, son, sa, ses) e dizer idade e estado civil.",
+        "notes": [
+          "Oncle (tio) é masculino, então mon; tante (tia) é feminino, então ma."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u03:fr-a1-u03:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u03:fr-a1-u03:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Oncle (tio) é masculino, então mon; tante (tia) é feminino, então ma.",
+            "examples": [
+              [
+                "Voici mon oncle et ma tante.",
+                "Mostrando uma foto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa sobre a família\nJ'ai un frère et deux sœurs. ____ sœurs s'appellent Zoé et Lina.",
+              "options": [
+                "Mes",
+                "Ma",
+                "Mon",
+                "Ta"
+              ],
+              "answer": "Mes",
+              "feedback": "J'ai un frère et deux sœurs. Mes sœurs s'appellent Zoé et Lina.\nSœurs está no plural, então o possessivo é mes. Ma é para uma só irmã (ma sœur)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d740679c80432bac01cdb2d31e574c4bd40481f33c6ea033c15e79097600cf4b"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u03-l1-01",
+          "kind": "CHOICE",
+          "context": "Álbum de fotos",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nSur la photo, c'est ma mère, Hélène, et mon père, Jacques.\nQuem é Jacques?",
+          "reference": "O pai",
+          "accepted": [
+            "O pai"
+          ],
+          "options": [
+            "O irmão",
+            "O tio",
+            "O avô",
+            "O pai"
+          ],
+          "correctIndex": 3,
+          "explanation": "Mon père = meu pai; ma mère = minha mãe. Mon vai com palavra masculina e ma com feminina.",
+          "helpPt": "Veja a palavra antes do nome Jacques.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l1-02",
+          "kind": "LISTEN",
+          "context": "Chamada de vídeo",
+          "locale": "fr-FR",
+          "prompt": "Situação: Chamada de vídeo. Ouça. Quem a pessoa apresenta?",
+          "reference": "Je te présente mes parents. Ils habitent à Rennes.",
+          "speakText": "Je te présente mes parents. Ils habitent à Rennes.",
+          "accepted": [
+            "Os pais."
+          ],
+          "options": [
+            "Os irmãos.",
+            "Os avós.",
+            "Os pais.",
+            "Os primos."
+          ],
+          "correctIndex": 2,
+          "explanation": "Mes parents = meus pais. Mes é o possessivo plural; ils habitent = eles moram.",
+          "helpPt": "Ouça a palavra depois de mes.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l1-03",
+          "kind": "GAP",
+          "context": "Conversa sobre a família",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Ma · Mon · Ta · Mes\nJ'ai un frère et deux sœurs. ____ sœurs s'appellent Zoé et Lina.",
+          "reference": "J'ai un frère et deux sœurs. Mes sœurs s'appellent Zoé et Lina.",
+          "accepted": [
+            "Mes"
+          ],
+          "explanation": "Sœurs está no plural, então o possessivo é mes. Ma é para uma só irmã (ma sœur).",
+          "helpPt": "Observe o plural de sœurs: de quantas irmãs a pessoa fala?",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l1-04",
+          "kind": "TEXT",
+          "context": "Redação escolar",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nDans ma famille, il y a cinq personnes : mes parents, mon frère Malik, ma grand-mère et moi.\nComo se chama o irmão?",
+          "reference": "Malik",
+          "accepted": [
+            "Malik"
+          ],
+          "explanation": "Mon frère Malik = meu irmão Malik. Il y a cinq personnes = há cinco pessoas na família.",
+          "helpPt": "Procure o nome depois de mon frère.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l1-05",
+          "kind": "SPEAK",
+          "context": "Mostrando uma foto",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nVoici mon oncle et ma tante.",
+          "reference": "Voici mon oncle et ma tante.",
+          "speakText": "Voici mon oncle et ma tante.",
+          "accepted": [
+            "Voici mon oncle et ma tante."
+          ],
+          "explanation": "Oncle (tio) é masculino, então mon; tante (tia) é feminino, então ma.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u03:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Família e pessoas próximas",
+        "summary": "Apresentar familiares, usar possessivos (mon, ma, mes, son, sa, ses) e dizer idade e estado civil.",
+        "notes": [
+          "Avoir para a idade (j'ai trente ans) e être para o estado civil (je suis célibataire = sou solteiro/a)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u03:fr-a1-u03:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u03:fr-a1-u03:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Avoir para a idade (j'ai trente ans) e être para o estado civil (je suis célibataire = sou solteiro/a).",
+            "examples": [
+              [
+                "J'ai trente ans et je suis célibataire.",
+                "Apresentação pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ficha da escola\n— Quel âge ____ ton frère ? — Il a douze ans.",
+              "options": [
+                "a",
+                "est",
+                "ont",
+                "as"
+              ],
+              "answer": "a",
+              "feedback": "— Quel âge a ton frère ? — Il a douze ans.\nA idade usa avoir: quel âge a ton frère ? — il a douze ans. Est é do verbo être e não serve para idade."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "15eaeabe66cd22bae08d3289e328565f78ae87714b46ade36f11b3ea7004d54c"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u03-l2-01",
+          "kind": "CHOICE",
+          "context": "Conversa no parque",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nMon fils a sept ans et ma fille a quatre ans.\nQuantos anos tem a filha?",
+          "reference": "4 anos",
+          "accepted": [
+            "4 anos"
+          ],
+          "options": [
+            "11 anos",
+            "7 anos",
+            "3 anos",
+            "4 anos"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ma fille a quatre ans = minha filha tem 4 anos. A idade usa avoir: il/elle a … ans.",
+          "helpPt": "Procure ma fille e o número depois de a.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l2-02",
+          "kind": "LISTEN",
+          "context": "Aniversário da avó",
+          "locale": "fr-FR",
+          "prompt": "Situação: Aniversário da avó. Ouça. Quantos anos a avó faz hoje?",
+          "reference": "Ma grand-mère a quatre-vingts ans aujourd'hui !",
+          "speakText": "Ma grand-mère a quatre-vingts ans aujourd'hui !",
+          "accepted": [
+            "80 anos"
+          ],
+          "options": [
+            "70 anos",
+            "80 anos",
+            "90 anos",
+            "60 anos"
+          ],
+          "correctIndex": 1,
+          "explanation": "Quatre-vingts = 80, literalmente quatro vintes. Aujourd'hui = hoje.",
+          "helpPt": "Pense em quatro vezes vinte.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l2-03",
+          "kind": "GAP",
+          "context": "Ficha da escola",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: est · a · ont · as\n— Quel âge ____ ton frère ? — Il a douze ans.",
+          "reference": "— Quel âge a ton frère ? — Il a douze ans.",
+          "accepted": [
+            "a"
+          ],
+          "explanation": "A idade usa avoir: quel âge a ton frère ? — il a douze ans. Est é do verbo être e não serve para idade.",
+          "helpPt": "Observe o verbo da resposta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l2-04",
+          "kind": "TEXT",
+          "context": "Mensagem de família",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nMon cousin Raphaël est grand et sympa. Il a vingt-cinq ans et il est marié.\nQuantos anos tem Raphaël? Copie em francês.",
+          "reference": "vingt-cinq ans",
+          "accepted": [
+            "vingt-cinq ans",
+            "vingt-cinq"
+          ],
+          "explanation": "Il a vingt-cinq ans = ele tem 25 anos. Il est marié = ele é casado.",
+          "helpPt": "Copie o número escrito por extenso.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l2-05",
+          "kind": "SPEAK",
+          "context": "Apresentação pessoal",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJ'ai trente ans et je suis célibataire.",
+          "reference": "J'ai trente ans et je suis célibataire.",
+          "speakText": "J'ai trente ans et je suis célibataire.",
+          "accepted": [
+            "J'ai trente ans et je suis célibataire."
+          ],
+          "explanation": "Avoir para a idade (j'ai trente ans) e être para o estado civil (je suis célibataire = sou solteiro/a).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u03:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Família e pessoas próximas",
+        "summary": "Apresentar familiares, usar possessivos (mon, ma, mes, son, sa, ses) e dizer idade e estado civil.",
+        "notes": [
+          "Ses = os … dele ou dela, no plural. Sont é o verbo être com ils/elles."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u03:fr-a1-u03:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u03:fr-a1-u03:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ses = os … dele ou dela, no plural. Sont é o verbo être com ils/elles.",
+            "examples": [
+              [
+                "Ses enfants sont à l'école.",
+                "Saída da escola"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Família de uma amiga\nCamille a deux enfants. ____ fille s'appelle Rose.",
+              "options": [
+                "Sa",
+                "Son",
+                "Ses",
+                "Ma"
+              ],
+              "answer": "Sa",
+              "feedback": "Camille a deux enfants. Sa fille s'appelle Rose.\nFala-se da filha de Camille: sa fille = a filha dela. Ma fille seria a filha de quem fala; son e ses não combinam com fille no singular."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "712bc0e68404ee9f17ddd50f3e675d17815be8ef84b33cec3c0b8418cc84121f"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u03-l3-01",
+          "kind": "CHOICE",
+          "context": "Conversa sobre um colega",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLéo habite avec sa sœur. Ses parents habitent à la campagne.\nCom quem Léo mora?",
+          "reference": "Com a irmã",
+          "accepted": [
+            "Com a irmã"
+          ],
+          "options": [
+            "Com a irmã",
+            "Com o irmão",
+            "Sozinho",
+            "Com os pais"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sa sœur = a irmã dele. Ses parents moram no campo (à la campagne), não com Léo.",
+          "helpPt": "Procure habite avec.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l3-02",
+          "kind": "LISTEN",
+          "context": "Na escola",
+          "locale": "fr-FR",
+          "prompt": "Situação: Na escola. Ouça. De quem é a mochila?",
+          "reference": "C'est le sac de Julie ? — Oui, c'est son sac.",
+          "speakText": "C'est le sac de Julie ? — Oui, c'est son sac.",
+          "accepted": [
+            "De Julie."
+          ],
+          "options": [
+            "De quem pergunta.",
+            "Da professora.",
+            "De Julie.",
+            "Do irmão de Julie."
+          ],
+          "correctIndex": 2,
+          "explanation": "Son sac = a mochila dela. Son concorda com sac (masculino), não com Julie.",
+          "helpPt": "A resposta confirma a pergunta com oui.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l3-03",
+          "kind": "GAP",
+          "context": "Família de uma amiga",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Sa · Son · Ses · Ma\nCamille a deux enfants. ____ fille s'appelle Rose.",
+          "reference": "Camille a deux enfants. Sa fille s'appelle Rose.",
+          "accepted": [
+            "Sa"
+          ],
+          "explanation": "Fala-se da filha de Camille: sa fille = a filha dela. Ma fille seria a filha de quem fala; son e ses não combinam com fille no singular.",
+          "helpPt": "De quem é a filha: de Camille ou de quem fala?",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l3-04",
+          "kind": "TEXT",
+          "context": "Conversa entre vizinhos",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMon voisin Paul a un chien. Son chien s'appelle Biscuit et il est très calme.\nComo se chama o cachorro de Paul?",
+          "reference": "Biscuit",
+          "accepted": [
+            "Biscuit"
+          ],
+          "explanation": "Son chien = o cachorro dele. Son concorda com chien, que é masculino.",
+          "helpPt": "Localize o nome que aparece depois de s’appelle no texto.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l3-05",
+          "kind": "SPEAK",
+          "context": "Saída da escola",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nSes enfants sont à l'école.",
+          "reference": "Ses enfants sont à l'école.",
+          "speakText": "Ses enfants sont à l'école.",
+          "accepted": [
+            "Ses enfants sont à l'école."
+          ],
+          "explanation": "Ses = os … dele ou dela, no plural. Sont é o verbo être com ils/elles.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u03:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Família e pessoas próximas",
+        "summary": "Apresentar familiares, usar possessivos (mon, ma, mes, son, sa, ses) e dizer idade e estado civil.",
+        "notes": [
+          "Pergunta informal sobre irmãos. Em situação formal: vous avez des frères et sœurs ?"
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u03:fr-a1-u03:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u03:fr-a1-u03:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Pergunta informal sobre irmãos. Em situação formal: vous avez des frères et sœurs ?",
+            "examples": [
+              [
+                "Tu as des frères et sœurs ?",
+                "Conhecendo alguém"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa com uma vizinha\nVous ____ des enfants, madame ?",
+              "options": [
+                "avez",
+                "êtes",
+                "ont",
+                "avons"
+              ],
+              "answer": "avez",
+              "feedback": "Vous avez des enfants, madame ?\nVous avez = a senhora tem. Avoir des enfants = ter filhos. Êtes é do verbo être."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c7b061fcd3e54debc7705200fd2baaa2c9fa80c92f94daff4081250c5f8bc387"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u03-l4-01",
+          "kind": "CHOICE",
+          "context": "Conversa no trabalho",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nTu as des frères et sœurs ? — Non, je suis fils unique.\nO que a pessoa responde?",
+          "reference": "Que é filho único.",
+          "accepted": [
+            "Que é filho único."
+          ],
+          "options": [
+            "Que mora com os pais.",
+            "Que tem dois irmãos.",
+            "Que é filho único.",
+            "Que tem uma irmã."
+          ],
+          "correctIndex": 2,
+          "explanation": "Fils unique = filho único. Tu as des frères et sœurs ? pergunta se a pessoa tem irmãos.",
+          "helpPt": "Observe non e fils unique.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l4-02",
+          "kind": "LISTEN",
+          "context": "Casamento",
+          "locale": "fr-FR",
+          "prompt": "Situação: Casamento. Ouça. Quem é Marc?",
+          "reference": "Voici Marc, le mari de ma cousine.",
+          "speakText": "Voici Marc, le mari de ma cousine.",
+          "accepted": [
+            "O marido da prima."
+          ],
+          "options": [
+            "O pai da prima.",
+            "O primo.",
+            "O irmão da prima.",
+            "O marido da prima."
+          ],
+          "correctIndex": 3,
+          "explanation": "Le mari de ma cousine = o marido da minha prima. De indica a relação: o marido de…",
+          "helpPt": "Ouça a palavra depois de le.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l4-03",
+          "kind": "GAP",
+          "context": "Conversa com uma vizinha",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: êtes · avez · ont · avons\nVous ____ des enfants, madame ?",
+          "reference": "Vous avez des enfants, madame ?",
+          "accepted": [
+            "avez"
+          ],
+          "explanation": "Vous avez = a senhora tem. Avoir des enfants = ter filhos. Êtes é do verbo être.",
+          "helpPt": "Ter filhos usa avoir. Qual forma combina com vous?",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l4-04",
+          "kind": "TEXT",
+          "context": "Árvore genealógica",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nPierre et Anne sont les grands-parents de Lucas. Leur fils, Antoine, est le père de Lucas.\nQuem é o pai de Lucas? Copie o nome.",
+          "reference": "Antoine",
+          "accepted": [
+            "Antoine"
+          ],
+          "explanation": "Leur fils = o filho deles. Antoine é filho de Pierre e Anne e pai de Lucas.",
+          "helpPt": "Procure le père de Lucas.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-l4-05",
+          "kind": "SPEAK",
+          "context": "Conhecendo alguém",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nTu as des frères et sœurs ?",
+          "reference": "Tu as des frères et sœurs ?",
+          "speakText": "Tu as des frères et sœurs ?",
+          "accepted": [
+            "Tu as des frères et sœurs ?",
+            "Tu as des frères et sœurs?"
+          ],
+          "explanation": "Pergunta informal sobre irmãos. Em situação formal: vous avez des frères et sœurs ?",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u03:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u03:fr-a1-u03:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u03:fr-a1-u03:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Avoir para a idade (j'ai trente ans) e être para o estado civil (je suis célibataire = sou solteiro/a).",
+            "examples": [
+              [
+                "J'ai trente ans et je suis célibataire.",
+                "Apresentação pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ficha da escola\n— Quel âge ____ ton frère ? — Il a douze ans.",
+              "options": [
+                "a",
+                "est",
+                "ont",
+                "as"
+              ],
+              "answer": "a",
+              "feedback": "— Quel âge a ton frère ? — Il a douze ans.\nA idade usa avoir: quel âge a ton frère ? — il a douze ans. Est é do verbo être e não serve para idade."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A1:fr-a1-u03:fr-a1-u03:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Ses = os … dele ou dela, no plural. Sont é o verbo être com ils/elles.",
+            "examples": [
+              [
+                "Ses enfants sont à l'école.",
+                "Saída da escola"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Família de uma amiga\nCamille a deux enfants. ____ fille s'appelle Rose.",
+              "options": [
+                "Sa",
+                "Son",
+                "Ses",
+                "Ma"
+              ],
+              "answer": "Sa",
+              "feedback": "Camille a deux enfants. Sa fille s'appelle Rose.\nFala-se da filha de Camille: sa fille = a filha dela. Ma fille seria a filha de quem fala; son e ses não combinam com fille no singular."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f475040dcaca6aa783804cfcc1f15be8127898838ba5a7f72713efbf63912879"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u03-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem de apresentação",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJe m'appelle Yasmine. J'ai vingt ans. J'habite avec ma mère et mes deux frères.\nCom quem Yasmine mora?",
+          "reference": "Com a mãe e dois irmãos",
+          "accepted": [
+            "Com a mãe e dois irmãos"
+          ],
+          "options": [
+            "Com duas irmãs",
+            "Com os avós",
+            "Com o pai e a mãe",
+            "Com a mãe e dois irmãos"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ma mère et mes deux frères = minha mãe e meus dois irmãos; mes indica plural.",
+          "helpPt": "Procure j'habite avec.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-cp-02",
+          "kind": "LISTEN",
+          "context": "Reunião de família",
+          "locale": "fr-FR",
+          "prompt": "Situação: Reunião de família. Ouça. Quantos anos têm os filhos do tio?",
+          "reference": "Mon oncle a cinquante ans et ses enfants ont dix et douze ans.",
+          "speakText": "Mon oncle a cinquante ans et ses enfants ont dix et douze ans.",
+          "accepted": [
+            "10 e 12 anos"
+          ],
+          "options": [
+            "2 e 10 anos",
+            "50 anos",
+            "10 e 12 anos",
+            "12 e 15 anos"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ses enfants ont dix et douze ans: ont é avoir com ils. Cinquante (50) é a idade do tio.",
+          "helpPt": "Separe a idade do tio da idade dos filhos.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-cp-03",
+          "kind": "GAP",
+          "context": "Estacionamento",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: tes · ton · ta · sa\n— C'est ____ voiture, Hugo ? — Oui, c'est ma voiture.",
+          "reference": "— C'est ta voiture, Hugo ? — Oui, c'est ma voiture.",
+          "accepted": [
+            "ta"
+          ],
+          "explanation": "A pergunta é para Hugo (tu) e voiture é feminino: ta voiture. A resposta ma voiture confirma que é dele.",
+          "helpPt": "Hugo responde ma voiture. Qual possessivo de tu corresponde?",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-cp-04",
+          "kind": "TEXT",
+          "context": "Notícia de família",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMa tante Sylvie a trois enfants. Sa fille aînée est pilote.\nQual é a profissão da filha mais velha?",
+          "reference": "pilote",
+          "accepted": [
+            "pilote"
+          ],
+          "explanation": "Sa fille aînée = a filha mais velha dela. Est pilote: profissão sem artigo, como na unidade anterior.",
+          "helpPt": "Localize a profissão da filha identificada como aînée.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u03-cp-05",
+          "kind": "SPEAK",
+          "context": "Falando da irmã",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nMa sœur a dix-huit ans et elle est étudiante.",
+          "reference": "Ma sœur a dix-huit ans et elle est étudiante.",
+          "speakText": "Ma sœur a dix-huit ans et elle est étudiante.",
+          "accepted": [
+            "Ma sœur a dix-huit ans et elle est étudiante."
+          ],
+          "explanation": "Avoir para a idade (a dix-huit ans) e être para a ocupação (elle est étudiante).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

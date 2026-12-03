@@ -1,0 +1,922 @@
+{
+  "id": "es-a1-11",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A1",
+  "title": "Seguir uma instrução curta",
+  "objective": "Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+  "description": "Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.\nO imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Information exchange; pp. 78–79; faixa A1; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A1; 5. Funciones; 4. Influir en el interlocutor; instruções"
+    }
+  ],
+  "application": {
+    "prompt": "Dê duas instruções simples para preparar uma mesa, encontrar uma página ou organizar um material. Mantenha a ordem clara.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Primero abre el libro. Después busca la página diez.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a1-11:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Seguir uma instrução curta",
+        "summary": "Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-11:es-a1-11:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-11:es-a1-11:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Abre la ventana de la cocina.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el calendario.\nSituação: Trabalho e colaboração\n____ el calendario de la oficina.",
+              "options": [
+                "Mira",
+                "Abre",
+                "Busca",
+                "Gira"
+              ],
+              "answer": "Mira",
+              "feedback": "Mira el calendario de la oficina.\nO imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c94aaa459043648dceeca3f9cb3682a8ca99a046cff8316a297c128ba09ff866"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nAbre la ventana de la cocina.\nO que deve ser aberto?",
+          "reference": "la ventana",
+          "accepted": [
+            "la ventana"
+          ],
+          "options": [
+            "la ventana",
+            "veinte",
+            "el calendario",
+            "derecha"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-11:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Busca la página veinte del libro.",
+          "speakText": "Busca la página veinte del libro.",
+          "accepted": [
+            "Orientar uma ação simples."
+          ],
+          "options": [
+            "Descrever uma profissão.",
+            "Orientar uma ação simples.",
+            "Dar uma opinião sobre uma notícia.",
+            "Relatar uma despedida."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-11:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el calendario. Banco: Abre · Busca · Mira · Gira · Pon\n____ el calendario de la oficina.",
+          "reference": "Mira el calendario de la oficina.",
+          "accepted": [
+            "Mira"
+          ],
+          "id": "course:es-a1-11:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nGira a la derecha después del puente.\nPara qual direção é necessário virar?",
+          "reference": "derecha",
+          "accepted": [
+            "derecha"
+          ],
+          "id": "course:es-a1-11:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nAbre la ventana de la cocina.",
+          "reference": "Abre la ventana de la cocina.",
+          "speakText": "Abre la ventana de la cocina.",
+          "accepted": [
+            "Abre la ventana de la cocina."
+          ],
+          "id": "course:es-a1-11:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-11:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Seguir uma instrução curta",
+        "summary": "Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-11:es-a1-11:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-11:es-a1-11:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Busca la página veinte del libro.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: derecha.\nSituação: Viagem e serviços\n____ a la derecha después del puente.",
+              "options": [
+                "Gira",
+                "Abre",
+                "Busca",
+                "Mira"
+              ],
+              "answer": "Gira",
+              "feedback": "Gira a la derecha después del puente.\nO imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ae9f1a963f2c19b99643dc9dc7948b7b35f000c4d3c9b856b241102aa10bb581"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nBusca la página veinte del libro.\nQual página deve ser procurada?",
+          "reference": "veinte",
+          "accepted": [
+            "veinte"
+          ],
+          "options": [
+            "la ventana",
+            "veinte",
+            "el calendario",
+            "derecha"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-11:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Mira el calendario de la oficina.",
+          "speakText": "Mira el calendario de la oficina.",
+          "accepted": [
+            "Orientar uma ação simples."
+          ],
+          "options": [
+            "Descrever uma profissão.",
+            "Dar uma opinião sobre uma notícia.",
+            "Orientar uma ação simples.",
+            "Relatar uma despedida."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-11:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: derecha. Banco: Abre · Busca · Mira · Gira · Pon\n____ a la derecha después del puente.",
+          "reference": "Gira a la derecha después del puente.",
+          "accepted": [
+            "Gira"
+          ],
+          "id": "course:es-a1-11:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nAbre la ventana de la cocina.\nO que deve ser aberto?",
+          "reference": "la ventana",
+          "accepted": [
+            "la ventana"
+          ],
+          "id": "course:es-a1-11:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nBusca la página veinte del libro.",
+          "reference": "Busca la página veinte del libro.",
+          "speakText": "Busca la página veinte del libro.",
+          "accepted": [
+            "Busca la página veinte del libro."
+          ],
+          "id": "course:es-a1-11:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-11:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Seguir uma instrução curta",
+        "summary": "Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-11:es-a1-11:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-11:es-a1-11:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Mira el calendario de la oficina.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: la ventana.\nSituação: Conversa e convivência\n____ la ventana de la cocina.",
+              "options": [
+                "Abre",
+                "Busca",
+                "Mira",
+                "Gira"
+              ],
+              "answer": "Abre",
+              "feedback": "Abre la ventana de la cocina.\nO imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "14d40ea991c48b035da906e480c4a4e2f474c4f9bc3cf0c30e34cf58698076de"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nMira el calendario de la oficina.\nO que deve ser consultado?",
+          "reference": "el calendario",
+          "accepted": [
+            "el calendario"
+          ],
+          "options": [
+            "la ventana",
+            "veinte",
+            "el calendario",
+            "derecha"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-11:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Gira a la derecha después del puente.",
+          "speakText": "Gira a la derecha después del puente.",
+          "accepted": [
+            "Orientar uma ação simples."
+          ],
+          "options": [
+            "Descrever uma profissão.",
+            "Dar uma opinião sobre uma notícia.",
+            "Relatar uma despedida.",
+            "Orientar uma ação simples."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-11:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: la ventana. Banco: Abre · Busca · Mira · Gira · Pon\n____ la ventana de la cocina.",
+          "reference": "Abre la ventana de la cocina.",
+          "accepted": [
+            "Abre"
+          ],
+          "id": "course:es-a1-11:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nBusca la página veinte del libro.\nQual página deve ser procurada?",
+          "reference": "veinte",
+          "accepted": [
+            "veinte"
+          ],
+          "id": "course:es-a1-11:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nMira el calendario de la oficina.",
+          "reference": "Mira el calendario de la oficina.",
+          "speakText": "Mira el calendario de la oficina.",
+          "accepted": [
+            "Mira el calendario de la oficina."
+          ],
+          "id": "course:es-a1-11:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-11:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Seguir uma instrução curta",
+        "summary": "Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-11:es-a1-11:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-11:es-a1-11:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Gira a la derecha después del puente.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: veinte.\nSituação: Estudo e cultura\n____ la página veinte del libro.",
+              "options": [
+                "Busca",
+                "Abre",
+                "Mira",
+                "Gira"
+              ],
+              "answer": "Busca",
+              "feedback": "Busca la página veinte del libro.\nO imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f17079c21523d64761198b6b82d8b1eff6cf8a96e5bd877236cffd1aad1e9344"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nGira a la derecha después del puente.\nPara qual direção é necessário virar?",
+          "reference": "derecha",
+          "accepted": [
+            "derecha"
+          ],
+          "options": [
+            "la ventana",
+            "veinte",
+            "el calendario",
+            "derecha"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-11:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Abre la ventana de la cocina.",
+          "speakText": "Abre la ventana de la cocina.",
+          "accepted": [
+            "Orientar uma ação simples."
+          ],
+          "options": [
+            "Orientar uma ação simples.",
+            "Descrever uma profissão.",
+            "Dar uma opinião sobre uma notícia.",
+            "Relatar uma despedida."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-11:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: veinte. Banco: Abre · Busca · Mira · Gira · Pon\n____ la página veinte del libro.",
+          "reference": "Busca la página veinte del libro.",
+          "accepted": [
+            "Busca"
+          ],
+          "id": "course:es-a1-11:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nMira el calendario de la oficina.\nO que deve ser consultado?",
+          "reference": "el calendario",
+          "accepted": [
+            "el calendario"
+          ],
+          "id": "course:es-a1-11:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nGira a la derecha después del puente.",
+          "reference": "Gira a la derecha después del puente.",
+          "speakText": "Gira a la derecha después del puente.",
+          "accepted": [
+            "Gira a la derecha después del puente."
+          ],
+          "id": "course:es-a1-11:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-11:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A1:es-a1-11:es-a1-11:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "00828f7a88d39ddcca37e2a6e4f09c4b242e3b74ca00df4b5931d78a81851adf"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nPon el cartel junto a la puerta.\nJunto de quê deve ficar o cartaz?",
+          "reference": "la puerta",
+          "accepted": [
+            "la puerta"
+          ],
+          "options": [
+            "la puerta",
+            "la ventana",
+            "veinte",
+            "el calendario"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-11:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Pon el cartel junto a la puerta.",
+          "speakText": "Pon el cartel junto a la puerta.",
+          "accepted": [
+            "Orientar uma ação simples."
+          ],
+          "options": [
+            "Descrever uma profissão.",
+            "Orientar uma ação simples.",
+            "Dar uma opinião sobre uma notícia.",
+            "Relatar uma despedida."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-11:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: la puerta. Banco: Abre · Busca · Mira · Gira · Pon\n____ el cartel junto a la puerta.",
+          "reference": "Pon el cartel junto a la puerta.",
+          "accepted": [
+            "Pon"
+          ],
+          "id": "course:es-a1-11:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPon el cartel junto a la puerta.\nJunto de quê deve ficar o cartaz?",
+          "reference": "la puerta",
+          "accepted": [
+            "la puerta"
+          ],
+          "id": "course:es-a1-11:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "O imperativo pode orientar uma ação: abre, busca, mira. Direita e esquerda são derecha e izquierda. Só há uma ação principal em cada exemplo inicial.\nObjetivo: Seguir uma instrução curta com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nPon el cartel junto a la puerta.",
+          "reference": "Pon el cartel junto a la puerta.",
+          "speakText": "Pon el cartel junto a la puerta.",
+          "accepted": [
+            "Pon el cartel junto a la puerta."
+          ],
+          "id": "course:es-a1-11:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Seguir uma instrução curta",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

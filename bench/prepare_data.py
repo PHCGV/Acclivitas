@@ -59,7 +59,7 @@ AUTHORED = [
 
 
 def prepare():
-    course = json.loads((ROOT/"android/app/src/main/assets/course/english_a1_a2.json").read_text())
+    course = json.loads((ROOT/"legacy/android/app/src/main/assets/course/english_a1_a2.json").read_text())
     units = {u["id"]: u for u in course["units"]}
     informal = {p["en"]: p.get("informalEn", []) for u in course["units"] for p in u["pairs"]}
     cases = existing()

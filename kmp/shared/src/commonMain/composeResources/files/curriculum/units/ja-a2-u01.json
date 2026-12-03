@@ -1,0 +1,1009 @@
+{
+  "id": "ja-a2-u01",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A2",
+  "title": "O fim de semana e o dia que passou",
+  "objective": "Contar o que fez e o que não fez, descrever no passado com adjetivos em い e な e encadear ações de um dia.",
+  "description": "Contar o que fez e o que não fez, descrever no passado com adjetivos em い e な e encadear ações de um dia.\nPassado educado: ます → ました; negação: ませんでした. Adjetivos em い: たのしい → たのしかったです; いい → よかったです; negação: たのしくなかったです. Adjetivos em な e substantivos: しずかでした, 雪でした; negação: きれいじゃなかったです. A forma て não marca tempo sozinha. Nestas sequências de relato, o verbo final no passado situa as ações narradas: 行って…べんきょうしました. Novos kanji: 週末 (しゅうまつ, fim de semana), 先週 (せんしゅう, semana passada), 土曜日 (どようび), 日曜日 (にちようび), 友達 (ともだち), 休 (やす em 休みました), 天気 (てんき), 雪 (ゆき), 毎朝 (まいあさ), 食 (た em 食べます), 本 (ほん). Expressões como きのう e せんしゅう dispensam に.\nAplicação aberta (reflexão, sem correção automática): Escreva em japonês, só para você, três coisas que fez e uma que não fez no último fim de semana.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a2-u01:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "O fim de semana e o dia que passou",
+        "summary": "Contar o que fez e o que não fez, descrever no passado com adjetivos em い e な e encadear ações de um dia.",
+        "notes": [
+          "週末は + なにをしましたか pergunta o que alguém fez. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u01:ja-a2-u01:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u01:ja-a2-u01:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "週末は + なにをしましたか pergunta o que alguém fez. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum.",
+            "examples": [
+              [
+                "週末はなにをしましたか。",
+                "Conversa na segunda-feira em um escritório de Osaka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa na segunda-feira em um escritório de Osaka\n先週の日曜日はどこにも行き____。うちで休みました。",
+              "options": [
+                "ませんでした",
+                "ました",
+                "ません",
+                "ましょう"
+              ],
+              "answer": "ませんでした",
+              "feedback": "先週の日曜日はどこにも行きませんでした。うちで休みました。\n先週 coloca a frase no passado e どこにも exige negação: ませんでした. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c0610787644c1ec6038b5ccd3bf59889dcadd935cadd95d122346186db7059ea"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u01-l1-01",
+          "kind": "CHOICE",
+          "context": "Conversa na segunda-feira em um escritório de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：週末はなにをしましたか。B：土曜日は友達とかいものに行きました。日曜日はどこにも行きませんでした。うちでゆっくり休みました。\nO que B fez no domingo?",
+          "reference": "Descansou em casa",
+          "accepted": [
+            "Descansou em casa"
+          ],
+          "options": [
+            "Foi às compras",
+            "Descansou em casa",
+            "Trabalhou",
+            "Viajou com amigos"
+          ],
+          "correctIndex": 1,
+          "explanation": "日曜日はどこにも行きませんでした。うちでゆっくり休みました. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l1-02",
+          "kind": "LISTEN",
+          "context": "Conversa na segunda-feira em um escritório de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Situação: Conversa na segunda-feira em um escritório de Osaka. Ouça. O que a pessoa fez ontem?",
+          "reference": "きのうはどこにも行きませんでした。",
+          "speakText": "きのうはどこにも行きませんでした。",
+          "accepted": [
+            "Não saiu para lugar nenhum"
+          ],
+          "options": [
+            "Saiu com amigos",
+            "Não saiu para lugar nenhum",
+            "Foi a vários lugares",
+            "Foi só ao trabalho"
+          ],
+          "correctIndex": 1,
+          "explanation": "どこにも + 行きませんでした = não foi a lugar nenhum. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l1-03",
+          "kind": "GAP",
+          "context": "Conversa na segunda-feira em um escritório de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ました · ません · ましょう · ませんでした\n先週の日曜日はどこにも行き____。うちで休みました。",
+          "reference": "先週の日曜日はどこにも行きませんでした。うちで休みました。",
+          "accepted": [
+            "ませんでした"
+          ],
+          "explanation": "先週 coloca a frase no passado e どこにも exige negação: ませんでした. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum.",
+          "helpPt": "先週 fixa o tempo no passado e どこにも pede negação.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l1-04",
+          "kind": "TEXT",
+          "context": "Conversa na segunda-feira em um escritório de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：週末はなにをしましたか。B：土曜日は友達とかいものに行きました。日曜日はどこにも行きませんでした。うちでゆっくり休みました。\nCopie com quem B foi às compras, com と.",
+          "reference": "友達と",
+          "accepted": [
+            "友達と"
+          ],
+          "explanation": "土曜日は友達とかいものに行きました: com amigos. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l1-05",
+          "kind": "SPEAK",
+          "context": "Conversa na segunda-feira em um escritório de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n週末はなにをしましたか。",
+          "reference": "週末はなにをしましたか。",
+          "speakText": "週末はなにをしましたか。",
+          "accepted": [
+            "週末はなにをしましたか。"
+          ],
+          "explanation": "週末は + なにをしましたか pergunta o que alguém fez. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u01:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "O fim de semana e o dia que passou",
+        "summary": "Contar o que fez e o que não fez, descrever no passado com adjetivos em い e な e encadear ações de um dia.",
+        "notes": [
+          "とても + adjetivo no passado resume um passeio. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u01:ja-a2-u01:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u01:ja-a2-u01:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "とても + adjetivo no passado resume um passeio. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて.",
+            "examples": [
+              [
+                "とてもたのしかったです。",
+                "Mensagem depois de um passeio a Nara"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem depois de um passeio a Nara\nきのうは天気がよくて、とてもたのし____です。",
+              "options": [
+                "かった",
+                "い",
+                "くない",
+                "でした"
+              ],
+              "answer": "かった",
+              "feedback": "きのうは天気がよくて、とてもたのしかったです。\nきのう pede passado: たのしい → たのしかったです. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "3e120d95982806d2fee4289a5b9a7dae33546798247252faf34e73614deaa7c9"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u01-l2-01",
+          "kind": "CHOICE",
+          "context": "Mensagem depois de um passeio a Nara",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nきのうはならに行きました。天気がよくて、とてもたのしかったです。しかはかわいかったですが、ちょっとこわかったです。\nComo a pessoa se sentiu com os cervos?",
+          "reference": "Achou fofos, mas teve um pouco de medo",
+          "accepted": [
+            "Achou fofos, mas teve um pouco de medo"
+          ],
+          "options": [
+            "Achou fofos, mas teve um pouco de medo",
+            "Teve muito medo e foi embora",
+            "Não viu cervos",
+            "Achou feios e chatos"
+          ],
+          "correctIndex": 0,
+          "explanation": "しかはかわいかったですが、ちょっとこわかったです. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l2-02",
+          "kind": "LISTEN",
+          "context": "Mensagem depois de um passeio a Nara",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mensagem depois de um passeio a Nara. Ouça. Como foi a prova?",
+          "reference": "きのうのテストはむずかしかったです。",
+          "speakText": "きのうのテストはむずかしかったです。",
+          "accepted": [
+            "Difícil"
+          ],
+          "options": [
+            "Difícil",
+            "Curta",
+            "Divertida",
+            "Fácil"
+          ],
+          "correctIndex": 0,
+          "explanation": "むずかしかった é o passado de むずかしい. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l2-03",
+          "kind": "GAP",
+          "context": "Mensagem depois de um passeio a Nara",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: い · くない · でした · かった\nきのうは天気がよくて、とてもたのし____です。",
+          "reference": "きのうは天気がよくて、とてもたのしかったです。",
+          "accepted": [
+            "かった"
+          ],
+          "explanation": "きのう pede passado: たのしい → たのしかったです. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて.",
+          "helpPt": "きのう pede passado de um adjetivo em い.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l2-04",
+          "kind": "TEXT",
+          "context": "Mensagem depois de um passeio a Nara",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nきのうはならに行きました。天気がよくて、とてもたのしかったです。しかはかわいかったですが、ちょっとこわかったです。\nCopie o adjetivo no passado que descreve os cervos, antes de ですが.",
+          "reference": "かわいかった",
+          "accepted": [
+            "かわいかった"
+          ],
+          "explanation": "しかはかわいかったですが: かわいかった = eram fofos. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l2-05",
+          "kind": "SPEAK",
+          "context": "Mensagem depois de um passeio a Nara",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nとてもたのしかったです。",
+          "reference": "とてもたのしかったです。",
+          "speakText": "とてもたのしかったです。",
+          "accepted": [
+            "とてもたのしかったです。"
+          ],
+          "explanation": "とても + adjetivo no passado resume um passeio. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u01:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "O fim de semana e o dia que passou",
+        "summary": "Contar o que fez e o que não fez, descrever no passado com adjetivos em い e な e encadear ações de um dia.",
+        "notes": [
+          "Substantivo + でした descreve o passado. Substantivos e adjetivos em な no passado: 雪でした, しずかでした. Negação: きれいじゃなかったです, ou a forma mais formal きれいではありませんでした."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u01:ja-a2-u01:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u01:ja-a2-u01:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Substantivo + でした descreve o passado. Substantivos e adjetivos em な no passado: 雪でした, しずかでした. Negação: きれいじゃなかったです, ou a forma mais formal きれいではありませんでした.",
+            "examples": [
+              [
+                "まいにち雪でした。",
+                "Conversa sobre uma viagem de trabalho a Hokkaido"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa sobre uma viagem de trabalho a Hokkaido\nせんしゅうのホテルはしずか____が、へやはきれいじゃなかったです。",
+              "options": [
+                "でした",
+                "くて",
+                "かった",
+                "ました"
+              ],
+              "answer": "でした",
+              "feedback": "せんしゅうのホテルはしずかでしたが、へやはきれいじゃなかったです。\nしずか é adjetivo em な e a viagem foi na semana passada: しずかでした. Substantivos e adjetivos em な no passado: 雪でした, しずかでした. Negação: きれいじゃなかったです, ou a forma mais formal きれいではありませんでした."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2a6a09e6d887a6702408336bceec1cc87fdf94f482a84ea287d56fb276d4ab2c"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u01-l3-01",
+          "kind": "CHOICE",
+          "context": "Conversa sobre uma viagem de trabalho a Hokkaido",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nせんしゅうはほっかいどうにしゅっちょうしました。まいにち雪でした。ホテルはしずかでしたが、へやはあまりきれいじゃなかったです。\nO que não estava bom na viagem?",
+          "reference": "O quarto não estava muito limpo",
+          "accepted": [
+            "O quarto não estava muito limpo"
+          ],
+          "options": [
+            "Não nevou",
+            "O trabalho foi cancelado",
+            "O quarto não estava muito limpo",
+            "O hotel era barulhento"
+          ],
+          "correctIndex": 2,
+          "explanation": "へやはあまりきれいじゃなかったです. Substantivos e adjetivos em な no passado: 雪でした, しずかでした. Negação: きれいじゃなかったです, ou a forma mais formal きれいではありませんでした.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l3-02",
+          "kind": "LISTEN",
+          "context": "Conversa sobre uma viagem de trabalho a Hokkaido",
+          "locale": "ja-JP",
+          "prompt": "Situação: Conversa sobre uma viagem de trabalho a Hokkaido. Ouça. Como foi o dia de ontem?",
+          "reference": "きのうはひまでした。",
+          "speakText": "きのうはひまでした。",
+          "accepted": [
+            "A pessoa estava livre"
+          ],
+          "options": [
+            "A pessoa estava doente",
+            "A pessoa estava livre",
+            "A pessoa estava ocupada",
+            "Choveu"
+          ],
+          "correctIndex": 1,
+          "explanation": "ひまでした: passado de ひまです. Substantivos e adjetivos em な no passado: 雪でした, しずかでした. Negação: きれいじゃなかったです, ou a forma mais formal きれいではありませんでした.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l3-03",
+          "kind": "GAP",
+          "context": "Conversa sobre uma viagem de trabalho a Hokkaido",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: くて · かった · でした · ました\nせんしゅうのホテルはしずか____が、へやはきれいじゃなかったです。",
+          "reference": "せんしゅうのホテルはしずかでしたが、へやはきれいじゃなかったです。",
+          "accepted": [
+            "でした"
+          ],
+          "explanation": "しずか é adjetivo em な e a viagem foi na semana passada: しずかでした. Substantivos e adjetivos em な no passado: 雪でした, しずかでした. Negação: きれいじゃなかったです, ou a forma mais formal きれいではありませんでした.",
+          "helpPt": "しずか é adjetivo em な; a viagem foi na semana passada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l3-04",
+          "kind": "TEXT",
+          "context": "Conversa sobre uma viagem de trabalho a Hokkaido",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nせんしゅうはほっかいどうにしゅっちょうしました。まいにち雪でした。ホテルはしずかでしたが、へやはあまりきれいじゃなかったです。\nCopie a palavra que diz como estava o tempo todos os dias.",
+          "reference": "雪",
+          "accepted": [
+            "雪"
+          ],
+          "explanation": "まいにち雪でした: nevava todos os dias. Substantivos e adjetivos em な no passado: 雪でした, しずかでした. Negação: きれいじゃなかったです, ou a forma mais formal きれいではありませんでした.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l3-05",
+          "kind": "SPEAK",
+          "context": "Conversa sobre uma viagem de trabalho a Hokkaido",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nまいにち雪でした。",
+          "reference": "まいにち雪でした。",
+          "speakText": "まいにち雪でした。",
+          "accepted": [
+            "まいにち雪でした。"
+          ],
+          "explanation": "Substantivo + でした descreve o passado. Substantivos e adjetivos em な no passado: 雪でした, しずかでした. Negação: きれいじゃなかったです, ou a forma mais formal きれいではありませんでした.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u01:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "O fim de semana e o dia que passou",
+        "summary": "Contar o que fez e o que não fez, descrever no passado com adjetivos em い e な e encadear ações de um dia.",
+        "notes": [
+          "Frequência + pessoa + と + atividade + をしました relata um hábito passado. すごしました = passei (um período). 一か月 (いっかげつ) = um mês. 毎朝 = toda manhã; つりをします = pescar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u01:ja-a2-u01:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u01:ja-a2-u01:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Frequência + pessoa + と + atividade + をしました relata um hábito passado. すごしました = passei (um período). 一か月 (いっかげつ) = um mês. 毎朝 = toda manhã; つりをします = pescar.",
+            "examples": [
+              [
+                "毎朝、そふとつりをしました。",
+                "Entrevista curta para o jornal de uma escola em Kobe"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Entrevista curta para o jornal de uma escola em Kobe\n毎朝、そふとうみで____をしました。",
+              "options": [
+                "つり",
+                "一か月",
+                "なつやすみ",
+                "すごし"
+              ],
+              "answer": "つり",
+              "feedback": "毎朝、そふとうみでつりをしました。\nNo mar, toda manhã, a atividade é つり, pescaria. すごしました = passei (um período). 一か月 (いっかげつ) = um mês. 毎朝 = toda manhã; つりをします = pescar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "59273409fdc2a0e212e5ad31d552460aa735aed898c0e7204c769f68f5d1ee6a"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u01-l4-01",
+          "kind": "CHOICE",
+          "context": "Entrevista curta para o jornal de uma escola em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：なつやすみはなにをしましたか。B：そふのいえで一か月すごしました。毎朝、そふとうみでつりをしました。\nQuanto tempo B ficou na casa do avô?",
+          "reference": "Um mês",
+          "accepted": [
+            "Um mês"
+          ],
+          "options": [
+            "Uma semana",
+            "Um dia",
+            "Um ano",
+            "Um mês"
+          ],
+          "correctIndex": 3,
+          "explanation": "そふのいえで一か月すごしました. すごしました = passei (um período). 一か月 (いっかげつ) = um mês. 毎朝 = toda manhã; つりをします = pescar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l4-02",
+          "kind": "LISTEN",
+          "context": "Entrevista curta para o jornal de uma escola em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Situação: Entrevista curta para o jornal de uma escola em Kobe. Ouça. O que a pessoa fez no inverno passado?",
+          "reference": "きょねんのふゆはスキーをしました。",
+          "speakText": "きょねんのふゆはスキーをしました。",
+          "accepted": [
+            "Esquiou"
+          ],
+          "options": [
+            "Nadou",
+            "Esquiou",
+            "Ficou em casa",
+            "Viajou para a praia"
+          ],
+          "correctIndex": 1,
+          "explanation": "きょねん = ano passado; スキーをしました = esquiou. すごしました = passei (um período). 一か月 (いっかげつ) = um mês. 毎朝 = toda manhã; つりをします = pescar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l4-03",
+          "kind": "GAP",
+          "context": "Entrevista curta para o jornal de uma escola em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 一か月 · なつやすみ · つり · すごし\n毎朝、そふとうみで____をしました。",
+          "reference": "毎朝、そふとうみでつりをしました。",
+          "accepted": [
+            "つり"
+          ],
+          "explanation": "No mar, toda manhã, a atividade é つり, pescaria. すごしました = passei (um período). 一か月 (いっかげつ) = um mês. 毎朝 = toda manhã; つりをします = pescar.",
+          "helpPt": "Falta a atividade feita no mar.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l4-04",
+          "kind": "TEXT",
+          "context": "Entrevista curta para o jornal de uma escola em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：なつやすみはなにをしましたか。B：そふのいえで一か月すごしました。毎朝、そふとうみでつりをしました。\nCopie onde B passou as férias, sem で.",
+          "reference": "そふのいえ",
+          "accepted": [
+            "そふのいえ"
+          ],
+          "explanation": "そふのいえで一か月すごしました: na casa do avô. すごしました = passei (um período). 一か月 (いっかげつ) = um mês. 毎朝 = toda manhã; つりをします = pescar.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-l4-05",
+          "kind": "SPEAK",
+          "context": "Entrevista curta para o jornal de uma escola em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n毎朝、そふとつりをしました。",
+          "reference": "毎朝、そふとつりをしました。",
+          "speakText": "毎朝、そふとつりをしました。",
+          "accepted": [
+            "毎朝、そふとつりをしました。"
+          ],
+          "explanation": "Frequência + pessoa + と + atividade + をしました relata um hábito passado. すごしました = passei (um período). 一か月 (いっかげつ) = um mês. 毎朝 = toda manhã; つりをします = pescar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u01:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A2:ja-a2-u01:ja-a2-u01:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u01:ja-a2-u01:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "週末は + なにをしましたか pergunta o que alguém fez. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum.",
+            "examples": [
+              [
+                "週末はなにをしましたか。",
+                "Conversa na segunda-feira em um escritório de Osaka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa na segunda-feira em um escritório de Osaka\n先週の日曜日はどこにも行き____。うちで休みました。",
+              "options": [
+                "ませんでした",
+                "ました",
+                "ません",
+                "ましょう"
+              ],
+              "answer": "ませんでした",
+              "feedback": "先週の日曜日はどこにも行きませんでした。うちで休みました。\n先週 coloca a frase no passado e どこにも exige negação: ませんでした. ました é o passado educado; ませんでした, a negação no passado. どこにも + negação = não ir a lugar nenhum."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A2:ja-a2-u01:ja-a2-u01:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "とても + adjetivo no passado resume um passeio. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて.",
+            "examples": [
+              [
+                "とてもたのしかったです。",
+                "Mensagem depois de um passeio a Nara"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem depois de um passeio a Nara\nきのうは天気がよくて、とてもたのし____です。",
+              "options": [
+                "かった",
+                "い",
+                "くない",
+                "でした"
+              ],
+              "answer": "かった",
+              "feedback": "きのうは天気がよくて、とてもたのしかったです。\nきのう pede passado: たのしい → たのしかったです. Adjetivos em い no passado trocam い por かったです: たのしかったです. いい é irregular: よかったです, よくて."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7df45b871f3a82d753e85a3757f5df2da593d5434155ce2da0065a01ae9b57de"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u01-cp-01",
+          "kind": "CHOICE",
+          "context": "Diário de um intercambista em Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nきょうはあさからいそがしかったです。8時にがっこうに行って、ごご3時までべんきょうしました。それからアルバイトに行きました。ばんごはんは食べませんでした。とてもつかれました。\nO que se pode concluir sobre o dia?",
+          "reference": "Foi cheio e a pessoa ficou sem jantar",
+          "accepted": [
+            "Foi cheio e a pessoa ficou sem jantar"
+          ],
+          "options": [
+            "Foi cheio e a pessoa ficou sem jantar",
+            "Foi tranquilo e curto",
+            "A pessoa faltou à escola",
+            "A pessoa jantou com amigos"
+          ],
+          "correctIndex": 0,
+          "explanation": "いそがしかった, ばんごはんは食べませんでした e とてもつかれました. A forma て encadeia ações sem marcar tempo sozinha; neste relato, o contexto e o verbo final no passado situam a sequência. つかれました = fiquei cansado. それから = depois disso.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-cp-02",
+          "kind": "LISTEN",
+          "context": "Diário de um intercambista em Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Situação: Diário de um intercambista em Hiroshima. Ouça. O que a pessoa fez?",
+          "reference": "としょかんに行って、本をかりました。",
+          "speakText": "としょかんに行って、本をかりました。",
+          "accepted": [
+            "Foi à biblioteca e pegou um livro emprestado"
+          ],
+          "options": [
+            "Foi à biblioteca e pegou um livro emprestado",
+            "Foi à livraria e comprou um livro",
+            "Leu um livro em casa",
+            "Devolveu um livro"
+          ],
+          "correctIndex": 0,
+          "explanation": "としょかんに行って: foi à biblioteca; 本をかりました: pegou emprestado. A forma て encadeia ações sem marcar tempo sozinha; neste relato, o contexto e o verbo final no passado situam a sequência. つかれました = fiquei cansado. それから = depois disso.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-cp-03",
+          "kind": "GAP",
+          "context": "Diário de um intercambista em Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: きました · って · った · かない\n8時にがっこうに行____、3時までべんきょうしました。",
+          "reference": "8時にがっこうに行って、3時までべんきょうしました。",
+          "accepted": [
+            "って"
+          ],
+          "explanation": "As duas ações em sequência se ligam pela forma て: 行って. A forma て encadeia ações sem marcar tempo sozinha; neste relato, o contexto e o verbo final no passado situam a sequência. つかれました = fiquei cansado. それから = depois disso.",
+          "helpPt": "As duas ações estão ligadas em sequência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-cp-04",
+          "kind": "TEXT",
+          "context": "Diário de um intercambista em Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nきょうはあさからいそがしかったです。8時にがっこうに行って、ごご3時までべんきょうしました。それからアルバイトに行きました。ばんごはんは食べませんでした。とてもつかれました。\nCopie a frase que diz o que a pessoa não fez à noite.",
+          "reference": "ばんごはんは食べませんでした",
+          "accepted": [
+            "ばんごはんは食べませんでした"
+          ],
+          "explanation": "ばんごはんは食べませんでした: não jantou. A forma て encadeia ações sem marcar tempo sozinha; neste relato, o contexto e o verbo final no passado situam a sequência. つかれました = fiquei cansado. それから = depois disso.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u01-cp-05",
+          "kind": "SPEAK",
+          "context": "Diário de um intercambista em Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nそれからアルバイトに行きました。",
+          "reference": "それからアルバイトに行きました。",
+          "speakText": "それからアルバイトに行きました。",
+          "accepted": [
+            "それからアルバイトに行きました。"
+          ],
+          "explanation": "それから + ação no passado continua o relato. A forma て encadeia ações sem marcar tempo sozinha; neste relato, o contexto e o verbo final no passado situam a sequência. つかれました = fiquei cansado. それから = depois disso.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "O fim de semana e o dia que passou",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

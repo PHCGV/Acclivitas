@@ -1,0 +1,217 @@
+{
+  "version": "pilot-forms-1",
+  "frozenAt": "2026-12-01",
+  "runtime": false,
+  "items": [
+    {
+      "id": "reserved:en-greeting:diagnostic:1",
+      "skillId": "en-greeting",
+      "phase": "diagnostic",
+      "prompt": "Na abertura de uma conversa, Eva diz Hello, Rui! O que Hello expressa?",
+      "options": [
+        "Olá",
+        "Até amanhã",
+        "Obrigado"
+      ],
+      "correctIndex": 0,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:en-greeting:immediate:1",
+      "skillId": "en-greeting",
+      "phase": "immediate",
+      "prompt": "Você encontra Jo na entrada e quer cumprimentar de modo informal. Qual expressão funciona?",
+      "options": [
+        "Thanks",
+        "Hi",
+        "Bye"
+      ],
+      "correctIndex": 1,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:en-greeting:retention:1",
+      "skillId": "en-greeting",
+      "phase": "retention",
+      "prompt": "Numa nova conversa, a primeira mensagem é Hello, Nina! Qual é a intenção?",
+      "options": [
+        "Encerrar a conversa",
+        "Combinar um horário",
+        "Cumprimentar"
+      ],
+      "correctIndex": 2,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:en-meeting:diagnostic:1",
+      "skillId": "en-meeting",
+      "phase": "diagnostic",
+      "prompt": "Bilhete: Let's meet on Friday at the library. Em que lugar é o encontro?",
+      "options": [
+        "at the library",
+        "at the office",
+        "at the park"
+      ],
+      "correctIndex": 0,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:en-meeting:immediate:1",
+      "skillId": "en-meeting",
+      "phase": "immediate",
+      "prompt": "Mensagem: Let's have lunch on Thursday at the park. Em que dia será o almoço?",
+      "options": [
+        "Monday",
+        "Thursday",
+        "Tuesday"
+      ],
+      "correctIndex": 1,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:en-meeting:retention:1",
+      "skillId": "en-meeting",
+      "phase": "retention",
+      "prompt": "Convite: Let's meet on Wednesday at the museum. Qual resposta mantém a proposta?",
+      "options": [
+        "Yes, Friday at the museum.",
+        "Yes, Wednesday at the office.",
+        "Yes, Wednesday at the museum."
+      ],
+      "correctIndex": 2,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:it-farewell:diagnostic:1",
+      "skillId": "it-farewell",
+      "phase": "diagnostic",
+      "prompt": "No fim da conversa, Giulia diz A domani! Para quando aponta essa despedida?",
+      "options": [
+        "Para amanhã",
+        "Para hoje de manhã",
+        "Não indica reencontro"
+      ],
+      "correctIndex": 0,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:it-farewell:immediate:1",
+      "skillId": "it-farewell",
+      "phase": "immediate",
+      "prompt": "Ao sair da loja, Enzo diz Arrivederci! Isso informa o dia do reencontro?",
+      "options": [
+        "Sim, amanhã",
+        "Não informa um dia",
+        "Sim, hoje"
+      ],
+      "correctIndex": 1,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:it-farewell:retention:1",
+      "skillId": "it-farewell",
+      "phase": "retention",
+      "prompt": "Marta se despede de outro colega com A domani! Qual significado corresponde?",
+      "options": [
+        "Obrigado",
+        "Boa noite ao chegar",
+        "Até amanhã"
+      ],
+      "correctIndex": 2,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:ja-long-vowel:diagnostic:1",
+      "skillId": "ja-long-vowel",
+      "phase": "diagnostic",
+      "prompt": "Em ケーキ (bolo), o ー retoma qual vogal?",
+      "options": [
+        "e",
+        "a",
+        "u"
+      ],
+      "correctIndex": 0,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:ja-long-vowel:immediate:1",
+      "skillId": "ja-long-vowel",
+      "phase": "immediate",
+      "prompt": "Leia ノート (caderno), sabendo que ノ tem vogal o. O que ー indica?",
+      "options": [
+        "Troca por a",
+        "Prolonga o",
+        "Elimina o"
+      ],
+      "correctIndex": 1,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:ja-long-vowel:retention:1",
+      "skillId": "ja-long-vowel",
+      "phase": "retention",
+      "prompt": "Em コーヒー (café), sabendo que コ tem vogal o, qual leitura do primeiro ー está correta?",
+      "options": [
+        "Vogal i curta",
+        "Vogal e curta",
+        "Vogal o prolongada"
+      ],
+      "correctIndex": 2,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:ko-ieung:diagnostic:1",
+      "skillId": "ko-ieung",
+      "phase": "diagnostic",
+      "prompt": "Observe 오. O ㅇ é a letra inicial do bloco. Como funciona nessa posição?",
+      "options": [
+        "Sem som",
+        "Som ng",
+        "Som m"
+      ],
+      "correctIndex": 0,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:ko-ieung:immediate:1",
+      "skillId": "ko-ieung",
+      "phase": "immediate",
+      "prompt": "Observe 강 (rio). O ㅇ fica no final do bloco. Qual som representa?",
+      "options": [
+        "Sem som",
+        "ng",
+        "a"
+      ],
+      "correctIndex": 1,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "reserved:ko-ieung:retention:1",
+      "skillId": "ko-ieung",
+      "phase": "retention",
+      "prompt": "Compare 아 e 공. Em qual bloco o ㅇ final tem som ng?",
+      "options": [
+        "Em 아",
+        "Em nenhum",
+        "Em 공"
+      ],
+      "correctIndex": 2,
+      "rubric": "A escolha deve preservar o sentido/posição solicitada; sem dica, tradução ou modelo durante a tentativa.",
+      "editorialStatus": "RESERVED_CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    }
+  ]
+}

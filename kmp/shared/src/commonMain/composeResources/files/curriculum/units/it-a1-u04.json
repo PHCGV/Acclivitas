@@ -1,0 +1,1024 @@
+{
+  "id": "it-a1-u04",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A1",
+  "title": "Casa, cômodos e objetos",
+  "objective": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e relatar algo que falta ou não funciona.",
+  "description": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e relatar algo que falta ou não funciona.\nC'è (singular) e ci sono (plural) dizem o que existe em um lugar. Preposições de lugar: accanto a, davanti a, sopra, sotto, dietro. A preposição a se une ao artigo: alla finestra, all'armadio. Mancare concorda com o que falta: manca l'acqua, mancano le sedie.\nAplicação aberta (reflexão, sem correção automática): Descreva em italiano, para você mesmo, o cômodo onde está agora: três objetos e onde ficam.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a1-u04"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a1-u04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e objetos",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e relatar algo que falta ou não funciona.",
+        "notes": [
+          "Sono concorda com os dois sujeitos, cucina e bagno. C'è é usado com singular e ci sono com plural para dizer que algo existe em um lugar; in comune significa compartilhado."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u04:it-a1-u04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u04:it-a1-u04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Sono concorda com os dois sujeitos, cucina e bagno. C'è é usado com singular e ci sono com plural para dizer que algo existe em um lugar; in comune significa compartilhado.",
+            "examples": [
+              [
+                "La cucina e il bagno sono in comune.",
+                "Anúncio de quarto para alugar em Bari"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Anúncio de quarto para alugar em Bari\nNel palazzo non ____ l'ascensore.",
+              "options": [
+                "c'è",
+                "è",
+                "sono",
+                "ci sono"
+              ],
+              "answer": "c'è",
+              "feedback": "Nel palazzo non c'è l'ascensore.\nAscensore é singular e a frase diz se ele existe: non c'è. C'è é usado com singular e ci sono com plural para dizer que algo existe em um lugar; in comune significa compartilhado."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "38d9b0353ac66476bbb4e9968a07e3e87f325b69604e3cec825dfb257b1d574c"
+      },
+      "items": [
+        {
+          "id": "it-a1-u04-l1-01",
+          "kind": "CHOICE",
+          "context": "Anúncio de quarto para alugar em Bari",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nAffittasi camera singola in un appartamento al terzo piano. C'è un balcone, ma non c'è l'ascensore. La cucina e il bagno sono in comune.\nO que falta no prédio?",
+          "reference": "Elevador",
+          "accepted": [
+            "Elevador"
+          ],
+          "options": [
+            "Cozinha",
+            "Varanda",
+            "Elevador",
+            "Banheiro"
+          ],
+          "correctIndex": 2,
+          "explanation": "Non c'è l'ascensore: o prédio não tem elevador. C'è é usado com singular e ci sono com plural para dizer que algo existe em um lugar; in comune significa compartilhado.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l1-02",
+          "kind": "LISTEN",
+          "context": "Anúncio de quarto para alugar em Bari",
+          "locale": "it-IT",
+          "prompt": "Situação: Anúncio de quarto para alugar em Bari. Ouça. Quantos banheiros há?",
+          "reference": "Nell'appartamento ci sono due bagni e una cucina grande.",
+          "speakText": "Nell'appartamento ci sono due bagni e una cucina grande.",
+          "accepted": [
+            "Dois"
+          ],
+          "options": [
+            "Nenhum",
+            "Dois",
+            "Um",
+            "Três"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ci sono due bagni: dois banheiros. C'è é usado com singular e ci sono com plural para dizer que algo existe em um lugar; in comune significa compartilhado.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l1-03",
+          "kind": "GAP",
+          "context": "Anúncio de quarto para alugar em Bari",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: è · sono · c'è · ci sono\nNel palazzo non ____ l'ascensore.",
+          "reference": "Nel palazzo non c'è l'ascensore.",
+          "accepted": [
+            "c'è"
+          ],
+          "explanation": "Ascensore é singular e a frase diz se ele existe: non c'è. C'è é usado com singular e ci sono com plural para dizer que algo existe em um lugar; in comune significa compartilhado.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l1-04",
+          "kind": "TEXT",
+          "context": "Anúncio de quarto para alugar em Bari",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAffittasi camera singola in un appartamento al terzo piano. C'è un balcone, ma non c'è l'ascensore. La cucina e il bagno sono in comune.\nEm que andar fica o apartamento?",
+          "reference": "al terzo piano",
+          "accepted": [
+            "al terzo piano",
+            "terzo piano"
+          ],
+          "explanation": "Al terzo piano indica o terceiro andar. C'è é usado com singular e ci sono com plural para dizer que algo existe em um lugar; in comune significa compartilhado.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l1-05",
+          "kind": "SPEAK",
+          "context": "Anúncio de quarto para alugar em Bari",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nLa cucina e il bagno sono in comune.",
+          "reference": "La cucina e il bagno sono in comune.",
+          "speakText": "La cucina e il bagno sono in comune.",
+          "accepted": [
+            "La cucina e il bagno sono in comune."
+          ],
+          "explanation": "Sono concorda com os dois sujeitos, cucina e bagno. C'è é usado com singular e ci sono com plural para dizer que algo existe em um lugar; in comune significa compartilhado.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e objetos",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e relatar algo que falta ou não funciona.",
+        "notes": [
+          "Accanto a + artigo situa um objeto ao lado de outro. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u04:it-a1-u04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u04:it-a1-u04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Accanto a + artigo situa um objeto ao lado de outro. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'.",
+            "examples": [
+              [
+                "Il letto è accanto alla finestra.",
+                "Videochamada de Sofia mostrando o quarto novo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Videochamada de Sofia mostrando o quarto novo\nIl letto è accanto ____ finestra.",
+              "options": [
+                "alla",
+                "allo",
+                "ai",
+                "al"
+              ],
+              "answer": "alla",
+              "feedback": "Il letto è accanto alla finestra.\nFinestra é feminino singular: a + la = alla. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9e04871bc0c713c27877a3642fc0f98c662e9b3c7905a234df63531f38380e4f"
+      },
+      "items": [
+        {
+          "id": "it-a1-u04-l2-01",
+          "kind": "CHOICE",
+          "context": "Videochamada de Sofia mostrando o quarto novo",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nIl letto è accanto alla finestra e la scrivania è davanti all'armadio. Sopra la scrivania ci sono i miei libri.\nOnde ficam os livros de Sofia?",
+          "reference": "Sobre a escrivaninha",
+          "accepted": [
+            "Sobre a escrivaninha"
+          ],
+          "options": [
+            "Dentro do armário",
+            "Ao lado da janela",
+            "Sobre a escrivaninha",
+            "Debaixo da cama"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sopra la scrivania ci sono i miei libri. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l2-02",
+          "kind": "LISTEN",
+          "context": "Videochamada de Sofia mostrando o quarto novo",
+          "locale": "it-IT",
+          "prompt": "Situação: Videochamada de Sofia mostrando o quarto novo. Ouça. Onde estão os sapatos?",
+          "reference": "Le scarpe sono sotto il letto.",
+          "speakText": "Le scarpe sono sotto il letto.",
+          "accepted": [
+            "Embaixo da cama"
+          ],
+          "options": [
+            "Embaixo da cama",
+            "Perto da porta",
+            "Ao lado do armário",
+            "Em cima da cama"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sotto significa embaixo de. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l2-03",
+          "kind": "GAP",
+          "context": "Videochamada de Sofia mostrando o quarto novo",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: allo · ai · alla · al\nIl letto è accanto ____ finestra.",
+          "reference": "Il letto è accanto alla finestra.",
+          "accepted": [
+            "alla"
+          ],
+          "explanation": "Finestra é feminino singular: a + la = alla. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l2-04",
+          "kind": "TEXT",
+          "context": "Videochamada de Sofia mostrando o quarto novo",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIl letto è accanto alla finestra e la scrivania è davanti all'armadio. Sopra la scrivania ci sono i miei libri.\nOnde fica a escrivaninha?",
+          "reference": "davanti all'armadio",
+          "accepted": [
+            "davanti all'armadio"
+          ],
+          "explanation": "Davanti all'armadio: na frente do armário. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l2-05",
+          "kind": "SPEAK",
+          "context": "Videochamada de Sofia mostrando o quarto novo",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nIl letto è accanto alla finestra.",
+          "reference": "Il letto è accanto alla finestra.",
+          "speakText": "Il letto è accanto alla finestra.",
+          "accepted": [
+            "Il letto è accanto alla finestra."
+          ],
+          "explanation": "Accanto a + artigo situa um objeto ao lado de outro. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e objetos",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e relatar algo que falta ou não funciona.",
+        "notes": [
+          "Os dois adjetivos femininos concordam com casa. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u04:it-a1-u04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u04:it-a1-u04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Os dois adjetivos femininos concordam com casa. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste.",
+            "examples": [
+              [
+                "Abito in una casa piccola ma luminosa.",
+                "Conversa entre vizinhos no pátio de um prédio em Cagliari"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa entre vizinhos no pátio de um prédio em Cagliari\nLa mia casa è piccola ma molto ____.",
+              "options": [
+                "luminosa",
+                "luminosi",
+                "luminose",
+                "luminoso"
+              ],
+              "answer": "luminosa",
+              "feedback": "La mia casa è piccola ma molto luminosa.\nCasa é feminino singular, então o adjetivo termina em -a. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "cc3eb1ad7efa9894450e6524e099379e8ebe0d0cc2388c0d93d0d27c50399c66"
+      },
+      "items": [
+        {
+          "id": "it-a1-u04-l3-01",
+          "kind": "CHOICE",
+          "context": "Conversa entre vizinhos no pátio de um prédio em Cagliari",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nAbito in una casa piccola ma luminosa. Ha due camere, un soggiorno e un giardino dove coltivo pomodori e basilico.\nO que a pessoa cultiva no jardim?",
+          "reference": "Tomates e manjericão",
+          "accepted": [
+            "Tomates e manjericão"
+          ],
+          "options": [
+            "Laranjas e limões",
+            "Batatas e cebolas",
+            "Tomates e manjericão",
+            "Flores e alface"
+          ],
+          "correctIndex": 2,
+          "explanation": "Coltivo pomodori e basilico: tomates e manjericão. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l3-02",
+          "kind": "LISTEN",
+          "context": "Conversa entre vizinhos no pátio de um prédio em Cagliari",
+          "locale": "it-IT",
+          "prompt": "Situação: Conversa entre vizinhos no pátio de um prédio em Cagliari. Ouça. Qual é o problema do apartamento?",
+          "reference": "Il mio appartamento è grande ma un po' buio.",
+          "speakText": "Il mio appartamento è grande ma un po' buio.",
+          "accepted": [
+            "É um pouco escuro"
+          ],
+          "options": [
+            "É pequeno demais",
+            "É um pouco escuro",
+            "É barulhento",
+            "É muito caro"
+          ],
+          "correctIndex": 1,
+          "explanation": "Buio significa escuro; grande é uma qualidade. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l3-03",
+          "kind": "GAP",
+          "context": "Conversa entre vizinhos no pátio de um prédio em Cagliari",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: luminosa · luminosi · luminose · luminoso\nLa mia casa è piccola ma molto ____.",
+          "reference": "La mia casa è piccola ma molto luminosa.",
+          "accepted": [
+            "luminosa"
+          ],
+          "explanation": "Casa é feminino singular, então o adjetivo termina em -a. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l3-04",
+          "kind": "TEXT",
+          "context": "Conversa entre vizinhos no pátio de um prédio em Cagliari",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAbito in una casa piccola ma luminosa. Ha due camere, un soggiorno e un giardino dove coltivo pomodori e basilico.\nQue cômodos a casa tem, além do jardim?",
+          "reference": "due camere, un soggiorno",
+          "accepted": [
+            "due camere, un soggiorno",
+            "due camere un soggiorno"
+          ],
+          "explanation": "Ha due camere, un soggiorno: os cômodos vêm antes de giardino. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l3-05",
+          "kind": "SPEAK",
+          "context": "Conversa entre vizinhos no pátio de um prédio em Cagliari",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nAbito in una casa piccola ma luminosa.",
+          "reference": "Abito in una casa piccola ma luminosa.",
+          "speakText": "Abito in una casa piccola ma luminosa.",
+          "accepted": [
+            "Abito in una casa piccola ma luminosa."
+          ],
+          "explanation": "Os dois adjetivos femininos concordam com casa. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e objetos",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e relatar algo que falta ou não funciona.",
+        "notes": [
+          "Manca concorda com acqua, singular. Mancare concorda com a coisa que falta: manca l'acqua (singular), mancano le sedie (plural)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u04:it-a1-u04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u04:it-a1-u04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Manca concorda com acqua, singular. Mancare concorda com a coisa que falta: manca l'acqua (singular), mancano le sedie (plural).",
+            "examples": [
+              [
+                "Nel bagno manca l'acqua calda.",
+                "Recado ao proprietário de um apartamento em Siena"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Recado ao proprietário de um apartamento em Siena\nIn camera ____ le tende alle finestre.",
+              "options": [
+                "mancano",
+                "manca",
+                "è",
+                "c'è"
+              ],
+              "answer": "mancano",
+              "feedback": "In camera mancano le tende alle finestre.\nTende é plural, então o verbo mancare vai para o plural. Mancare concorda com a coisa que falta: manca l'acqua (singular), mancano le sedie (plural)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "fe92c6a0d843b901dbbea2f0e344a55ad22778fed612e561935cbaf1f866434a"
+      },
+      "items": [
+        {
+          "id": "it-a1-u04-l4-01",
+          "kind": "CHOICE",
+          "context": "Recado ao proprietário de um apartamento em Siena",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nBuongiorno, signor Bassi. In cucina il frigorifero non funziona e nel bagno manca l'acqua calda. Può venire domani?\nQual é o problema no banheiro?",
+          "reference": "Falta água quente",
+          "accepted": [
+            "Falta água quente"
+          ],
+          "options": [
+            "A geladeira não funciona",
+            "A luz não acende",
+            "A janela está quebrada",
+            "Falta água quente"
+          ],
+          "correctIndex": 3,
+          "explanation": "Nel bagno manca l'acqua calda; a geladeira é o problema da cozinha. Mancare concorda com a coisa que falta: manca l'acqua (singular), mancano le sedie (plural).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l4-02",
+          "kind": "LISTEN",
+          "context": "Recado ao proprietário de um apartamento em Siena",
+          "locale": "it-IT",
+          "prompt": "Situação: Recado ao proprietário de um apartamento em Siena. Ouça. O que falta na sala?",
+          "reference": "In soggiorno mancano due sedie.",
+          "speakText": "In soggiorno mancano due sedie.",
+          "accepted": [
+            "Duas cadeiras"
+          ],
+          "options": [
+            "Uma mesa",
+            "Duas cadeiras",
+            "Uma lâmpada",
+            "Dois quadros"
+          ],
+          "correctIndex": 1,
+          "explanation": "Mancano due sedie: faltam duas cadeiras. Mancare concorda com a coisa que falta: manca l'acqua (singular), mancano le sedie (plural).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l4-03",
+          "kind": "GAP",
+          "context": "Recado ao proprietário de um apartamento em Siena",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: manca · mancano · è · c'è\nIn camera ____ le tende alle finestre.",
+          "reference": "In camera mancano le tende alle finestre.",
+          "accepted": [
+            "mancano"
+          ],
+          "explanation": "Tende é plural, então o verbo mancare vai para o plural. Mancare concorda com a coisa que falta: manca l'acqua (singular), mancano le sedie (plural).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l4-04",
+          "kind": "TEXT",
+          "context": "Recado ao proprietário de um apartamento em Siena",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nBuongiorno, signor Bassi. In cucina il frigorifero non funziona e nel bagno manca l'acqua calda. Può venire domani?\nQue aparelho da cozinha não funciona?",
+          "reference": "frigorifero",
+          "accepted": [
+            "frigorifero"
+          ],
+          "explanation": "Il frigorifero non funziona: a geladeira. Mancare concorda com a coisa que falta: manca l'acqua (singular), mancano le sedie (plural).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-l4-05",
+          "kind": "SPEAK",
+          "context": "Recado ao proprietário de um apartamento em Siena",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nNel bagno manca l'acqua calda.",
+          "reference": "Nel bagno manca l'acqua calda.",
+          "speakText": "Nel bagno manca l'acqua calda.",
+          "accepted": [
+            "Nel bagno manca l'acqua calda."
+          ],
+          "explanation": "Manca concorda com acqua, singular. Mancare concorda com a coisa que falta: manca l'acqua (singular), mancano le sedie (plural).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A1:it-a1-u04:it-a1-u04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u04:it-a1-u04:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Accanto a + artigo situa um objeto ao lado de outro. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'.",
+            "examples": [
+              [
+                "Il letto è accanto alla finestra.",
+                "Videochamada de Sofia mostrando o quarto novo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Videochamada de Sofia mostrando o quarto novo\nIl letto è accanto ____ finestra.",
+              "options": [
+                "alla",
+                "allo",
+                "ai",
+                "al"
+              ],
+              "answer": "alla",
+              "feedback": "Il letto è accanto alla finestra.\nFinestra é feminino singular: a + la = alla. Accanto a, davanti a e sopra situam objetos; a + la = alla e a + l' = all'."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A1:it-a1-u04:it-a1-u04:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Os dois adjetivos femininos concordam com casa. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste.",
+            "examples": [
+              [
+                "Abito in una casa piccola ma luminosa.",
+                "Conversa entre vizinhos no pátio de um prédio em Cagliari"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa entre vizinhos no pátio de um prédio em Cagliari\nLa mia casa è piccola ma molto ____.",
+              "options": [
+                "luminosa",
+                "luminosi",
+                "luminose",
+                "luminoso"
+              ],
+              "answer": "luminosa",
+              "feedback": "La mia casa è piccola ma molto luminosa.\nCasa é feminino singular, então o adjetivo termina em -a. Adjetivos geralmente vêm depois do substantivo (casa piccola, casa luminosa); ma liga duas características em contraste."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1a5248944770a717bf2f920e86ce7b4eb63b5ade219617eeed0417dde5392d31"
+      },
+      "items": [
+        {
+          "id": "it-a1-u04-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem de Marco sobre a casa de férias em Sorrento",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nLa casa è a dieci minuti dal mare. Al piano terra ci sono la cucina e il soggiorno; al primo piano ci sono tre camere. Purtroppo non c'è il parcheggio.\nOnde ficam os quartos?",
+          "reference": "No primeiro andar",
+          "accepted": [
+            "No primeiro andar"
+          ],
+          "options": [
+            "No segundo andar",
+            "No primeiro andar",
+            "No térreo",
+            "No subsolo"
+          ],
+          "correctIndex": 1,
+          "explanation": "Al primo piano ci sono tre camere. Al piano terra (térreo) e al primo piano indicam andares; purtroppo introduz uma informação negativa.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem de Marco sobre a casa de férias em Sorrento",
+          "locale": "it-IT",
+          "prompt": "Situação: Mensagem de Marco sobre a casa de férias em Sorrento. Ouça. Onde fica a garagem?",
+          "reference": "Il garage è dietro la casa.",
+          "speakText": "Il garage è dietro la casa.",
+          "accepted": [
+            "Atrás da casa"
+          ],
+          "options": [
+            "Embaixo da casa",
+            "Na frente da casa",
+            "Atrás da casa",
+            "Longe da casa"
+          ],
+          "correctIndex": 2,
+          "explanation": "Dietro significa atrás de. Al piano terra (térreo) e al primo piano indicam andares; purtroppo introduz uma informação negativa.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem de Marco sobre a casa de férias em Sorrento",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: siete · è · ci sono · c'è\nAl primo piano ____ tre camere da letto.",
+          "reference": "Al primo piano ci sono tre camere da letto.",
+          "accepted": [
+            "ci sono"
+          ],
+          "explanation": "Tre camere é plural, então se usa ci sono. Al piano terra (térreo) e al primo piano indicam andares; purtroppo introduz uma informação negativa.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem de Marco sobre a casa de férias em Sorrento",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLa casa è a dieci minuti dal mare. Al piano terra ci sono la cucina e il soggiorno; al primo piano ci sono tre camere. Purtroppo non c'è il parcheggio.\nA que distância do mar fica a casa? Copie a expressão iniciada por a.",
+          "reference": "a dieci minuti dal mare",
+          "accepted": [
+            "a dieci minuti dal mare",
+            "a dieci minuti"
+          ],
+          "explanation": "A dieci minuti dal mare: a dez minutos do mar. Al piano terra (térreo) e al primo piano indicam andares; purtroppo introduz uma informação negativa.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u04-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem de Marco sobre a casa de férias em Sorrento",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nAl piano terra ci sono la cucina e il soggiorno.",
+          "reference": "Al piano terra ci sono la cucina e il soggiorno.",
+          "speakText": "Al piano terra ci sono la cucina e il soggiorno.",
+          "accepted": [
+            "Al piano terra ci sono la cucina e il soggiorno."
+          ],
+          "explanation": "Ci sono apresenta dois elementos no plural. Al piano terra (térreo) e al primo piano indicam andares; purtroppo introduz uma informação negativa.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

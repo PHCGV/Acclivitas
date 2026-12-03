@@ -1,0 +1,914 @@
+{
+  "id": "es-a2-03",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Informar planos e intenções",
+  "objective": "Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+  "description": "Informar planos e intenções em trocas cotidianas simples e situações previsíveis.\nIr a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Information exchange; pp. 78–79; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 1. Dar y pedir información; planos"
+    }
+  ],
+  "application": {
+    "prompt": "Informe um plano para a próxima semana. Diga a atividade, quando pretende realizá-la e um detalhe de organização.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "La próxima semana voy a visitar a unos amigos. Llegaré el miércoles y llevaré algo de comida. Tenemos que confirmar la hora antes del martes.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-03:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Informar planos e intenções",
+        "summary": "Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-03:es-a2-03:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-03:es-a2-03:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "El domingo voy a preparar sopa para mis amigos.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el informe.\nSituação: Trabalho e colaboração\nMañana ____ a enviar el informe al equipo.",
+              "options": [
+                "voy",
+                "vamos"
+              ],
+              "answer": "voy",
+              "feedback": "Mañana voy a enviar el informe al equipo.\nIr a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a1a6c13024145afa93f965e9763db9370f0b0c48e8a49edca18a86a5feaba750"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEl domingo voy a preparar sopa para mis amigos.\nO que a pessoa vai preparar?",
+          "reference": "sopa",
+          "accepted": [
+            "sopa"
+          ],
+          "options": [
+            "sopa",
+            "un poema",
+            "el informe",
+            "el museo"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-03:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Esta tarde vamos a leer un poema en clase.",
+          "speakText": "Esta tarde vamos a leer un poema en clase.",
+          "accepted": [
+            "Comunicar um plano futuro."
+          ],
+          "options": [
+            "Narrar um acidente passado.",
+            "Comunicar um plano futuro.",
+            "Fazer uma crítica formal.",
+            "Pedir esclarecimento sobre um preço."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-03:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el informe. Banco: voy · vamos\nMañana ____ a enviar el informe al equipo.",
+          "reference": "Mañana voy a enviar el informe al equipo.",
+          "accepted": [
+            "voy"
+          ],
+          "id": "course:es-a2-03:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nDurante el viaje vamos a visitar el museo.\nQual lugar o grupo vai visitar?",
+          "reference": "el museo",
+          "accepted": [
+            "el museo"
+          ],
+          "id": "course:es-a2-03:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEl domingo voy a preparar sopa para mis amigos.",
+          "reference": "El domingo voy a preparar sopa para mis amigos.",
+          "speakText": "El domingo voy a preparar sopa para mis amigos.",
+          "accepted": [
+            "El domingo voy a preparar sopa para mis amigos."
+          ],
+          "id": "course:es-a2-03:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-03:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Informar planos e intenções",
+        "summary": "Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-03:es-a2-03:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-03:es-a2-03:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Esta tarde vamos a leer un poema en clase.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el museo.\nSituação: Viagem e serviços\nDurante el viaje ____ a visitar el museo.",
+              "options": [
+                "vamos",
+                "voy"
+              ],
+              "answer": "vamos",
+              "feedback": "Durante el viaje vamos a visitar el museo.\nIr a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ca73ddeca0aad54e870742768825c1b81c60d38e9f2efbcc3aa74a9e6ca997a0"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEsta tarde vamos a leer un poema en clase.\nO que o grupo vai ler?",
+          "reference": "un poema",
+          "accepted": [
+            "un poema"
+          ],
+          "options": [
+            "sopa",
+            "un poema",
+            "el informe",
+            "el museo"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-03:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Mañana voy a enviar el informe al equipo.",
+          "speakText": "Mañana voy a enviar el informe al equipo.",
+          "accepted": [
+            "Comunicar um plano futuro."
+          ],
+          "options": [
+            "Narrar um acidente passado.",
+            "Fazer uma crítica formal.",
+            "Comunicar um plano futuro.",
+            "Pedir esclarecimento sobre um preço."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-03:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el museo. Banco: voy · vamos\nDurante el viaje ____ a visitar el museo.",
+          "reference": "Durante el viaje vamos a visitar el museo.",
+          "accepted": [
+            "vamos"
+          ],
+          "id": "course:es-a2-03:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl domingo voy a preparar sopa para mis amigos.\nO que a pessoa vai preparar?",
+          "reference": "sopa",
+          "accepted": [
+            "sopa"
+          ],
+          "id": "course:es-a2-03:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEsta tarde vamos a leer un poema en clase.",
+          "reference": "Esta tarde vamos a leer un poema en clase.",
+          "speakText": "Esta tarde vamos a leer un poema en clase.",
+          "accepted": [
+            "Esta tarde vamos a leer un poema en clase."
+          ],
+          "id": "course:es-a2-03:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-03:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Informar planos e intenções",
+        "summary": "Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-03:es-a2-03:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-03:es-a2-03:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Mañana voy a enviar el informe al equipo.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: sopa.\nSituação: Conversa e convivência\nEl domingo ____ a preparar sopa para mis amigos.",
+              "options": [
+                "voy",
+                "vamos"
+              ],
+              "answer": "voy",
+              "feedback": "El domingo voy a preparar sopa para mis amigos.\nIr a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6e50ffe2ee6db38c5596ccaf7e8fe7970a10ea1f34b964941f2f92ceb69efaab"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nMañana voy a enviar el informe al equipo.\nO que a pessoa vai enviar?",
+          "reference": "el informe",
+          "accepted": [
+            "el informe"
+          ],
+          "options": [
+            "sopa",
+            "un poema",
+            "el informe",
+            "el museo"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-03:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Durante el viaje vamos a visitar el museo.",
+          "speakText": "Durante el viaje vamos a visitar el museo.",
+          "accepted": [
+            "Comunicar um plano futuro."
+          ],
+          "options": [
+            "Narrar um acidente passado.",
+            "Fazer uma crítica formal.",
+            "Pedir esclarecimento sobre um preço.",
+            "Comunicar um plano futuro."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-03:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: sopa. Banco: voy · vamos\nEl domingo ____ a preparar sopa para mis amigos.",
+          "reference": "El domingo voy a preparar sopa para mis amigos.",
+          "accepted": [
+            "voy"
+          ],
+          "id": "course:es-a2-03:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEsta tarde vamos a leer un poema en clase.\nO que o grupo vai ler?",
+          "reference": "un poema",
+          "accepted": [
+            "un poema"
+          ],
+          "id": "course:es-a2-03:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nMañana voy a enviar el informe al equipo.",
+          "reference": "Mañana voy a enviar el informe al equipo.",
+          "speakText": "Mañana voy a enviar el informe al equipo.",
+          "accepted": [
+            "Mañana voy a enviar el informe al equipo."
+          ],
+          "id": "course:es-a2-03:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-03:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Informar planos e intenções",
+        "summary": "Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-03:es-a2-03:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-03:es-a2-03:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Durante el viaje vamos a visitar el museo.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: un poema.\nSituação: Estudo e cultura\nEsta tarde ____ a leer un poema en clase.",
+              "options": [
+                "vamos",
+                "voy"
+              ],
+              "answer": "vamos",
+              "feedback": "Esta tarde vamos a leer un poema en clase.\nIr a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a7cbf5491d8bdc7b97c3cf7d03954898b760c488ee420bee35f35f9ed6500e52"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nDurante el viaje vamos a visitar el museo.\nQual lugar o grupo vai visitar?",
+          "reference": "el museo",
+          "accepted": [
+            "el museo"
+          ],
+          "options": [
+            "sopa",
+            "un poema",
+            "el informe",
+            "el museo"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-03:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El domingo voy a preparar sopa para mis amigos.",
+          "speakText": "El domingo voy a preparar sopa para mis amigos.",
+          "accepted": [
+            "Comunicar um plano futuro."
+          ],
+          "options": [
+            "Comunicar um plano futuro.",
+            "Narrar um acidente passado.",
+            "Fazer uma crítica formal.",
+            "Pedir esclarecimento sobre um preço."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-03:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: un poema. Banco: voy · vamos\nEsta tarde ____ a leer un poema en clase.",
+          "reference": "Esta tarde vamos a leer un poema en clase.",
+          "accepted": [
+            "vamos"
+          ],
+          "id": "course:es-a2-03:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nMañana voy a enviar el informe al equipo.\nO que a pessoa vai enviar?",
+          "reference": "el informe",
+          "accepted": [
+            "el informe"
+          ],
+          "id": "course:es-a2-03:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nDurante el viaje vamos a visitar el museo.",
+          "reference": "Durante el viaje vamos a visitar el museo.",
+          "speakText": "Durante el viaje vamos a visitar el museo.",
+          "accepted": [
+            "Durante el viaje vamos a visitar el museo."
+          ],
+          "id": "course:es-a2-03:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-03:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-03:es-a2-03:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "523ce1e02111c73c78e2f930110e5b510380b498babcebe90c458ab1bd8452cf"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEl sábado vamos a montar una exposición de fotografías.\nQue tipo de exposição o grupo vai montar?",
+          "reference": "fotografías",
+          "accepted": [
+            "fotografías"
+          ],
+          "options": [
+            "fotografías",
+            "sopa",
+            "un poema",
+            "el informe"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-03:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El sábado vamos a montar una exposición de fotografías.",
+          "speakText": "El sábado vamos a montar una exposición de fotografías.",
+          "accepted": [
+            "Comunicar um plano futuro."
+          ],
+          "options": [
+            "Narrar um acidente passado.",
+            "Comunicar um plano futuro.",
+            "Fazer uma crítica formal.",
+            "Pedir esclarecimento sobre um preço."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-03:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: fotografías. Banco: voy · vamos\nEl sábado ____ a montar una exposición de fotografías.",
+          "reference": "El sábado vamos a montar una exposición de fotografías.",
+          "accepted": [
+            "vamos"
+          ],
+          "id": "course:es-a2-03:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl sábado vamos a montar una exposición de fotografías.\nQue tipo de exposição o grupo vai montar?",
+          "reference": "fotografías",
+          "accepted": [
+            "fotografías"
+          ],
+          "id": "course:es-a2-03:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ir a + infinitivo apresenta um plano: voy a estudiar. O infinitivo não recebe a marca de pessoa; a concordância está em voy, vas, vamos.\nObjetivo: Informar planos e intenções em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEl sábado vamos a montar una exposición de fotografías.",
+          "reference": "El sábado vamos a montar una exposición de fotografías.",
+          "speakText": "El sábado vamos a montar una exposición de fotografías.",
+          "accepted": [
+            "El sábado vamos a montar una exposición de fotografías."
+          ],
+          "id": "course:es-a2-03:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar planos e intenções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

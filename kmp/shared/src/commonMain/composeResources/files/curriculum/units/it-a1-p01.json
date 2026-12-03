@@ -1,0 +1,1216 @@
+{
+  "id": "it-a1-p01",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A1",
+  "title": "Primeiros contatos em italiano",
+  "objective": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+  "description": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.\nBuongiorno cumprimenta de manhã e durante o dia; buonasera, do fim da tarde em diante; ciao é informal. Mi chiamo apresenta o nome. Tu é usado entre colegas e amigos; Lei, com quem você trata formalmente. Per favore e grazie tornam os pedidos corteses.\nUnidade piloto A1: não representa o nível A1 completo. Conteúdo original ainda sem revisão de um especialista no idioma.",
+  "editorialStatus": "piloto — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-original-2026-11-11",
+      "locator": "it-a1-p01"
+    }
+  ],
+  "application": null,
+  "practice": [
+    {
+      "id": "it-farewell",
+      "language": "it",
+      "unitId": "it-a1-p01",
+      "title": "Entender uma despedida com reencontro",
+      "teaching": "A domani significa até amanhã: as pessoas esperam se ver no dia seguinte. Arrivederci é uma despedida cortês, sem fixar que o reencontro será amanhã. Ciao pode ser oi ou tchau, conforme a situação.",
+      "examples": [
+        [
+          "A domani!",
+          "Até amanhã!"
+        ],
+        [
+          "Arrivederci!",
+          "Até logo!"
+        ]
+      ],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+      "variants": [
+        {
+          "id": "it-farewell:variant:0",
+          "prompt": "Ao sair da aula, Luca diz A domani! Quando ele espera rever a turma?",
+          "options": [
+            "Hoje à noite",
+            "Amanhã",
+            "Não informa uma data"
+          ],
+          "correctIndex": 1,
+          "feedback": "A domani significa até amanhã: as pessoas esperam se ver no dia seguinte. Arrivederci é uma despedida cortês, sem fixar que o reencontro será amanhã. Ciao pode ser oi ou tchau, conforme a situação.",
+          "lexicalHints": [
+            {
+              "id": "prompt:26:34",
+              "field": "prompt",
+              "start": 26,
+              "end": 34,
+              "surface": "A domani",
+              "translation": "Até amanhã",
+              "senseId": "it:A domani",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ]
+        },
+        {
+          "id": "it-farewell:variant:1",
+          "prompt": "Na saída do escritório, Anna diz Arrivederci! Isso marca necessariamente um encontro amanhã?",
+          "options": [
+            "Sim",
+            "Não"
+          ],
+          "correctIndex": 1,
+          "feedback": "A domani significa até amanhã: as pessoas esperam se ver no dia seguinte. Arrivederci é uma despedida cortês, sem fixar que o reencontro será amanhã. Ciao pode ser oi ou tchau, conforme a situação.",
+          "lexicalHints": [
+            {
+              "id": "prompt:33:44",
+              "field": "prompt",
+              "start": 33,
+              "end": 44,
+              "surface": "Arrivederci",
+              "translation": "Até logo",
+              "senseId": "it:Arrivederci",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ]
+        },
+        {
+          "id": "it-farewell:variant:2",
+          "prompt": "Paolo termina outra conversa com A domani! Qual sentido combina?",
+          "options": [
+            "Até amanhã",
+            "Bom dia",
+            "Obrigado"
+          ],
+          "correctIndex": 0,
+          "feedback": "A domani significa até amanhã: as pessoas esperam se ver no dia seguinte. Arrivederci é uma despedida cortês, sem fixar que o reencontro será amanhã. Ciao pode ser oi ou tchau, conforme a situação.",
+          "lexicalHints": [
+            {
+              "id": "prompt:33:41",
+              "field": "prompt",
+              "start": 33,
+              "end": 41,
+              "surface": "A domani",
+              "translation": "Até amanhã",
+              "senseId": "it:A domani",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "it-a1-p01:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Primeiros contatos em italiano",
+        "summary": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+        "notes": [
+          "Buongiorno cumprimenta de manhã e durante o dia; mi chiamo + nome apresenta você. Em chiamo, ch soa como o c de casa. A domani significa até amanhã: as pessoas esperam se ver no dia seguinte. Arrivederci é uma despedida cortês, sem fixar que o reencontro será amanhã. Ciao pode ser oi ou tchau, conforme a situação."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-p01:it-a1-p01:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-p01:it-a1-p01:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Buongiorno cumprimenta de manhã e durante o dia; mi chiamo + nome apresenta você. Em chiamo, ch soa como o c de casa. A domani significa até amanhã: as pessoas esperam se ver no dia seguinte. Arrivederci é uma despedida cortês, sem fixar que o reencontro será amanhã. Ciao pode ser oi ou tchau, conforme a situação.",
+            "examples": [
+              [
+                "Buongiorno, mi chiamo Luca.",
+                "Apresentação na aula"
+              ]
+            ],
+            "vocabulary": [
+              [
+                "A domani",
+                "até amanhã; reencontro no dia seguinte"
+              ],
+              [
+                "Buongiorno / Buonasera",
+                "bom dia / boa tarde ou noite ao chegar"
+              ],
+              [
+                "Ciao",
+                "oi ou tchau, informal"
+              ],
+              [
+                "Mi chiamo",
+                "eu me chamo"
+              ],
+              [
+                "Sono",
+                "eu sou"
+              ],
+              [
+                "Piacere",
+                "prazer"
+              ],
+              [
+                "Arrivederci",
+                "até logo"
+              ],
+              [
+                "Grazie",
+                "obrigado(a)"
+              ],
+              [
+                "Buongiorno",
+                "bom dia"
+              ],
+              [
+                "mi chiamo Luca",
+                "eu me chamo Luca"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na rua, à noite\n____, signora. Sono Paolo, il nuovo vicino.",
+              "options": [
+                "Buonasera",
+                "Grazie",
+                "Arrivederci",
+                "A domani"
+              ],
+              "answer": "Buonasera",
+              "feedback": "Buonasera, signora. Sono Paolo, il nuovo vicino.\nBuonasera cumprimenta do fim da tarde em diante e combina com uma apresentação. Arrivederci e a domani são despedidas; grazie agradece."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "cbaf7856a23ce6d64aed661702f1eac4914792a6547e96dbe41491a43a23dede"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nCiao, Marco! Mi chiamo Giulia. E tu, come ti chiami?\nQual é o nome de quem fala?",
+          "reference": "Giulia",
+          "accepted": [
+            "Giulia"
+          ],
+          "options": [
+            "Marco",
+            "Sara",
+            "Giulia",
+            "Luca"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mi chiamo Giulia = eu me chamo Giulia: o nome de quem fala vem depois de mi chiamo. Marco é a pessoa cumprimentada. Come ti chiami? pergunta o nome de forma informal.",
+          "context": "Primeiro dia de aula",
+          "locale": "it-IT",
+          "helpPt": "Procure o nome que aparece logo depois de mi chiamo.",
+          "id": "course:it-a1-p01:0",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:38:42",
+              "field": "prompt",
+              "start": 38,
+              "end": 42,
+              "surface": "Ciao",
+              "translation": "Oi; tchau, conforme a situação",
+              "senseId": "it:Ciao",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Fim do expediente. Ouça. O que a pessoa faz?",
+          "reference": "Arrivederci, signora Rossi! A domani.",
+          "accepted": [
+            "Despede-se até o dia seguinte."
+          ],
+          "options": [
+            "Cumprimenta a senhora Rossi pela manhã.",
+            "Despede-se até o dia seguinte.",
+            "Pergunta o nome da senhora Rossi.",
+            "Agradece à senhora Rossi."
+          ],
+          "correctIndex": 1,
+          "speakText": "Arrivederci, signora Rossi! A domani.",
+          "explanation": "Arrivederci é uma despedida educada; a domani significa até amanhã. Por isso a pessoa se despede até o dia seguinte.",
+          "context": "Fim do expediente",
+          "locale": "it-IT",
+          "helpPt": "Ouça a primeira e a última expressão e pense no momento em que elas são usadas.",
+          "audio": "assets/audio/it.mp3",
+          "id": "course:it-a1-p01:1",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Grazie · Buonasera · Arrivederci · A domani\n____, signora. Sono Paolo, il nuovo vicino.",
+          "reference": "Buonasera, signora. Sono Paolo, il nuovo vicino.",
+          "accepted": [
+            "Buonasera"
+          ],
+          "explanation": "Buonasera cumprimenta do fim da tarde em diante e combina com uma apresentação. Arrivederci e a domani são despedidas; grazie agradece.",
+          "context": "Na rua, à noite",
+          "locale": "it-IT",
+          "helpPt": "Paolo está começando a conversa, à noite. Qual expressão abre um encontro?",
+          "id": "course:it-a1-p01:2",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:76:87",
+              "field": "prompt",
+              "start": 76,
+              "end": 87,
+              "surface": "Arrivederci",
+              "translation": "Até logo",
+              "senseId": "it:Arrivederci",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:90:98",
+              "field": "prompt",
+              "start": 90,
+              "end": 98,
+              "surface": "A domani",
+              "translation": "Até amanhã",
+              "senseId": "it:A domani",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nCiao a tutti! Sono Elena, del corso di italiano.\nQue palavra informal Elena usa para cumprimentar?",
+          "reference": "Ciao",
+          "accepted": [
+            "Ciao"
+          ],
+          "explanation": "Ciao é informal e serve para cumprimentar e para se despedir de amigos e colegas. Sono Elena = sou a Elena.",
+          "context": "Mensagem no grupo da turma",
+          "locale": "it-IT",
+          "helpPt": "Releia o começo da mensagem; maiúsculas e ponto final não contam.",
+          "id": "course:it-a1-p01:3",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:57:61",
+              "field": "prompt",
+              "start": 57,
+              "end": 61,
+              "surface": "Ciao",
+              "translation": "Oi; tchau, conforme a situação",
+              "senseId": "it:Ciao",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nBuongiorno, mi chiamo Luca.",
+          "reference": "Buongiorno, mi chiamo Luca.",
+          "accepted": [
+            "Buongiorno, mi chiamo Luca.",
+            "Buongiorno mi chiamo Luca"
+          ],
+          "speakText": "Buongiorno, mi chiamo Luca.",
+          "explanation": "Buongiorno cumprimenta de manhã e durante o dia; mi chiamo + nome apresenta você. Em chiamo, ch soa como o c de casa.",
+          "context": "Apresentação na aula",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-p01:4",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:70:80",
+              "field": "prompt",
+              "start": 70,
+              "end": 80,
+              "surface": "Buongiorno",
+              "translation": "Bom dia",
+              "senseId": "it:Buongiorno",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "it-farewell"
+        }
+      ]
+    },
+    {
+      "id": "it-a1-p01:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Primeiros contatos em italiano",
+        "summary": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+        "notes": [
+          "E liga duas informações: o nome e a cidade de origem. Sono di + cidade diz de onde você é."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-p01:it-a1-p01:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-p01:it-a1-p01:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "E liga duas informações: o nome e a cidade de origem. Sono di + cidade diz de onde você é.",
+            "examples": [
+              [
+                "Mi chiamo Marina e sono di Belo Horizonte.",
+                "Primeira conversa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa entre colegas\n— Di dove ____? — Sono di Torino.",
+              "options": [
+                "sei",
+                "chiami",
+                "abiti",
+                "parli"
+              ],
+              "answer": "sei",
+              "feedback": "— Di dove sei? — Sono di Torino.\nDi dove sei? pergunta a origem de modo informal. Sei é a forma de essere (ser) com tu; a resposta usa sono di + cidade."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f52da09e3fd5083cbe3b8f548076b20966348aecde16707022d9859205995ef8"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nMi chiamo Ana. Vengo dal Brasile, da Recife.\nDe que país Ana vem?",
+          "reference": "Do Brasil",
+          "accepted": [
+            "Do Brasil"
+          ],
+          "options": [
+            "Da Itália",
+            "Da França",
+            "Do Brasil",
+            "De Portugal"
+          ],
+          "correctIndex": 2,
+          "explanation": "Vengo dal Brasile = venho do Brasil. Dal é a junção de da + il, usada antes de il Brasile. Da Recife informa a cidade.",
+          "context": "Intercâmbio na universidade",
+          "locale": "it-IT",
+          "helpPt": "Procure o país que vem depois de vengo.",
+          "id": "course:it-a1-p01:5",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Recepção de um curso. Ouça. O que a recepcionista pergunta?",
+          "reference": "Buongiorno, signore. Come si chiama?",
+          "accepted": [
+            "O nome da pessoa."
+          ],
+          "options": [
+            "A idade da pessoa.",
+            "De onde a pessoa vem.",
+            "O nome da pessoa.",
+            "Onde a pessoa mora."
+          ],
+          "correctIndex": 2,
+          "speakText": "Buongiorno, signore. Come si chiama?",
+          "explanation": "Come si chiama? pergunta o nome na forma de cortesia (Lei), usada com quem se trata formalmente. Entre colegas, a pergunta é come ti chiami?",
+          "context": "Recepção de um curso",
+          "locale": "it-IT",
+          "helpPt": "A pergunta usa o mesmo verbo de mi chiamo.",
+          "id": "course:it-a1-p01:6",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: chiami · abiti · sei · parli\n— Di dove ____? — Sono di Torino.",
+          "reference": "— Di dove sei? — Sono di Torino.",
+          "accepted": [
+            "sei"
+          ],
+          "explanation": "Di dove sei? pergunta a origem de modo informal. Sei é a forma de essere (ser) com tu; a resposta usa sono di + cidade.",
+          "context": "Conversa entre colegas",
+          "locale": "it-IT",
+          "helpPt": "A resposta informa uma cidade de origem. Qual forma combina com tu e com di dove?",
+          "id": "course:it-a1-p01:7",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMi chiamo Omar. Sono di Tunisi, in Tunisia.\nDe que cidade Omar é?",
+          "reference": "Tunisi",
+          "accepted": [
+            "Tunisi"
+          ],
+          "explanation": "Sono di + cidade indica a origem: sono di Tunisi = sou de Túnis. In Tunisia informa o país.",
+          "context": "Ficha de inscrição",
+          "locale": "it-IT",
+          "helpPt": "A cidade aparece depois de sono di; o país vem em seguida.",
+          "id": "course:it-a1-p01:8",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nMi chiamo Marina e sono di Belo Horizonte.",
+          "reference": "Mi chiamo Marina e sono di Belo Horizonte.",
+          "accepted": [
+            "Mi chiamo Marina e sono di Belo Horizonte."
+          ],
+          "speakText": "Mi chiamo Marina e sono di Belo Horizonte.",
+          "explanation": "E liga duas informações: o nome e a cidade de origem. Sono di + cidade diz de onde você é.",
+          "context": "Primeira conversa",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-p01:9",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        }
+      ]
+    },
+    {
+      "id": "it-a1-p01:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Primeiros contatos em italiano",
+        "summary": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+        "notes": [
+          "Abito a + cidade diz onde você mora; parlo + idioma diz que língua você fala."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-p01:it-a1-p01:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-p01:it-a1-p01:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Abito a + cidade diz onde você mora; parlo + idioma diz que língua você fala.",
+            "examples": [
+              [
+                "Abito a Porto Alegre e parlo portoghese.",
+                "Apresentação pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no intervalo\n____ spagnolo e un po' di italiano.",
+              "options": [
+                "Parlo",
+                "Abito",
+                "Ho",
+                "Vengo"
+              ],
+              "answer": "Parlo",
+              "feedback": "Parlo spagnolo e un po' di italiano.\nParlo + idioma diz que língua você fala: parlo spagnolo = falo espanhol. Em italiano, nomes de idiomas se escrevem com minúscula."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8afd10626c025cae45b34005c35355655b783944a46c57de2d0c579c278ff877"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nAbito a Bologna. Ho ventidue anni. Parlo portoghese e inglese.\nQuantos anos a pessoa tem?",
+          "reference": "22 anos",
+          "accepted": [
+            "22 anos"
+          ],
+          "options": [
+            "22 anos",
+            "20 anos",
+            "12 anos",
+            "32 anos"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ho ventidue anni = tenho 22 anos. Em italiano, a idade usa o verbo avere (ter): ho … anni.",
+          "context": "Perfil em um aplicativo de intercâmbio",
+          "locale": "it-IT",
+          "helpPt": "A idade aparece com ho e anni. Venti = 20; due = 2.",
+          "id": "course:it-a1-p01:10",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Reunião on-line. Ouça. Em que cidade a pessoa mora?",
+          "reference": "Abito a Firenze, ma lavoro a Roma.",
+          "accepted": [
+            "Firenze"
+          ],
+          "options": [
+            "Roma",
+            "Bologna",
+            "Firenze",
+            "Napoli"
+          ],
+          "correctIndex": 2,
+          "speakText": "Abito a Firenze, ma lavoro a Roma.",
+          "explanation": "Abito a indica onde a pessoa mora; lavoro a indica onde ela trabalha. Ma (mas) separa as duas informações.",
+          "context": "Reunião on-line",
+          "locale": "it-IT",
+          "helpPt": "Duas cidades aparecem. Lembre qual verbo informa onde alguém mora.",
+          "id": "course:it-a1-p01:11",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Abito · Ho · Vengo · Parlo\n____ spagnolo e un po' di italiano.",
+          "reference": "Parlo spagnolo e un po' di italiano.",
+          "accepted": [
+            "Parlo"
+          ],
+          "explanation": "Parlo + idioma diz que língua você fala: parlo spagnolo = falo espanhol. Em italiano, nomes de idiomas se escrevem com minúscula.",
+          "context": "Conversa no intervalo",
+          "locale": "it-IT",
+          "helpPt": "A frase fala de idiomas. Qual verbo combina com eles?",
+          "id": "course:it-a1-p01:12",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMi chiamo Tom. Ho trent'anni. Parlo inglese e tedesco.\nQue outro idioma Tom fala, além do inglês?",
+          "reference": "tedesco",
+          "accepted": [
+            "tedesco"
+          ],
+          "explanation": "Parlo inglese e tedesco = falo inglês e alemão. E liga os dois idiomas.",
+          "context": "Cartão de identificação do curso",
+          "locale": "it-IT",
+          "helpPt": "Procure os idiomas depois de parlo; inglese é o inglês.",
+          "id": "course:it-a1-p01:13",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nAbito a Porto Alegre e parlo portoghese.",
+          "reference": "Abito a Porto Alegre e parlo portoghese.",
+          "accepted": [
+            "Abito a Porto Alegre e parlo portoghese."
+          ],
+          "speakText": "Abito a Porto Alegre e parlo portoghese.",
+          "explanation": "Abito a + cidade diz onde você mora; parlo + idioma diz que língua você fala.",
+          "context": "Apresentação pessoal",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-p01:14",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        }
+      ]
+    },
+    {
+      "id": "it-a1-p01:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Primeiros contatos em italiano",
+        "summary": "Cumprimentar, apresentar-se, perguntar nome e origem, dar informações pessoais simples e fazer pedidos corteses.",
+        "notes": [
+          "Vorrei + o que você quer + per favore forma um pedido educado. Un biglietto = um bilhete ou ingresso."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-p01:it-a1-p01:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-p01:it-a1-p01:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Vorrei + o que você quer + per favore forma um pedido educado. Un biglietto = um bilhete ou ingresso.",
+            "examples": [
+              [
+                "Vorrei un biglietto, per favore.",
+                "Na bilheteria"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na rua, procurando a estação\n____, dov'è la stazione, per favore?",
+              "options": [
+                "Scusi",
+                "Grazie",
+                "Prego",
+                "Arrivederci"
+              ],
+              "answer": "Scusi",
+              "feedback": "Scusi, dov'è la stazione, per favore?\nScusi chama a atenção de alguém com educação, na forma de cortesia, antes de uma pergunta. Dov'è la stazione? = onde fica a estação?"
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "97033640dcb763914d8a634e857b5696ef7b1ae83371e7fb4f445e6287cb6a65"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nBuongiorno. Un caffè, per favore.\nO que a pessoa faz?",
+          "reference": "Pede um café com educação.",
+          "accepted": [
+            "Pede um café com educação."
+          ],
+          "options": [
+            "Agradece por um café.",
+            "Pede um café com educação.",
+            "Recusa um café.",
+            "Pergunta o preço do café."
+          ],
+          "correctIndex": 1,
+          "explanation": "Per favore = por favor. Un caffè, per favore é um pedido curto e educado. Em italiano, caffè leva acento grave.",
+          "context": "Na cafeteria",
+          "locale": "it-IT",
+          "helpPt": "Pense no sentido de per favore.",
+          "id": "course:it-a1-p01:15",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:38:48",
+              "field": "prompt",
+              "start": 38,
+              "end": 48,
+              "surface": "Buongiorno",
+              "translation": "Bom dia",
+              "senseId": "it:Buongiorno",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Na padaria. Ouça. Como a segunda pessoa responde ao agradecimento?",
+          "reference": "Grazie mille! — Prego.",
+          "accepted": [
+            "Responde que não foi nada."
+          ],
+          "options": [
+            "Pede desculpas.",
+            "Responde que não foi nada.",
+            "Despede-se.",
+            "Cumprimenta a outra pessoa."
+          ],
+          "correctIndex": 1,
+          "speakText": "Grazie mille! — Prego.",
+          "explanation": "Grazie mille = muito obrigado(a). Prego = de nada, resposta comum a um agradecimento.",
+          "context": "Na padaria",
+          "locale": "it-IT",
+          "helpPt": "A primeira pessoa agradece. Ouça a resposta curta que vem depois.",
+          "id": "course:it-a1-p01:16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Grazie · Prego · Scusi · Arrivederci\n____, dov'è la stazione, per favore?",
+          "reference": "Scusi, dov'è la stazione, per favore?",
+          "accepted": [
+            "Scusi"
+          ],
+          "explanation": "Scusi chama a atenção de alguém com educação, na forma de cortesia, antes de uma pergunta. Dov'è la stazione? = onde fica a estação?",
+          "context": "Na rua, procurando a estação",
+          "locale": "it-IT",
+          "helpPt": "A pessoa vai interromper alguém na rua para perguntar algo.",
+          "id": "course:it-a1-p01:17",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:80:91",
+              "field": "prompt",
+              "start": 80,
+              "end": 91,
+              "surface": "Arrivederci",
+              "translation": "Até logo",
+              "senseId": "it:Arrivederci",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que dizem o que é pedido.\nBuonasera. Vorrei un'acqua minerale, per favore.\nO que a cliente pede?",
+          "reference": "un'acqua minerale",
+          "accepted": [
+            "un'acqua minerale",
+            "acqua minerale"
+          ],
+          "explanation": "Vorrei = eu gostaria; é uma forma educada de pedir. Un'acqua minerale = uma água mineral; un' aparece antes de palavra feminina que começa por vogal.",
+          "context": "Pedido no restaurante",
+          "locale": "it-IT",
+          "helpPt": "O pedido vem depois de vorrei. Copie com o apóstrofo.",
+          "id": "course:it-a1-p01:18",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nVorrei un biglietto, per favore.",
+          "reference": "Vorrei un biglietto, per favore.",
+          "accepted": [
+            "Vorrei un biglietto, per favore.",
+            "Vorrei un biglietto per favore"
+          ],
+          "speakText": "Vorrei un biglietto, per favore.",
+          "explanation": "Vorrei + o que você quer + per favore forma um pedido educado. Un biglietto = um bilhete ou ingresso.",
+          "context": "Na bilheteria",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-p01:19",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        }
+      ]
+    },
+    {
+      "id": "it-a1-p01:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A1:it-a1-p01:it-a1-p01:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-p01:it-a1-p01:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Buongiorno cumprimenta de manhã e durante o dia; mi chiamo + nome apresenta você. Em chiamo, ch soa como o c de casa. A domani significa até amanhã: as pessoas esperam se ver no dia seguinte. Arrivederci é uma despedida cortês, sem fixar que o reencontro será amanhã. Ciao pode ser oi ou tchau, conforme a situação.",
+            "examples": [
+              [
+                "Buongiorno, mi chiamo Luca.",
+                "Apresentação na aula"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na rua, à noite\n____, signora. Sono Paolo, il nuovo vicino.",
+              "options": [
+                "Buonasera",
+                "Grazie",
+                "Arrivederci",
+                "A domani"
+              ],
+              "answer": "Buonasera",
+              "feedback": "Buonasera, signora. Sono Paolo, il nuovo vicino.\nBuonasera cumprimenta do fim da tarde em diante e combina com uma apresentação. Arrivederci e a domani são despedidas; grazie agradece."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A1:it-a1-p01:it-a1-p01:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Abito a + cidade diz onde você mora; parlo + idioma diz que língua você fala.",
+            "examples": [
+              [
+                "Abito a Porto Alegre e parlo portoghese.",
+                "Apresentação pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no intervalo\n____ spagnolo e un po' di italiano.",
+              "options": [
+                "Parlo",
+                "Abito",
+                "Ho",
+                "Vengo"
+              ],
+              "answer": "Parlo",
+              "feedback": "Parlo spagnolo e un po' di italiano.\nParlo + idioma diz que língua você fala: parlo spagnolo = falo espanhol. Em italiano, nomes de idiomas se escrevem com minúscula."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "12905d6a7b5af22ef17c74646e4b48b342186996f75a3f92ae045f751c4a64fb"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nCiao! Sono Nico. Sono di Verona e abito a Padova.\nOnde Nico mora?",
+          "reference": "Em Padova",
+          "accepted": [
+            "Em Padova"
+          ],
+          "options": [
+            "Em Verona",
+            "Em Bologna",
+            "Em Padova",
+            "Em Roma"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sono di Verona indica a origem; abito a Padova indica onde Nico mora agora.",
+          "context": "Novo colega de curso",
+          "locale": "it-IT",
+          "helpPt": "Lembre a diferença entre sono di e abito a.",
+          "id": "course:it-a1-p01:20",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:38:42",
+              "field": "prompt",
+              "start": 38,
+              "end": 42,
+              "surface": "Ciao",
+              "translation": "Oi; tchau, conforme a situação",
+              "senseId": "it:Ciao",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Café, à noite. Ouça. O que a pessoa pede?",
+          "reference": "Buonasera. Un'acqua minerale e un caffè, per favore.",
+          "accepted": [
+            "Uma água mineral e um café."
+          ],
+          "options": [
+            "Só um café.",
+            "Um café e um bilhete.",
+            "Uma água mineral e um café.",
+            "Só uma água mineral."
+          ],
+          "correctIndex": 2,
+          "speakText": "Buonasera. Un'acqua minerale e un caffè, per favore.",
+          "explanation": "E liga os dois pedidos: un'acqua minerale e un caffè. Per favore mantém o pedido educado.",
+          "context": "Café, à noite",
+          "locale": "it-IT",
+          "helpPt": "Ouça tudo o que vem antes de per favore.",
+          "id": "course:it-a1-p01:21",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sei · parli · chiami · abiti\n— Come ti ____? — Mi chiamo Chiara.",
+          "reference": "— Come ti chiami? — Mi chiamo Chiara.",
+          "accepted": [
+            "chiami"
+          ],
+          "explanation": "Come ti chiami? pergunta o nome de modo informal. A resposta usa mi chiamo + nome.",
+          "context": "Festa da turma",
+          "locale": "it-IT",
+          "helpPt": "Observe a resposta: ela informa um nome.",
+          "id": "course:it-a1-p01:22",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMi chiamo Emma. Ho vent'anni. Abito a Genova e parlo italiano e portoghese.\nEm que cidade Emma mora?",
+          "reference": "Genova",
+          "accepted": [
+            "Genova"
+          ],
+          "explanation": "Abito a Genova = moro em Gênova. Abito a + cidade informa onde a pessoa mora.",
+          "context": "Ficha do curso",
+          "locale": "it-IT",
+          "helpPt": "Procure o verbo que informa onde alguém mora.",
+          "id": "course:it-a1-p01:23",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": "it-farewell"
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nGrazie mille. Arrivederci e a domani.",
+          "reference": "Grazie mille. Arrivederci e a domani.",
+          "accepted": [
+            "Grazie mille. Arrivederci e a domani.",
+            "Grazie mille, arrivederci e a domani.",
+            "Grazie mille arrivederci e a domani"
+          ],
+          "speakText": "Grazie mille. Arrivederci e a domani.",
+          "explanation": "Grazie mille agradece; arrivederci e a domani encerram o encontro até o dia seguinte.",
+          "context": "Saída da aula",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-p01:24",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-original-2026-11-11"
+          ],
+          "topic": "Primeiros contatos em italiano",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:84:95",
+              "field": "prompt",
+              "start": 84,
+              "end": 95,
+              "surface": "Arrivederci",
+              "translation": "Até logo",
+              "senseId": "it:Arrivederci",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:98:106",
+              "field": "prompt",
+              "start": 98,
+              "end": 106,
+              "surface": "a domani",
+              "translation": "até amanhã",
+              "senseId": "it:a domani",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "it-farewell"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+{
+  "id": "ja-a2-u05",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A2",
+  "title": "Permissões, proibições e favores",
+  "objective": "Pedir permissão com てもいいですか, entender proibições com てはいけません e ないでください e pedir favores com てくれませんか.",
+  "description": "Pedir permissão com てもいいですか, entender proibições com てはいけません e ないでください e pedir favores com てくれませんか.\nForma て: すわります → すわって, 使います → 使って, とります → とって, 入ります → 入って, のみます → のんで, 見ます → 見て, します → して. Forma て + もいいですか = posso…?; resposta はい、どうぞ ou すみません、ちょっと…. Forma て + はいけません = é proibido. Forma ない + でください = por favor, não…: 使わない, 見ない, 話さない. Forma て + くれませんか pede um favor com suavidade. Novos kanji: 使 (つか), 話 (はな), 大きい (おおきい), 出 (だ em 出します). だれが〜てもいいです = qualquer pessoa pode.\nAplicação aberta (reflexão, sem correção automática): Escreva em japonês, só para você, duas regras da sua casa ou trabalho: uma permissão e uma proibição.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a2-u05:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Permissões, proibições e favores",
+        "summary": "Pedir permissão com てもいいですか, entender proibições com てはいけません e ないでください e pedir favores com てくれませんか.",
+        "notes": [
+          "Lugar + に + すわってもいいですか pede para sentar. Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u05:ja-a2-u05:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u05:ja-a2-u05:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Lugar + に + すわってもいいですか pede para sentar. Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão.",
+            "examples": [
+              [
+                "ここにすわってもいいですか。",
+                "Sala de espera de uma clínica em Kyoto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Sala de espera de uma clínica em Kyoto\nここにすわって____いいですか。",
+              "options": [
+                "も",
+                "を",
+                "は",
+                "が"
+              ],
+              "answer": "も",
+              "feedback": "ここにすわってもいいですか。\nPedido de permissão: forma て + も + いいですか. Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão."
+            },
+            "readingAid": "ですか · desu ka",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "38907ba04cacb8258c613f262efa58801ebe5c6d98b7a9e8187a9fc57a0a8999"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u05-l1-01",
+          "kind": "CHOICE",
+          "context": "Sala de espera de uma clínica em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：すみません、ここにすわってもいいですか。B：はい、どうぞ。A：それから、まどをあけてもいいですか。B：すみません、ちょっとさむいので…。\nQue permissão B não dá?",
+          "reference": "Abrir a janela",
+          "accepted": [
+            "Abrir a janela"
+          ],
+          "options": [
+            "Abrir a janela",
+            "Sentar ali",
+            "Usar o celular",
+            "Fechar a porta"
+          ],
+          "correctIndex": 0,
+          "explanation": "まどをあけてもいいですか recebe すみません、ちょっとさむいので…. Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l1-02",
+          "kind": "LISTEN",
+          "context": "Sala de espera de uma clínica em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Situação: Sala de espera de uma clínica em Kyoto. Ouça. O que a pessoa pede?",
+          "reference": "このペンを使ってもいいですか。",
+          "speakText": "このペンを使ってもいいですか。",
+          "accepted": [
+            "Permissão para usar a caneta"
+          ],
+          "options": [
+            "Que lhe deem uma caneta nova",
+            "Permissão para usar a caneta",
+            "Que guardem a caneta",
+            "Que alguém escreva por ela"
+          ],
+          "correctIndex": 1,
+          "explanation": "使ってもいいですか: posso usar? Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l1-03",
+          "kind": "GAP",
+          "context": "Sala de espera de uma clínica em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: を · は · も · が\nここにすわって____いいですか。",
+          "reference": "ここにすわってもいいですか。",
+          "accepted": [
+            "も"
+          ],
+          "explanation": "Pedido de permissão: forma て + も + いいですか. Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão.",
+          "helpPt": "Pedido de permissão: forma て + … + いいですか.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l1-04",
+          "kind": "TEXT",
+          "context": "Sala de espera de uma clínica em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：すみません、ここにすわってもいいですか。B：はい、どうぞ。A：それから、まどをあけてもいいですか。B：すみません、ちょっとさむいので…。\nCopie a razão que B dá, sem ので.",
+          "reference": "ちょっとさむい",
+          "accepted": [
+            "ちょっとさむい"
+          ],
+          "explanation": "すみません、ちょっとさむいので…: está um pouco frio. Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l1-05",
+          "kind": "SPEAK",
+          "context": "Sala de espera de uma clínica em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nここにすわってもいいですか。",
+          "reference": "ここにすわってもいいですか。",
+          "speakText": "ここにすわってもいいですか。",
+          "accepted": [
+            "ここにすわってもいいですか。"
+          ],
+          "explanation": "Lugar + に + すわってもいいですか pede para sentar. Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u05:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Permissões, proibições e favores",
+        "summary": "Pedir permissão com てもいいですか, entender proibições com てはいけません e ないでください e pedir favores com てくれませんか.",
+        "notes": [
+          "Lugar + で + ação + てはいけません comunica uma proibição. Forma て + はいけません = é proibido; forma て + もいいです = é permitido. かんない = dentro do museu."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u05:ja-a2-u05:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u05:ja-a2-u05:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Lugar + で + ação + てはいけません comunica uma proibição. Forma て + はいけません = é proibido; forma て + もいいです = é permitido. かんない = dentro do museu.",
+            "examples": [
+              [
+                "かんないでしゃしんをとってはいけません。",
+                "Avisos na entrada de um museu em Kanazawa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Avisos na entrada de um museu em Kanazawa\nかんないでしゃしんをとって____いけません。",
+              "options": [
+                "は",
+                "が",
+                "を",
+                "に"
+              ],
+              "answer": "は",
+              "feedback": "かんないでしゃしんをとってはいけません。\nProibição: forma て + は + いけません. Forma て + はいけません = é proibido; forma て + もいいです = é permitido. かんない = dentro do museu."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7fd87c0a9c67306331fbfb8c3ac6924d6c8d64e838908462267653313b7a7ade"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u05-l2-01",
+          "kind": "CHOICE",
+          "context": "Avisos na entrada de um museu em Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nかんないでしゃしんをとってはいけません。たべものをもって入ってはいけません。でも、ロビーでは水をのんでもいいです。\nO que é permitido no saguão?",
+          "reference": "Beber água",
+          "accepted": [
+            "Beber água"
+          ],
+          "options": [
+            "Entrar com qualquer comida",
+            "Comer",
+            "Tirar fotos",
+            "Beber água"
+          ],
+          "correctIndex": 3,
+          "explanation": "ロビーでは水をのんでもいいです. Forma て + はいけません = é proibido; forma て + もいいです = é permitido. かんない = dentro do museu.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l2-02",
+          "kind": "LISTEN",
+          "context": "Avisos na entrada de um museu em Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Situação: Avisos na entrada de um museu em Kanazawa. Ouça. O que a pessoa informa?",
+          "reference": "ここでたばこをすってはいけません。",
+          "speakText": "ここでたばこをすってはいけません。",
+          "accepted": [
+            "Que é proibido fumar ali"
+          ],
+          "options": [
+            "Que é permitido fumar ali",
+            "Que vendem cigarros ali",
+            "Que ali é a área de fumantes",
+            "Que é proibido fumar ali"
+          ],
+          "correctIndex": 3,
+          "explanation": "すってはいけません = é proibido fumar. Forma て + はいけません = é proibido; forma て + もいいです = é permitido. かんない = dentro do museu.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l2-03",
+          "kind": "GAP",
+          "context": "Avisos na entrada de um museu em Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: は · が · を · に\nかんないでしゃしんをとって____いけません。",
+          "reference": "かんないでしゃしんをとってはいけません。",
+          "accepted": [
+            "は"
+          ],
+          "explanation": "Proibição: forma て + は + いけません. Forma て + はいけません = é proibido; forma て + もいいです = é permitido. かんない = dentro do museu.",
+          "helpPt": "Proibição: forma て + … + いけません.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l2-04",
+          "kind": "TEXT",
+          "context": "Avisos na entrada de um museu em Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nかんないでしゃしんをとってはいけません。たべものをもって入ってはいけません。でも、ロビーでは水をのんでもいいです。\nCopie onde se pode beber água.",
+          "reference": "ロビー",
+          "accepted": [
+            "ロビー"
+          ],
+          "explanation": "ロビーでは水をのんでもいいです. Forma て + はいけません = é proibido; forma て + もいいです = é permitido. かんない = dentro do museu.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l2-05",
+          "kind": "SPEAK",
+          "context": "Avisos na entrada de um museu em Kanazawa",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nかんないでしゃしんをとってはいけません。",
+          "reference": "かんないでしゃしんをとってはいけません。",
+          "speakText": "かんないでしゃしんをとってはいけません。",
+          "accepted": [
+            "かんないでしゃしんをとってはいけません。"
+          ],
+          "explanation": "Lugar + で + ação + てはいけません comunica uma proibição. Forma て + はいけません = é proibido; forma て + もいいです = é permitido. かんない = dentro do museu.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u05:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Permissões, proibições e favores",
+        "summary": "Pedir permissão com てもいいですか, entender proibições com てはいけません e ないでください e pedir favores com てくれませんか.",
+        "notes": [
+          "Objeto + を + forma ない + でください pede que não se use algo. Forma ない + でください = por favor, não…. のあいだ = durante. おわった人 = quem terminou."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u05:ja-a2-u05:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u05:ja-a2-u05:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Objeto + を + forma ない + でください pede que não se use algo. Forma ない + でください = por favor, não…. のあいだ = durante. おわった人 = quem terminou.",
+            "examples": [
+              [
+                "けいたいでんわを使わないでください。",
+                "Instruções de um professor antes de uma prova em Nagoya"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Instruções de um professor antes de uma prova em Nagoya\nテストのあいだ、じしょを見____でください。",
+              "options": [
+                "ない",
+                "ます",
+                "た",
+                "て"
+              ],
+              "answer": "ない",
+              "feedback": "テストのあいだ、じしょを見ないでください。\nPedido negativo: forma ない + でください. Forma ない + でください = por favor, não…. のあいだ = durante. おわった人 = quem terminou."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6d3d06f0b88e7cd42262b17ac230dc08d60c477f6a3eafd3fc6b7e91ce0cc7eb"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u05-l3-01",
+          "kind": "CHOICE",
+          "context": "Instruções de um professor antes de uma prova em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nテストのあいだ、けいたいでんわを使わないでください。じしょも見ないでください。おわった人は、しずかにきょうしつを出てもいいです。\nO que quem terminou a prova pode fazer?",
+          "reference": "Sair da sala em silêncio",
+          "accepted": [
+            "Sair da sala em silêncio"
+          ],
+          "options": [
+            "Usar o celular",
+            "Consultar o dicionário",
+            "Conversar com os colegas",
+            "Sair da sala em silêncio"
+          ],
+          "correctIndex": 3,
+          "explanation": "おわった人は、しずかにきょうしつを出てもいいです. Forma ない + でください = por favor, não…. のあいだ = durante. おわった人 = quem terminou.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l3-02",
+          "kind": "LISTEN",
+          "context": "Instruções de um professor antes de uma prova em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Situação: Instruções de um professor antes de uma prova em Nagoya. Ouça. O que a pessoa pede?",
+          "reference": "ここにじてんしゃをとめないでください。",
+          "speakText": "ここにじてんしゃをとめないでください。",
+          "accepted": [
+            "Que não estacionem bicicletas ali"
+          ],
+          "options": [
+            "Que não estacionem bicicletas ali",
+            "Que andem de bicicleta ali",
+            "Que tirem as bicicletas da rua",
+            "Que estacionem as bicicletas ali"
+          ],
+          "correctIndex": 0,
+          "explanation": "とめないでください = por favor, não estacione. Forma ない + でください = por favor, não…. のあいだ = durante. おわった人 = quem terminou.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l3-03",
+          "kind": "GAP",
+          "context": "Instruções de um professor antes de uma prova em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ない · ます · た · て\nテストのあいだ、じしょを見____でください。",
+          "reference": "テストのあいだ、じしょを見ないでください。",
+          "accepted": [
+            "ない"
+          ],
+          "explanation": "Pedido negativo: forma ない + でください. Forma ない + でください = por favor, não…. のあいだ = durante. おわった人 = quem terminou.",
+          "helpPt": "Pedido negativo: forma ない + でください.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l3-04",
+          "kind": "TEXT",
+          "context": "Instruções de um professor antes de uma prova em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nテストのあいだ、けいたいでんわを使わないでください。じしょも見ないでください。おわった人は、しずかにきょうしつを出てもいいです。\nCopie o que não se deve usar durante a prova.",
+          "reference": "けいたいでんわ",
+          "accepted": [
+            "けいたいでんわ"
+          ],
+          "explanation": "けいたいでんわを使わないでください. Forma ない + でください = por favor, não…. のあいだ = durante. おわった人 = quem terminou.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l3-05",
+          "kind": "SPEAK",
+          "context": "Instruções de um professor antes de uma prova em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nけいたいでんわを使わないでください。",
+          "reference": "けいたいでんわを使わないでください。",
+          "speakText": "けいたいでんわを使わないでください。",
+          "accepted": [
+            "けいたいでんわを使わないでください。"
+          ],
+          "explanation": "Objeto + を + forma ない + でください pede que não se use algo. Forma ない + でください = por favor, não…. のあいだ = durante. おわった人 = quem terminou.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u05:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Permissões, proibições e favores",
+        "summary": "Pedir permissão com てもいいですか, entender proibições com てはいけません e ないでください e pedir favores com てくれませんか.",
+        "notes": [
+          "Objeto + を + forma て + くれませんか pede um favor. Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u05:ja-a2-u05:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u05:ja-a2-u05:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Objeto + を + forma て + くれませんか pede um favor. Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão.",
+            "examples": [
+              [
+                "このしりょうをコピーしてくれませんか。",
+                "Escritório compartilhado em Fukuoka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Escritório compartilhado em Fukuoka\nこのしりょうを10まいコピーして____か。",
+              "options": [
+                "くれません",
+                "です",
+                "いけません",
+                "ください"
+              ],
+              "answer": "くれません",
+              "feedback": "このしりょうを10まいコピーしてくれませんか。\nPedido suave de favor: forma て + くれませんか. Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7ae14731da63a330c536f7b7fe55c93e38fc91bab0d2b1dc6751941b6c5be238"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u05-l4-01",
+          "kind": "CHOICE",
+          "context": "Escritório compartilhado em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nすみません、このしりょうを10まいコピーしてくれませんか。かいぎは3時からなので、2時半までにおねがいします。\nAté quando as cópias são necessárias?",
+          "reference": "Até as 2h30",
+          "accepted": [
+            "Até as 2h30"
+          ],
+          "options": [
+            "Até as 3h",
+            "Até as 2h30",
+            "Depois da reunião",
+            "Às 10h"
+          ],
+          "correctIndex": 1,
+          "explanation": "2時半までにおねがいします. Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l4-02",
+          "kind": "LISTEN",
+          "context": "Escritório compartilhado em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Situação: Escritório compartilhado em Fukuoka. Ouça. O que a pessoa pede?",
+          "reference": "ちょっとまどをしめてくれませんか。",
+          "speakText": "ちょっとまどをしめてくれませんか。",
+          "accepted": [
+            "Que fechem a janela"
+          ],
+          "options": [
+            "Que limpem a janela",
+            "Que esperem um pouco",
+            "Que fechem a janela",
+            "Que abram a janela"
+          ],
+          "correctIndex": 2,
+          "explanation": "しめてくれませんか: pode fechar? Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l4-03",
+          "kind": "GAP",
+          "context": "Escritório compartilhado em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: です · くれません · いけません · ください\nこのしりょうを10まいコピーして____か。",
+          "reference": "このしりょうを10まいコピーしてくれませんか。",
+          "accepted": [
+            "くれません"
+          ],
+          "explanation": "Pedido suave de favor: forma て + くれませんか. Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão.",
+          "helpPt": "Pedido de favor suave: forma て + … + か.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l4-04",
+          "kind": "TEXT",
+          "context": "Escritório compartilhado em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nすみません、このしりょうを10まいコピーしてくれませんか。かいぎは3時からなので、2時半までにおねがいします。\nCopie quantas folhas devem ser copiadas.",
+          "reference": "10まい",
+          "accepted": [
+            "10まい"
+          ],
+          "explanation": "このしりょうを10まいコピーして. Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-l4-05",
+          "kind": "SPEAK",
+          "context": "Escritório compartilhado em Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nこのしりょうをコピーしてくれませんか。",
+          "reference": "このしりょうをコピーしてくれませんか。",
+          "speakText": "このしりょうをコピーしてくれませんか。",
+          "accepted": [
+            "このしりょうをコピーしてくれませんか。"
+          ],
+          "explanation": "Objeto + を + forma て + くれませんか pede um favor. Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u05:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A2:ja-a2-u05:ja-a2-u05:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u05:ja-a2-u05:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Lugar + に + すわってもいいですか pede para sentar. Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão.",
+            "examples": [
+              [
+                "ここにすわってもいいですか。",
+                "Sala de espera de uma clínica em Kyoto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Sala de espera de uma clínica em Kyoto\nここにすわって____いいですか。",
+              "options": [
+                "も",
+                "を",
+                "は",
+                "が"
+              ],
+              "answer": "も",
+              "feedback": "ここにすわってもいいですか。\nPedido de permissão: forma て + も + いいですか. Forma て + もいいですか pede permissão. はい、どうぞ concede; すみません、ちょっと… recusa com delicadeza, e ので apresenta a razão."
+            },
+            "readingAid": "ですか · desu ka",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A2:ja-a2-u05:ja-a2-u05:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Objeto + を + forma て + くれませんか pede um favor. Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão.",
+            "examples": [
+              [
+                "このしりょうをコピーしてくれませんか。",
+                "Escritório compartilhado em Fukuoka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Escritório compartilhado em Fukuoka\nこのしりょうを10まいコピーして____か。",
+              "options": [
+                "くれません",
+                "です",
+                "いけません",
+                "ください"
+              ],
+              "answer": "くれません",
+              "feedback": "このしりょうを10まいコピーしてくれませんか。\nPedido suave de favor: forma て + くれませんか. Forma て + くれませんか pede um favor com mais suavidade que てください. までに = até (prazo). なので liga um substantivo à razão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "382d4dbd579ac644463a7ad0b6f55dadbdb572f387943c8fce43d9d792a11076"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u05-cp-01",
+          "kind": "CHOICE",
+          "context": "Regras de uma casa compartilhada em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nよる10時からあさ7時まで、大きいこえで話さないでください。だいどころはだれが使ってもいいですが、使ったあとはかならずかたづけてください。へやでペットをかってはいけません。\nQual regra se aplica à cozinha?",
+          "reference": "Todos podem usar, mas devem arrumar depois",
+          "accepted": [
+            "Todos podem usar, mas devem arrumar depois"
+          ],
+          "options": [
+            "É proibido usá-la à noite",
+            "Só o dono da casa pode usar",
+            "Todos podem usar, mas devem arrumar depois",
+            "Só pode ser usada até as 22h"
+          ],
+          "correctIndex": 2,
+          "explanation": "だれが使ってもいいですが、使ったあとはかならずかたづけてください. だれが〜てもいいです = qualquer pessoa pode. 使ったあとは = depois de usar. かならず = sem falta.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-cp-02",
+          "kind": "LISTEN",
+          "context": "Regras de uma casa compartilhada em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Situação: Regras de uma casa compartilhada em Sapporo. Ouça. Quando o lixo deve ser colocado para fora?",
+          "reference": "ゴミはもくようびのあさに出してください。",
+          "speakText": "ゴミはもくようびのあさに出してください。",
+          "accepted": [
+            "Na manhã de quinta-feira"
+          ],
+          "options": [
+            "Todos os dias",
+            "Na manhã de sábado",
+            "Na noite de quinta-feira",
+            "Na manhã de quinta-feira"
+          ],
+          "correctIndex": 3,
+          "explanation": "もくようびのあさ = quinta de manhã; 出してください = coloque para fora. だれが〜てもいいです = qualquer pessoa pode. 使ったあとは = depois de usar. かならず = sem falta.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-cp-03",
+          "kind": "GAP",
+          "context": "Regras de uma casa compartilhada em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ます · ないで · なくて · ません\nよる10時から、大きいこえで話さ____ください。",
+          "reference": "よる10時から、大きいこえで話さないでください。",
+          "accepted": [
+            "ないで"
+          ],
+          "explanation": "Depois da base 話さ, o pedido negativo é ないでください. だれが〜てもいいです = qualquer pessoa pode. 使ったあとは = depois de usar. かならず = sem falta.",
+          "helpPt": "Pedido negativo com a base 話さ.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-cp-04",
+          "kind": "TEXT",
+          "context": "Regras de uma casa compartilhada em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nよる10時からあさ7時まで、大きいこえで話さないでください。だいどころはだれが使ってもいいですが、使ったあとはかならずかたづけてください。へやでペットをかってはいけません。\nCopie o horário em que não se deve falar alto.",
+          "reference": "よる10時からあさ7時まで",
+          "accepted": [
+            "よる10時からあさ7時まで"
+          ],
+          "explanation": "よる10時からあさ7時まで、大きいこえで話さないでください. だれが〜てもいいです = qualquer pessoa pode. 使ったあとは = depois de usar. かならず = sem falta.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u05-cp-05",
+          "kind": "SPEAK",
+          "context": "Regras de uma casa compartilhada em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n使ったあとはかならずかたづけてください。",
+          "reference": "使ったあとはかならずかたづけてください。",
+          "speakText": "使ったあとはかならずかたづけてください。",
+          "accepted": [
+            "使ったあとはかならずかたづけてください。"
+          ],
+          "explanation": "使ったあとは + pedido marca o que fazer depois de usar. だれが〜てもいいです = qualquer pessoa pode. 使ったあとは = depois de usar. かならず = sem falta.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Permissões, proibições e favores",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

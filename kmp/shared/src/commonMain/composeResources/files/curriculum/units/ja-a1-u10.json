@@ -1,0 +1,1015 @@
+{
+  "id": "ja-a1-u10",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A1",
+  "title": "Tempo, estações e previsões",
+  "objective": "Comentar o tempo com ね e よ, descrever estações com adjetivos em い e な, entender uma previsão e dizer a estação preferida.",
+  "description": "Comentar o tempo com ね e よ, descrever estações com adjetivos em い e な, entender uma previsão e dizer a estação preferida.\nNovos kanji: 今日 (きょう, hoje), 明日 (あした, amanhã), 雨 (あめ, chuva), 上 (うえ, em cima) já visto. ね pede concordância sobre algo que os dois percebem; よ apresenta algo que o outro talvez não saiba. Adjetivos em い: あつい (quente), さむい (frio), すずしい (fresco), あたたかい (morno, agradável). Adjetivos em な: しずか (tranquilo), きれい (bonito, limpo); dois adjetivos em な se ligam com で: しずかできれい; em い, troca-se い por くて: すずしくて. でしょう apresenta uma previsão provável. Estações: はる, なつ, あき, ふゆ. いちばん = o mais. 〜ですが introduz um assunto. Estes são usos do idioma, não regras de etiqueta universais.\nAplicação aberta (reflexão, sem correção automática): Escreva em japonês, só para você, como está o tempo hoje e qual estação prefere, com uma razão.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a1-u10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Tempo, estações e previsões",
+        "summary": "Comentar o tempo com ね e よ, descrever estações com adjetivos em い e な, entender uma previsão e dizer a estação preferida.",
+        "notes": [
+          "Comentário sobre o tempo + ですね convida à concordância. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u10:ja-a1-u10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u10:ja-a1-u10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Comentário sobre o tempo + ですね convida à concordância. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba.",
+            "examples": [
+              [
+                "今日はあついですね。",
+                "Conversa no elevador de um escritório em Tóquio"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no elevador de um escritório em Tóquio\nA：今日はあついですね。B：ええ、ほんとうにあついです____。",
+              "options": [
+                "ね",
+                "を",
+                "に",
+                "か"
+              ],
+              "answer": "ね",
+              "feedback": "A：今日はあついですね。B：ええ、ほんとうにあついですね。\nB concorda com A; a partícula de concordância é ね. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "49e306fc6cd828918ac47f1e9a283ed48d174ab116090c4643413eec76c353dc"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u10-l1-01",
+          "kind": "CHOICE",
+          "context": "Conversa no elevador de um escritório em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：今日はあついですね。B：ええ、ほんとうにあついですね。でも、明日は雨ですよ。\nO que B informa sobre amanhã?",
+          "reference": "Que vai chover",
+          "accepted": [
+            "Que vai chover"
+          ],
+          "options": [
+            "Que vai chover",
+            "Que vai fazer sol",
+            "Que vai nevar",
+            "Que vai fazer mais calor"
+          ],
+          "correctIndex": 0,
+          "explanation": "でも、明日は雨ですよ: amanhã chove, e よ marca a informação nova. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l1-02",
+          "kind": "LISTEN",
+          "context": "Conversa no elevador de um escritório em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Situação: Conversa no elevador de um escritório em Tóquio. Ouça. Como está o tempo hoje?",
+          "reference": "今日はさむいですね。",
+          "speakText": "今日はさむいですね。",
+          "accepted": [
+            "Frio"
+          ],
+          "options": [
+            "Quente",
+            "Frio",
+            "Abafado",
+            "Chuvoso"
+          ],
+          "correctIndex": 1,
+          "explanation": "さむい = frio; ね busca concordância. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l1-03",
+          "kind": "GAP",
+          "context": "Conversa no elevador de um escritório em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: を · に · ね · か\nA：今日はあついですね。B：ええ、ほんとうにあついです____。",
+          "reference": "A：今日はあついですね。B：ええ、ほんとうにあついですね。",
+          "accepted": [
+            "ね"
+          ],
+          "explanation": "B concorda com A; a partícula de concordância é ね. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba.",
+          "helpPt": "B concorda com A; escolha a partícula de concordância.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l1-04",
+          "kind": "TEXT",
+          "context": "Conversa no elevador de um escritório em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：今日はあついですね。B：ええ、ほんとうにあついですね。でも、明日は雨ですよ。\nCopie o que B diz sobre amanhã, sem でも.",
+          "reference": "明日は雨ですよ",
+          "accepted": [
+            "明日は雨ですよ"
+          ],
+          "explanation": "A última frase de B é でも、明日は雨ですよ. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l1-05",
+          "kind": "SPEAK",
+          "context": "Conversa no elevador de um escritório em Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n今日はあついですね。",
+          "reference": "今日はあついですね。",
+          "speakText": "今日はあついですね。",
+          "accepted": [
+            "今日はあついですね。"
+          ],
+          "explanation": "Comentário sobre o tempo + ですね convida à concordância. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Tempo, estações e previsões",
+        "summary": "Comentar o tempo com ね e よ, descrever estações com adjetivos em い e な, entender uma previsão e dizer a estação preferida.",
+        "notes": [
+          "Dois adjetivos em な ligados por で descrevem o lugar. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u10:ja-a1-u10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u10:ja-a1-u10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Dois adjetivos em な ligados por で descrevem o lugar. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva.",
+            "examples": [
+              [
+                "まちはしずかできれいです。",
+                "Aula sobre estações em uma escola de idiomas de Sapporo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Aula sobre estações em uma escola de idiomas de Sapporo\nまちはしずか____きれいです。",
+              "options": [
+                "で",
+                "が",
+                "を",
+                "と"
+              ],
+              "answer": "で",
+              "feedback": "まちはしずかできれいです。\nしずか é adjetivo em な; para ligá-lo a outro adjetivo usa-se で. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8fe31466d6c6c3574d2aae9d3ea0bc1d0f7c7fa227fd052e8e675d251f88103b"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u10-l2-01",
+          "kind": "CHOICE",
+          "context": "Aula sobre estações em uma escola de idiomas de Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nさっぽろのふゆはとてもさむいです。ゆきがたくさんふります。でも、まちはしずかできれいです。\nComo é a cidade no inverno, segundo o texto?",
+          "reference": "Fria, tranquila e bonita",
+          "accepted": [
+            "Fria, tranquila e bonita"
+          ],
+          "options": [
+            "Quente e barulhenta",
+            "Fria, tranquila e bonita",
+            "Chuvosa e suja",
+            "Fria e sem neve"
+          ],
+          "correctIndex": 1,
+          "explanation": "とてもさむい, ゆきがたくさん e しずかできれい. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l2-02",
+          "kind": "LISTEN",
+          "context": "Aula sobre estações em uma escola de idiomas de Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Situação: Aula sobre estações em uma escola de idiomas de Sapporo. Ouça. Como é o verão?",
+          "reference": "なつはむしあついです。",
+          "speakText": "なつはむしあついです。",
+          "accepted": [
+            "Quente e abafado"
+          ],
+          "options": [
+            "Chuvoso e frio",
+            "Quente e abafado",
+            "Frio e seco",
+            "Ameno e ventoso"
+          ],
+          "correctIndex": 1,
+          "explanation": "なつ = verão; むしあつい = quente e úmido. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l2-03",
+          "kind": "GAP",
+          "context": "Aula sobre estações em uma escola de idiomas de Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: が · を · で · と\nまちはしずか____きれいです。",
+          "reference": "まちはしずかできれいです。",
+          "accepted": [
+            "で"
+          ],
+          "explanation": "しずか é adjetivo em な; para ligá-lo a outro adjetivo usa-se で. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva.",
+          "helpPt": "Para ligar dois adjetivos em な, usa-se uma partícula de ligação.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l2-04",
+          "kind": "TEXT",
+          "context": "Aula sobre estações em uma escola de idiomas de Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nさっぽろのふゆはとてもさむいです。ゆきがたくさんふります。でも、まちはしずかできれいです。\nCopie a frase sobre a neve.",
+          "reference": "ゆきがたくさんふります",
+          "accepted": [
+            "ゆきがたくさんふります"
+          ],
+          "explanation": "ゆきがたくさんふります: neva bastante. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l2-05",
+          "kind": "SPEAK",
+          "context": "Aula sobre estações em uma escola de idiomas de Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nまちはしずかできれいです。",
+          "reference": "まちはしずかできれいです。",
+          "speakText": "まちはしずかできれいです。",
+          "accepted": [
+            "まちはしずかできれいです。"
+          ],
+          "explanation": "Dois adjetivos em な ligados por で descrevem o lugar. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Tempo, estações e previsões",
+        "summary": "Comentar o tempo com ね e よ, descrever estações com adjetivos em い e な, entender uma previsão e dizer a estação preferida.",
+        "notes": [
+          "Momento + は + tempo + でしょう forma uma previsão. でしょう apresenta uma previsão provável. はれ = céu limpo; くもって = nublando e…; ごご = depois do meio-dia."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u10:ja-a1-u10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u10:ja-a1-u10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Momento + は + tempo + でしょう forma uma previsão. でしょう apresenta uma previsão provável. はれ = céu limpo; くもって = nublando e…; ごご = depois do meio-dia.",
+            "examples": [
+              [
+                "明日のごぜんははれでしょう。",
+                "Previsão do tempo em uma rádio local de Fukuoka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Previsão do tempo em uma rádio local de Fukuoka\n明日のごぜんははれ____。",
+              "options": [
+                "でしょう",
+                "ました",
+                "ください",
+                "でした"
+              ],
+              "answer": "でしょう",
+              "feedback": "明日のごぜんははれでしょう。\n明日 indica futuro; a previsão usa でしょう, e でした seria passado. でしょう apresenta uma previsão provável. はれ = céu limpo; くもって = nublando e…; ごご = depois do meio-dia."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "161aa390193f3c9603aca90ab72adfbfd43de2372d1e5d262289ea539538b497"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u10-l3-01",
+          "kind": "CHOICE",
+          "context": "Previsão do tempo em uma rádio local de Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\n明日のてんきです。ごぜんははれでしょう。ごごからくもって、よるは雨がふるでしょう。\nQuando deve chover?",
+          "reference": "À noite",
+          "accepted": [
+            "À noite"
+          ],
+          "options": [
+            "Não vai chover",
+            "Ao meio-dia",
+            "De manhã",
+            "À noite"
+          ],
+          "correctIndex": 3,
+          "explanation": "よるは雨がふるでしょう: chuva provável à noite. でしょう apresenta uma previsão provável. はれ = céu limpo; くもって = nublando e…; ごご = depois do meio-dia.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l3-02",
+          "kind": "LISTEN",
+          "context": "Previsão do tempo em uma rádio local de Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Situação: Previsão do tempo em uma rádio local de Fukuoka. Ouça. O que a previsão diz?",
+          "reference": "明日はかぜがつよいでしょう。",
+          "speakText": "明日はかぜがつよいでしょう。",
+          "accepted": [
+            "Que amanhã vai ventar forte"
+          ],
+          "options": [
+            "Que amanhã vai chover forte",
+            "Que amanhã vai ventar forte",
+            "Que amanhã vai fazer calor",
+            "Que hoje está ventando"
+          ],
+          "correctIndex": 1,
+          "explanation": "かぜ = vento; つよい = forte; でしょう = previsão. でしょう apresenta uma previsão provável. はれ = céu limpo; くもって = nublando e…; ごご = depois do meio-dia.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l3-03",
+          "kind": "GAP",
+          "context": "Previsão do tempo em uma rádio local de Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ました · ください · でしょう · でした\n明日のごぜんははれ____。",
+          "reference": "明日のごぜんははれでしょう。",
+          "accepted": [
+            "でしょう"
+          ],
+          "explanation": "明日 indica futuro; a previsão usa でしょう, e でした seria passado. でしょう apresenta uma previsão provável. はれ = céu limpo; くもって = nublando e…; ごご = depois do meio-dia.",
+          "helpPt": "明日 indica futuro; escolha a forma de previsão.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l3-04",
+          "kind": "TEXT",
+          "context": "Previsão do tempo em uma rádio local de Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\n明日のてんきです。ごぜんははれでしょう。ごごからくもって、よるは雨がふるでしょう。\nCopie o verbo que diz o que acontece com o céu a partir da tarde.",
+          "reference": "くもって",
+          "accepted": [
+            "くもって"
+          ],
+          "explanation": "ごごからくもって: a partir da tarde, nubla. でしょう apresenta uma previsão provável. はれ = céu limpo; くもって = nublando e…; ごご = depois do meio-dia.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l3-05",
+          "kind": "SPEAK",
+          "context": "Previsão do tempo em uma rádio local de Fukuoka",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n明日のごぜんははれでしょう。",
+          "reference": "明日のごぜんははれでしょう。",
+          "speakText": "明日のごぜんははれでしょう。",
+          "accepted": [
+            "明日のごぜんははれでしょう。"
+          ],
+          "explanation": "Momento + は + tempo + でしょう forma uma previsão. でしょう apresenta uma previsão provável. はれ = céu limpo; くもって = nublando e…; ごご = depois do meio-dia.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Tempo, estações e previsões",
+        "summary": "Comentar o tempo com ね e よ, descrever estações com adjetivos em い e な, entender uma previsão e dizer a estação preferida.",
+        "notes": [
+          "Estação + が + いちばんすきです diz a preferida. いちばん = o mais; どの + substantivo pergunta qual entre vários. すずしくて liga um adjetivo em い a outra informação; から no fim dá a razão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u10:ja-a1-u10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u10:ja-a1-u10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Estação + が + いちばんすきです diz a preferida. いちばん = o mais; どの + substantivo pergunta qual entre vários. すずしくて liga um adjetivo em い a outra informação; から no fim dá a razão.",
+            "examples": [
+              [
+                "あきがいちばんすきです。",
+                "Conversa em uma cafeteria de Kyoto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa em uma cafeteria de Kyoto\nあきが____すきです。",
+              "options": [
+                "いちばん",
+                "なに",
+                "いくら",
+                "どの"
+              ],
+              "answer": "いちばん",
+              "feedback": "あきがいちばんすきです。\nPara a preferência máxima usa-se いちばん antes de すき. いちばん = o mais; どの + substantivo pergunta qual entre vários. すずしくて liga um adjetivo em い a outra informação; から no fim dá a razão."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2e168b687908d99c1827f237017dc4d3da1ca556acc06658cc32ce0a7f48d3e3"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u10-l4-01",
+          "kind": "CHOICE",
+          "context": "Conversa em uma cafeteria de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：どのきせつがすきですか。B：あきがいちばんすきです。すずしくて、もみじがきれいですから。\nPor que B prefere o outono?",
+          "reference": "Porque é fresco e as folhas vermelhas são bonitas",
+          "accepted": [
+            "Porque é fresco e as folhas vermelhas são bonitas"
+          ],
+          "options": [
+            "Porque é fresco e as folhas vermelhas são bonitas",
+            "Porque faz muito calor",
+            "Porque neva bastante",
+            "Porque há muitas flores de cerejeira"
+          ],
+          "correctIndex": 0,
+          "explanation": "すずしくて、もみじがきれいですから. いちばん = o mais; どの + substantivo pergunta qual entre vários. すずしくて liga um adjetivo em い a outra informação; から no fim dá a razão.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l4-02",
+          "kind": "LISTEN",
+          "context": "Conversa em uma cafeteria de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Situação: Conversa em uma cafeteria de Kyoto. Ouça. Qual estação a pessoa prefere e por quê?",
+          "reference": "はるがいちばんすきです。さくらがきれいですから。",
+          "speakText": "はるがいちばんすきです。さくらがきれいですから。",
+          "accepted": [
+            "A primavera, pelas cerejeiras"
+          ],
+          "options": [
+            "O inverno, pela neve",
+            "O verão, pela praia",
+            "O outono, pelas folhas",
+            "A primavera, pelas cerejeiras"
+          ],
+          "correctIndex": 3,
+          "explanation": "はる = primavera; さくら = cerejeira; から dá a razão. いちばん = o mais; どの + substantivo pergunta qual entre vários. すずしくて liga um adjetivo em い a outra informação; から no fim dá a razão.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l4-03",
+          "kind": "GAP",
+          "context": "Conversa em uma cafeteria de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: なに · いくら · どの · いちばん\nあきが____すきです。",
+          "reference": "あきがいちばんすきです。",
+          "accepted": [
+            "いちばん"
+          ],
+          "explanation": "Para a preferência máxima usa-se いちばん antes de すき. いちばん = o mais; どの + substantivo pergunta qual entre vários. すずしくて liga um adjetivo em い a outra informação; から no fim dá a razão.",
+          "helpPt": "Falta a palavra que indica a preferência máxima.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l4-04",
+          "kind": "TEXT",
+          "context": "Conversa em uma cafeteria de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：どのきせつがすきですか。B：あきがいちばんすきです。すずしくて、もみじがきれいですから。\nCopie a razão completa de B, sem から.",
+          "reference": "すずしくて、もみじがきれいです",
+          "accepted": [
+            "すずしくて、もみじがきれいです"
+          ],
+          "explanation": "A razão vem antes de から: すずしくて、もみじがきれいです. いちばん = o mais; どの + substantivo pergunta qual entre vários. すずしくて liga um adjetivo em い a outra informação; から no fim dá a razão.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-l4-05",
+          "kind": "SPEAK",
+          "context": "Conversa em uma cafeteria de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nあきがいちばんすきです。",
+          "reference": "あきがいちばんすきです。",
+          "speakText": "あきがいちばんすきです。",
+          "accepted": [
+            "あきがいちばんすきです。"
+          ],
+          "explanation": "Estação + が + いちばんすきです diz a preferida. いちばん = o mais; どの + substantivo pergunta qual entre vários. すずしくて liga um adjetivo em い a outra informação; から no fim dá a razão.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A1:ja-a1-u10:ja-a1-u10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u10:ja-a1-u10:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Comentário sobre o tempo + ですね convida à concordância. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba.",
+            "examples": [
+              [
+                "今日はあついですね。",
+                "Conversa no elevador de um escritório em Tóquio"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no elevador de um escritório em Tóquio\nA：今日はあついですね。B：ええ、ほんとうにあついです____。",
+              "options": [
+                "ね",
+                "を",
+                "に",
+                "か"
+              ],
+              "answer": "ね",
+              "feedback": "A：今日はあついですね。B：ええ、ほんとうにあついですね。\nB concorda com A; a partícula de concordância é ね. ね busca concordância sobre algo que os dois percebem; よ informa algo que o outro talvez não saiba."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A1:ja-a1-u10:ja-a1-u10:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Dois adjetivos em な ligados por で descrevem o lugar. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva.",
+            "examples": [
+              [
+                "まちはしずかできれいです。",
+                "Aula sobre estações em uma escola de idiomas de Sapporo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Aula sobre estações em uma escola de idiomas de Sapporo\nまちはしずか____きれいです。",
+              "options": [
+                "で",
+                "が",
+                "を",
+                "と"
+              ],
+              "answer": "で",
+              "feedback": "まちはしずかできれいです。\nしずか é adjetivo em な; para ligá-lo a outro adjetivo usa-se で. しずか e きれい são adjetivos em な; ligam-se com で: しずかできれいです. ゆきがふります = neva."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "12c3d0896621759d33da53265a53a5a16e4a0e97eacff5586e1051f81b3b3708"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u10-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem de uma amiga antes de uma caminhada em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\n明日のハイキングですが、ごごから雨がふるでしょう。やまの上はさむいですから、あたたかいふくとかさをもってきてください。あさ8時に駅でまっています。\nPor que a amiga pede roupas quentes?",
+          "reference": "Porque no alto da montanha faz frio",
+          "accepted": [
+            "Porque no alto da montanha faz frio"
+          ],
+          "options": [
+            "Porque a chuva vai ser quente",
+            "Porque a caminhada é à noite",
+            "Porque vai nevar de manhã",
+            "Porque no alto da montanha faz frio"
+          ],
+          "correctIndex": 3,
+          "explanation": "やまの上はさむいですから: faz frio no alto da montanha. 〜ですが introduz o assunto. もってきてください = traga. やまの上 = no alto da montanha.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem de uma amiga antes de uma caminhada em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mensagem de uma amiga antes de uma caminhada em Hakone. Ouça. O que a pessoa pede?",
+          "reference": "かさをもってきてください。ごごから雨ですよ。",
+          "speakText": "かさをもってきてください。ごごから雨ですよ。",
+          "accepted": [
+            "Que tragam guarda-chuva porque vai chover à tarde"
+          ],
+          "options": [
+            "Que saiam à tarde",
+            "Que tragam guarda-chuva porque vai chover à tarde",
+            "Que tragam casaco porque vai nevar",
+            "Que fiquem em casa"
+          ],
+          "correctIndex": 1,
+          "explanation": "かさ = guarda-chuva; ごごから雨 = chuva a partir da tarde. 〜ですが introduz o assunto. もってきてください = traga. やまの上 = no alto da montanha.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem de uma amiga antes de uma caminhada em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: と · まで · でも · から\nやまの上はさむいです____、あたたかいふくをもってきてください。",
+          "reference": "やまの上はさむいですから、あたたかいふくをもってきてください。",
+          "accepted": [
+            "から"
+          ],
+          "explanation": "O frio é a razão do pedido de roupas quentes: から. 〜ですが introduz o assunto. もってきてください = traga. やまの上 = no alto da montanha.",
+          "helpPt": "O frio é a razão do pedido.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem de uma amiga antes de uma caminhada em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\n明日のハイキングですが、ごごから雨がふるでしょう。やまの上はさむいですから、あたたかいふくとかさをもってきてください。あさ8時に駅でまっています。\nCopie as duas coisas que a amiga pede para trazer, ligadas por と.",
+          "reference": "あたたかいふくとかさ",
+          "accepted": [
+            "あたたかいふくとかさ"
+          ],
+          "explanation": "あたたかいふくとかさをもってきてください: roupa quente e guarda-chuva. 〜ですが introduz o assunto. もってきてください = traga. やまの上 = no alto da montanha.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u10-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem de uma amiga antes de uma caminhada em Hakone",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nあたたかいふくをもってきてください。",
+          "reference": "あたたかいふくをもってきてください。",
+          "speakText": "あたたかいふくをもってきてください。",
+          "accepted": [
+            "あたたかいふくをもってきてください。"
+          ],
+          "explanation": "Coisa + をもってきてください pede que alguém traga algo. 〜ですが introduz o assunto. もってきてください = traga. やまの上 = no alto da montanha.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Tempo, estações e previsões",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

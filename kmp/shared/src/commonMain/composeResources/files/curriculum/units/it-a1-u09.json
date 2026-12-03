@@ -1,0 +1,1023 @@
+{
+  "id": "it-a1-u09",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A1",
+  "title": "Cidade e direções",
+  "objective": "Perguntar onde ficam lugares da cidade e entender e dar direções simples com distância, ordinais e imperativo.",
+  "description": "Perguntar onde ficam lugares da cidade e entender e dar direções simples com distância, ordinais e imperativo.\nPerguntar: dov'è…?, è lontano? Direções formais (Lei): vada dritto, giri a destra, prenda, attraversi; informais (tu): va' dritto, gira, prendi, attraversa. In piazza, in via; di fronte a, accanto a, all'angolo. Ordinais concordam: la seconda strada.\nAplicação aberta (reflexão, sem correção automática): Explique em italiano, para você mesmo, o caminho da sua casa até uma padaria ou ponto de ônibus.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a1-u09"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a1-u09:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cidade e direções",
+        "summary": "Perguntar onde ficam lugares da cidade e entender e dar direções simples com distância, ordinais e imperativo.",
+        "notes": [
+          "Imperativo formal para orientar um desconhecido. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u09:it-a1-u09:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u09:it-a1-u09:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Imperativo formal para orientar um desconhecido. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a.",
+            "examples": [
+              [
+                "Vada dritto, poi giri a sinistra.",
+                "Turista perguntando o caminho perto da estação de Pádua"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Turista perguntando o caminho perto da estação de Pádua\nVada dritto, poi ____ a sinistra.",
+              "options": [
+                "giri",
+                "gira",
+                "girate",
+                "girano"
+              ],
+              "answer": "giri",
+              "feedback": "Vada dritto, poi giri a sinistra.\nVada é imperativo formal (Lei); o segundo verbo segue a mesma forma: giri. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "aa4cfe847596fa1a6508d89dab8d3411b9070f3b73b1061da376636646540577"
+      },
+      "items": [
+        {
+          "id": "it-a1-u09-l1-01",
+          "kind": "CHOICE",
+          "context": "Turista perguntando o caminho perto da estação de Pádua",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nScusi, dov'è il Museo Civico? — Vada dritto per duecento metri, poi giri a sinistra. Il museo è di fronte alla banca.\nOnde fica o museu?",
+          "reference": "Em frente ao banco",
+          "accepted": [
+            "Em frente ao banco"
+          ],
+          "options": [
+            "Duzentos metros à direita",
+            "Em frente ao banco",
+            "Ao lado da estação",
+            "Atrás do banco"
+          ],
+          "correctIndex": 1,
+          "explanation": "Il museo è di fronte alla banca. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l1-02",
+          "kind": "LISTEN",
+          "context": "Turista perguntando o caminho perto da estação de Pádua",
+          "locale": "it-IT",
+          "prompt": "Situação: Turista perguntando o caminho perto da estação de Pádua. Ouça. O que fazer no semáforo?",
+          "reference": "Al semaforo giri a destra.",
+          "speakText": "Al semaforo giri a destra.",
+          "accepted": [
+            "Virar à direita"
+          ],
+          "options": [
+            "Virar à esquerda",
+            "Virar à direita",
+            "Parar e voltar",
+            "Seguir em frente"
+          ],
+          "correctIndex": 1,
+          "explanation": "A destra: à direita. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l1-03",
+          "kind": "GAP",
+          "context": "Turista perguntando o caminho perto da estação de Pádua",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: giri · gira · girate · girano\nVada dritto, poi ____ a sinistra.",
+          "reference": "Vada dritto, poi giri a sinistra.",
+          "accepted": [
+            "giri"
+          ],
+          "explanation": "Vada é imperativo formal (Lei); o segundo verbo segue a mesma forma: giri. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l1-04",
+          "kind": "TEXT",
+          "context": "Turista perguntando o caminho perto da estação de Pádua",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nScusi, dov'è il Museo Civico? — Vada dritto per duecento metri, poi giri a sinistra. Il museo è di fronte alla banca.\nPor quantos metros é preciso seguir em frente?",
+          "reference": "per duecento metri",
+          "accepted": [
+            "per duecento metri",
+            "duecento metri"
+          ],
+          "explanation": "Vada dritto per duecento metri. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l1-05",
+          "kind": "SPEAK",
+          "context": "Turista perguntando o caminho perto da estação de Pádua",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nVada dritto, poi giri a sinistra.",
+          "reference": "Vada dritto, poi giri a sinistra.",
+          "speakText": "Vada dritto, poi giri a sinistra.",
+          "accepted": [
+            "Vada dritto, poi giri a sinistra.",
+            "Vada dritto poi giri a sinistra."
+          ],
+          "explanation": "Imperativo formal para orientar um desconhecido. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u09:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cidade e direções",
+        "summary": "Perguntar onde ficam lugares da cidade e entender e dar direções simples com distância, ordinais e imperativo.",
+        "notes": [
+          "In piazza: preposição in sem artigo. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u09:it-a1-u09:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u09:it-a1-u09:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "In piazza: preposição in sem artigo. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo.",
+            "examples": [
+              [
+                "La posta è in piazza Garibaldi.",
+                "Mapa do bairro explicado a uma estudante nova em Bari"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mapa do bairro explicado a uma estudante nova em Bari\nLa posta è ____ piazza Garibaldi.",
+              "options": [
+                "in",
+                "sul",
+                "nel",
+                "nello"
+              ],
+              "answer": "in",
+              "feedback": "La posta è in piazza Garibaldi.\nNeste endereço, usa-se in piazza Garibaldi, sem artigo. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7a7815f2f111c64b7dd8ddbe41a6dee85b4878ecbce4668961296f3df7bd88f5"
+      },
+      "items": [
+        {
+          "id": "it-a1-u09-l2-01",
+          "kind": "CHOICE",
+          "context": "Mapa do bairro explicado a uma estudante nova em Bari",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nIn questo quartiere c'è un supermercato, ci sono due farmacie e c'è un parco grande. La posta è in piazza Garibaldi, accanto al bar Centrale.\nOnde fica a agência dos correios?",
+          "reference": "Na piazza Garibaldi, ao lado do bar",
+          "accepted": [
+            "Na piazza Garibaldi, ao lado do bar"
+          ],
+          "options": [
+            "Na piazza Garibaldi, ao lado do bar",
+            "Dentro do supermercado",
+            "No parque",
+            "Entre as duas farmácias"
+          ],
+          "correctIndex": 0,
+          "explanation": "La posta è in piazza Garibaldi, accanto al bar Centrale. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l2-02",
+          "kind": "LISTEN",
+          "context": "Mapa do bairro explicado a uma estudante nova em Bari",
+          "locale": "it-IT",
+          "prompt": "Situação: Mapa do bairro explicado a uma estudante nova em Bari. Ouça. Onde fica o ponto de ônibus?",
+          "reference": "La fermata dell'autobus è in via Dante.",
+          "speakText": "La fermata dell'autobus è in via Dante.",
+          "accepted": [
+            "Na via Dante"
+          ],
+          "options": [
+            "No parque",
+            "Na estação",
+            "Na via Dante",
+            "Na piazza Garibaldi"
+          ],
+          "correctIndex": 2,
+          "explanation": "In via Dante indica a rua. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l2-03",
+          "kind": "GAP",
+          "context": "Mapa do bairro explicado a uma estudante nova em Bari",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sul · nel · in · nello\nLa posta è ____ piazza Garibaldi.",
+          "reference": "La posta è in piazza Garibaldi.",
+          "accepted": [
+            "in"
+          ],
+          "explanation": "Neste endereço, usa-se in piazza Garibaldi, sem artigo. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l2-04",
+          "kind": "TEXT",
+          "context": "Mapa do bairro explicado a uma estudante nova em Bari",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIn questo quartiere c'è un supermercato, ci sono due farmacie e c'è un parco grande. La posta è in piazza Garibaldi, accanto al bar Centrale.\nQuantas farmácias há no bairro? Copie o número e a palavra farmacie.",
+          "reference": "due farmacie",
+          "accepted": [
+            "due farmacie"
+          ],
+          "explanation": "Ci sono due farmacie. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l2-05",
+          "kind": "SPEAK",
+          "context": "Mapa do bairro explicado a uma estudante nova em Bari",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nLa posta è in piazza Garibaldi.",
+          "reference": "La posta è in piazza Garibaldi.",
+          "speakText": "La posta è in piazza Garibaldi.",
+          "accepted": [
+            "La posta è in piazza Garibaldi."
+          ],
+          "explanation": "In piazza: preposição in sem artigo. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u09:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cidade e direções",
+        "summary": "Perguntar onde ficam lugares da cidade e entender e dar direções simples com distância, ordinais e imperativo.",
+        "notes": [
+          "A piedi indica o meio: caminhando. A piedi significa a pé; lontano e vicino descrevem distância. Attraversi é o imperativo formal de attraversare."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u09:it-a1-u09:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u09:it-a1-u09:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A piedi indica o meio: caminhando. A piedi significa a pé; lontano e vicino descrevem distância. Attraversi é o imperativo formal de attraversare.",
+            "examples": [
+              [
+                "È vicino: a piedi sono dieci minuti.",
+                "Pergunta a um guarda municipal em Roma"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Pergunta a um guarda municipal em Roma\nPrenda questa strada e ____ il ponte.",
+              "options": [
+                "attraversi",
+                "attraversa",
+                "attraversano",
+                "attraversate"
+              ],
+              "answer": "attraversi",
+              "feedback": "Prenda questa strada e attraversi il ponte.\nPrenda é imperativo formal; o segundo verbo acompanha: attraversi. A piedi significa a pé; lontano e vicino descrevem distância. Attraversi é o imperativo formal de attraversare."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0696512df561dc2a05a5aca523f8a194c8bf2196da93c7a82c749ce5b901e686"
+      },
+      "items": [
+        {
+          "id": "it-a1-u09-l3-01",
+          "kind": "CHOICE",
+          "context": "Pergunta a um guarda municipal em Roma",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\n— È lontano il Colosseo? — No, è vicino: a piedi sono dieci minuti. Prenda questa strada e attraversi il ponte.\nComo a pessoa pode chegar?",
+          "reference": "A pé, em dez minutos",
+          "accepted": [
+            "A pé, em dez minutos"
+          ],
+          "options": [
+            "De ônibus, em dez minutos",
+            "A pé, em dez minutos",
+            "De táxi, porque é longe",
+            "De metrô"
+          ],
+          "correctIndex": 1,
+          "explanation": "È vicino: a piedi sono dieci minuti. A piedi significa a pé; lontano e vicino descrevem distância. Attraversi é o imperativo formal de attraversare.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l3-02",
+          "kind": "LISTEN",
+          "context": "Pergunta a um guarda municipal em Roma",
+          "locale": "it-IT",
+          "prompt": "Situação: Pergunta a um guarda municipal em Roma. Ouça. O que a pessoa recomenda?",
+          "reference": "La stazione è un po' lontana, meglio prendere il tram.",
+          "speakText": "La stazione è un po' lontana, meglio prendere il tram.",
+          "accepted": [
+            "Pegar o bonde"
+          ],
+          "options": [
+            "Esperar na estação",
+            "Pegar o bonde",
+            "Ir a pé",
+            "Pegar um táxi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Meglio prendere il tram: é melhor pegar o bonde. A piedi significa a pé; lontano e vicino descrevem distância. Attraversi é o imperativo formal de attraversare.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l3-03",
+          "kind": "GAP",
+          "context": "Pergunta a um guarda municipal em Roma",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: attraversa · attraversi · attraversano · attraversate\nPrenda questa strada e ____ il ponte.",
+          "reference": "Prenda questa strada e attraversi il ponte.",
+          "accepted": [
+            "attraversi"
+          ],
+          "explanation": "Prenda é imperativo formal; o segundo verbo acompanha: attraversi. A piedi significa a pé; lontano e vicino descrevem distância. Attraversi é o imperativo formal de attraversare.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l3-04",
+          "kind": "TEXT",
+          "context": "Pergunta a um guarda municipal em Roma",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\n— È lontano il Colosseo? — No, è vicino: a piedi sono dieci minuti. Prenda questa strada e attraversi il ponte.\nQuanto tempo leva a pé?",
+          "reference": "dieci minuti",
+          "accepted": [
+            "dieci minuti"
+          ],
+          "explanation": "A piedi sono dieci minuti. A piedi significa a pé; lontano e vicino descrevem distância. Attraversi é o imperativo formal de attraversare.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l3-05",
+          "kind": "SPEAK",
+          "context": "Pergunta a um guarda municipal em Roma",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nÈ vicino: a piedi sono dieci minuti.",
+          "reference": "È vicino: a piedi sono dieci minuti.",
+          "speakText": "È vicino: a piedi sono dieci minuti.",
+          "accepted": [
+            "È vicino: a piedi sono dieci minuti."
+          ],
+          "explanation": "A piedi indica o meio: caminhando. A piedi significa a pé; lontano e vicino descrevem distância. Attraversi é o imperativo formal de attraversare.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u09:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Cidade e direções",
+        "summary": "Perguntar onde ficam lugares da cidade e entender e dar direções simples com distância, ordinais e imperativo.",
+        "notes": [
+          "All'angolo: a + l' antes de vogal. Ordinais concordam com o substantivo: la seconda strada, il primo incrocio. All'angolo significa na esquina."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u09:it-a1-u09:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u09:it-a1-u09:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "All'angolo: a + l' antes de vogal. Ordinais concordam com o substantivo: la seconda strada, il primo incrocio. All'angolo significa na esquina.",
+            "examples": [
+              [
+                "Il ristorante è all'angolo.",
+                "Bilhete deixado para um hóspede em uma pousada de Assis"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Bilhete deixado para um hóspede em uma pousada de Assis\nPrenda la ____ strada a destra.",
+              "options": [
+                "seconda",
+                "seconde",
+                "secondi",
+                "secondo"
+              ],
+              "answer": "seconda",
+              "feedback": "Prenda la seconda strada a destra.\nStrada é feminino singular: seconda. Ordinais concordam com o substantivo: la seconda strada, il primo incrocio. All'angolo significa na esquina."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2ec9957587aa6c783f2a0e986559a604786c52936d7e854542d919e6e79fbed4"
+      },
+      "items": [
+        {
+          "id": "it-a1-u09-l4-01",
+          "kind": "CHOICE",
+          "context": "Bilhete deixado para um hóspede em uma pousada de Assis",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nPer arrivare al ristorante: esca dall'albergo, prenda la seconda strada a destra e cammini fino alla fontana. Il ristorante è all'angolo.\nOnde fica o restaurante?",
+          "reference": "Na esquina, depois de caminhar até a fonte",
+          "accepted": [
+            "Na esquina, depois de caminhar até a fonte"
+          ],
+          "options": [
+            "Dentro do hotel",
+            "Na esquina, depois de caminhar até a fonte",
+            "Antes da segunda rua",
+            "Na primeira rua à direita"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cammini fino alla fontana… Il ristorante è all'angolo. Ordinais concordam com o substantivo: la seconda strada, il primo incrocio. All'angolo significa na esquina.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l4-02",
+          "kind": "LISTEN",
+          "context": "Bilhete deixado para um hóspede em uma pousada de Assis",
+          "locale": "it-IT",
+          "prompt": "Situação: Bilhete deixado para um hóspede em uma pousada de Assis. Ouça. Qual rua a pessoa deve pegar?",
+          "reference": "Prenda la prima strada a sinistra.",
+          "speakText": "Prenda la prima strada a sinistra.",
+          "accepted": [
+            "A primeira à esquerda"
+          ],
+          "options": [
+            "A segunda à direita",
+            "A segunda à esquerda",
+            "A primeira à direita",
+            "A primeira à esquerda"
+          ],
+          "correctIndex": 3,
+          "explanation": "La prima strada a sinistra. Ordinais concordam com o substantivo: la seconda strada, il primo incrocio. All'angolo significa na esquina.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l4-03",
+          "kind": "GAP",
+          "context": "Bilhete deixado para um hóspede em uma pousada de Assis",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: seconda · seconde · secondi · secondo\nPrenda la ____ strada a destra.",
+          "reference": "Prenda la seconda strada a destra.",
+          "accepted": [
+            "seconda"
+          ],
+          "explanation": "Strada é feminino singular: seconda. Ordinais concordam com o substantivo: la seconda strada, il primo incrocio. All'angolo significa na esquina.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l4-04",
+          "kind": "TEXT",
+          "context": "Bilhete deixado para um hóspede em uma pousada de Assis",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nPer arrivare al ristorante: esca dall'albergo, prenda la seconda strada a destra e cammini fino alla fontana. Il ristorante è all'angolo.\nAté que lugar é preciso caminhar? Copie apenas o substantivo.",
+          "reference": "fontana",
+          "accepted": [
+            "fontana"
+          ],
+          "explanation": "Cammini fino alla fontana. Ordinais concordam com o substantivo: la seconda strada, il primo incrocio. All'angolo significa na esquina.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-l4-05",
+          "kind": "SPEAK",
+          "context": "Bilhete deixado para um hóspede em uma pousada de Assis",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nIl ristorante è all'angolo.",
+          "reference": "Il ristorante è all'angolo.",
+          "speakText": "Il ristorante è all'angolo.",
+          "accepted": [
+            "Il ristorante è all'angolo."
+          ],
+          "explanation": "All'angolo: a + l' antes de vogal. Ordinais concordam com o substantivo: la seconda strada, il primo incrocio. All'angolo significa na esquina.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u09:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A1:it-a1-u09:it-a1-u09:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u09:it-a1-u09:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Imperativo formal para orientar um desconhecido. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a.",
+            "examples": [
+              [
+                "Vada dritto, poi giri a sinistra.",
+                "Turista perguntando o caminho perto da estação de Pádua"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Turista perguntando o caminho perto da estação de Pádua\nVada dritto, poi ____ a sinistra.",
+              "options": [
+                "giri",
+                "gira",
+                "girate",
+                "girano"
+              ],
+              "answer": "giri",
+              "feedback": "Vada dritto, poi giri a sinistra.\nVada é imperativo formal (Lei); o segundo verbo segue a mesma forma: giri. Vada e giri são imperativos formais (Lei); di fronte a significa em frente a."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A1:it-a1-u09:it-a1-u09:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "In piazza: preposição in sem artigo. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo.",
+            "examples": [
+              [
+                "La posta è in piazza Garibaldi.",
+                "Mapa do bairro explicado a uma estudante nova em Bari"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mapa do bairro explicado a uma estudante nova em Bari\nLa posta è ____ piazza Garibaldi.",
+              "options": [
+                "in",
+                "sul",
+                "nel",
+                "nello"
+              ],
+              "answer": "in",
+              "feedback": "La posta è in piazza Garibaldi.\nNeste endereço, usa-se in piazza Garibaldi, sem artigo. Neste endereço, usa-se in piazza Garibaldi, sem artigo; accanto a + artigo situa um lugar próximo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "14d3930e3801666b8bc28eab3f246e071d542a51106b66f2a087b1147aef8556"
+      },
+      "items": [
+        {
+          "id": "it-a1-u09-cp-01",
+          "kind": "CHOICE",
+          "context": "Recado de voz para uma amiga que vem jantar em Módena",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nQuando esci dalla metropolitana, attraversa la piazza e prendi via Emilia. Casa mia è il numero 24, sopra la gelateria. Il portone è verde.\nComo a amiga reconhece o prédio?",
+          "reference": "Fica sobre a sorveteria e tem portão verde",
+          "accepted": [
+            "Fica sobre a sorveteria e tem portão verde"
+          ],
+          "options": [
+            "Fica na praça, número 42",
+            "Tem portão azul",
+            "Fica sobre a sorveteria e tem portão verde",
+            "Fica ao lado do metrô"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sopra la gelateria e il portone è verde. Com tu, o imperativo usa formas como attraversa e prendi; casa mia dispensa o artigo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-cp-02",
+          "kind": "LISTEN",
+          "context": "Recado de voz para uma amiga que vem jantar em Módena",
+          "locale": "it-IT",
+          "prompt": "Situação: Recado de voz para uma amiga que vem jantar em Módena. Ouça. Como é o prédio?",
+          "reference": "Il mio palazzo è quello con il portone rosso.",
+          "speakText": "Il mio palazzo è quello con il portone rosso.",
+          "accepted": [
+            "Tem o portão vermelho"
+          ],
+          "options": [
+            "Tem o portão vermelho",
+            "Fica ao lado de um portão",
+            "É todo vermelho",
+            "Tem o portão verde"
+          ],
+          "correctIndex": 0,
+          "explanation": "Quello con il portone rosso: o do portão vermelho. Com tu, o imperativo usa formas como attraversa e prendi; casa mia dispensa o artigo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-cp-03",
+          "kind": "GAP",
+          "context": "Recado de voz para uma amiga que vem jantar em Módena",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: prende · prendi · prenda · prendete\nQuando esci dalla metro, ____ via Emilia.",
+          "reference": "Quando esci dalla metro, prendi via Emilia.",
+          "accepted": [
+            "prendi"
+          ],
+          "explanation": "Esci mostra o tratamento por tu; o imperativo correspondente é prendi. Com tu, o imperativo usa formas como attraversa e prendi; casa mia dispensa o artigo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-cp-04",
+          "kind": "TEXT",
+          "context": "Recado de voz para uma amiga que vem jantar em Módena",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nQuando esci dalla metropolitana, attraversa la piazza e prendi via Emilia. Casa mia è il numero 24, sopra la gelateria. Il portone è verde.\nQual é o número da casa?",
+          "reference": "24",
+          "accepted": [
+            "24"
+          ],
+          "explanation": "Casa mia è il numero 24. Com tu, o imperativo usa formas como attraversa e prendi; casa mia dispensa o artigo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u09-cp-05",
+          "kind": "SPEAK",
+          "context": "Recado de voz para uma amiga que vem jantar em Módena",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nCasa mia è sopra la gelateria.",
+          "reference": "Casa mia è sopra la gelateria.",
+          "speakText": "Casa mia è sopra la gelateria.",
+          "accepted": [
+            "Casa mia è sopra la gelateria."
+          ],
+          "explanation": "Casa mia dispensa o artigo. Com tu, o imperativo usa formas como attraversa e prendi; casa mia dispensa o artigo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Cidade e direções",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

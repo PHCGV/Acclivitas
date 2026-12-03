@@ -1,0 +1,914 @@
+{
+  "id": "es-a1-04",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A1",
+  "title": "Informar dias e horários",
+  "objective": "Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+  "description": "Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.\nA las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Information exchange; pp. 78–79; faixa A1; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A1; 5. Funciones; 1. Dar y pedir información; expressão do tempo"
+    }
+  ],
+  "application": {
+    "prompt": "Deixe um recado curto com o dia e o horário de um encontro. Use el para o dia e a las para a hora.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Hola, Ana. Nos vemos el jueves a las cinco en el parque.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a1-04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Informar dias e horários",
+        "summary": "Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-04:es-a1-04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-04:es-a1-04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "La cena es el lunes.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: miércoles.\nSituação: Trabalho e colaboração\nLa reunión es ____ miércoles.",
+              "options": [
+                "el",
+                "es"
+              ],
+              "answer": "el",
+              "feedback": "La reunión es el miércoles.\nA las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "016d9a89e19ec521bf600a9db0e5677ace09468421830dfdb31198b5ca62c3e1"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nLa cena es el lunes.\nEm qual dia acontece o jantar?",
+          "reference": "lunes",
+          "accepted": [
+            "lunes"
+          ],
+          "options": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-04:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La clase empieza el martes.",
+          "speakText": "La clase empieza el martes.",
+          "accepted": [
+            "Informar quando acontece uma atividade."
+          ],
+          "options": [
+            "Informar um endereço.",
+            "Informar quando acontece uma atividade.",
+            "Descrever a cor de um objeto.",
+            "Manifestar uma preferência alimentar."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-04:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: miércoles. Banco: es · el\nLa reunión es ____ miércoles.",
+          "reference": "La reunión es el miércoles.",
+          "accepted": [
+            "el"
+          ],
+          "id": "course:es-a1-04:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl tren sale el jueves por la mañana.\nEm qual dia sai o trem?",
+          "reference": "jueves",
+          "accepted": [
+            "jueves"
+          ],
+          "id": "course:es-a1-04:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nLa cena es el lunes.",
+          "reference": "La cena es el lunes.",
+          "speakText": "La cena es el lunes.",
+          "accepted": [
+            "La cena es el lunes."
+          ],
+          "id": "course:es-a1-04:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Informar dias e horários",
+        "summary": "Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-04:es-a1-04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-04:es-a1-04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "La clase empieza el martes.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: jueves.\nSituação: Viagem e serviços\nEl tren sale ____ jueves por la mañana.",
+              "options": [
+                "el",
+                "es"
+              ],
+              "answer": "el",
+              "feedback": "El tren sale el jueves por la mañana.\nA las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a34a3db3ef710fed905f17acc735886882c0bbc4c45378b8c2f1d418fac299a3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nLa clase empieza el martes.\nEm qual dia começa a aula?",
+          "reference": "martes",
+          "accepted": [
+            "martes"
+          ],
+          "options": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-04:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La reunión es el miércoles.",
+          "speakText": "La reunión es el miércoles.",
+          "accepted": [
+            "Informar quando acontece uma atividade."
+          ],
+          "options": [
+            "Informar um endereço.",
+            "Descrever a cor de um objeto.",
+            "Informar quando acontece uma atividade.",
+            "Manifestar uma preferência alimentar."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-04:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: jueves. Banco: es · el\nEl tren sale ____ jueves por la mañana.",
+          "reference": "El tren sale el jueves por la mañana.",
+          "accepted": [
+            "el"
+          ],
+          "id": "course:es-a1-04:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa cena es el lunes.\nEm qual dia acontece o jantar?",
+          "reference": "lunes",
+          "accepted": [
+            "lunes"
+          ],
+          "id": "course:es-a1-04:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nLa clase empieza el martes.",
+          "reference": "La clase empieza el martes.",
+          "speakText": "La clase empieza el martes.",
+          "accepted": [
+            "La clase empieza el martes."
+          ],
+          "id": "course:es-a1-04:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Informar dias e horários",
+        "summary": "Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-04:es-a1-04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-04:es-a1-04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "La reunión es el miércoles.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: lunes.\nSituação: Conversa e convivência\nLa cena ____ el lunes.",
+              "options": [
+                "es",
+                "el"
+              ],
+              "answer": "es",
+              "feedback": "La cena es el lunes.\nA las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a17d7ae41e3a4aab021cdaf574a745b009110ee21df540347695438b9221db76"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nLa reunión es el miércoles.\nQual é o dia da reunião?",
+          "reference": "miércoles",
+          "accepted": [
+            "miércoles"
+          ],
+          "options": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-04:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El tren sale el jueves por la mañana.",
+          "speakText": "El tren sale el jueves por la mañana.",
+          "accepted": [
+            "Informar quando acontece uma atividade."
+          ],
+          "options": [
+            "Informar um endereço.",
+            "Descrever a cor de um objeto.",
+            "Manifestar uma preferência alimentar.",
+            "Informar quando acontece uma atividade."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-04:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: lunes. Banco: es · el\nLa cena ____ el lunes.",
+          "reference": "La cena es el lunes.",
+          "accepted": [
+            "es"
+          ],
+          "id": "course:es-a1-04:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa clase empieza el martes.\nEm qual dia começa a aula?",
+          "reference": "martes",
+          "accepted": [
+            "martes"
+          ],
+          "id": "course:es-a1-04:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nLa reunión es el miércoles.",
+          "reference": "La reunión es el miércoles.",
+          "speakText": "La reunión es el miércoles.",
+          "accepted": [
+            "La reunión es el miércoles."
+          ],
+          "id": "course:es-a1-04:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Informar dias e horários",
+        "summary": "Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-04:es-a1-04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-04:es-a1-04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "El tren sale el jueves por la mañana.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: martes.\nSituação: Estudo e cultura\nLa clase empieza ____ martes.",
+              "options": [
+                "el",
+                "es"
+              ],
+              "answer": "el",
+              "feedback": "La clase empieza el martes.\nA las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "44310ed6a6687d7835285773148703cac0b4f55d99b50d43570c16b9e73b48a9"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEl tren sale el jueves por la mañana.\nEm qual dia sai o trem?",
+          "reference": "jueves",
+          "accepted": [
+            "jueves"
+          ],
+          "options": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-04:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La cena es el lunes.",
+          "speakText": "La cena es el lunes.",
+          "accepted": [
+            "Informar quando acontece uma atividade."
+          ],
+          "options": [
+            "Informar quando acontece uma atividade.",
+            "Informar um endereço.",
+            "Descrever a cor de um objeto.",
+            "Manifestar uma preferência alimentar."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-04:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: martes. Banco: es · el\nLa clase empieza ____ martes.",
+          "reference": "La clase empieza el martes.",
+          "accepted": [
+            "el"
+          ],
+          "id": "course:es-a1-04:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa reunión es el miércoles.\nQual é o dia da reunião?",
+          "reference": "miércoles",
+          "accepted": [
+            "miércoles"
+          ],
+          "id": "course:es-a1-04:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEl tren sale el jueves por la mañana.",
+          "reference": "El tren sale el jueves por la mañana.",
+          "speakText": "El tren sale el jueves por la mañana.",
+          "accepted": [
+            "El tren sale el jueves por la mañana."
+          ],
+          "id": "course:es-a1-04:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A1:es-a1-04:es-a1-04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "8fe3a0c5e5abb54e89bcc54ea771af007d4d3c01a669eb778a435136180dad08"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nNos vemos el viernes a las seis.\nQual é o dia do encontro?",
+          "reference": "viernes",
+          "accepted": [
+            "viernes"
+          ],
+          "options": [
+            "viernes",
+            "lunes",
+            "martes",
+            "miércoles"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-04:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Nos vemos el viernes a las seis.",
+          "speakText": "Nos vemos el viernes a las seis.",
+          "accepted": [
+            "Informar quando acontece uma atividade."
+          ],
+          "options": [
+            "Informar um endereço.",
+            "Informar quando acontece uma atividade.",
+            "Descrever a cor de um objeto.",
+            "Manifestar uma preferência alimentar."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-04:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: viernes. Banco: es · el\nNos vemos ____ viernes a las seis.",
+          "reference": "Nos vemos el viernes a las seis.",
+          "accepted": [
+            "el"
+          ],
+          "id": "course:es-a1-04:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nNos vemos el viernes a las seis.\nQual é o dia do encontro?",
+          "reference": "viernes",
+          "accepted": [
+            "viernes"
+          ],
+          "id": "course:es-a1-04:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "A las acompanha um horário: a las nueve. El lunes indica um dia. Por la mañana indica parte do dia. Números e datas não são intercambiáveis.\nObjetivo: Informar dias e horários com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nNos vemos el viernes a las seis.",
+          "reference": "Nos vemos el viernes a las seis.",
+          "speakText": "Nos vemos el viernes a las seis.",
+          "accepted": [
+            "Nos vemos el viernes a las seis."
+          ],
+          "id": "course:es-a1-04:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Informar dias e horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

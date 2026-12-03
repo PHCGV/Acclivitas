@@ -1,0 +1,19 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+*.p12
+*.cer
+*.mobileprovision
+hs_err_pid*.log
+core.*
+
+# Apple / Xcode local state and private signing
+iosApp/DerivedData/
+iosApp/**/xcuserdata/
+iosApp/**/*.xcuserstate
+iosApp/Configuration/Signing.local.xcconfig

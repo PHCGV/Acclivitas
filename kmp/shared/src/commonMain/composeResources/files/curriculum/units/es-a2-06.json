@@ -1,0 +1,922 @@
+{
+  "id": "es-a2-06",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Confirmar uma compra ou serviço",
+  "objective": "Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+  "description": "Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.\nQuisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Obtaining goods and services; pp. 77–78; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 1. Dar y pedir información; transações cotidianas"
+    }
+  ],
+  "application": {
+    "prompt": "Solicite um serviço e confirme dois detalhes: quantidade, data, horário ou item. Use uma forma de cortesia.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Buenas tardes. Quisiera reservar una mesa para cuatro personas el domingo a las dos. ¿Puede confirmar el número de personas y la hora, por favor?",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-06:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Confirmar uma compra ou serviço",
+        "summary": "Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-06:es-a2-06:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-06:es-a2-06:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Quisiera reservar una mesa para tres personas; somos tres.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: cuatro.\nSituação: Trabalho e colaboração\nNecesitamos ____ copias del documento; somos cuatro.",
+              "options": [
+                "cuatro",
+                "tres",
+                "dos",
+                "una"
+              ],
+              "answer": "cuatro",
+              "feedback": "Necesitamos cuatro copias del documento; somos cuatro.\nQuisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d452a7ed2cfbe2967d38b400560f17ea9df869381bc32c8122a853dbf656dff2"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nQuisiera reservar una mesa para tres personas; somos tres.\nPara quantas pessoas é a reserva?",
+          "reference": "tres",
+          "accepted": [
+            "tres"
+          ],
+          "options": [
+            "tres",
+            "dos",
+            "cuatro",
+            "una"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-06:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Quisiera dos entradas para la lectura; vamos dos personas.",
+          "speakText": "Quisiera dos entradas para la lectura; vamos dos personas.",
+          "accepted": [
+            "Solicitar um serviço e confirmar seus detalhes."
+          ],
+          "options": [
+            "Descrever um hábito antigo.",
+            "Solicitar um serviço e confirmar seus detalhes.",
+            "Discordar de uma interpretação.",
+            "Pedir a palavra em um debate."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-06:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: cuatro. Banco: tres · dos · cuatro · una · cinco\nNecesitamos ____ copias del documento; somos cuatro.",
+          "reference": "Necesitamos cuatro copias del documento; somos cuatro.",
+          "accepted": [
+            "cuatro"
+          ],
+          "id": "course:es-a2-06:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nMe gustaría una habitación para una persona; viajo solo.\nPara quantas pessoas é o quarto?",
+          "reference": "una",
+          "accepted": [
+            "una"
+          ],
+          "id": "course:es-a2-06:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nQuisiera reservar una mesa para tres personas; somos tres.",
+          "reference": "Quisiera reservar una mesa para tres personas; somos tres.",
+          "speakText": "Quisiera reservar una mesa para tres personas; somos tres.",
+          "accepted": [
+            "Quisiera reservar una mesa para tres personas; somos tres."
+          ],
+          "id": "course:es-a2-06:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-06:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Confirmar uma compra ou serviço",
+        "summary": "Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-06:es-a2-06:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-06:es-a2-06:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Quisiera dos entradas para la lectura; vamos dos personas.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: una.\nSituação: Viagem e serviços\nMe gustaría una habitación para ____ persona; viajo solo.",
+              "options": [
+                "una",
+                "tres",
+                "dos",
+                "cuatro"
+              ],
+              "answer": "una",
+              "feedback": "Me gustaría una habitación para una persona; viajo solo.\nQuisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "48a57ffe7cf7de87e501b1eeff9898cf2bc551e4d8ed1dd06cb050be2e9e408e"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nQuisiera dos entradas para la lectura; vamos dos personas.\nQuantas entradas são solicitadas?",
+          "reference": "dos",
+          "accepted": [
+            "dos"
+          ],
+          "options": [
+            "tres",
+            "dos",
+            "cuatro",
+            "una"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-06:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Necesitamos cuatro copias del documento; somos cuatro.",
+          "speakText": "Necesitamos cuatro copias del documento; somos cuatro.",
+          "accepted": [
+            "Solicitar um serviço e confirmar seus detalhes."
+          ],
+          "options": [
+            "Descrever um hábito antigo.",
+            "Discordar de uma interpretação.",
+            "Solicitar um serviço e confirmar seus detalhes.",
+            "Pedir a palavra em um debate."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-06:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: una. Banco: tres · dos · cuatro · una · cinco\nMe gustaría una habitación para ____ persona; viajo solo.",
+          "reference": "Me gustaría una habitación para una persona; viajo solo.",
+          "accepted": [
+            "una"
+          ],
+          "id": "course:es-a2-06:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nQuisiera reservar una mesa para tres personas; somos tres.\nPara quantas pessoas é a reserva?",
+          "reference": "tres",
+          "accepted": [
+            "tres"
+          ],
+          "id": "course:es-a2-06:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nQuisiera dos entradas para la lectura; vamos dos personas.",
+          "reference": "Quisiera dos entradas para la lectura; vamos dos personas.",
+          "speakText": "Quisiera dos entradas para la lectura; vamos dos personas.",
+          "accepted": [
+            "Quisiera dos entradas para la lectura; vamos dos personas."
+          ],
+          "id": "course:es-a2-06:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-06:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Confirmar uma compra ou serviço",
+        "summary": "Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-06:es-a2-06:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-06:es-a2-06:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Necesitamos cuatro copias del documento; somos cuatro.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: tres.\nSituação: Conversa e convivência\nQuisiera reservar una mesa para ____ personas; somos tres.",
+              "options": [
+                "tres",
+                "dos",
+                "cuatro",
+                "una"
+              ],
+              "answer": "tres",
+              "feedback": "Quisiera reservar una mesa para tres personas; somos tres.\nQuisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c2e7da8971d32f2d9118d0eef1f8a59bcc1b5afd1eb91612a05280abdf52f56f"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nNecesitamos cuatro copias del documento; somos cuatro.\nQuantas cópias o grupo precisa?",
+          "reference": "cuatro",
+          "accepted": [
+            "cuatro"
+          ],
+          "options": [
+            "tres",
+            "dos",
+            "cuatro",
+            "una"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-06:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Me gustaría una habitación para una persona; viajo solo.",
+          "speakText": "Me gustaría una habitación para una persona; viajo solo.",
+          "accepted": [
+            "Solicitar um serviço e confirmar seus detalhes."
+          ],
+          "options": [
+            "Descrever um hábito antigo.",
+            "Discordar de uma interpretação.",
+            "Pedir a palavra em um debate.",
+            "Solicitar um serviço e confirmar seus detalhes."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-06:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: tres. Banco: tres · dos · cuatro · una · cinco\nQuisiera reservar una mesa para ____ personas; somos tres.",
+          "reference": "Quisiera reservar una mesa para tres personas; somos tres.",
+          "accepted": [
+            "tres"
+          ],
+          "id": "course:es-a2-06:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nQuisiera dos entradas para la lectura; vamos dos personas.\nQuantas entradas são solicitadas?",
+          "reference": "dos",
+          "accepted": [
+            "dos"
+          ],
+          "id": "course:es-a2-06:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nNecesitamos cuatro copias del documento; somos cuatro.",
+          "reference": "Necesitamos cuatro copias del documento; somos cuatro.",
+          "speakText": "Necesitamos cuatro copias del documento; somos cuatro.",
+          "accepted": [
+            "Necesitamos cuatro copias del documento; somos cuatro."
+          ],
+          "id": "course:es-a2-06:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-06:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Confirmar uma compra ou serviço",
+        "summary": "Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-06:es-a2-06:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-06:es-a2-06:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Me gustaría una habitación para una persona; viajo solo.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: dos.\nSituação: Estudo e cultura\nQuisiera ____ entradas para la lectura; vamos dos personas.",
+              "options": [
+                "dos",
+                "tres",
+                "cuatro",
+                "una"
+              ],
+              "answer": "dos",
+              "feedback": "Quisiera dos entradas para la lectura; vamos dos personas.\nQuisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "12cb9ca9f8de4b2c33c9e4bf9fa23df936232a3cfa604ddbe79cd9d793f62399"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nMe gustaría una habitación para una persona; viajo solo.\nPara quantas pessoas é o quarto?",
+          "reference": "una",
+          "accepted": [
+            "una"
+          ],
+          "options": [
+            "tres",
+            "dos",
+            "cuatro",
+            "una"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-06:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Quisiera reservar una mesa para tres personas; somos tres.",
+          "speakText": "Quisiera reservar una mesa para tres personas; somos tres.",
+          "accepted": [
+            "Solicitar um serviço e confirmar seus detalhes."
+          ],
+          "options": [
+            "Solicitar um serviço e confirmar seus detalhes.",
+            "Descrever um hábito antigo.",
+            "Discordar de uma interpretação.",
+            "Pedir a palavra em um debate."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-06:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: dos. Banco: tres · dos · cuatro · una · cinco\nQuisiera ____ entradas para la lectura; vamos dos personas.",
+          "reference": "Quisiera dos entradas para la lectura; vamos dos personas.",
+          "accepted": [
+            "dos"
+          ],
+          "id": "course:es-a2-06:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nNecesitamos cuatro copias del documento; somos cuatro.\nQuantas cópias o grupo precisa?",
+          "reference": "cuatro",
+          "accepted": [
+            "cuatro"
+          ],
+          "id": "course:es-a2-06:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nMe gustaría una habitación para una persona; viajo solo.",
+          "reference": "Me gustaría una habitación para una persona; viajo solo.",
+          "speakText": "Me gustaría una habitación para una persona; viajo solo.",
+          "accepted": [
+            "Me gustaría una habitación para una persona; viajo solo."
+          ],
+          "id": "course:es-a2-06:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-06:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-06:es-a2-06:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "5ac00c2b8cc9a97bcd5a17cf6e8d3008b1317c86ca737e2f424dc72694d4cf93"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nNecesitamos cinco sillas para los cinco participantes.\nQuantas cadeiras são necessárias?",
+          "reference": "cinco",
+          "accepted": [
+            "cinco"
+          ],
+          "options": [
+            "cinco",
+            "tres",
+            "dos",
+            "cuatro"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-06:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Necesitamos cinco sillas para los cinco participantes.",
+          "speakText": "Necesitamos cinco sillas para los cinco participantes.",
+          "accepted": [
+            "Solicitar um serviço e confirmar seus detalhes."
+          ],
+          "options": [
+            "Descrever um hábito antigo.",
+            "Solicitar um serviço e confirmar seus detalhes.",
+            "Discordar de uma interpretação.",
+            "Pedir a palavra em um debate."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-06:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: cinco. Banco: tres · dos · cuatro · una · cinco\nNecesitamos ____ sillas para los cinco participantes.",
+          "reference": "Necesitamos cinco sillas para los cinco participantes.",
+          "accepted": [
+            "cinco"
+          ],
+          "id": "course:es-a2-06:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nNecesitamos cinco sillas para los cinco participantes.\nQuantas cadeiras são necessárias?",
+          "reference": "cinco",
+          "accepted": [
+            "cinco"
+          ],
+          "id": "course:es-a2-06:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Quisiera e me gustaría são formas cordiais de pedido. A confirmação deve manter quantidade, data ou item solicitado. Billete e boleto variam regionalmente.\nObjetivo: Confirmar uma compra ou serviço em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nNecesitamos cinco sillas para los cinco participantes.",
+          "reference": "Necesitamos cinco sillas para los cinco participantes.",
+          "speakText": "Necesitamos cinco sillas para los cinco participantes.",
+          "accepted": [
+            "Necesitamos cinco sillas para los cinco participantes."
+          ],
+          "id": "course:es-a2-06:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Confirmar uma compra ou serviço",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,918 @@
+{
+  "id": "es-a2-07",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Indicar um problema concreto",
+  "objective": "Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+  "description": "Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.\nNo funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Obtaining goods and services; pp. 77–78; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 4. Influir en el interlocutor; pedir ajuda diante de um problema"
+    }
+  ],
+  "application": {
+    "prompt": "Escreva uma mensagem curta informando um problema em um objeto ou serviço e peça ajuda. Não precisa propor uma solução técnica.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Hola. El ventilador de mi habitación no funciona y hace mucho calor. ¿Puede ayudarme, por favor? Estoy en la habitación doce.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-07:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Indicar um problema concreto",
+        "summary": "Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-07:es-a2-07:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-07:es-a2-07:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "La lámpara no funciona; no hay luz en la sala.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Trabalho e colaboração”?",
+              "options": [
+                "La impresora no funciona; el papel no sale.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "La impresora no funciona; el papel no sale.",
+              "feedback": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "cbd85c661f6847e5ce9d15e2f176f747c01a4fdc06f5da3c0316f6dd20854a39"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nLa lámpara no funciona; no hay luz en la sala.\nQual objeto apresenta falha?",
+          "reference": "la lámpara",
+          "accepted": [
+            "la lámpara"
+          ],
+          "options": [
+            "la lámpara",
+            "el ordenador",
+            "la impresora",
+            "la ducha"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-07:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El ordenador no funciona; no puedo abrir el texto.",
+          "speakText": "El ordenador no funciona; no puedo abrir el texto.",
+          "accepted": [
+            "Informar um problema para obter ajuda."
+          ],
+          "options": [
+            "Manifestar entusiasmo por um convite.",
+            "Informar um problema para obter ajuda.",
+            "Narrar uma conquista.",
+            "Dar uma opinião sobre uma obra cultural."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-07:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: la impresora. Banco: funciona\nLa impresora no ____; el papel no sale.",
+          "reference": "La impresora no funciona; el papel no sale.",
+          "accepted": [
+            "funciona"
+          ],
+          "id": "course:es-a2-07:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa ducha no funciona; no sale agua.\nO que não funciona na hospedagem?",
+          "reference": "la ducha",
+          "accepted": [
+            "la ducha"
+          ],
+          "id": "course:es-a2-07:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nLa lámpara no funciona; no hay luz en la sala.",
+          "reference": "La lámpara no funciona; no hay luz en la sala.",
+          "speakText": "La lámpara no funciona; no hay luz en la sala.",
+          "accepted": [
+            "La lámpara no funciona; no hay luz en la sala."
+          ],
+          "id": "course:es-a2-07:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-07:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Indicar um problema concreto",
+        "summary": "Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-07:es-a2-07:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-07:es-a2-07:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "El ordenador no funciona; no puedo abrir el texto.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Viagem e serviços”?",
+              "options": [
+                "La ducha no funciona; no sale agua.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "La ducha no funciona; no sale agua.",
+              "feedback": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b3aebd28c6fb6fe5270cc5cb1aafe6046c737a41128f2ddeea0f8998f445c7e8"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEl ordenador no funciona; no puedo abrir el texto.\nQual equipamento apresenta falha?",
+          "reference": "el ordenador",
+          "accepted": [
+            "el ordenador"
+          ],
+          "options": [
+            "la lámpara",
+            "el ordenador",
+            "la impresora",
+            "la ducha"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-07:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La impresora no funciona; el papel no sale.",
+          "speakText": "La impresora no funciona; el papel no sale.",
+          "accepted": [
+            "Informar um problema para obter ajuda."
+          ],
+          "options": [
+            "Manifestar entusiasmo por um convite.",
+            "Narrar uma conquista.",
+            "Informar um problema para obter ajuda.",
+            "Dar uma opinião sobre uma obra cultural."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-07:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: la ducha. Banco: funciona\nLa ducha no ____; no sale agua.",
+          "reference": "La ducha no funciona; no sale agua.",
+          "accepted": [
+            "funciona"
+          ],
+          "id": "course:es-a2-07:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa lámpara no funciona; no hay luz en la sala.\nQual objeto apresenta falha?",
+          "reference": "la lámpara",
+          "accepted": [
+            "la lámpara"
+          ],
+          "id": "course:es-a2-07:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEl ordenador no funciona; no puedo abrir el texto.",
+          "reference": "El ordenador no funciona; no puedo abrir el texto.",
+          "speakText": "El ordenador no funciona; no puedo abrir el texto.",
+          "accepted": [
+            "El ordenador no funciona; no puedo abrir el texto."
+          ],
+          "id": "course:es-a2-07:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-07:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Indicar um problema concreto",
+        "summary": "Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-07:es-a2-07:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-07:es-a2-07:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "La impresora no funciona; el papel no sale.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Conversa e convivência”?",
+              "options": [
+                "La lámpara no funciona; no hay luz en la sala.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "La lámpara no funciona; no hay luz en la sala.",
+              "feedback": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "88b7bb57adb8107606c8ddc28fd59de0ed9c2602ba5f04e1ab6a70f3afa40b00"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nLa impresora no funciona; el papel no sale.\nQual equipamento precisa de ajuda?",
+          "reference": "la impresora",
+          "accepted": [
+            "la impresora"
+          ],
+          "options": [
+            "la lámpara",
+            "el ordenador",
+            "la impresora",
+            "la ducha"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-07:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La ducha no funciona; no sale agua.",
+          "speakText": "La ducha no funciona; no sale agua.",
+          "accepted": [
+            "Informar um problema para obter ajuda."
+          ],
+          "options": [
+            "Manifestar entusiasmo por um convite.",
+            "Narrar uma conquista.",
+            "Dar uma opinião sobre uma obra cultural.",
+            "Informar um problema para obter ajuda."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-07:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: la lámpara. Banco: funciona\nLa lámpara no ____; no hay luz en la sala.",
+          "reference": "La lámpara no funciona; no hay luz en la sala.",
+          "accepted": [
+            "funciona"
+          ],
+          "id": "course:es-a2-07:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl ordenador no funciona; no puedo abrir el texto.\nQual equipamento apresenta falha?",
+          "reference": "el ordenador",
+          "accepted": [
+            "el ordenador"
+          ],
+          "id": "course:es-a2-07:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nLa impresora no funciona; el papel no sale.",
+          "reference": "La impresora no funciona; el papel no sale.",
+          "speakText": "La impresora no funciona; el papel no sale.",
+          "accepted": [
+            "La impresora no funciona; el papel no sale."
+          ],
+          "id": "course:es-a2-07:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-07:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Indicar um problema concreto",
+        "summary": "Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-07:es-a2-07:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-07:es-a2-07:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "La ducha no funciona; no sale agua.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Estudo e cultura”?",
+              "options": [
+                "El ordenador no funciona; no puedo abrir el texto.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "El ordenador no funciona; no puedo abrir el texto.",
+              "feedback": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4e4824e200d4f1acabd0b14b511a61cf381c4e2b68e7706c550dd6c74f7553e1"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nLa ducha no funciona; no sale agua.\nO que não funciona na hospedagem?",
+          "reference": "la ducha",
+          "accepted": [
+            "la ducha"
+          ],
+          "options": [
+            "la lámpara",
+            "el ordenador",
+            "la impresora",
+            "la ducha"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-07:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La lámpara no funciona; no hay luz en la sala.",
+          "speakText": "La lámpara no funciona; no hay luz en la sala.",
+          "accepted": [
+            "Informar um problema para obter ajuda."
+          ],
+          "options": [
+            "Informar um problema para obter ajuda.",
+            "Manifestar entusiasmo por um convite.",
+            "Narrar uma conquista.",
+            "Dar uma opinião sobre uma obra cultural."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-07:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el ordenador. Banco: funciona\nEl ordenador no ____; no puedo abrir el texto.",
+          "reference": "El ordenador no funciona; no puedo abrir el texto.",
+          "accepted": [
+            "funciona"
+          ],
+          "id": "course:es-a2-07:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa impresora no funciona; el papel no sale.\nQual equipamento precisa de ajuda?",
+          "reference": "la impresora",
+          "accepted": [
+            "la impresora"
+          ],
+          "id": "course:es-a2-07:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nLa ducha no funciona; no sale agua.",
+          "reference": "La ducha no funciona; no sale agua.",
+          "speakText": "La ducha no funciona; no sale agua.",
+          "accepted": [
+            "La ducha no funciona; no sale agua."
+          ],
+          "id": "course:es-a2-07:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-07:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-07:es-a2-07:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "ab224d1b2ee4a579e43dcc18c06aa574d78480c5a13cc3790bd76da250beaa3d"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEl proyector no funciona; no vemos la imagen.\nQual equipamento não mostra a imagem?",
+          "reference": "el proyector",
+          "accepted": [
+            "el proyector"
+          ],
+          "options": [
+            "el proyector",
+            "la lámpara",
+            "el ordenador",
+            "la impresora"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-07:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El proyector no funciona; no vemos la imagen.",
+          "speakText": "El proyector no funciona; no vemos la imagen.",
+          "accepted": [
+            "Informar um problema para obter ajuda."
+          ],
+          "options": [
+            "Manifestar entusiasmo por um convite.",
+            "Informar um problema para obter ajuda.",
+            "Narrar uma conquista.",
+            "Dar uma opinião sobre uma obra cultural."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-07:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el proyector. Banco: funciona\nEl proyector no ____; no vemos la imagen.",
+          "reference": "El proyector no funciona; no vemos la imagen.",
+          "accepted": [
+            "funciona"
+          ],
+          "id": "course:es-a2-07:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl proyector no funciona; no vemos la imagen.\nQual equipamento não mostra a imagem?",
+          "reference": "el proyector",
+          "accepted": [
+            "el proyector"
+          ],
+          "id": "course:es-a2-07:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "No funciona indica uma falha. Está roto/rota descreve algo quebrado. Indicar o problema não exige negociar indenização ou sustentar uma reclamação complexa.\nObjetivo: Indicar um problema concreto em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEl proyector no funciona; no vemos la imagen.",
+          "reference": "El proyector no funciona; no vemos la imagen.",
+          "speakText": "El proyector no funciona; no vemos la imagen.",
+          "accepted": [
+            "El proyector no funciona; no vemos la imagen."
+          ],
+          "id": "course:es-a2-07:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Indicar um problema concreto",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

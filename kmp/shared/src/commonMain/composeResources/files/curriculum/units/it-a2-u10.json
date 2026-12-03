@@ -1,0 +1,1021 @@
+{
+  "id": "it-a2-u10",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A2",
+  "title": "Serviços do cotidiano",
+  "objective": "Resolver tarefas simples em correios, banco, cabeleireiro, alfaiataria e repartição pública, com pedidos corteses e pronomes.",
+  "description": "Resolver tarefas simples em correios, banco, cabeleireiro, alfaiataria e repartição pública, com pedidos corteses e pronomes.\nVorrei + infinitivo faz pedidos corteses. Servire concorda com o que é necessário: serve un documento, servono due foto. No presente do indicativo, pronomes diretos lo, la, li, le vêm antes do verbo conjugado; com mi diante deles: me lo, me li. O si impessoal (si paga, si prende) descreve procedimentos sem indicar uma pessoa específica.\nAplicação aberta (reflexão, sem correção automática): Anote em italiano os passos de um serviço que você usou recentemente.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a2-u10"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a2-u10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços do cotidiano",
+        "summary": "Resolver tarefas simples em correios, banco, cabeleireiro, alfaiataria e repartição pública, com pedidos corteses e pronomes.",
+        "notes": [
+          "Vorrei + infinitivo é a forma cortês de pedir um serviço. Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?"
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u10:it-a2-u10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u10:it-a2-u10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Vorrei + infinitivo é a forma cortês de pedir um serviço. Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?",
+            "examples": [
+              [
+                "Vorrei spedire questo pacco in Brasile.",
+                "Guichê dos correios em Ferrara"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Guichê dos correios em Ferrara\nIl pacco è pronto: ____ spedisco oggi in Brasile.",
+              "options": [
+                "lo",
+                "le",
+                "la",
+                "ne"
+              ],
+              "answer": "lo",
+              "feedback": "Il pacco è pronto: lo spedisco oggi in Brasile.\nPacco é masculino singular: o pronome direto é lo, antes do verbo. Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?"
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b1c60474c16c1990cc21d62240c274b1befc7eaeb1e2d5f6fdc1ff54c1908599"
+      },
+      "items": [
+        {
+          "id": "it-a2-u10-l1-01",
+          "kind": "CHOICE",
+          "context": "Guichê dos correios em Ferrara",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nVorrei spedire questo pacco in Brasile. Quanto costa la spedizione prioritaria? E quanto ci mette ad arrivare a San Paolo?\nO que a pessoa quer saber além do preço?",
+          "reference": "Quanto tempo o pacote leva para chegar",
+          "accepted": [
+            "Quanto tempo o pacote leva para chegar"
+          ],
+          "options": [
+            "Onde comprar uma caixa",
+            "Se pode pagar com cartão",
+            "Qual é o horário dos correios",
+            "Quanto tempo o pacote leva para chegar"
+          ],
+          "correctIndex": 3,
+          "explanation": "Quanto ci mette ad arrivare?: quanto tempo leva para chegar. Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l1-02",
+          "kind": "LISTEN",
+          "context": "Guichê dos correios em Ferrara",
+          "locale": "it-IT",
+          "prompt": "Situação: Guichê dos correios em Ferrara. Ouça. Em quanto tempo o pacote chega?",
+          "reference": "Il pacco arriva in cinque o sei giorni lavorativi.",
+          "speakText": "Il pacco arriva in cinque o sei giorni lavorativi.",
+          "accepted": [
+            "Em cinco ou seis dias úteis"
+          ],
+          "options": [
+            "Em cinco semanas",
+            "Em quinze dias",
+            "Em cinco ou seis dias úteis",
+            "Em um dia útil"
+          ],
+          "correctIndex": 2,
+          "explanation": "Cinque o sei giorni lavorativi: cinco ou seis dias úteis. Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l1-03",
+          "kind": "GAP",
+          "context": "Guichê dos correios em Ferrara",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: le · la · lo · ne\nIl pacco è pronto: ____ spedisco oggi in Brasile.",
+          "reference": "Il pacco è pronto: lo spedisco oggi in Brasile.",
+          "accepted": [
+            "lo"
+          ],
+          "explanation": "Pacco é masculino singular: o pronome direto é lo, antes do verbo. Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l1-04",
+          "kind": "TEXT",
+          "context": "Guichê dos correios em Ferrara",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nVorrei spedire questo pacco in Brasile. Quanto costa la spedizione prioritaria? E quanto ci mette ad arrivare a San Paolo?\nQue tipo de envio a pessoa pergunta? Copie a expressão iniciada por la spedizione.",
+          "reference": "la spedizione prioritaria",
+          "accepted": [
+            "la spedizione prioritaria"
+          ],
+          "explanation": "Quanto costa la spedizione prioritaria? Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l1-05",
+          "kind": "SPEAK",
+          "context": "Guichê dos correios em Ferrara",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nVorrei spedire questo pacco in Brasile.",
+          "reference": "Vorrei spedire questo pacco in Brasile.",
+          "speakText": "Vorrei spedire questo pacco in Brasile.",
+          "accepted": [
+            "Vorrei spedire questo pacco in Brasile."
+          ],
+          "explanation": "Vorrei + infinitivo é a forma cortês de pedir um serviço. Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços do cotidiano",
+        "summary": "Resolver tarefas simples em correios, banco, cabeleireiro, alfaiataria e repartição pública, com pedidos corteses e pronomes.",
+        "notes": [
+          "Serve concorda com codice fiscale, singular. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u10:it-a2-u10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u10:it-a2-u10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Serve concorda com codice fiscale, singular. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti.",
+            "examples": [
+              [
+                "Per aprire un conto serve il codice fiscale.",
+                "Agência bancária em Bréscia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agência bancária em Bréscia\nPer aprire un conto ____ tre documenti diversi.",
+              "options": [
+                "servono",
+                "servi",
+                "serve",
+                "serva"
+              ],
+              "answer": "servono",
+              "feedback": "Per aprire un conto servono tre documenti diversi.\nO sujeito tre documenti é plural, então o verbo vai para o plural: servono. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "05189d88140b4bce5ee18fcdd9566fad9007494b8ccd8a929acfc49e36f2e2d7"
+      },
+      "items": [
+        {
+          "id": "it-a2-u10-l2-01",
+          "kind": "CHOICE",
+          "context": "Agência bancária em Bréscia",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nPer aprire un conto servono un documento d'identità, il codice fiscale e un indirizzo in Italia. Se preferisce, può fissare un appuntamento online.\nO que NÃO aparece na lista de requisitos?",
+          "reference": "Um comprovante de salário",
+          "accepted": [
+            "Um comprovante de salário"
+          ],
+          "options": [
+            "Um documento de identidade",
+            "O codice fiscale",
+            "Um endereço na Itália",
+            "Um comprovante de salário"
+          ],
+          "correctIndex": 3,
+          "explanation": "A lista cita documento, codice fiscale e endereço; salário não é mencionado. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l2-02",
+          "kind": "LISTEN",
+          "context": "Agência bancária em Bréscia",
+          "locale": "it-IT",
+          "prompt": "Situação: Agência bancária em Bréscia. Ouça. O que é necessário para a transferência?",
+          "reference": "Per il bonifico serve il codice IBAN.",
+          "speakText": "Per il bonifico serve il codice IBAN.",
+          "accepted": [
+            "O código IBAN"
+          ],
+          "options": [
+            "O código IBAN",
+            "O passaporte",
+            "Uma senha nova",
+            "Um cartão de crédito"
+          ],
+          "correctIndex": 0,
+          "explanation": "Serve il codice IBAN: é necessário o IBAN. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l2-03",
+          "kind": "GAP",
+          "context": "Agência bancária em Bréscia",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: servi · servono · serve · serva\nPer aprire un conto ____ tre documenti diversi.",
+          "reference": "Per aprire un conto servono tre documenti diversi.",
+          "accepted": [
+            "servono"
+          ],
+          "explanation": "O sujeito tre documenti é plural, então o verbo vai para o plural: servono. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l2-04",
+          "kind": "TEXT",
+          "context": "Agência bancária em Bréscia",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nPer aprire un conto servono un documento d'identità, il codice fiscale e un indirizzo in Italia. Se preferisce, può fissare un appuntamento online.\nDe que modo se pode marcar um horário? Copie a palavra que vem depois de appuntamento.",
+          "reference": "online",
+          "accepted": [
+            "online"
+          ],
+          "explanation": "Può fissare un appuntamento online. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l2-05",
+          "kind": "SPEAK",
+          "context": "Agência bancária em Bréscia",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nPer aprire un conto serve il codice fiscale.",
+          "reference": "Per aprire un conto serve il codice fiscale.",
+          "speakText": "Per aprire un conto serve il codice fiscale.",
+          "accepted": [
+            "Per aprire un conto serve il codice fiscale."
+          ],
+          "explanation": "Serve concorda com codice fiscale, singular. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços do cotidiano",
+        "summary": "Resolver tarefas simples em correios, banco, cabeleireiro, alfaiataria e repartição pública, com pedidos corteses e pronomes.",
+        "notes": [
+          "Le punte são as pontas do cabelo. Il colore lo lascio così: o objeto vem antes e o pronome lo o retoma, para destacá-lo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u10:it-a2-u10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u10:it-a2-u10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Le punte são as pontas do cabelo. Il colore lo lascio così: o objeto vem antes e o pronome lo o retoma, para destacá-lo.",
+            "examples": [
+              [
+                "Vorrei tagliare solo le punte.",
+                "Salão de cabeleireiro em Nápoles"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Salão de cabeleireiro em Nápoles\nIl colore ____ lascio così, grazie.",
+              "options": [
+                "lo",
+                "le",
+                "li",
+                "la"
+              ],
+              "answer": "lo",
+              "feedback": "Il colore lo lascio così, grazie.\nColore é masculino singular, retomado pelo pronome lo. Il colore lo lascio così: o objeto vem antes e o pronome lo o retoma, para destacá-lo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "dfa8f4dcbbb67fe965e385cea1c92d33bb29addc5bfdc469fdb8a0ff4821c035"
+      },
+      "items": [
+        {
+          "id": "it-a2-u10-l3-01",
+          "kind": "CHOICE",
+          "context": "Salão de cabeleireiro em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nVorrei tagliare solo le punte, non troppo corti. Il colore lo lascio così. Quanto devo aspettare? Ah, vedo che c'è una signora prima di me.\nO que a cliente quer fazer?",
+          "reference": "Cortar só as pontas",
+          "accepted": [
+            "Cortar só as pontas"
+          ],
+          "options": [
+            "Cortar só as pontas",
+            "Mudar a cor e cortar",
+            "Cortar bem curto",
+            "Pintar o cabelo"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vorrei tagliare solo le punte e il colore lo lascio così. Il colore lo lascio così: o objeto vem antes e o pronome lo o retoma, para destacá-lo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l3-02",
+          "kind": "LISTEN",
+          "context": "Salão de cabeleireiro em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Situação: Salão de cabeleireiro em Nápoles. Ouça. Quanto custa a escova?",
+          "reference": "Il taglio costa venti euro, la piega dodici.",
+          "speakText": "Il taglio costa venti euro, la piega dodici.",
+          "accepted": [
+            "Doze euros"
+          ],
+          "options": [
+            "Vinte euros",
+            "Trinta e dois euros",
+            "Dois euros",
+            "Doze euros"
+          ],
+          "correctIndex": 3,
+          "explanation": "La piega dodici: a escova custa 12 euros. Il colore lo lascio così: o objeto vem antes e o pronome lo o retoma, para destacá-lo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l3-03",
+          "kind": "GAP",
+          "context": "Salão de cabeleireiro em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: le · li · la · lo\nIl colore ____ lascio così, grazie.",
+          "reference": "Il colore lo lascio così, grazie.",
+          "accepted": [
+            "lo"
+          ],
+          "explanation": "Colore é masculino singular, retomado pelo pronome lo. Il colore lo lascio così: o objeto vem antes e o pronome lo o retoma, para destacá-lo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l3-04",
+          "kind": "TEXT",
+          "context": "Salão de cabeleireiro em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nVorrei tagliare solo le punte, non troppo corti. Il colore lo lascio così. Quanto devo aspettare? Ah, vedo che c'è una signora prima di me.\nQuem está antes da cliente? Copie a expressão iniciada por una.",
+          "reference": "una signora",
+          "accepted": [
+            "una signora"
+          ],
+          "explanation": "C'è una signora prima di me. Il colore lo lascio così: o objeto vem antes e o pronome lo o retoma, para destacá-lo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l3-05",
+          "kind": "SPEAK",
+          "context": "Salão de cabeleireiro em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nVorrei tagliare solo le punte.",
+          "reference": "Vorrei tagliare solo le punte.",
+          "speakText": "Vorrei tagliare solo le punte.",
+          "accepted": [
+            "Vorrei tagliare solo le punte."
+          ],
+          "explanation": "Le punte são as pontas do cabelo. Il colore lo lascio così: o objeto vem antes e o pronome lo o retoma, para destacá-lo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços do cotidiano",
+        "summary": "Resolver tarefas simples em correios, banco, cabeleireiro, alfaiataria e repartição pública, com pedidos corteses e pronomes.",
+        "notes": [
+          "Mi può + infinitivo é um pedido formal. Li retoma pantaloni (masculino plural); com mi antes de um pronome direto, mi vira me: me li."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u10:it-a2-u10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u10:it-a2-u10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Mi può + infinitivo é um pedido formal. Li retoma pantaloni (masculino plural); com mi antes de um pronome direto, mi vira me: me li.",
+            "examples": [
+              [
+                "Mi può accorciare questi pantaloni?",
+                "Pequena alfaiataria em Ascoli Piceno"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Pequena alfaiataria em Ascoli Piceno\nQuesti pantaloni sono lunghi: ____ può accorciare?",
+              "options": [
+                "me li",
+                "me le",
+                "me la",
+                "me lo"
+              ],
+              "answer": "me li",
+              "feedback": "Questi pantaloni sono lunghi: me li può accorciare?\nPantaloni é masculino plural; mi diante do pronome direto vira me: me li. Li retoma pantaloni (masculino plural); com mi antes de um pronome direto, mi vira me: me li."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d070662be387f6abae868099442c4277aa8a2bd465a1cf6564088d961e6e8b02"
+      },
+      "items": [
+        {
+          "id": "it-a2-u10-l4-01",
+          "kind": "CHOICE",
+          "context": "Pequena alfaiataria em Ascoli Piceno",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\n— Mi può accorciare questi pantaloni di tre centimetri? — Certo. Li può ritirare giovedì dopo le quattro. Il costo è di quindici euro.\nQuando o cliente pode buscar a calça?",
+          "reference": "Na quinta depois das 4h",
+          "accepted": [
+            "Na quinta depois das 4h"
+          ],
+          "options": [
+            "Na quinta antes das 4h",
+            "Na quinta depois das 4h",
+            "Daqui a três dias",
+            "Hoje à tarde"
+          ],
+          "correctIndex": 1,
+          "explanation": "Li può ritirare giovedì dopo le quattro. Li retoma pantaloni (masculino plural); com mi antes de um pronome direto, mi vira me: me li.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l4-02",
+          "kind": "LISTEN",
+          "context": "Pequena alfaiataria em Ascoli Piceno",
+          "locale": "it-IT",
+          "prompt": "Situação: Pequena alfaiataria em Ascoli Piceno. Ouça. Quando o paletó fica pronto?",
+          "reference": "La giacca è pronta sabato mattina.",
+          "speakText": "La giacca è pronta sabato mattina.",
+          "accepted": [
+            "Sábado de manhã"
+          ],
+          "options": [
+            "Sexta de manhã",
+            "Sábado de manhã",
+            "Hoje",
+            "Sábado à tarde"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sabato mattina: sábado de manhã. Li retoma pantaloni (masculino plural); com mi antes de um pronome direto, mi vira me: me li.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l4-03",
+          "kind": "GAP",
+          "context": "Pequena alfaiataria em Ascoli Piceno",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: me le · me la · me lo · me li\nQuesti pantaloni sono lunghi: ____ può accorciare?",
+          "reference": "Questi pantaloni sono lunghi: me li può accorciare?",
+          "accepted": [
+            "me li"
+          ],
+          "explanation": "Pantaloni é masculino plural; mi diante do pronome direto vira me: me li. Li retoma pantaloni (masculino plural); com mi antes de um pronome direto, mi vira me: me li.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l4-04",
+          "kind": "TEXT",
+          "context": "Pequena alfaiataria em Ascoli Piceno",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\n— Mi può accorciare questi pantaloni di tre centimetri? — Certo. Li può ritirare giovedì dopo le quattro. Il costo è di quindici euro.\nQuanto o cliente quer encurtar a calça? Copie a expressão iniciada por di.",
+          "reference": "di tre centimetri",
+          "accepted": [
+            "di tre centimetri"
+          ],
+          "explanation": "Accorciare questi pantaloni di tre centimetri. Li retoma pantaloni (masculino plural); com mi antes de um pronome direto, mi vira me: me li.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-l4-05",
+          "kind": "SPEAK",
+          "context": "Pequena alfaiataria em Ascoli Piceno",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nMi può accorciare questi pantaloni?",
+          "reference": "Mi può accorciare questi pantaloni?",
+          "speakText": "Mi può accorciare questi pantaloni?",
+          "accepted": [
+            "Mi può accorciare questi pantaloni?"
+          ],
+          "explanation": "Mi può + infinitivo é um pedido formal. Li retoma pantaloni (masculino plural); com mi antes de um pronome direto, mi vira me: me li.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A2:it-a2-u10:it-a2-u10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u10:it-a2-u10:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Vorrei + infinitivo é a forma cortês de pedir um serviço. Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?",
+            "examples": [
+              [
+                "Vorrei spedire questo pacco in Brasile.",
+                "Guichê dos correios em Ferrara"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Guichê dos correios em Ferrara\nIl pacco è pronto: ____ spedisco oggi in Brasile.",
+              "options": [
+                "lo",
+                "le",
+                "la",
+                "ne"
+              ],
+              "answer": "lo",
+              "feedback": "Il pacco è pronto: lo spedisco oggi in Brasile.\nPacco é masculino singular: o pronome direto é lo, antes do verbo. Vorrei + infinitivo é um pedido cortês; metterci indica quanto tempo algo leva: quanto ci mette?"
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A2:it-a2-u10:it-a2-u10:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Serve concorda com codice fiscale, singular. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti.",
+            "examples": [
+              [
+                "Per aprire un conto serve il codice fiscale.",
+                "Agência bancária em Bréscia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agência bancária em Bréscia\nPer aprire un conto ____ tre documenti diversi.",
+              "options": [
+                "servono",
+                "servi",
+                "serve",
+                "serva"
+              ],
+              "answer": "servono",
+              "feedback": "Per aprire un conto servono tre documenti diversi.\nO sujeito tre documenti é plural, então o verbo vai para o plural: servono. Servire no sentido de ser necessário concorda com o que se exige: serve un documento, servono tre documenti."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2212216baab5366da5ec8028f279f0042fa121b9652fb29280bcfc13da320084"
+      },
+      "items": [
+        {
+          "id": "it-a2-u10-cp-01",
+          "kind": "CHOICE",
+          "context": "Aviso no balcão de serviços da prefeitura de Trento",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nPer la carta d'identità si prende il numero all'ingresso e si aspetta la chiamata. Si paga solo con carta. Chi non ha la foto può farla nella cabina vicino alle scale.\nO que deve fazer quem chega sem foto?",
+          "reference": "Tirar a foto na cabine perto da escada",
+          "accepted": [
+            "Tirar a foto na cabine perto da escada"
+          ],
+          "options": [
+            "Pedir a foto ao funcionário",
+            "Tirar a foto na cabine perto da escada",
+            "Voltar outro dia",
+            "Pagar em dinheiro"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chi non ha la foto può farla nella cabina vicino alle scale. Si + verbo na 3ª pessoa (si prende, si paga) indica o que todos fazem, sem sujeito específico.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-cp-02",
+          "kind": "LISTEN",
+          "context": "Aviso no balcão de serviços da prefeitura de Trento",
+          "locale": "it-IT",
+          "prompt": "Situação: Aviso no balcão de serviços da prefeitura de Trento. Ouça. O que o aviso diz?",
+          "reference": "Qui si entra solo con la prenotazione.",
+          "speakText": "Qui si entra solo con la prenotazione.",
+          "accepted": [
+            "Só se entra com reserva"
+          ],
+          "options": [
+            "Só se entra com reserva",
+            "Entra-se sem reserva",
+            "A reserva é feita aqui",
+            "Ninguém pode entrar"
+          ],
+          "correctIndex": 0,
+          "explanation": "Si entra solo con la prenotazione: só com reserva. Si + verbo na 3ª pessoa (si prende, si paga) indica o que todos fazem, sem sujeito específico.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-cp-03",
+          "kind": "GAP",
+          "context": "Aviso no balcão de serviços da prefeitura de Trento",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: paghi · pago · pagano · paga\nAllo sportello si ____ solo con carta, non in contanti.",
+          "reference": "Allo sportello si paga solo con carta, non in contanti.",
+          "accepted": [
+            "paga"
+          ],
+          "explanation": "Com o si impessoal e sem objeto plural, o verbo fica na 3ª pessoa do singular: si paga. Si + verbo na 3ª pessoa (si prende, si paga) indica o que todos fazem, sem sujeito específico.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-cp-04",
+          "kind": "TEXT",
+          "context": "Aviso no balcão de serviços da prefeitura de Trento",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nPer la carta d'identità si prende il numero all'ingresso e si aspetta la chiamata. Si paga solo con carta. Chi non ha la foto può farla nella cabina vicino alle scale.\nOnde se pega a senha? Copie a expressão iniciada por all'.",
+          "reference": "all'ingresso",
+          "accepted": [
+            "all'ingresso"
+          ],
+          "explanation": "Si prende il numero all'ingresso. Si + verbo na 3ª pessoa (si prende, si paga) indica o que todos fazem, sem sujeito específico.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u10-cp-05",
+          "kind": "SPEAK",
+          "context": "Aviso no balcão de serviços da prefeitura de Trento",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nSi prende il numero all'ingresso.",
+          "reference": "Si prende il numero all'ingresso.",
+          "speakText": "Si prende il numero all'ingresso.",
+          "accepted": [
+            "Si prende il numero all'ingresso."
+          ],
+          "explanation": "O si impessoal descreve o procedimento para todos. Si + verbo na 3ª pessoa (si prende, si paga) indica o que todos fazem, sem sujeito específico.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Serviços do cotidiano",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

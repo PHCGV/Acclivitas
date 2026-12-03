@@ -1,0 +1,1011 @@
+{
+  "id": "ja-a1-u02",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A1",
+  "title": "Origem, profissão e idiomas em katakana",
+  "objective": "Dizer de onde veio, onde mora, a profissão e as línguas que fala, negar com じゃありません e ditar um telefone.",
+  "description": "Dizer de onde veio, onde mora, a profissão e as línguas que fala, negar com じゃありません e ditar um telefone.\nKatakana escreve nomes e palavras estrangeiras: ブラジル (Burajiru), エンジニア (enjinia). O traço ー alonga a vogal anterior: コーヒー, デザイナー. Primeiros kanji: 日本 (にほん, Japão), 人 (じん depois de país: nacionalidade; 日本人), 語 (ご depois de país: língua; 日本語, ポルトガル語). País + からきました diz de onde a pessoa veio; いま + lugar + にすんでいます diz onde mora agora. Negação de です: じゃありません (ou ではありません, mais formal). A profissão vem como tema: しごとは + profissão + です. Números de 0 a 9 em kana: ぜろ (ou れい), いち, に, さん, よん, ご, ろく, なな, はち, きゅう. Em telefones os blocos são separados por の. すこし = um pouco; まだ = ainda; でも = mas.\nAplicação aberta (reflexão, sem correção automática): Anote, só para você, uma apresentação em japonês com origem, cidade onde mora, profissão e línguas.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a1-u02:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e idiomas em katakana",
+        "summary": "Dizer de onde veio, onde mora, a profissão e as línguas que fala, negar com じゃありません e ditar um telefone.",
+        "notes": [
+          "País + からきました é a forma curta de dizer de onde se vem. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u02:ja-a1-u02:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u02:ja-a1-u02:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "País + からきました é a forma curta de dizer de onde se vem. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ.",
+            "examples": [
+              [
+                "ブラジルからきました。",
+                "Festa de boas-vindas em um dormitório estudantil de Kyoto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Festa de boas-vindas em um dormitório estudantil de Kyoto\nカルラさんはブラジルのサンパウロ____にほんへきました。",
+              "options": [
+                "から",
+                "で",
+                "まで",
+                "を"
+              ],
+              "answer": "から",
+              "feedback": "カルラさんはブラジルのサンパウロからにほんへきました。\nから marca o ponto de partida; com きました, indica de onde Carla veio. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8238e5f6b7e14b20eb031cc9f0a82d0c18f7fb58140955f773542545f396a854"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u02-l1-01",
+          "kind": "CHOICE",
+          "context": "Festa de boas-vindas em um dormitório estudantil de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nはじめまして、カルラです。ブラジルのサンパウロからきました。いまはきょうとにすんでいます。\nOnde Carla mora agora?",
+          "reference": "Em Kyoto",
+          "accepted": [
+            "Em Kyoto"
+          ],
+          "options": [
+            "Em outra cidade do Brasil",
+            "O texto não diz",
+            "Em Kyoto",
+            "Em São Paulo"
+          ],
+          "correctIndex": 2,
+          "explanation": "いまはきょうとにすんでいます: ela mora agora em Kyoto; サンパウロ é a cidade de onde veio. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l1-02",
+          "kind": "LISTEN",
+          "context": "Festa de boas-vindas em um dormitório estudantil de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Situação: Festa de boas-vindas em um dormitório estudantil de Kyoto. Ouça. Onde a pessoa mora agora?",
+          "reference": "メキシコからきました。いまはおおさかにすんでいます。",
+          "speakText": "メキシコからきました。いまはおおさかにすんでいます。",
+          "accepted": [
+            "Em Osaka"
+          ],
+          "options": [
+            "Em Osaka",
+            "Em Tóquio",
+            "Em Kyoto",
+            "No México"
+          ],
+          "correctIndex": 0,
+          "explanation": "メキシコ é a origem, marcada por から; いまはおおさかにすんでいます dá a moradia atual. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l1-03",
+          "kind": "GAP",
+          "context": "Festa de boas-vindas em um dormitório estudantil de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: で · から · まで · を\nカルラさんはブラジルのサンパウロ____にほんへきました。",
+          "reference": "カルラさんはブラジルのサンパウロからにほんへきました。",
+          "accepted": [
+            "から"
+          ],
+          "explanation": "から marca o ponto de partida; com きました, indica de onde Carla veio. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ.",
+          "helpPt": "Pense na partícula que indica a origem de um deslocamento.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l1-04",
+          "kind": "TEXT",
+          "context": "Festa de boas-vindas em um dormitório estudantil de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nはじめまして、カルラです。ブラジルのサンパウロからきました。いまはきょうとにすんでいます。\nCopie o nome da cidade de onde Carla veio.",
+          "reference": "サンパウロ",
+          "accepted": [
+            "サンパウロ"
+          ],
+          "explanation": "ブラジルのサンパウロ: a cidade de origem vem depois de の e antes de から. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l1-05",
+          "kind": "SPEAK",
+          "context": "Festa de boas-vindas em um dormitório estudantil de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nブラジルからきました。",
+          "reference": "ブラジルからきました。",
+          "speakText": "ブラジルからきました。",
+          "accepted": [
+            "ブラジルからきました。"
+          ],
+          "explanation": "País + からきました é a forma curta de dizer de onde se vem. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u02:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e idiomas em katakana",
+        "summary": "Dizer de onde veio, onde mora, a profissão e as línguas que fala, negar com じゃありません e ditar um telefone.",
+        "notes": [
+          "Profissão + じゃありません é a negação educada de uma frase com です. じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u02:ja-a1-u02:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u02:ja-a1-u02:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Profissão + じゃありません é a negação educada de uma frase com です. じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana.",
+            "examples": [
+              [
+                "わたしはエンジニアじゃありません。",
+                "Rodada de apresentações em um curso noturno de Yokohama"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Rodada de apresentações em um curso noturno de Yokohama\nオリバー：ハナさんはエンジニアですか。ハナ：いいえ、エンジニア____。かんごしです。",
+              "options": [
+                "じゃありません",
+                "ありません",
+                "いません",
+                "です"
+              ],
+              "answer": "じゃありません",
+              "feedback": "オリバー：ハナさんはエンジニアですか。ハナ：いいえ、エンジニアじゃありません。かんごしです。\nA pergunta é sobre ser engenheira agora, e Hana responde いいえ. Com o nome da profissão, a forma negativa educada é エンジニアじゃありません. じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana."
+            },
+            "readingAid": "わたしは · watashi wa",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "30fdebbca883fd08a77700129488976c9a3c4ad2fa391a8c8eb66b8e63c72bca"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u02-l2-01",
+          "kind": "CHOICE",
+          "context": "Rodada de apresentações em um curso noturno de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nオリバーさんはデザイナーです。ハナさんはエンジニアじゃありません。かんごしです。わたしはエンジニアです。\nQual é a profissão de Hana?",
+          "reference": "Enfermeira",
+          "accepted": [
+            "Enfermeira"
+          ],
+          "options": [
+            "Designer",
+            "Engenheira",
+            "Enfermeira",
+            "O texto não diz"
+          ],
+          "correctIndex": 2,
+          "explanation": "O texto nega エンジニア para Hana e logo depois afirma かんごしです. じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l2-02",
+          "kind": "LISTEN",
+          "context": "Rodada de apresentações em um curso noturno de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Situação: Rodada de apresentações em um curso noturno de Yokohama. Ouça. O que a pessoa diz sobre si?",
+          "reference": "わたしはがくせいじゃありません。きょうしです。",
+          "speakText": "わたしはがくせいじゃありません。きょうしです。",
+          "accepted": [
+            "Que é professora, não estudante"
+          ],
+          "options": [
+            "Que não trabalha",
+            "Que é estudante e professora",
+            "Que é estudante",
+            "Que é professora, não estudante"
+          ],
+          "correctIndex": 3,
+          "explanation": "がくせいじゃありません nega estudante; きょうしです afirma a profissão de professor(a). じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l2-03",
+          "kind": "GAP",
+          "context": "Rodada de apresentações em um curso noturno de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ありません · いません · じゃありません · です\nオリバー：ハナさんはエンジニアですか。ハナ：いいえ、エンジニア____。かんごしです。",
+          "reference": "オリバー：ハナさんはエンジニアですか。ハナ：いいえ、エンジニアじゃありません。かんごしです。",
+          "accepted": [
+            "じゃありません"
+          ],
+          "explanation": "A pergunta é sobre ser engenheira agora, e Hana responde いいえ. Com o nome da profissão, a forma negativa educada é エンジニアじゃありません. じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana.",
+          "helpPt": "A resposta começa com いいえ; complete a negação de um nome de profissão.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l2-04",
+          "kind": "TEXT",
+          "context": "Rodada de apresentações em um curso noturno de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nオリバーさんはデザイナーです。ハナさんはエンジニアじゃありません。かんごしです。わたしはエンジニアです。\nCopie a profissão de Oliver.",
+          "reference": "デザイナー",
+          "accepted": [
+            "デザイナー"
+          ],
+          "explanation": "オリバーさんはデザイナーです: a profissão vem entre は e です. じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l2-05",
+          "kind": "SPEAK",
+          "context": "Rodada de apresentações em um curso noturno de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nわたしはエンジニアじゃありません。",
+          "reference": "わたしはエンジニアじゃありません。",
+          "speakText": "わたしはエンジニアじゃありません。",
+          "accepted": [
+            "わたしはエンジニアじゃありません。"
+          ],
+          "explanation": "Profissão + じゃありません é a negação educada de uma frase com です. じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u02:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e idiomas em katakana",
+        "summary": "Dizer de onde veio, onde mora, a profissão e as línguas que fala, negar com じゃありません e ditar um telefone.",
+        "notes": [
+          "すこし antes do verbo diz que a pessoa fala um pouco. 人 (じん) depois do país indica nacionalidade; 語 (ご) indica a língua. を marca o que se fala: スペイン語をはなします. 日本語はすこしです destaca o japonês como tema e diz que é pouco."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u02:ja-a1-u02:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u02:ja-a1-u02:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "すこし antes do verbo diz que a pessoa fala um pouco. 人 (じん) depois do país indica nacionalidade; 語 (ご) indica a língua. を marca o que se fala: スペイン語をはなします. 日本語はすこしです destaca o japonês como tema e diz que é pouco.",
+            "examples": [
+              [
+                "日本語をすこしはなします。",
+                "Ficha de um clube de conversa em uma biblioteca de Yokohama"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ficha de um clube de conversa em uma biblioteca de Yokohama\nジョアンさんはポルトガル____です。ポルトガル語をはなします。",
+              "options": [
+                "人",
+                "日本",
+                "から",
+                "語"
+              ],
+              "answer": "人",
+              "feedback": "ジョアンさんはポルトガル人です。ポルトガル語をはなします。\nA primeira frase fala da pessoa, então pede a nacionalidade: ポルトガル人. 人 (じん) depois do país indica nacionalidade; 語 (ご) indica a língua. を marca o que se fala: スペイン語をはなします. 日本語はすこしです destaca o japonês como tema e diz que é pouco."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "986e9b6f1c29da259e897b1fdcc63f0dd4049f6b053c35738f2d2a90c8797838"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u02-l3-01",
+          "kind": "CHOICE",
+          "context": "Ficha de um clube de conversa em uma biblioteca de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nなまえはジョアン・リマです。ポルトガル人です。ポルトガル語とスペイン語をはなします。日本語はすこしです。\nQue língua João fala pouco?",
+          "reference": "Japonês",
+          "accepted": [
+            "Japonês"
+          ],
+          "options": [
+            "Inglês",
+            "Espanhol",
+            "Português",
+            "Japonês"
+          ],
+          "correctIndex": 3,
+          "explanation": "日本語はすこしです: o japonês é a língua que ele fala pouco. 人 (じん) depois do país indica nacionalidade; 語 (ご) indica a língua. を marca o que se fala: スペイン語をはなします. 日本語はすこしです destaca o japonês como tema e diz que é pouco.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l3-02",
+          "kind": "LISTEN",
+          "context": "Ficha de um clube de conversa em uma biblioteca de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Situação: Ficha de um clube de conversa em uma biblioteca de Yokohama. Ouça. Qual é a nacionalidade da pessoa?",
+          "reference": "わたしはペルー人です。スペイン語と日本語をはなします。",
+          "speakText": "わたしはペルー人です。スペイン語と日本語をはなします。",
+          "accepted": [
+            "Peruana"
+          ],
+          "options": [
+            "Japonesa",
+            "Espanhola",
+            "Peruana",
+            "Portuguesa"
+          ],
+          "correctIndex": 2,
+          "explanation": "ペルー人です: ペルー + 人 indica a nacionalidade; スペイン語 é uma das línguas faladas. 人 (じん) depois do país indica nacionalidade; 語 (ご) indica a língua. を marca o que se fala: スペイン語をはなします. 日本語はすこしです destaca o japonês como tema e diz que é pouco.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l3-03",
+          "kind": "GAP",
+          "context": "Ficha de um clube de conversa em uma biblioteca de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 日本 · から · 人 · 語\nジョアンさんはポルトガル____です。ポルトガル語をはなします。",
+          "reference": "ジョアンさんはポルトガル人です。ポルトガル語をはなします。",
+          "accepted": [
+            "人"
+          ],
+          "explanation": "A primeira frase fala da pessoa, então pede a nacionalidade: ポルトガル人. 人 (じん) depois do país indica nacionalidade; 語 (ご) indica a língua. を marca o que se fala: スペイン語をはなします. 日本語はすこしです destaca o japonês como tema e diz que é pouco.",
+          "helpPt": "Decida se a frase fala da pessoa ou da língua.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l3-04",
+          "kind": "TEXT",
+          "context": "Ficha de um clube de conversa em uma biblioteca de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nなまえはジョアン・リマです。ポルトガル人です。ポルトガル語とスペイン語をはなします。日本語はすこしです。\nCopie as duas línguas ligadas por と, do início de ポルトガル語 até o fim de スペイン語, sem をはなします.",
+          "reference": "ポルトガル語とスペイン語",
+          "accepted": [
+            "ポルトガル語とスペイン語"
+          ],
+          "explanation": "ポルトガル語とスペイン語をはなします: と liga as duas línguas antes de を. 人 (じん) depois do país indica nacionalidade; 語 (ご) indica a língua. を marca o que se fala: スペイン語をはなします. 日本語はすこしです destaca o japonês como tema e diz que é pouco.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l3-05",
+          "kind": "SPEAK",
+          "context": "Ficha de um clube de conversa em uma biblioteca de Yokohama",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n日本語をすこしはなします。",
+          "reference": "日本語をすこしはなします。",
+          "speakText": "日本語をすこしはなします。",
+          "accepted": [
+            "日本語をすこしはなします。"
+          ],
+          "explanation": "すこし antes do verbo diz que a pessoa fala um pouco. 人 (じん) depois do país indica nacionalidade; 語 (ご) indica a língua. を marca o que se fala: スペイン語をはなします. 日本語はすこしです destaca o japonês como tema e diz que é pouco.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u02:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e idiomas em katakana",
+        "summary": "Dizer de onde veio, onde mora, a profissão e as línguas que fala, negar com じゃありません e ditar um telefone.",
+        "notes": [
+          "Número + ですね confirma o que a outra pessoa disse. Números de telefone são ditos algarismo por algarismo, e cada hífen se lê の. Repetir o número com ですね confirma o que se ouviu."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u02:ja-a1-u02:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u02:ja-a1-u02:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Número + ですね confirma o que a outra pessoa disse. Números de telefone são ditos algarismo por algarismo, e cada hífen se lê の. Repetir o número com ですね confirma o que se ouviu.",
+            "examples": [
+              [
+                "090-3412-7785ですね。",
+                "Balcão de inscrição de uma academia em Sapporo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de inscrição de uma academia em Sapporo\nうけつけ：おでんわばんごう____なんばんですか。",
+              "options": [
+                "は",
+                "に",
+                "を",
+                "で"
+              ],
+              "answer": "は",
+              "feedback": "うけつけ：おでんわばんごうはなんばんですか。\nは apresenta o número de telefone como tema, e なんばんですか pergunta qual é esse número. Números de telefone são ditos algarismo por algarismo, e cada hífen se lê の. Repetir o número com ですね confirma o que se ouviu."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7214fc2350d583074547280876e8b17bb8e207984e3eb4273cecc1bfcf0608bc"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u02-l4-01",
+          "kind": "CHOICE",
+          "context": "Balcão de inscrição de uma academia em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nうけつけ：おでんわばんごうは？ジョアン：090-3412-7785です。うけつけ：090-3412-7785ですね。ありがとうございます。\nPor que a recepcionista repete o número?",
+          "reference": "Para confirmar que anotou certo",
+          "accepted": [
+            "Para confirmar que anotou certo"
+          ],
+          "options": [
+            "Porque o número está errado",
+            "Para confirmar que anotou certo",
+            "Para perguntar o nome",
+            "Porque não entende a resposta"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ela repete o número e acrescenta ですね, forma usada para confirmar. Números de telefone são ditos algarismo por algarismo, e cada hífen se lê の. Repetir o número com ですね confirma o que se ouviu.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l4-02",
+          "kind": "LISTEN",
+          "context": "Balcão de inscrição de uma academia em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Situação: Balcão de inscrição de uma academia em Sapporo. Ouça. Que número a pessoa dita?",
+          "reference": "ぜろきゅうぜろの、ごよんいちにの、はちはちさんろく。",
+          "speakText": "ぜろきゅうぜろの、ごよんいちにの、はちはちさんろく。",
+          "accepted": [
+            "090-5412-8836"
+          ],
+          "options": [
+            "090-4512-8836",
+            "080-5412-8863",
+            "090-5421-8836",
+            "090-5412-8836"
+          ],
+          "correctIndex": 3,
+          "explanation": "ぜろきゅうぜろ = 090, ごよんいちに = 5412 e はちはちさんろく = 8836; の separa os blocos. Números de telefone são ditos algarismo por algarismo, e cada hífen se lê の. Repetir o número com ですね confirma o que se ouviu.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l4-03",
+          "kind": "GAP",
+          "context": "Balcão de inscrição de uma academia em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: に · は · を · で\nうけつけ：おでんわばんごう____なんばんですか。",
+          "reference": "うけつけ：おでんわばんごうはなんばんですか。",
+          "accepted": [
+            "は"
+          ],
+          "explanation": "は apresenta o número de telefone como tema, e なんばんですか pergunta qual é esse número. Números de telefone são ditos algarismo por algarismo, e cada hífen se lê の. Repetir o número com ですね confirma o que se ouviu.",
+          "helpPt": "A pergunta está completa: marque o número de telefone como tema antes de なんばんですか.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l4-04",
+          "kind": "TEXT",
+          "context": "Balcão de inscrição de uma academia em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nうけつけ：おでんわばんごうは？ジョアン：090-3412-7785です。うけつけ：090-3412-7785ですね。ありがとうございます。\nCopie o número de telefone que João diz.",
+          "reference": "090-3412-7785",
+          "accepted": [
+            "090-3412-7785"
+          ],
+          "explanation": "João responde 090-3412-7785です; o número vem antes de です. Números de telefone são ditos algarismo por algarismo, e cada hífen se lê の. Repetir o número com ですね confirma o que se ouviu.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-l4-05",
+          "kind": "SPEAK",
+          "context": "Balcão de inscrição de uma academia em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n090-3412-7785ですね。",
+          "reference": "090-3412-7785ですね。",
+          "speakText": "090-3412-7785ですね。",
+          "accepted": [
+            "090-3412-7785ですね。"
+          ],
+          "explanation": "Número + ですね confirma o que a outra pessoa disse. Números de telefone são ditos algarismo por algarismo, e cada hífen se lê の. Repetir o número com ですね confirma o que se ouviu.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u02:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A1:ja-a1-u02:ja-a1-u02:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u02:ja-a1-u02:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "País + からきました é a forma curta de dizer de onde se vem. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ.",
+            "examples": [
+              [
+                "ブラジルからきました。",
+                "Festa de boas-vindas em um dormitório estudantil de Kyoto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Festa de boas-vindas em um dormitório estudantil de Kyoto\nカルラさんはブラジルのサンパウロ____にほんへきました。",
+              "options": [
+                "から",
+                "で",
+                "まで",
+                "を"
+              ],
+              "answer": "から",
+              "feedback": "カルラさんはブラジルのサンパウロからにほんへきました。\nから marca o ponto de partida; com きました, indica de onde Carla veio. País + から + きました indica de onde a pessoa veio; いまは + cidade + にすんでいます indica onde mora hoje. の liga país e cidade: ブラジルのサンパウロ."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A1:ja-a1-u02:ja-a1-u02:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Profissão + じゃありません é a negação educada de uma frase com です. じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana.",
+            "examples": [
+              [
+                "わたしはエンジニアじゃありません。",
+                "Rodada de apresentações em um curso noturno de Yokohama"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Rodada de apresentações em um curso noturno de Yokohama\nオリバー：ハナさんはエンジニアですか。ハナ：いいえ、エンジニア____。かんごしです。",
+              "options": [
+                "じゃありません",
+                "ありません",
+                "いません",
+                "です"
+              ],
+              "answer": "じゃありません",
+              "feedback": "オリバー：ハナさんはエンジニアですか。ハナ：いいえ、エンジニアじゃありません。かんごしです。\nA pergunta é sobre ser engenheira agora, e Hana responde いいえ. Com o nome da profissão, a forma negativa educada é エンジニアじゃありません. じゃありません nega uma frase com です: エンジニアじゃありません = não é engenheira. Muitas profissões de origem estrangeira são escritas em katakana; かんごし (enfermeiro/a) é palavra japonesa, em hiragana."
+            },
+            "readingAid": "わたしは · watashi wa",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b8aaf56bde455837628137e8269dfbd8694c1ca0d42f72239ab994a52ebd41df"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u02-cp-01",
+          "kind": "CHOICE",
+          "context": "Grupo de conversa on-line de um centro comunitário em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nみなさん、こんにちは。アマラです。ナイジェリアからきました。いまはこうべにすんでいます。しごとはプログラマーです。英語と日本語をはなします。でも、日本語はまだすこしです。\nO que se pode afirmar sobre Amara?",
+          "reference": "Mora em Kobe e ainda fala pouco japonês",
+          "accepted": [
+            "Mora em Kobe e ainda fala pouco japonês"
+          ],
+          "options": [
+            "É de Kobe e trabalha na Nigéria",
+            "Fala japonês fluentemente",
+            "Estuda programação",
+            "Mora em Kobe e ainda fala pouco japonês"
+          ],
+          "correctIndex": 3,
+          "explanation": "いまはこうべにすんでいます e 日本語はまだすこしです sustentam a resposta. しごとは〜です apresenta a profissão como tema. でも abre um contraste, e まだ (ainda) mostra uma situação que pode mudar. 英語 se lê えいご: língua inglesa.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-cp-02",
+          "kind": "LISTEN",
+          "context": "Grupo de conversa on-line de um centro comunitário em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Situação: Grupo de conversa on-line de um centro comunitário em Kobe. Ouça. O que a pessoa diz?",
+          "reference": "しごとはびようしです。でも、いまはがくせいです。",
+          "speakText": "しごとはびようしです。でも、いまはがくせいです。",
+          "accepted": [
+            "Que é cabeleireira de profissão, mas agora estuda"
+          ],
+          "options": [
+            "Que dá aula para estudantes",
+            "Que é cabeleireira de profissão, mas agora estuda",
+            "Que estuda beleza há muitos anos",
+            "Que não tem profissão"
+          ],
+          "correctIndex": 1,
+          "explanation": "しごとはびようしです dá a profissão; でも、いまはがくせいです mostra que agora estuda. しごとは〜です apresenta a profissão como tema. でも abre um contraste, e まだ (ainda) mostra uma situação que pode mudar. 英語 se lê えいご: língua inglesa.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-cp-03",
+          "kind": "GAP",
+          "context": "Grupo de conversa on-line de um centro comunitário em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: でも · から · と · か\n英語と日本語をはなします。____、日本語はまだすこしです。",
+          "reference": "英語と日本語をはなします。でも、日本語はまだすこしです。",
+          "accepted": [
+            "でも"
+          ],
+          "explanation": "A segunda frase limita a primeira: fala japonês, mas ainda pouco. でも marca esse contraste. しごとは〜です apresenta a profissão como tema. でも abre um contraste, e まだ (ainda) mostra uma situação que pode mudar. 英語 se lê えいご: língua inglesa.",
+          "helpPt": "Procure a palavra que abre um contraste no início da frase.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-cp-04",
+          "kind": "TEXT",
+          "context": "Grupo de conversa on-line de um centro comunitário em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nみなさん、こんにちは。アマラです。ナイジェリアからきました。いまはこうべにすんでいます。しごとはプログラマーです。英語と日本語をはなします。でも、日本語はまだすこしです。\nCopie a profissão de Amara.",
+          "reference": "プログラマー",
+          "accepted": [
+            "プログラマー"
+          ],
+          "explanation": "しごとはプログラマーです: a profissão vem depois de しごとは. しごとは〜です apresenta a profissão como tema. でも abre um contraste, e まだ (ainda) mostra uma situação que pode mudar. 英語 se lê えいご: língua inglesa.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u02-cp-05",
+          "kind": "SPEAK",
+          "context": "Grupo de conversa on-line de um centro comunitário em Kobe",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nしごとはプログラマーです。",
+          "reference": "しごとはプログラマーです。",
+          "speakText": "しごとはプログラマーです。",
+          "accepted": [
+            "しごとはプログラマーです。"
+          ],
+          "explanation": "しごとは + profissão + です apresenta o trabalho como tema. しごとは〜です apresenta a profissão como tema. でも abre um contraste, e まだ (ainda) mostra uma situação que pode mudar. 英語 se lê えいご: língua inglesa.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Origem, profissão e idiomas em katakana",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

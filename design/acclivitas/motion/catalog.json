@@ -1,0 +1,137 @@
+{
+  "version": "liva-dual-v4",
+  "defaultVariant": "3d",
+  "variants": {
+    "2d": {
+      "label": "Liva 2D",
+      "path": "2d/",
+      "source": "Liva original de pr.acclivitas.app · SVG"
+    },
+    "3d": {
+      "label": "Liva 3D",
+      "path": "",
+      "source": "Modelo 3D original"
+    }
+  },
+  "fps": 20,
+  "size": 320,
+  "primary": [
+    "stop",
+    "think",
+    "correct",
+    "almost",
+    "high_five",
+    "reward_hand",
+    "finger_tap",
+    "relax",
+    "wave",
+    "idle"
+  ],
+  "aliases": {
+    "thinking": "think"
+  },
+  "poses": {
+    "stop": {
+      "label": "Stop",
+      "frames": 14,
+      "loop": false,
+      "kind": "hand"
+    },
+    "think": {
+      "label": "Pensando",
+      "frames": 40,
+      "loop": false,
+      "kind": "hand"
+    },
+    "correct": {
+      "label": "Correto",
+      "frames": 16,
+      "loop": false,
+      "kind": "hand"
+    },
+    "almost": {
+      "label": "Quase",
+      "frames": 20,
+      "loop": false,
+      "kind": "hand"
+    },
+    "high_five": {
+      "label": "High five",
+      "frames": 16,
+      "loop": false,
+      "kind": "hand"
+    },
+    "reward_hand": {
+      "label": "Recompensa · Liva",
+      "frames": 30,
+      "loop": false,
+      "kind": "hand"
+    },
+    "finger_tap": {
+      "label": "Aguardando",
+      "frames": 40,
+      "loop": false,
+      "kind": "hand"
+    },
+    "relax": {
+      "label": "Relaxar",
+      "frames": 60,
+      "loop": false,
+      "kind": "hand"
+    },
+    "wave": {
+      "label": "Aceno / Tchau",
+      "frames": 30,
+      "loop": false,
+      "kind": "hand"
+    },
+    "idle": {
+      "label": "Repouso",
+      "frames": 120,
+      "loop": true,
+      "kind": "hand"
+    },
+    "guide": {
+      "label": "Guiar",
+      "frames": 20,
+      "loop": false,
+      "kind": "hand"
+    },
+    "listen": {
+      "label": "Ouvir",
+      "frames": 18,
+      "loop": false,
+      "kind": "hand"
+    },
+    "speak": {
+      "label": "Falar",
+      "frames": 20,
+      "loop": false,
+      "kind": "hand"
+    },
+    "focus": {
+      "label": "Foco",
+      "frames": 16,
+      "loop": false,
+      "kind": "hand"
+    },
+    "celebrate": {
+      "label": "Celebrar unidade",
+      "frames": 22,
+      "loop": false,
+      "kind": "hand"
+    },
+    "error": {
+      "label": "Rever resposta",
+      "frames": 20,
+      "loop": false,
+      "kind": "hand"
+    },
+    "reward": {
+      "label": "Moeda de tempo",
+      "frames": 20,
+      "loop": false,
+      "kind": "token"
+    }
+  }
+}

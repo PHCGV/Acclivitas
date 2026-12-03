@@ -1,0 +1,946 @@
+{
+  "id": "en-a1-09",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A1",
+  "title": "Entender caminhos curtos",
+  "objective": "Seguir e transmitir uma instrução simples para encontrar um lugar.",
+  "description": "Seguir e transmitir uma instrução simples para encontrar um lugar.\nTurn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Information exchange'; páginas impressas 78–79; descritor-alvo: faixa A1; primeiro descritor do bloco A1; associação editorial: Seguir e transmitir uma instrução simples para encontrar um lugar."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: CLAUSES / Imperatives; PREPOSITIONS. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Imagine um caminho de dois passos até um lugar conhecido. Escreva as instruções em inglês e diga qual é o destino.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "Go straight. Turn left. The library is next to the café.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "en-US"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a1-09:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Entender caminhos curtos",
+        "summary": "Seguir e transmitir uma instrução simples para encontrar um lugar.",
+        "notes": [
+          "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-09:en-a1-09:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-09:en-a1-09:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+            "examples": [
+              [
+                "Turn left. The kitchen is next to the hall.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'office' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nGo straight. The ____ is on the left.",
+              "options": [
+                "office",
+                "kitchen",
+                "classroom",
+                "museum"
+              ],
+              "answer": "office",
+              "feedback": "Go straight. The office is on the left.\nTurn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ab59c1314b378c0bf4d2824a64aceaed270728e255dda563f9a7afea03113d32"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual cômodo está ao lado do corredor? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nTurn left. The kitchen is next to the hall.\nQual cômodo está ao lado do corredor?",
+          "reference": "kitchen",
+          "accepted": [
+            "kitchen"
+          ],
+          "options": [
+            "classroom",
+            "museum",
+            "kitchen",
+            "office"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-09:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual sala fica no andar de cima? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual sala fica no andar de cima?",
+          "reference": "Go upstairs. The classroom is on the right.",
+          "speakText": "Go upstairs. The classroom is on the right.",
+          "accepted": [
+            "classroom"
+          ],
+          "options": [
+            "kitchen",
+            "office",
+            "museum",
+            "classroom"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a1-09:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Complete a lacuna com a expressão 'office' do banco. Observe como ela funciona na frase. Banco: kitchen · classroom · office · museum · park\nGo straight. The ____ is on the left.",
+          "reference": "Go straight. The office is on the left.",
+          "accepted": [
+            "office"
+          ],
+          "id": "course:en-a1-09:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "O que fica ao lado do banco? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nTurn right. The museum is next to the bank.\nO que fica ao lado do banco?",
+          "reference": "museum",
+          "accepted": [
+            "museum"
+          ],
+          "id": "course:en-a1-09:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Repita a frase em inglês.\nTurn left. The kitchen is next to the hall.",
+          "reference": "Turn left. The kitchen is next to the hall.",
+          "speakText": "Turn left. The kitchen is next to the hall.",
+          "accepted": [
+            "Turn left. The kitchen is next to the hall."
+          ],
+          "id": "course:en-a1-09:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-09:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Entender caminhos curtos",
+        "summary": "Seguir e transmitir uma instrução simples para encontrar um lugar.",
+        "notes": [
+          "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-09:en-a1-09:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-09:en-a1-09:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+            "examples": [
+              [
+                "Go upstairs. The classroom is on the right.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'museum' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nTurn right. The ____ is next to the bank.",
+              "options": [
+                "museum",
+                "kitchen",
+                "classroom",
+                "office"
+              ],
+              "answer": "museum",
+              "feedback": "Turn right. The museum is next to the bank.\nTurn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "292143d33889ba975663ddfd09a7414206adedaa6979eedacc11758fe4137196"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual sala fica no andar de cima? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nGo upstairs. The classroom is on the right.\nQual sala fica no andar de cima?",
+          "reference": "classroom",
+          "accepted": [
+            "classroom"
+          ],
+          "options": [
+            "classroom",
+            "kitchen",
+            "office",
+            "museum"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-09:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual lugar fica à esquerda? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual lugar fica à esquerda?",
+          "reference": "Go straight. The office is on the left.",
+          "speakText": "Go straight. The office is on the left.",
+          "accepted": [
+            "office"
+          ],
+          "options": [
+            "museum",
+            "the public library",
+            "office",
+            "the museum"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-09:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Complete a lacuna com a expressão 'museum' do banco. Observe como ela funciona na frase. Banco: kitchen · classroom · office · museum · park\nTurn right. The ____ is next to the bank.",
+          "reference": "Turn right. The museum is next to the bank.",
+          "accepted": [
+            "museum"
+          ],
+          "id": "course:en-a1-09:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual cômodo está ao lado do corredor? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nTurn left. The kitchen is next to the hall.\nQual cômodo está ao lado do corredor?",
+          "reference": "kitchen",
+          "accepted": [
+            "kitchen"
+          ],
+          "id": "course:en-a1-09:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Repita a frase em inglês.\nGo upstairs. The classroom is on the right.",
+          "reference": "Go upstairs. The classroom is on the right.",
+          "speakText": "Go upstairs. The classroom is on the right.",
+          "accepted": [
+            "Go upstairs. The classroom is on the right."
+          ],
+          "id": "course:en-a1-09:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-09:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Entender caminhos curtos",
+        "summary": "Seguir e transmitir uma instrução simples para encontrar um lugar.",
+        "notes": [
+          "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-09:en-a1-09:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-09:en-a1-09:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+            "examples": [
+              [
+                "Go straight. The office is on the left.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'kitchen' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nTurn left. The ____ is next to the hall.",
+              "options": [
+                "kitchen",
+                "classroom",
+                "office",
+                "museum"
+              ],
+              "answer": "kitchen",
+              "feedback": "Turn left. The kitchen is next to the hall.\nTurn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5d718814b2a6293233a2e16e3f9eb52caddd78783cc16bc4f5ee6d4219553e4f"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual lugar fica à esquerda? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nGo straight. The office is on the left.\nQual lugar fica à esquerda?",
+          "reference": "office",
+          "accepted": [
+            "office"
+          ],
+          "options": [
+            "museum",
+            "the public library",
+            "office",
+            "the museum"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-09:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "O que fica ao lado do banco? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. O que fica ao lado do banco?",
+          "reference": "Turn right. The museum is next to the bank.",
+          "speakText": "Turn right. The museum is next to the bank.",
+          "accepted": [
+            "museum"
+          ],
+          "options": [
+            "museum",
+            "kitchen",
+            "office",
+            "the public library"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-09:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Complete a lacuna com a expressão 'kitchen' do banco. Observe como ela funciona na frase. Banco: kitchen · classroom · office · museum · park\nTurn left. The ____ is next to the hall.",
+          "reference": "Turn left. The kitchen is next to the hall.",
+          "accepted": [
+            "kitchen"
+          ],
+          "id": "course:en-a1-09:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual sala fica no andar de cima? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nGo upstairs. The classroom is on the right.\nQual sala fica no andar de cima?",
+          "reference": "classroom",
+          "accepted": [
+            "classroom"
+          ],
+          "id": "course:en-a1-09:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Repita a frase em inglês.\nGo straight. The office is on the left.",
+          "reference": "Go straight. The office is on the left.",
+          "speakText": "Go straight. The office is on the left.",
+          "accepted": [
+            "Go straight. The office is on the left."
+          ],
+          "id": "course:en-a1-09:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-09:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Entender caminhos curtos",
+        "summary": "Seguir e transmitir uma instrução simples para encontrar um lugar.",
+        "notes": [
+          "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-09:en-a1-09:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-09:en-a1-09:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+            "examples": [
+              [
+                "Turn right. The museum is next to the bank.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'classroom' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nGo upstairs. The ____ is on the right.",
+              "options": [
+                "classroom",
+                "kitchen",
+                "office",
+                "museum"
+              ],
+              "answer": "classroom",
+              "feedback": "Go upstairs. The classroom is on the right.\nTurn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e3cfa80996a210dfd1a24afe2c8bc2f2b53a6b166f05da5a0474b73a9d2a5fa8"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "O que fica ao lado do banco? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nTurn right. The museum is next to the bank.\nO que fica ao lado do banco?",
+          "reference": "museum",
+          "accepted": [
+            "museum"
+          ],
+          "options": [
+            "kitchen",
+            "museum",
+            "office",
+            "the public library"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-09:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual cômodo está ao lado do corredor? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Qual cômodo está ao lado do corredor?",
+          "reference": "Turn left. The kitchen is next to the hall.",
+          "speakText": "Turn left. The kitchen is next to the hall.",
+          "accepted": [
+            "kitchen"
+          ],
+          "options": [
+            "kitchen",
+            "classroom",
+            "museum",
+            "office"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-09:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Complete a lacuna com a expressão 'classroom' do banco. Observe como ela funciona na frase. Banco: kitchen · classroom · office · museum · park\nGo upstairs. The ____ is on the right.",
+          "reference": "Go upstairs. The classroom is on the right.",
+          "accepted": [
+            "classroom"
+          ],
+          "id": "course:en-a1-09:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual lugar fica à esquerda? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nGo straight. The office is on the left.\nQual lugar fica à esquerda?",
+          "reference": "office",
+          "accepted": [
+            "office"
+          ],
+          "id": "course:en-a1-09:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Repita a frase em inglês.\nTurn right. The museum is next to the bank.",
+          "reference": "Turn right. The museum is next to the bank.",
+          "speakText": "Turn right. The museum is next to the bank.",
+          "accepted": [
+            "Turn right. The museum is next to the bank."
+          ],
+          "id": "course:en-a1-09:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-09:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A1:en-a1-09:en-a1-09:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "c433ad4825dfd32349bc0ea748dcac5b5ce2e46d5999ad3aaf1336a36700d304"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual lugar fica à direita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nGo past the café. The park is on the right.\nQual lugar fica à direita?",
+          "reference": "park",
+          "accepted": [
+            "park"
+          ],
+          "options": [
+            "pencils",
+            "keys",
+            "two recent requests",
+            "park"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a1-09:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual lugar fica à direita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. Qual lugar fica à direita?",
+          "reference": "Go past the café. The park is on the right.",
+          "speakText": "Go past the café. The park is on the right.",
+          "accepted": [
+            "park"
+          ],
+          "options": [
+            "park",
+            "pencils",
+            "keys",
+            "two recent requests"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-09:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Complete a lacuna com a expressão 'park' do banco. Observe como ela funciona na frase. Banco: kitchen · classroom · office · museum · park\nGo past the café. The ____ is on the right.",
+          "reference": "Go past the café. The park is on the right.",
+          "accepted": [
+            "park"
+          ],
+          "id": "course:en-a1-09:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Qual lugar fica à direita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nGo past the café. The park is on the right.\nQual lugar fica à direita?",
+          "reference": "park",
+          "accepted": [
+            "park"
+          ],
+          "id": "course:en-a1-09:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.\nObjetivo: Seguir e transmitir uma instrução simples para encontrar um lugar.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Turn left e turn right indicam direção. Next to localiza. Primeiro identifique o destino e depois a ação; não substitua esquerda por direita.",
+          "prompt": "Repita a frase em inglês.\nGo past the café. The park is on the right.",
+          "reference": "Go past the café. The park is on the right.",
+          "speakText": "Go past the café. The park is on the right.",
+          "accepted": [
+            "Go past the café. The park is on the right."
+          ],
+          "id": "course:en-a1-09:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Entender caminhos curtos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

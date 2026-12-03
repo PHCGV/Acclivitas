@@ -1,0 +1,1037 @@
+{
+  "id": "de-b1-u01",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B1",
+  "title": "Narrar um imprevisto e seu desfecho",
+  "objective": "Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.",
+  "description": "Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.\nPerfekt relata eventos concluídos; war e hatte ajudam a apresentar o contexto. Als pode introduzir um momento único no passado e leva o verbo ao fim. Depois de uma subordinada inicial, a principal começa com o verbo conjugado. O resultado precisa estar apoiado no relato.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b1-u01"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b1-u01:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Narrar um imprevisto e seu desfecho",
+        "summary": "Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.",
+        "notes": [
+          "O modelo liga chegada e contexto do problema. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u01:de-b1-u01:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo liga chegada e contexto do problema. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta.",
+            "examples": [
+              [
+                "Als ich nach Hause kam, war mein Schlüssel noch im Büro.",
+                "Chave esquecida por Daria"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Chave esquecida por Daria\nAls Daria nach Hause ____, lag der Schlüssel im Büro.",
+              "options": [
+                "kam",
+                "kamen",
+                "kamst",
+                "kamt"
+              ],
+              "answer": "kam",
+              "feedback": "Als Daria nach Hause kam, lag der Schlüssel im Büro.\nDaria exige kam na terceira pessoa singular. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo liga chegada e contexto do problema. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta.",
+            "examples": [
+              [
+                "Als ich nach Hause kam, war mein Schlüssel noch im Büro.",
+                "Chave esquecida por Daria"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6ea9a8561e42d14441d09841f272c72915d99ef4df50612706f4e639195b3a64"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nAls Daria nach Hause kam, lag ihr Schlüssel noch im Büro. Sie rief ihren Mitbewohner an, der ihr die Tür öffnete.\nComo Daria entrou?",
+          "reference": "O colega abriu a porta",
+          "accepted": [
+            "O colega abriu a porta"
+          ],
+          "options": [
+            "Ela trocou a fechadura",
+            "A porta já estava aberta",
+            "O colega abriu a porta",
+            "Ela buscou a chave no escritório"
+          ],
+          "correctIndex": 2,
+          "explanation": "O relato atribui a abertura ao colega de moradia. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta.",
+          "context": "Chave esquecida por Daria",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b1-u01:0",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Chave esquecida por Daria. Ouça. Por que Daria telefonou?",
+          "reference": "Daria rief ihren Mitbewohner an, weil der Schlüssel im Büro lag.",
+          "accepted": [
+            "A chave estava no escritório"
+          ],
+          "options": [
+            "A porta estava quebrada",
+            "O colega estava perdido",
+            "A chave estava no escritório",
+            "Ela queria mudar de casa"
+          ],
+          "correctIndex": 2,
+          "speakText": "Daria rief ihren Mitbewohner an, weil der Schlüssel im Büro lag.",
+          "explanation": "Weil explica o motivo da ligação. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta.",
+          "context": "Chave esquecida por Daria",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b1-u01:1",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: kamen · kamst · kamt · kam\nAls Daria nach Hause ____, lag der Schlüssel im Büro.",
+          "reference": "Als Daria nach Hause kam, lag der Schlüssel im Büro.",
+          "accepted": [
+            "kam"
+          ],
+          "explanation": "Daria exige kam na terceira pessoa singular. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta.",
+          "context": "Chave esquecida por Daria",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b1-u01:2",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAls Daria nach Hause kam, lag ihr Schlüssel noch im Büro. Sie rief ihren Mitbewohner an, der ihr die Tür öffnete.\nCopie onde estava a chave.",
+          "reference": "im Büro",
+          "accepted": [
+            "im Büro"
+          ],
+          "explanation": "O trecho localiza o objeto esquecido. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta.",
+          "context": "Chave esquecida por Daria",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b1-u01:3",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nAls ich nach Hause kam, war mein Schlüssel noch im Büro.",
+          "reference": "Als ich nach Hause kam, war mein Schlüssel noch im Büro.",
+          "accepted": [
+            "Als ich nach Hause kam, war mein Schlüssel noch im Büro.",
+            "Als ich nach Hause kam war mein Schlüssel noch im Büro."
+          ],
+          "speakText": "Als ich nach Hause kam, war mein Schlüssel noch im Büro.",
+          "explanation": "O modelo liga chegada e contexto do problema. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta.",
+          "context": "Chave esquecida por Daria",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b1-u01:4",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u01:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Narrar um imprevisto e seu desfecho",
+        "summary": "Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.",
+        "notes": [
+          "Deshalb introduz a reação ao problema. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u01:de-b1-u01:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Deshalb introduz a reação ao problema. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução.",
+            "examples": [
+              [
+                "Mir fehlte ein Werkzeug, deshalb fragte ich meine Nachbarn.",
+                "Conserto fictício de uma bicicleta"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conserto fictício de uma bicicleta\nMert lieh ____ einen Schlüssel aus.",
+              "options": [
+                "sich",
+                "sein",
+                "er",
+                "ihn"
+              ],
+              "answer": "sich",
+              "feedback": "Mert lieh sich einen Schlüssel aus.\nSich etwas ausleihen usa o reflexivo para quem toma emprestado. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "Deshalb introduz a reação ao problema. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução.",
+            "examples": [
+              [
+                "Mir fehlte ein Werkzeug, deshalb fragte ich meine Nachbarn.",
+                "Conserto fictício de uma bicicleta"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "79a981d81b8a10267751e13d4b48ae0c767366128d8fcb752f60a3dc4309ab52"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nMert wollte sein Rad selbst reparieren, aber ihm fehlte ein Werkzeug. Deshalb lieh er sich einen Schlüssel aus der Nachbarschaft aus.\nO que impediu Mert de começar sozinho com seus materiais?",
+          "reference": "Faltava uma ferramenta",
+          "accepted": [
+            "Faltava uma ferramenta"
+          ],
+          "options": [
+            "Os vizinhos recusaram ajuda",
+            "Ele não queria consertar",
+            "Faltava uma bicicleta",
+            "Faltava uma ferramenta"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ihm fehlte ein Werkzeug é o obstáculo expresso. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução.",
+          "context": "Conserto fictício de uma bicicleta",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b1-u01:5",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Conserto fictício de uma bicicleta. Ouça. Como Mert obteve a ferramenta?",
+          "reference": "Mert lieh sich ein Werkzeug aus der Nachbarschaft aus.",
+          "accepted": [
+            "Por empréstimo de vizinhos"
+          ],
+          "options": [
+            "Comprando uma nova",
+            "Por empréstimo de vizinhos",
+            "Encontrando na rua",
+            "Recebendo pelo correio"
+          ],
+          "correctIndex": 1,
+          "speakText": "Mert lieh sich ein Werkzeug aus der Nachbarschaft aus.",
+          "explanation": "Lieh sich… aus indica empréstimo. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução.",
+          "context": "Conserto fictício de uma bicicleta",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b1-u01:6",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sich · sein · er · ihn\nMert lieh ____ einen Schlüssel aus.",
+          "reference": "Mert lieh sich einen Schlüssel aus.",
+          "accepted": [
+            "sich"
+          ],
+          "explanation": "Sich etwas ausleihen usa o reflexivo para quem toma emprestado. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução.",
+          "context": "Conserto fictício de uma bicicleta",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b1-u01:7",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nMert wollte sein Rad selbst reparieren, aber ihm fehlte ein Werkzeug. Deshalb lieh er sich einen Schlüssel aus der Nachbarschaft aus.\nCopie o que faltava, incluindo o artigo.",
+          "reference": "ein Werkzeug",
+          "accepted": [
+            "ein Werkzeug"
+          ],
+          "explanation": "O trecho nomeia o obstáculo inicial. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução.",
+          "context": "Conserto fictício de uma bicicleta",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b1-u01:8",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nMir fehlte ein Werkzeug, deshalb fragte ich meine Nachbarn.",
+          "reference": "Mir fehlte ein Werkzeug, deshalb fragte ich meine Nachbarn.",
+          "accepted": [
+            "Mir fehlte ein Werkzeug, deshalb fragte ich meine Nachbarn.",
+            "Mir fehlte ein Werkzeug deshalb fragte ich meine Nachbarn."
+          ],
+          "speakText": "Mir fehlte ein Werkzeug, deshalb fragte ich meine Nachbarn.",
+          "explanation": "Deshalb introduz a reação ao problema. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução.",
+          "context": "Conserto fictício de uma bicicleta",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b1-u01:9",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u01:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Narrar um imprevisto e seu desfecho",
+        "summary": "Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.",
+        "notes": [
+          "A frase conecta erro e ação corretiva. Weil introduz a explicação; nach einem Anruf situa a correção depois de um contato."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u01:de-b1-u01:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A frase conecta erro e ação corretiva. Weil introduz a explicação; nach einem Anruf situa a correção depois de um contato.",
+            "examples": [
+              [
+                "Die Nummer war falsch, deshalb rief ich an.",
+                "Entrega fictícia de flores"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Entrega fictícia de flores\nDie Nummer war falsch, deshalb ____ die Fahrerin an.",
+              "options": [
+                "rief",
+                "rieft",
+                "riefen",
+                "riefst"
+              ],
+              "answer": "rief",
+              "feedback": "Die Nummer war falsch, deshalb rief die Fahrerin an.\nA motorista singular pede rief; anrufen separa an. Weil introduz a explicação; nach einem Anruf situa a correção depois de um contato."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "A frase conecta erro e ação corretiva. Weil introduz a explicação; nach einem Anruf situa a correção depois de um contato.",
+            "examples": [
+              [
+                "Die Nummer war falsch, deshalb rief ich an.",
+                "Entrega fictícia de flores"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "512e2ac1f7d6a21ad14bde75fd314a5479c8e4323c306a595c616d25e18c3d99"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Fahrerin hielt zuerst vor Haus acht, weil die Nummer auf dem Zettel falsch war. Nach einem Anruf fand sie Haus achtzehn.\nO que foi corrigido?",
+          "reference": "O número do imóvel",
+          "accepted": [
+            "O número do imóvel"
+          ],
+          "options": [
+            "O número do imóvel",
+            "O dia da entrega",
+            "A quantidade de flores",
+            "O nome da motorista"
+          ],
+          "correctIndex": 0,
+          "explanation": "Oito foi substituído por dezoito após o contato. Weil introduz a explicação; nach einem Anruf situa a correção depois de um contato.",
+          "context": "Entrega fictícia de flores",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b1-u01:10",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Entrega fictícia de flores. Ouça. Qual foi o destino encontrado?",
+          "reference": "Nach einem Anruf fand die Fahrerin Haus achtzehn.",
+          "accepted": [
+            "Casa dezoito"
+          ],
+          "options": [
+            "Casa vinte e oito",
+            "Casa dezoito",
+            "Casa oito",
+            "Casa oitenta"
+          ],
+          "correctIndex": 1,
+          "speakText": "Nach einem Anruf fand die Fahrerin Haus achtzehn.",
+          "explanation": "Achtzehn é o número final do endereço. Weil introduz a explicação; nach einem Anruf situa a correção depois de um contato.",
+          "context": "Entrega fictícia de flores",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b1-u01:11",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: rieft · rief · riefen · riefst\nDie Nummer war falsch, deshalb ____ die Fahrerin an.",
+          "reference": "Die Nummer war falsch, deshalb rief die Fahrerin an.",
+          "accepted": [
+            "rief"
+          ],
+          "explanation": "A motorista singular pede rief; anrufen separa an. Weil introduz a explicação; nach einem Anruf situa a correção depois de um contato.",
+          "context": "Entrega fictícia de flores",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b1-u01:12",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Fahrerin hielt zuerst vor Haus acht, weil die Nummer auf dem Zettel falsch war. Nach einem Anruf fand sie Haus achtzehn.\nCopie a indicação do destino correto.",
+          "reference": "Haus achtzehn",
+          "accepted": [
+            "Haus achtzehn"
+          ],
+          "explanation": "O trecho aparece no desfecho da entrega. Weil introduz a explicação; nach einem Anruf situa a correção depois de um contato.",
+          "context": "Entrega fictícia de flores",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b1-u01:13",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Nummer war falsch, deshalb rief ich an.",
+          "reference": "Die Nummer war falsch, deshalb rief ich an.",
+          "accepted": [
+            "Die Nummer war falsch, deshalb rief ich an.",
+            "Die Nummer war falsch deshalb rief ich an."
+          ],
+          "speakText": "Die Nummer war falsch, deshalb rief ich an.",
+          "explanation": "A frase conecta erro e ação corretiva. Weil introduz a explicação; nach einem Anruf situa a correção depois de um contato.",
+          "context": "Entrega fictícia de flores",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b1-u01:14",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u01:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Narrar um imprevisto e seu desfecho",
+        "summary": "Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.",
+        "notes": [
+          "O modelo distingue impressão inicial e resultado. Dachte apresenta uma crença; jedoch sinaliza que o desfecho contraria essa impressão inicial."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u01:de-b1-u01:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo distingue impressão inicial e resultado. Dachte apresenta uma crença; jedoch sinaliza que o desfecho contraria essa impressão inicial.",
+            "examples": [
+              [
+                "Ich dachte, die Karte wäre weg, aber ich fand sie wieder.",
+                "Entrada de Selin em uma apresentação"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Entrada de Selin em uma apresentação\nAm Eingang ____ Selin die Karte.",
+              "options": [
+                "fand",
+                "fandet",
+                "fandst",
+                "fanden"
+              ],
+              "answer": "fand",
+              "feedback": "Am Eingang fand Selin die Karte.\nSelin exige fand no Präteritum. Dachte apresenta uma crença; jedoch sinaliza que o desfecho contraria essa impressão inicial."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo distingue impressão inicial e resultado. Dachte apresenta uma crença; jedoch sinaliza que o desfecho contraria essa impressão inicial.",
+            "examples": [
+              [
+                "Ich dachte, die Karte wäre weg, aber ich fand sie wieder.",
+                "Entrada de Selin em uma apresentação"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Organizar um relato de imprevisto, distinguindo evento inicial, reação e resultado sem preencher lacunas do relato.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4471a96ee80264b4f0271bd9f306ba20421740bc02292324b38ad3924bdf6152"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nSelin dachte, sie hätte ihre Eintrittskarte verloren. Am Eingang fand sie die Karte jedoch in der Innentasche und konnte die Vorstellung besuchen.\nA perda da entrada foi confirmada?",
+          "reference": "Não; a entrada estava no bolso interno",
+          "accepted": [
+            "Não; a entrada estava no bolso interno"
+          ],
+          "options": [
+            "Não; a entrada estava no bolso interno",
+            "Sim; ela comprou outra",
+            "Sim; ela não entrou",
+            "Não se sabe se ela encontrou a entrada"
+          ],
+          "correctIndex": 0,
+          "explanation": "O encontro da entrada desfaz a suspeita inicial. Dachte apresenta uma crença; jedoch sinaliza que o desfecho contraria essa impressão inicial.",
+          "context": "Entrada de Selin em uma apresentação",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b1-u01:15",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Entrada de Selin em uma apresentação. Ouça. Onde a entrada estava?",
+          "reference": "Selin fand die Karte in der Innentasche.",
+          "accepted": [
+            "No bolso interno"
+          ],
+          "options": [
+            "No bolso interno",
+            "Na bilheteria",
+            "Em casa",
+            "Na mochila de outra pessoa"
+          ],
+          "correctIndex": 0,
+          "speakText": "Selin fand die Karte in der Innentasche.",
+          "explanation": "Innentasche é a localização dita. Dachte apresenta uma crença; jedoch sinaliza que o desfecho contraria essa impressão inicial.",
+          "context": "Entrada de Selin em uma apresentação",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b1-u01:16",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: fand · fandet · fandst · fanden\nAm Eingang ____ Selin die Karte.",
+          "reference": "Am Eingang fand Selin die Karte.",
+          "accepted": [
+            "fand"
+          ],
+          "explanation": "Selin exige fand no Präteritum. Dachte apresenta uma crença; jedoch sinaliza que o desfecho contraria essa impressão inicial.",
+          "context": "Entrada de Selin em uma apresentação",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b1-u01:17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nSelin dachte, sie hätte ihre Eintrittskarte verloren. Am Eingang fand sie die Karte jedoch in der Innentasche und konnte die Vorstellung besuchen.\nCopie a localização da entrada.",
+          "reference": "in der Innentasche",
+          "accepted": [
+            "in der Innentasche"
+          ],
+          "explanation": "O trecho informa o lugar onde foi encontrada. Dachte apresenta uma crença; jedoch sinaliza que o desfecho contraria essa impressão inicial.",
+          "context": "Entrada de Selin em uma apresentação",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b1-u01:18",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch dachte, die Karte wäre weg, aber ich fand sie wieder.",
+          "reference": "Ich dachte, die Karte wäre weg, aber ich fand sie wieder.",
+          "accepted": [
+            "Ich dachte, die Karte wäre weg, aber ich fand sie wieder.",
+            "Ich dachte die Karte wäre weg aber ich fand sie wieder."
+          ],
+          "speakText": "Ich dachte, die Karte wäre weg, aber ich fand sie wieder.",
+          "explanation": "O modelo distingue impressão inicial e resultado. Dachte apresenta uma crença; jedoch sinaliza que o desfecho contraria essa impressão inicial.",
+          "context": "Entrada de Selin em uma apresentação",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b1-u01:19",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u01:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B1:de-b1-u01:de-b1-u01:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo liga chegada e contexto do problema. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta.",
+            "examples": [
+              [
+                "Als ich nach Hause kam, war mein Schlüssel noch im Büro.",
+                "Chave esquecida por Daria"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Chave esquecida por Daria\nAls Daria nach Hause ____, lag der Schlüssel im Büro.",
+              "options": [
+                "kam",
+                "kamen",
+                "kamst",
+                "kamt"
+              ],
+              "answer": "kam",
+              "feedback": "Als Daria nach Hause kam, lag der Schlüssel im Büro.\nDaria exige kam na terceira pessoa singular. Als situa um evento passado; a oração relativa com der identifica quem abriu a porta."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u01:de-b1-u01:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Deshalb introduz a reação ao problema. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução.",
+            "examples": [
+              [
+                "Mir fehlte ein Werkzeug, deshalb fragte ich meine Nachbarn.",
+                "Conserto fictício de uma bicicleta"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conserto fictício de uma bicicleta\nMert lieh ____ einen Schlüssel aus.",
+              "options": [
+                "sich",
+                "sein",
+                "er",
+                "ihn"
+              ],
+              "answer": "sich",
+              "feedback": "Mert lieh sich einen Schlüssel aus.\nSich etwas ausleihen usa o reflexivo para quem toma emprestado. Wollte apresenta intenção; deshalb liga a falta de ferramenta à busca de uma solução."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2bb895ce329303da36f587f170c24597ef4235487ee4c6cbfd9572e0c8adc00e"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nDer Kursleiter kam rechtzeitig, doch der Materialraum war verschlossen. Eine Kollegin brachte später den Ersatzschlüssel. Der Kurs begann deshalb eine halbe Stunde nach der geplanten Zeit.\nQual aviso descreve o ocorrido com fidelidade?",
+          "reference": "O início atrasou por falta de acesso ao material",
+          "accepted": [
+            "O início atrasou por falta de acesso ao material"
+          ],
+          "options": [
+            "O início atrasou por falta de acesso ao material",
+            "A sala de aula estava sem participantes",
+            "A colega cancelou a oficina",
+            "O professor chegou meia hora atrasado"
+          ],
+          "correctIndex": 0,
+          "explanation": "O professor chegou no horário; o obstáculo foi o depósito fechado. Doch contrasta pontualidade e obstáculo; deshalb atribui o atraso ao problema relatado com a sala.",
+          "context": "Relato fictício de atraso em uma oficina",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b1-u01:20",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Relato fictício de atraso em uma oficina. Ouça. O que permitiu acessar o material?",
+          "reference": "Eine Kollegin brachte später den Ersatzschlüssel.",
+          "accepted": [
+            "Uma chave reserva"
+          ],
+          "options": [
+            "Uma chave reserva",
+            "A compra de uma porta",
+            "A mudança de curso",
+            "Uma entrega de material novo"
+          ],
+          "correctIndex": 0,
+          "speakText": "Eine Kollegin brachte später den Ersatzschlüssel.",
+          "explanation": "Ersatzschlüssel é a solução citada. Doch contrasta pontualidade e obstáculo; deshalb atribui o atraso ao problema relatado com a sala.",
+          "context": "Relato fictício de atraso em uma oficina",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b1-u01:21",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: verschlossen · verschließen · verschließe · verschließt\nDer Materialraum war ____; niemand konnte hinein.",
+          "reference": "Der Materialraum war verschlossen; niemand konnte hinein.",
+          "accepted": [
+            "verschlossen"
+          ],
+          "explanation": "War verschlossen descreve o estado que impedia a entrada. Doch contrasta pontualidade e obstáculo; deshalb atribui o atraso ao problema relatado com a sala.",
+          "context": "Relato fictício de atraso em uma oficina",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b1-u01:22",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDer Kursleiter kam rechtzeitig, doch der Materialraum war verschlossen. Eine Kollegin brachte später den Ersatzschlüssel. Der Kurs begann deshalb eine halbe Stunde nach der geplanten Zeit.\nCopie a duração do atraso.",
+          "reference": "eine halbe Stunde",
+          "accepted": [
+            "eine halbe Stunde"
+          ],
+          "explanation": "O trecho quantifica o atraso do início. Doch contrasta pontualidade e obstáculo; deshalb atribui o atraso ao problema relatado com a sala.",
+          "context": "Relato fictício de atraso em uma oficina",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b1-u01:23",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDer Kursleiter war pünktlich, aber der Materialraum war verschlossen.",
+          "reference": "Der Kursleiter war pünktlich, aber der Materialraum war verschlossen.",
+          "accepted": [
+            "Der Kursleiter war pünktlich, aber der Materialraum war verschlossen.",
+            "Der Kursleiter war pünktlich aber der Materialraum war verschlossen."
+          ],
+          "speakText": "Der Kursleiter war pünktlich, aber der Materialraum war verschlossen.",
+          "explanation": "O modelo preserva a distinção entre chegada e início. Doch contrasta pontualidade e obstáculo; deshalb atribui o atraso ao problema relatado com a sala.",
+          "context": "Relato fictício de atraso em uma oficina",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b1-u01:24",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Narrar um imprevisto e seu desfecho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

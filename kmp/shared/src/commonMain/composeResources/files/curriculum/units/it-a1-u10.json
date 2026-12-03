@@ -1,0 +1,1024 @@
+{
+  "id": "it-a1-u10",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A1",
+  "title": "Transportes e passagens",
+  "objective": "Comprar passagens, entender horários, plataformas e atrasos e dizer como se desloca e quanto tempo leva.",
+  "description": "Comprar passagens, entender horários, plataformas e atrasos e dizer como se desloca e quanto tempo leva.\nMeios de transporte: in treno, in autobus, in macchina, in bici, mas a piedi. Solo andata (só ida) e andata e ritorno (ida e volta); binario é a plataforma. Ci vuole + singular e ci vogliono + plural dizem o tempo necessário. In ritardo, in orario; ogni cinque minuti.\nAplicação aberta (reflexão, sem correção automática): Descreva em italiano como você vai para o trabalho ou estudo e quanto tempo leva.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a1-u10"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a1-u10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes e passagens",
+        "summary": "Comprar passagens, entender horários, plataformas e atrasos e dizer como se desloca e quanto tempo leva.",
+        "notes": [
+          "Per + cidade indica o destino da passagem. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u10:it-a1-u10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u10:it-a1-u10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Per + cidade indica o destino da passagem. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque.",
+            "examples": [
+              [
+                "Un biglietto per Pisa, solo andata.",
+                "Bilheteria da estação central de Florença"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Bilheteria da estação central de Florença\nIl treno per Pisa parte ____ binario 7.",
+              "options": [
+                "dal",
+                "nel",
+                "al",
+                "sul"
+              ],
+              "answer": "dal",
+              "feedback": "Il treno per Pisa parte dal binario 7.\nPartire da + artigo: o trem parte dal binario. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "07af927e38d996168e4302059e0d92ba815f7000b94ada1626681df9d8991d85"
+      },
+      "items": [
+        {
+          "id": "it-a1-u10-l1-01",
+          "kind": "CHOICE",
+          "context": "Bilheteria da estação central de Florença",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nUn biglietto per Pisa, per favore. Solo andata. — Il treno parte alle 10.12 dal binario 7 e arriva alle 11.05.\nDe que plataforma parte o trem?",
+          "reference": "7",
+          "accepted": [
+            "7"
+          ],
+          "options": [
+            "10",
+            "7",
+            "5",
+            "12"
+          ],
+          "correctIndex": 1,
+          "explanation": "Parte alle 10.12 dal binario 7. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l1-02",
+          "kind": "LISTEN",
+          "context": "Bilheteria da estação central de Florença",
+          "locale": "it-IT",
+          "prompt": "Situação: Bilheteria da estação central de Florença. Ouça. Que passagem a pessoa compra?",
+          "reference": "Andata e ritorno per Siena, seconda classe.",
+          "speakText": "Andata e ritorno per Siena, seconda classe.",
+          "accepted": [
+            "Ida e volta para Siena"
+          ],
+          "options": [
+            "Primeira classe para Siena",
+            "Ida e volta para Pisa",
+            "Só ida para Siena",
+            "Ida e volta para Siena"
+          ],
+          "correctIndex": 3,
+          "explanation": "Andata e ritorno é ida e volta; seconda classe, segunda classe. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l1-03",
+          "kind": "GAP",
+          "context": "Bilheteria da estação central de Florença",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: nel · al · dal · sul\nIl treno per Pisa parte ____ binario 7.",
+          "reference": "Il treno per Pisa parte dal binario 7.",
+          "accepted": [
+            "dal"
+          ],
+          "explanation": "Partire da + artigo: o trem parte dal binario. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l1-04",
+          "kind": "TEXT",
+          "context": "Bilheteria da estação central de Florença",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nUn biglietto per Pisa, per favore. Solo andata. — Il treno parte alle 10.12 dal binario 7 e arriva alle 11.05.\nQue tipo de passagem a pessoa compra?",
+          "reference": "Solo andata",
+          "accepted": [
+            "Solo andata"
+          ],
+          "explanation": "Solo andata: só ida. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l1-05",
+          "kind": "SPEAK",
+          "context": "Bilheteria da estação central de Florença",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nUn biglietto per Pisa, solo andata.",
+          "reference": "Un biglietto per Pisa, solo andata.",
+          "speakText": "Un biglietto per Pisa, solo andata.",
+          "accepted": [
+            "Un biglietto per Pisa, solo andata.",
+            "Un biglietto per Pisa solo andata."
+          ],
+          "explanation": "Per + cidade indica o destino da passagem. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes e passagens",
+        "summary": "Comprar passagens, entender horários, plataformas e atrasos e dizer como se desloca e quanto tempo leva.",
+        "notes": [
+          "In ritardo di + tempo diz quanto atrasou. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u10:it-a1-u10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u10:it-a1-u10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "In ritardo di + tempo diz quanto atrasou. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti.",
+            "examples": [
+              [
+                "L'autobus è in ritardo di quindici minuti.",
+                "Ponto de ônibus em Palermo, em dia de atraso"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ponto de ônibus em Palermo, em dia de atraso\nÈ comodo: il tram passa ____ cinque minuti, tutto il giorno.",
+              "options": [
+                "ogni",
+                "tutti",
+                "dopo",
+                "alle"
+              ],
+              "answer": "ogni",
+              "feedback": "È comodo: il tram passa ogni cinque minuti, tutto il giorno.\nPara frequência regular usa-se ogni + intervalo. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "32c2ab71c473faec5522f648881523f523828e88863ec90e791371de4992bf5a"
+      },
+      "items": [
+        {
+          "id": "it-a1-u10-l2-01",
+          "kind": "CHOICE",
+          "context": "Ponto de ônibus em Palermo, em dia de atraso",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nL'autobus 101 è in ritardo di quindici minuti. Se hai fretta, prendi il tram: passa ogni cinque minuti e ferma davanti al teatro.\nPor que o bonde pode ser melhor?",
+          "reference": "Passa a cada cinco minutos",
+          "accepted": [
+            "Passa a cada cinco minutos"
+          ],
+          "options": [
+            "Vai mais longe",
+            "Para na estação",
+            "Passa a cada cinco minutos",
+            "É mais barato"
+          ],
+          "correctIndex": 2,
+          "explanation": "Passa ogni cinque minuti, enquanto o ônibus está atrasado. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l2-02",
+          "kind": "LISTEN",
+          "context": "Ponto de ônibus em Palermo, em dia de atraso",
+          "locale": "it-IT",
+          "prompt": "Situação: Ponto de ônibus em Palermo, em dia de atraso. Ouça. Como está o trem das oito?",
+          "reference": "Il treno delle otto è in orario.",
+          "speakText": "Il treno delle otto è in orario.",
+          "accepted": [
+            "No horário"
+          ],
+          "options": [
+            "No horário",
+            "Atrasado",
+            "Cancelado",
+            "Adiantado"
+          ],
+          "correctIndex": 0,
+          "explanation": "In orario significa no horário previsto. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l2-03",
+          "kind": "GAP",
+          "context": "Ponto de ônibus em Palermo, em dia de atraso",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: tutti · ogni · dopo · alle\nÈ comodo: il tram passa ____ cinque minuti, tutto il giorno.",
+          "reference": "È comodo: il tram passa ogni cinque minuti, tutto il giorno.",
+          "accepted": [
+            "ogni"
+          ],
+          "explanation": "Para frequência regular usa-se ogni + intervalo. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l2-04",
+          "kind": "TEXT",
+          "context": "Ponto de ônibus em Palermo, em dia de atraso",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nL'autobus 101 è in ritardo di quindici minuti. Se hai fretta, prendi il tram: passa ogni cinque minuti e ferma davanti al teatro.\nQuantos minutos de atraso tem o ônibus? Copie o número e a palavra minuti.",
+          "reference": "quindici minuti",
+          "accepted": [
+            "quindici minuti"
+          ],
+          "explanation": "In ritardo di quindici minuti. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l2-05",
+          "kind": "SPEAK",
+          "context": "Ponto de ônibus em Palermo, em dia de atraso",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nL'autobus è in ritardo di quindici minuti.",
+          "reference": "L'autobus è in ritardo di quindici minuti.",
+          "speakText": "L'autobus è in ritardo di quindici minuti.",
+          "accepted": [
+            "L'autobus è in ritardo di quindici minuti."
+          ],
+          "explanation": "In ritardo di + tempo diz quanto atrasou. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes e passagens",
+        "summary": "Comprar passagens, entender horários, plataformas e atrasos e dizer como se desloca e quanto tempo leva.",
+        "notes": [
+          "In bici: preposição in sem artigo. Meios de transporte usam in sem artigo: in bici, in autobus, in treno; a exceção comum é a piedi."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u10:it-a1-u10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u10:it-a1-u10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "In bici: preposição in sem artigo. Meios de transporte usam in sem artigo: in bici, in autobus, in treno; a exceção comum é a piedi.",
+            "examples": [
+              [
+                "Io vado a scuola in bici.",
+                "Conversa sobre o caminho da escola em Bérgamo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa sobre o caminho da escola em Bérgamo\nMio padre va al lavoro ____ macchina.",
+              "options": [
+                "in",
+                "da",
+                "per",
+                "a"
+              ],
+              "answer": "in",
+              "feedback": "Mio padre va al lavoro in macchina.\nMeio de transporte: in macchina, sem artigo. Meios de transporte usam in sem artigo: in bici, in autobus, in treno; a exceção comum é a piedi."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "20dc0de1e82ee308974f218cdf473ed4180999b2a153d4d109359e29915e4d5d"
+      },
+      "items": [
+        {
+          "id": "it-a1-u10-l3-01",
+          "kind": "CHOICE",
+          "context": "Conversa sobre o caminho da escola em Bérgamo",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nIo vado a scuola in bici, mia sorella va in autobus e mio padre va al lavoro in macchina. Il sabato andiamo a piedi in centro.\nComo a família vai ao centro no sábado?",
+          "reference": "A pé",
+          "accepted": [
+            "A pé"
+          ],
+          "options": [
+            "De bicicleta",
+            "A pé",
+            "De carro",
+            "De ônibus"
+          ],
+          "correctIndex": 1,
+          "explanation": "Il sabato andiamo a piedi in centro. Meios de transporte usam in sem artigo: in bici, in autobus, in treno; a exceção comum é a piedi.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l3-02",
+          "kind": "LISTEN",
+          "context": "Conversa sobre o caminho da escola em Bérgamo",
+          "locale": "it-IT",
+          "prompt": "Situação: Conversa sobre o caminho da escola em Bérgamo. Ouça. Como a pessoa vai ao escritório?",
+          "reference": "Vado in ufficio in treno.",
+          "speakText": "Vado in ufficio in treno.",
+          "accepted": [
+            "De trem"
+          ],
+          "options": [
+            "De trem",
+            "De ônibus",
+            "De carro",
+            "A pé"
+          ],
+          "correctIndex": 0,
+          "explanation": "In treno: de trem. Meios de transporte usam in sem artigo: in bici, in autobus, in treno; a exceção comum é a piedi.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l3-03",
+          "kind": "GAP",
+          "context": "Conversa sobre o caminho da escola em Bérgamo",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: in · da · per · a\nMio padre va al lavoro ____ macchina.",
+          "reference": "Mio padre va al lavoro in macchina.",
+          "accepted": [
+            "in"
+          ],
+          "explanation": "Meio de transporte: in macchina, sem artigo. Meios de transporte usam in sem artigo: in bici, in autobus, in treno; a exceção comum é a piedi.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l3-04",
+          "kind": "TEXT",
+          "context": "Conversa sobre o caminho da escola em Bérgamo",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIo vado a scuola in bici, mia sorella va in autobus e mio padre va al lavoro in macchina. Il sabato andiamo a piedi in centro.\nComo a irmã vai à escola?",
+          "reference": "in autobus",
+          "accepted": [
+            "in autobus"
+          ],
+          "explanation": "Mia sorella va in autobus. Meios de transporte usam in sem artigo: in bici, in autobus, in treno; a exceção comum é a piedi.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l3-05",
+          "kind": "SPEAK",
+          "context": "Conversa sobre o caminho da escola em Bérgamo",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nIo vado a scuola in bici.",
+          "reference": "Io vado a scuola in bici.",
+          "speakText": "Io vado a scuola in bici.",
+          "accepted": [
+            "Io vado a scuola in bici."
+          ],
+          "explanation": "In bici: preposição in sem artigo. Meios de transporte usam in sem artigo: in bici, in autobus, in treno; a exceção comum é a piedi.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes e passagens",
+        "summary": "Comprar passagens, entender horários, plataformas e atrasos e dizer como se desloca e quanto tempo leva.",
+        "notes": [
+          "Mi porta…? é o pedido usual ao taxista. Ci vuole e ci vogliono indicam o tempo necessário: ci vuole un'ora, ci vogliono venti minuti."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u10:it-a1-u10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u10:it-a1-u10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Mi porta…? é o pedido usual ao taxista. Ci vuole e ci vogliono indicam o tempo necessário: ci vuole un'ora, ci vogliono venti minuti.",
+            "examples": [
+              [
+                "Mi porta in via Etnea, per favore?",
+                "Fila de táxis no aeroporto de Catânia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Fila de táxis no aeroporto de Catânia\nPer arrivare in centro ____ venti minuti.",
+              "options": [
+                "ci vogliono",
+                "ci vuole",
+                "vuole",
+                "volete"
+              ],
+              "answer": "ci vogliono",
+              "feedback": "Per arrivare in centro ci vogliono venti minuti.\nVenti minuti é plural: ci vogliono. Ci vuole e ci vogliono indicam o tempo necessário: ci vuole un'ora, ci vogliono venti minuti."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f8aa967acdefb791a9ba6948e2d4e5b8c127d9b2c088bb0aa1a01ad614598c67"
+      },
+      "items": [
+        {
+          "id": "it-a1-u10-l4-01",
+          "kind": "CHOICE",
+          "context": "Fila de táxis no aeroporto de Catânia",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nBuonasera, mi porta in via Etnea, numero 30? Quanto costa più o meno? — Circa venticinque euro. Ci vogliono venti minuti.\nQuanto tempo dura a corrida?",
+          "reference": "Cerca de 20 minutos",
+          "accepted": [
+            "Cerca de 20 minutos"
+          ],
+          "options": [
+            "1 hora",
+            "30 minutos",
+            "Cerca de 25 minutos",
+            "Cerca de 20 minutos"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ci vogliono venti minuti; venticinque é o preço. Ci vuole e ci vogliono indicam o tempo necessário: ci vuole un'ora, ci vogliono venti minuti.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l4-02",
+          "kind": "LISTEN",
+          "context": "Fila de táxis no aeroporto de Catânia",
+          "locale": "it-IT",
+          "prompt": "Situação: Fila de táxis no aeroporto de Catânia. Ouça. Quanto tempo leva até o aeroporto?",
+          "reference": "Per l'aeroporto ci vuole mezz'ora.",
+          "speakText": "Per l'aeroporto ci vuole mezz'ora.",
+          "accepted": [
+            "Meia hora"
+          ],
+          "options": [
+            "Meia hora",
+            "Uma hora",
+            "Quinze minutos",
+            "Duas horas"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mezz'ora é meia hora. Ci vuole e ci vogliono indicam o tempo necessário: ci vuole un'ora, ci vogliono venti minuti.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l4-03",
+          "kind": "GAP",
+          "context": "Fila de táxis no aeroporto de Catânia",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ci vuole · vuole · volete · ci vogliono\nPer arrivare in centro ____ venti minuti.",
+          "reference": "Per arrivare in centro ci vogliono venti minuti.",
+          "accepted": [
+            "ci vogliono"
+          ],
+          "explanation": "Venti minuti é plural: ci vogliono. Ci vuole e ci vogliono indicam o tempo necessário: ci vuole un'ora, ci vogliono venti minuti.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l4-04",
+          "kind": "TEXT",
+          "context": "Fila de táxis no aeroporto de Catânia",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBuonasera, mi porta in via Etnea, numero 30? Quanto costa più o meno? — Circa venticinque euro. Ci vogliono venti minuti.\nQual é o endereço de destino?",
+          "reference": "via Etnea, numero 30",
+          "accepted": [
+            "via Etnea, numero 30",
+            "via Etnea numero 30"
+          ],
+          "explanation": "Mi porta in via Etnea, numero 30? Ci vuole e ci vogliono indicam o tempo necessário: ci vuole un'ora, ci vogliono venti minuti.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-l4-05",
+          "kind": "SPEAK",
+          "context": "Fila de táxis no aeroporto de Catânia",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nMi porta in via Etnea, per favore?",
+          "reference": "Mi porta in via Etnea, per favore?",
+          "speakText": "Mi porta in via Etnea, per favore?",
+          "accepted": [
+            "Mi porta in via Etnea, per favore?",
+            "Mi porta in via Etnea per favore?"
+          ],
+          "explanation": "Mi porta…? é o pedido usual ao taxista. Ci vuole e ci vogliono indicam o tempo necessário: ci vuole un'ora, ci vogliono venti minuti.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A1:it-a1-u10:it-a1-u10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u10:it-a1-u10:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Per + cidade indica o destino da passagem. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque.",
+            "examples": [
+              [
+                "Un biglietto per Pisa, solo andata.",
+                "Bilheteria da estação central de Florença"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Bilheteria da estação central de Florença\nIl treno per Pisa parte ____ binario 7.",
+              "options": [
+                "dal",
+                "nel",
+                "al",
+                "sul"
+              ],
+              "answer": "dal",
+              "feedback": "Il treno per Pisa parte dal binario 7.\nPartire da + artigo: o trem parte dal binario. Solo andata é só ida; andata e ritorno, ida e volta. Binario é a plataforma de embarque."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A1:it-a1-u10:it-a1-u10:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "In ritardo di + tempo diz quanto atrasou. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti.",
+            "examples": [
+              [
+                "L'autobus è in ritardo di quindici minuti.",
+                "Ponto de ônibus em Palermo, em dia de atraso"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ponto de ônibus em Palermo, em dia de atraso\nÈ comodo: il tram passa ____ cinque minuti, tutto il giorno.",
+              "options": [
+                "ogni",
+                "tutti",
+                "dopo",
+                "alle"
+              ],
+              "answer": "ogni",
+              "feedback": "È comodo: il tram passa ogni cinque minuti, tutto il giorno.\nPara frequência regular usa-se ogni + intervalo. In ritardo é atrasado e in orario, no horário; ogni + tempo indica frequência: ogni cinque minuti."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b70ceb963abfaf7d5f1df523b2448096e946b3185678e9d65e3b88253c701c00"
+      },
+      "items": [
+        {
+          "id": "it-a1-u10-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem a um amigo que chega de trem a Verona",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nIl tuo treno arriva alle 18.40 al binario 3. Io non posso venire, quindi prendi l'autobus 11 davanti alla stazione: ci vogliono dieci minuti fino a casa mia.\nPor que o amigo deve pegar o ônibus?",
+          "reference": "Quem escreve não pode ir buscá-lo",
+          "accepted": [
+            "Quem escreve não pode ir buscá-lo"
+          ],
+          "options": [
+            "Não há táxi na estação",
+            "A casa fica longe da linha 11",
+            "Quem escreve não pode ir buscá-lo",
+            "O trem chega atrasado"
+          ],
+          "correctIndex": 2,
+          "explanation": "Io non posso venire, quindi prendi l'autobus. Quindi introduz uma consequência; prendi é o imperativo informal de prendere.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem a um amigo que chega de trem a Verona",
+          "locale": "it-IT",
+          "prompt": "Situação: Mensagem a um amigo que chega de trem a Verona. Ouça. Onde a pessoa deve descer?",
+          "reference": "Scendi alla terza fermata, dopo il ponte.",
+          "speakText": "Scendi alla terza fermata, dopo il ponte.",
+          "accepted": [
+            "Na terceira parada, depois da ponte"
+          ],
+          "options": [
+            "Na estação",
+            "Antes da ponte",
+            "Na primeira parada",
+            "Na terceira parada, depois da ponte"
+          ],
+          "correctIndex": 3,
+          "explanation": "Alla terza fermata, dopo il ponte. Quindi introduz uma consequência; prendi é o imperativo informal de prendere.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem a um amigo que chega de trem a Verona",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: prendi · prenda · prendono · prendete\nDavanti alla stazione tu ____ l'autobus 11.",
+          "reference": "Davanti alla stazione tu prendi l'autobus 11.",
+          "accepted": [
+            "prendi"
+          ],
+          "explanation": "Com tu, a forma é prendi. Quindi introduz uma consequência; prendi é o imperativo informal de prendere.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem a um amigo que chega de trem a Verona",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIl tuo treno arriva alle 18.40 al binario 3. Io non posso venire, quindi prendi l'autobus 11 davanti alla stazione: ci vogliono dieci minuti fino a casa mia.\nQuanto tempo leva de ônibus até a casa?",
+          "reference": "dieci minuti",
+          "accepted": [
+            "dieci minuti"
+          ],
+          "explanation": "Ci vogliono dieci minuti fino a casa mia. Quindi introduz uma consequência; prendi é o imperativo informal de prendere.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u10-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem a um amigo que chega de trem a Verona",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nPrendi l'autobus undici davanti alla stazione.",
+          "reference": "Prendi l'autobus undici davanti alla stazione.",
+          "speakText": "Prendi l'autobus undici davanti alla stazione.",
+          "accepted": [
+            "Prendi l'autobus undici davanti alla stazione."
+          ],
+          "explanation": "Imperativo informal para orientar um amigo. Quindi introduz uma consequência; prendi é o imperativo informal de prendere.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1024 @@
+{
+  "id": "fr-a2-u08",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Instruções no estudo e no trabalho",
+  "objective": "Entender e dar instruções com o imperativo, expressar obrigação com devoir e il faut e usar pronomes no imperativo.",
+  "description": "Entender e dar instruções com o imperativo, expressar obrigação com devoir e il faut e usar pronomes no imperativo.\nImperativo: remplissez, signez, n'oubliez pas. Obrigação: devoir + infinitivo (vous devez signer) e il faut + infinitivo. Pronomes: envoyez-le (afirmativo), ne le montrez pas (negativo). Etapas: d'abord, ensuite, après, pour finir; avant de + infinitivo. Instituições fictícias.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u08"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u08:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Instruções no estudo e no trabalho",
+        "summary": "Entender e dar instruções com o imperativo, expressar obrigação com devoir e il faut e usar pronomes no imperativo.",
+        "notes": [
+          "Imperativo com vous: remplissez, signez. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u08:fr-a2-u08:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u08:fr-a2-u08:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Imperativo com vous: remplissez, signez. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar.",
+            "examples": [
+              [
+                "Remplissez le formulaire et signez en bas.",
+                "Inscrição na biblioteca universitária"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Inscrição na biblioteca universitária\nVous avez le formulaire ? N'____ pas de signer en bas de la page.",
+              "options": [
+                "oubliez",
+                "oubliant",
+                "oublier",
+                "oublient"
+              ],
+              "answer": "oubliez",
+              "feedback": "Vous avez le formulaire ? N'oubliez pas de signer en bas de la page.\nImperativo negativo com vous: n'oubliez pas = não esqueça. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0b7af21bd9a8daaf1397c51fb68379e62406289fcd8642fd1f25eeb1e8886626"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u08-l1-01",
+          "kind": "CHOICE",
+          "context": "Inscrição na biblioteca universitária",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nRemplissez le formulaire en majuscules, joignez une photo et signez en bas de la page. N'oubliez pas votre carte d'étudiant.\nComo o formulário deve ser preenchido?",
+          "reference": "Em letras maiúsculas",
+          "accepted": [
+            "Em letras maiúsculas"
+          ],
+          "options": [
+            "Em inglês",
+            "Em letras maiúsculas",
+            "Em letra cursiva",
+            "No computador"
+          ],
+          "correctIndex": 1,
+          "explanation": "En majuscules = em letras maiúsculas. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l1-02",
+          "kind": "LISTEN",
+          "context": "Inscrição na biblioteca universitária",
+          "locale": "fr-FR",
+          "prompt": "Situação: Inscrição na biblioteca universitária. Ouça. O que a instrução proíbe?",
+          "reference": "N'écrivez rien dans la case grise.",
+          "speakText": "N'écrivez rien dans la case grise.",
+          "accepted": [
+            "Escrever no campo cinza."
+          ],
+          "options": [
+            "Deixar campos vazios.",
+            "Assinar a folha.",
+            "Usar caneta azul.",
+            "Escrever no campo cinza."
+          ],
+          "correctIndex": 3,
+          "explanation": "N'écrivez rien = não escreva nada; la case grise = o campo cinza. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l1-03",
+          "kind": "GAP",
+          "context": "Inscrição na biblioteca universitária",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: oubliant · oubliez · oublier · oublient\nVous avez le formulaire ? N'____ pas de signer en bas de la page.",
+          "reference": "Vous avez le formulaire ? N'oubliez pas de signer en bas de la page.",
+          "accepted": [
+            "oubliez"
+          ],
+          "explanation": "Imperativo negativo com vous: n'oubliez pas = não esqueça. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l1-04",
+          "kind": "TEXT",
+          "context": "Inscrição na biblioteca universitária",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nRemplissez le formulaire en majuscules, joignez une photo et signez en bas de la page. N'oubliez pas votre carte d'étudiant.\nOnde é preciso assinar? Copie a expressão.",
+          "reference": "en bas de la page",
+          "accepted": [
+            "en bas de la page"
+          ],
+          "explanation": "Signez en bas de la page = assine no pé da página. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l1-05",
+          "kind": "SPEAK",
+          "context": "Inscrição na biblioteca universitária",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nRemplissez le formulaire et signez en bas.",
+          "reference": "Remplissez le formulaire et signez en bas.",
+          "speakText": "Remplissez le formulaire et signez en bas.",
+          "accepted": [
+            "Remplissez le formulaire et signez en bas."
+          ],
+          "explanation": "Imperativo com vous: remplissez, signez. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u08:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Instruções no estudo e no trabalho",
+        "summary": "Entender e dar instruções com o imperativo, expressar obrigação com devoir e il faut e usar pronomes no imperativo.",
+        "notes": [
+          "Il faut + infinitivo = é preciso. Obrigação: devoir + infinitivo (je dois, tu dois, il doit, nous devons, vous devez, ils doivent) ou il faut + infinitivo, impessoal."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u08:fr-a2-u08:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u08:fr-a2-u08:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Il faut + infinitivo = é preciso. Obrigação: devoir + infinitivo (je dois, tu dois, il doit, nous devons, vous devez, ils doivent) ou il faut + infinitivo, impessoal.",
+            "examples": [
+              [
+                "Il faut porter une blouse dans le laboratoire.",
+                "Primeiro dia de estágio no laboratório"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Primeiro dia de estágio no laboratório\nLes stagiaires ____ porter une blouse.",
+              "options": [
+                "doivent",
+                "devons",
+                "devez",
+                "doit"
+              ],
+              "answer": "doivent",
+              "feedback": "Les stagiaires doivent porter une blouse.\nLes stagiaires = ils → ils doivent. Obrigação: devoir + infinitivo (je dois, tu dois, il doit, nous devons, vous devez, ils doivent) ou il faut + infinitivo, impessoal."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c95ed68b52be2d2bce98ab300c9fda3abd9ea94c3622fb67c02b6cafd09f26b0"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u08-l2-01",
+          "kind": "CHOICE",
+          "context": "Primeiro dia de estágio no laboratório",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nVous devez arriver à 9 h et badger à l'entrée. Il faut aussi porter une blouse dans le laboratoire.\nO que é obrigatório no laboratório?",
+          "reference": "Usar jaleco",
+          "accepted": [
+            "Usar jaleco"
+          ],
+          "options": [
+            "Chegar às 8h",
+            "Usar jaleco",
+            "Usar luvas",
+            "Desligar o celular"
+          ],
+          "correctIndex": 1,
+          "explanation": "Il faut porter une blouse = é preciso usar jaleco. Obrigação: devoir + infinitivo (je dois, tu dois, il doit, nous devons, vous devez, ils doivent) ou il faut + infinitivo, impessoal.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l2-02",
+          "kind": "LISTEN",
+          "context": "Primeiro dia de estágio no laboratório",
+          "locale": "fr-FR",
+          "prompt": "Situação: Primeiro dia de estágio no laboratório. Ouça. Qual é o prazo do relatório?",
+          "reference": "Tu dois rendre le rapport avant midi.",
+          "speakText": "Tu dois rendre le rapport avant midi.",
+          "accepted": [
+            "Antes do meio-dia."
+          ],
+          "options": [
+            "Amanhã.",
+            "Depois do almoço.",
+            "Antes do meio-dia.",
+            "À meia-noite."
+          ],
+          "correctIndex": 2,
+          "explanation": "Tu dois rendre = você deve entregar; avant midi = antes do meio-dia. Obrigação: devoir + infinitivo (je dois, tu dois, il doit, nous devons, vous devez, ils doivent) ou il faut + infinitivo, impessoal.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l2-03",
+          "kind": "GAP",
+          "context": "Primeiro dia de estágio no laboratório",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: devons · devez · doivent · doit\nLes stagiaires ____ porter une blouse.",
+          "reference": "Les stagiaires doivent porter une blouse.",
+          "accepted": [
+            "doivent"
+          ],
+          "explanation": "Les stagiaires = ils → ils doivent. Obrigação: devoir + infinitivo (je dois, tu dois, il doit, nous devons, vous devez, ils doivent) ou il faut + infinitivo, impessoal.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l2-04",
+          "kind": "TEXT",
+          "context": "Primeiro dia de estágio no laboratório",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nVous devez arriver à 9 h et badger à l'entrée. Il faut aussi porter une blouse dans le laboratoire.\nO que se deve fazer na entrada? Copie o verbo.",
+          "reference": "badger",
+          "accepted": [
+            "badger"
+          ],
+          "explanation": "Badger à l'entrée = passar o crachá na entrada. Obrigação: devoir + infinitivo (je dois, tu dois, il doit, nous devons, vous devez, ils doivent) ou il faut + infinitivo, impessoal.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l2-05",
+          "kind": "SPEAK",
+          "context": "Primeiro dia de estágio no laboratório",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nIl faut porter une blouse dans le laboratoire.",
+          "reference": "Il faut porter une blouse dans le laboratoire.",
+          "speakText": "Il faut porter une blouse dans le laboratoire.",
+          "accepted": [
+            "Il faut porter une blouse dans le laboratoire."
+          ],
+          "explanation": "Il faut + infinitivo = é preciso. Obrigação: devoir + infinitivo (je dois, tu dois, il doit, nous devons, vous devez, ils doivent) ou il faut + infinitivo, impessoal.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u08:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Instruções no estudo e no trabalho",
+        "summary": "Entender e dar instruções com o imperativo, expressar obrigação com devoir e il faut e usar pronomes no imperativo.",
+        "notes": [
+          "Imperativo afirmativo: pronome depois do verbo, com hífen. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u08:fr-a2-u08:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u08:fr-a2-u08:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Imperativo afirmativo: pronome depois do verbo, com hífen. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas).",
+            "examples": [
+              [
+                "Relisez-le et envoyez-le avant ce soir.",
+                "Mensagem da chefe sobre um contrato"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem da chefe sobre um contrato\nCe document est important : envoyez-____ aujourd'hui.",
+              "options": [
+                "le",
+                "la",
+                "les",
+                "lui"
+              ],
+              "answer": "le",
+              "feedback": "Ce document est important : envoyez-le aujourd'hui.\nDocument é masculino singular: envoyez-le. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "39e25df30f089a7e8c1c044158b4e4b225d6792f9c987926b459bc7929a4f41c"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u08-l3-01",
+          "kind": "CHOICE",
+          "context": "Mensagem da chefe sobre um contrato",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLe contrat est prêt. Relisez-le, signez-le et envoyez-le à Mme Diallo. Ne le montrez pas aux clients pour l'instant.\nO que NÃO se deve fazer com o contrato agora?",
+          "reference": "Mostrá-lo aos clientes",
+          "accepted": [
+            "Mostrá-lo aos clientes"
+          ],
+          "options": [
+            "Relê-lo",
+            "Assiná-lo",
+            "Mostrá-lo aos clientes",
+            "Enviá-lo à Sra. Diallo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ne le montrez pas aux clients = não o mostrem aos clientes. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l3-02",
+          "kind": "LISTEN",
+          "context": "Mensagem da chefe sobre um contrato",
+          "locale": "fr-FR",
+          "prompt": "Situação: Mensagem da chefe sobre um contrato. Ouça. O que a pessoa deve fazer com as chaves?",
+          "reference": "Les clés ? Donne-les à Paul, s'il te plaît.",
+          "speakText": "Les clés ? Donne-les à Paul, s'il te plaît.",
+          "accepted": [
+            "Entregá-las a Paul."
+          ],
+          "options": [
+            "Devolvê-las amanhã.",
+            "Entregá-las a Paul.",
+            "Guardá-las.",
+            "Deixá-las na mesa."
+          ],
+          "correctIndex": 1,
+          "explanation": "Donne-les à Paul = entregue-as a Paul; les retoma les clés. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l3-03",
+          "kind": "GAP",
+          "context": "Mensagem da chefe sobre um contrato",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: le · la · les · lui\nCe document est important : envoyez-____ aujourd'hui.",
+          "reference": "Ce document est important : envoyez-le aujourd'hui.",
+          "accepted": [
+            "le"
+          ],
+          "explanation": "Document é masculino singular: envoyez-le. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l3-04",
+          "kind": "TEXT",
+          "context": "Mensagem da chefe sobre um contrato",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLe contrat est prêt. Relisez-le, signez-le et envoyez-le à Mme Diallo. Ne le montrez pas aux clients pour l'instant.\nA quem o contrato deve ser enviado? Copie em francês.",
+          "reference": "à Mme Diallo",
+          "accepted": [
+            "à Mme Diallo",
+            "Mme Diallo"
+          ],
+          "explanation": "Envoyez-le à Mme Diallo = envie-o à Sra. Diallo. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l3-05",
+          "kind": "SPEAK",
+          "context": "Mensagem da chefe sobre um contrato",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nRelisez-le et envoyez-le avant ce soir.",
+          "reference": "Relisez-le et envoyez-le avant ce soir.",
+          "speakText": "Relisez-le et envoyez-le avant ce soir.",
+          "accepted": [
+            "Relisez-le et envoyez-le avant ce soir."
+          ],
+          "explanation": "Imperativo afirmativo: pronome depois do verbo, com hífen. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u08:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Instruções no estudo e no trabalho",
+        "summary": "Entender e dar instruções com o imperativo, expressar obrigação com devoir e il faut e usar pronomes no imperativo.",
+        "notes": [
+          "Sequência com d'abord e ensuite + imperativo. Etapas: d'abord, ensuite, après, pour finir; avant de + infinitivo (antes de). Appuyer sur = apertar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u08:fr-a2-u08:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u08:fr-a2-u08:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Sequência com d'abord e ensuite + imperativo. Etapas: d'abord, ensuite, après, pour finir; avant de + infinitivo (antes de). Appuyer sur = apertar.",
+            "examples": [
+              [
+                "D'abord, mettez une capsule, ensuite appuyez sur le bouton.",
+                "Instruções da máquina de café do escritório"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Instruções da máquina de café do escritório\n____ de partir, videz le bac de la machine.",
+              "options": [
+                "Avant",
+                "Pendant",
+                "Depuis",
+                "Après"
+              ],
+              "answer": "Avant",
+              "feedback": "Avant de partir, videz le bac de la machine.\nAvant de + infinitivo = antes de; après de, pendant de e depuis de não existem. Etapas: d'abord, ensuite, après, pour finir; avant de + infinitivo (antes de). Appuyer sur = apertar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5ca85921c13d977735646e4f9241eeb447f32583946b1606869bab247074a601"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u08-l4-01",
+          "kind": "CHOICE",
+          "context": "Instruções da máquina de café do escritório",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nD'abord, mettez une capsule. Ensuite, choisissez la taille du café. Après, appuyez sur le bouton vert. Pour finir, videz le bac.\nO que se faz por último?",
+          "reference": "Esvaziar a bandeja",
+          "accepted": [
+            "Esvaziar a bandeja"
+          ],
+          "options": [
+            "Escolher o tamanho",
+            "Apertar o botão verde",
+            "Esvaziar a bandeja",
+            "Colocar a cápsula"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pour finir, videz le bac = para terminar, esvazie a bandeja. Etapas: d'abord, ensuite, après, pour finir; avant de + infinitivo (antes de). Appuyer sur = apertar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l4-02",
+          "kind": "LISTEN",
+          "context": "Instruções da máquina de café do escritório",
+          "locale": "fr-FR",
+          "prompt": "Situação: Instruções da máquina de café do escritório. Ouça. O que fazer antes de sair?",
+          "reference": "Avant de partir, éteignez les lumières.",
+          "speakText": "Avant de partir, éteignez les lumières.",
+          "accepted": [
+            "Apagar as luzes."
+          ],
+          "options": [
+            "Fechar as janelas.",
+            "Trancar a porta.",
+            "Desligar o computador.",
+            "Apagar as luzes."
+          ],
+          "correctIndex": 3,
+          "explanation": "Avant de + infinitivo = antes de; éteignez = apaguem. Etapas: d'abord, ensuite, après, pour finir; avant de + infinitivo (antes de). Appuyer sur = apertar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l4-03",
+          "kind": "GAP",
+          "context": "Instruções da máquina de café do escritório",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Pendant · Depuis · Avant · Après\n____ de partir, videz le bac de la machine.",
+          "reference": "Avant de partir, videz le bac de la machine.",
+          "accepted": [
+            "Avant"
+          ],
+          "explanation": "Avant de + infinitivo = antes de; après de, pendant de e depuis de não existem. Etapas: d'abord, ensuite, après, pour finir; avant de + infinitivo (antes de). Appuyer sur = apertar.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l4-04",
+          "kind": "TEXT",
+          "context": "Instruções da máquina de café do escritório",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nD'abord, mettez une capsule. Ensuite, choisissez la taille du café. Après, appuyez sur le bouton vert. Pour finir, videz le bac.\nQue botão é preciso apertar? Copie com o artigo.",
+          "reference": "le bouton vert",
+          "accepted": [
+            "le bouton vert"
+          ],
+          "explanation": "Appuyez sur le bouton vert = aperte o botão verde. Etapas: d'abord, ensuite, après, pour finir; avant de + infinitivo (antes de). Appuyer sur = apertar.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-l4-05",
+          "kind": "SPEAK",
+          "context": "Instruções da máquina de café do escritório",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nD'abord, mettez une capsule, ensuite appuyez sur le bouton.",
+          "reference": "D'abord, mettez une capsule, ensuite appuyez sur le bouton.",
+          "speakText": "D'abord, mettez une capsule, ensuite appuyez sur le bouton.",
+          "accepted": [
+            "D'abord, mettez une capsule, ensuite appuyez sur le bouton.",
+            "D'abord mettez une capsule ensuite appuyez sur le bouton."
+          ],
+          "explanation": "Sequência com d'abord e ensuite + imperativo. Etapas: d'abord, ensuite, après, pour finir; avant de + infinitivo (antes de). Appuyer sur = apertar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u08:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u08:fr-a2-u08:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u08:fr-a2-u08:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Imperativo com vous: remplissez, signez. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar.",
+            "examples": [
+              [
+                "Remplissez le formulaire et signez en bas.",
+                "Inscrição na biblioteca universitária"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Inscrição na biblioteca universitária\nVous avez le formulaire ? N'____ pas de signer en bas de la page.",
+              "options": [
+                "oubliez",
+                "oubliant",
+                "oublier",
+                "oublient"
+              ],
+              "answer": "oubliez",
+              "feedback": "Vous avez le formulaire ? N'oubliez pas de signer en bas de la page.\nImperativo negativo com vous: n'oubliez pas = não esqueça. Imperativo afirmativo e negativo com vous: remplissez, signez, n'oubliez pas, n'écrivez rien. Joindre = anexar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A2:fr-a2-u08:fr-a2-u08:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Imperativo afirmativo: pronome depois do verbo, com hífen. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas).",
+            "examples": [
+              [
+                "Relisez-le et envoyez-le avant ce soir.",
+                "Mensagem da chefe sobre um contrato"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem da chefe sobre um contrato\nCe document est important : envoyez-____ aujourd'hui.",
+              "options": [
+                "le",
+                "la",
+                "les",
+                "lui"
+              ],
+              "answer": "le",
+              "feedback": "Ce document est important : envoyez-le aujourd'hui.\nDocument é masculino singular: envoyez-le. No imperativo afirmativo o pronome vem depois, com hífen (envoyez-le); no negativo, vem antes (ne le montrez pas)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e0839f46b62b4b4edccd8d62d9c8e4a03720f380b8be6c94aef1423745950fcd"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u08-cp-01",
+          "kind": "CHOICE",
+          "context": "Orientações para uma prova on-line",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nConnectez-vous dix minutes avant l'examen. Vous devez garder la caméra allumée. Ne fermez pas la fenêtre du navigateur : sinon, l'examen s'arrête.\nO que acontece se a janela do navegador for fechada?",
+          "reference": "A prova é interrompida",
+          "accepted": [
+            "A prova é interrompida"
+          ],
+          "options": [
+            "Ganha-se mais tempo",
+            "A prova é interrompida",
+            "Nada acontece",
+            "A câmera desliga"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sinon, l'examen s'arrête = senão, a prova para. Retomada: imperativo afirmativo e negativo, devoir + infinitivo e sinon (senão) para a consequência.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-cp-02",
+          "kind": "LISTEN",
+          "context": "Orientações para uma prova on-line",
+          "locale": "fr-FR",
+          "prompt": "Situação: Orientações para uma prova on-line. Ouça. Qual é o prazo do trabalho?",
+          "reference": "Votre devoir, envoyez-le avant vendredi soir.",
+          "speakText": "Votre devoir, envoyez-le avant vendredi soir.",
+          "accepted": [
+            "Antes de sexta à noite."
+          ],
+          "options": [
+            "Já passou.",
+            "Sexta de manhã.",
+            "Até segunda.",
+            "Antes de sexta à noite."
+          ],
+          "correctIndex": 3,
+          "explanation": "Envoyez-le avant vendredi soir = envie-o antes de sexta à noite. Retomada: imperativo afirmativo e negativo, devoir + infinitivo e sinon (senão) para a consequência.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-cp-03",
+          "kind": "GAP",
+          "context": "Orientações para uma prova on-line",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: doivent · doit · devons · devez\nVous ____ garder la caméra allumée.",
+          "reference": "Vous devez garder la caméra allumée.",
+          "accepted": [
+            "devez"
+          ],
+          "explanation": "Vous → vous devez + infinitivo. Retomada: imperativo afirmativo e negativo, devoir + infinitivo e sinon (senão) para a consequência.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-cp-04",
+          "kind": "TEXT",
+          "context": "Orientações para uma prova on-line",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nConnectez-vous dix minutes avant l'examen. Vous devez garder la caméra allumée. Ne fermez pas la fenêtre du navigateur : sinon, l'examen s'arrête.\nQuanto tempo antes é preciso se conectar? Copie em francês.",
+          "reference": "dix minutes avant l'examen",
+          "accepted": [
+            "dix minutes avant l'examen",
+            "dix minutes"
+          ],
+          "explanation": "Connectez-vous dix minutes avant l'examen. Retomada: imperativo afirmativo e negativo, devoir + infinitivo e sinon (senão) para a consequência.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u08-cp-05",
+          "kind": "SPEAK",
+          "context": "Orientações para uma prova on-line",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nNe fermez pas la fenêtre pendant l'examen.",
+          "reference": "Ne fermez pas la fenêtre pendant l'examen.",
+          "speakText": "Ne fermez pas la fenêtre pendant l'examen.",
+          "accepted": [
+            "Ne fermez pas la fenêtre pendant l'examen."
+          ],
+          "explanation": "Imperativo negativo: ne + verbo + pas. Retomada: imperativo afirmativo e negativo, devoir + infinitivo e sinon (senão) para a consequência.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Instruções no estudo e no trabalho",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

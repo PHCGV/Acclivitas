@@ -1,0 +1,918 @@
+{
+  "id": "es-a1-09",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A1",
+  "title": "Pedir um item de forma simples",
+  "objective": "Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+  "description": "Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.\nPor favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Obtaining goods and services; pp. 77–78; faixa A1; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A1; 5. Funciones; 4. Influir en el interlocutor; pedidos simples"
+    }
+  ],
+  "application": {
+    "prompt": "Faça um pedido curto de um item e informe a quantidade. Use uma expressão de cortesia.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Quiero dos vasos de agua, por favor.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a1-09:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir um item de forma simples",
+        "summary": "Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-09:es-a1-09:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-09:es-a1-09:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Quiero un vaso de agua, por favor.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Trabalho e colaboração”?",
+              "options": [
+                "Necesito una carpeta, por favor.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Necesito una carpeta, por favor.",
+              "feedback": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6cb761875223f25cdb37edd9c2ae9665d5b6e6c502648fef29accea5e45a5304"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nQuiero un vaso de agua, por favor.\nQual bebida foi pedida?",
+          "reference": "agua",
+          "accepted": [
+            "agua"
+          ],
+          "options": [
+            "agua",
+            "lápiz",
+            "carpeta",
+            "café"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-09:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Necesito un lápiz, por favor.",
+          "speakText": "Necesito un lápiz, por favor.",
+          "accepted": [
+            "Pedir um item necessário."
+          ],
+          "options": [
+            "Informar um acontecimento já terminado.",
+            "Pedir um item necessário.",
+            "Discordar de uma avaliação.",
+            "Prever uma possibilidade."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-09:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: carpeta. Banco: favor\nNecesito una carpeta, por ____.",
+          "reference": "Necesito una carpeta, por favor.",
+          "accepted": [
+            "favor"
+          ],
+          "id": "course:es-a1-09:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nQuiero un café, por favor.\nQual bebida a pessoa quer?",
+          "reference": "café",
+          "accepted": [
+            "café"
+          ],
+          "id": "course:es-a1-09:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nQuiero un vaso de agua, por favor.",
+          "reference": "Quiero un vaso de agua, por favor.",
+          "speakText": "Quiero un vaso de agua, por favor.",
+          "accepted": [
+            "Quiero un vaso de agua, por favor."
+          ],
+          "id": "course:es-a1-09:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-09:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir um item de forma simples",
+        "summary": "Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-09:es-a1-09:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-09:es-a1-09:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Necesito un lápiz, por favor.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Viagem e serviços”?",
+              "options": [
+                "Quiero un café, por favor.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Quiero un café, por favor.",
+              "feedback": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ed24764f181e109e4eb92af107e302188e521f0acc1bfcbf41977843dc361277"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nNecesito un lápiz, por favor.\nQual material foi pedido?",
+          "reference": "lápiz",
+          "accepted": [
+            "lápiz"
+          ],
+          "options": [
+            "agua",
+            "lápiz",
+            "carpeta",
+            "café"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-09:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Necesito una carpeta, por favor.",
+          "speakText": "Necesito una carpeta, por favor.",
+          "accepted": [
+            "Pedir um item necessário."
+          ],
+          "options": [
+            "Informar um acontecimento já terminado.",
+            "Discordar de uma avaliação.",
+            "Pedir um item necessário.",
+            "Prever uma possibilidade."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-09:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: café. Banco: favor\nQuiero un café, por ____.",
+          "reference": "Quiero un café, por favor.",
+          "accepted": [
+            "favor"
+          ],
+          "id": "course:es-a1-09:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nQuiero un vaso de agua, por favor.\nQual bebida foi pedida?",
+          "reference": "agua",
+          "accepted": [
+            "agua"
+          ],
+          "id": "course:es-a1-09:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nNecesito un lápiz, por favor.",
+          "reference": "Necesito un lápiz, por favor.",
+          "speakText": "Necesito un lápiz, por favor.",
+          "accepted": [
+            "Necesito un lápiz, por favor."
+          ],
+          "id": "course:es-a1-09:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-09:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir um item de forma simples",
+        "summary": "Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-09:es-a1-09:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-09:es-a1-09:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Necesito una carpeta, por favor.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Conversa e convivência”?",
+              "options": [
+                "Quiero un vaso de agua, por favor.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Quiero un vaso de agua, por favor.",
+              "feedback": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7881643e009cba1db8b7c80aa6aaecfdf34064e720d102f206784e07afcb7b61"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nNecesito una carpeta, por favor.\nQual objeto foi pedido?",
+          "reference": "carpeta",
+          "accepted": [
+            "carpeta"
+          ],
+          "options": [
+            "agua",
+            "lápiz",
+            "carpeta",
+            "café"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-09:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Quiero un café, por favor.",
+          "speakText": "Quiero un café, por favor.",
+          "accepted": [
+            "Pedir um item necessário."
+          ],
+          "options": [
+            "Informar um acontecimento já terminado.",
+            "Discordar de uma avaliação.",
+            "Prever uma possibilidade.",
+            "Pedir um item necessário."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-09:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: agua. Banco: favor\nQuiero un vaso de agua, por ____.",
+          "reference": "Quiero un vaso de agua, por favor.",
+          "accepted": [
+            "favor"
+          ],
+          "id": "course:es-a1-09:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nNecesito un lápiz, por favor.\nQual material foi pedido?",
+          "reference": "lápiz",
+          "accepted": [
+            "lápiz"
+          ],
+          "id": "course:es-a1-09:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nNecesito una carpeta, por favor.",
+          "reference": "Necesito una carpeta, por favor.",
+          "speakText": "Necesito una carpeta, por favor.",
+          "accepted": [
+            "Necesito una carpeta, por favor."
+          ],
+          "id": "course:es-a1-09:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-09:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir um item de forma simples",
+        "summary": "Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-09:es-a1-09:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-09:es-a1-09:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Quiero un café, por favor.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Estudo e cultura”?",
+              "options": [
+                "Necesito un lápiz, por favor.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Necesito un lápiz, por favor.",
+              "feedback": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4658cd2fbcce933d00c6798ad5432d3504e3796bffa89c9d37a8d33c502778ef"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nQuiero un café, por favor.\nQual bebida a pessoa quer?",
+          "reference": "café",
+          "accepted": [
+            "café"
+          ],
+          "options": [
+            "agua",
+            "lápiz",
+            "carpeta",
+            "café"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-09:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Quiero un vaso de agua, por favor.",
+          "speakText": "Quiero un vaso de agua, por favor.",
+          "accepted": [
+            "Pedir um item necessário."
+          ],
+          "options": [
+            "Pedir um item necessário.",
+            "Informar um acontecimento já terminado.",
+            "Discordar de uma avaliação.",
+            "Prever uma possibilidade."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-09:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: lápiz. Banco: favor\nNecesito un lápiz, por ____.",
+          "reference": "Necesito un lápiz, por favor.",
+          "accepted": [
+            "favor"
+          ],
+          "id": "course:es-a1-09:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nNecesito una carpeta, por favor.\nQual objeto foi pedido?",
+          "reference": "carpeta",
+          "accepted": [
+            "carpeta"
+          ],
+          "id": "course:es-a1-09:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nQuiero un café, por favor.",
+          "reference": "Quiero un café, por favor.",
+          "speakText": "Quiero un café, por favor.",
+          "accepted": [
+            "Quiero un café, por favor."
+          ],
+          "id": "course:es-a1-09:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-09:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A1:es-a1-09:es-a1-09:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "847122a8ed9e01d4096a7ecba30d970ae74d8ade1eab540ae244f98c896cf2b3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nNecesitamos una cuerda, por favor.\nQual material o grupo precisa?",
+          "reference": "cuerda",
+          "accepted": [
+            "cuerda"
+          ],
+          "options": [
+            "cuerda",
+            "agua",
+            "lápiz",
+            "carpeta"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-09:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Necesitamos una cuerda, por favor.",
+          "speakText": "Necesitamos una cuerda, por favor.",
+          "accepted": [
+            "Pedir um item necessário."
+          ],
+          "options": [
+            "Informar um acontecimento já terminado.",
+            "Pedir um item necessário.",
+            "Discordar de uma avaliação.",
+            "Prever uma possibilidade."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-09:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: cuerda. Banco: favor\nNecesitamos una cuerda, por ____.",
+          "reference": "Necesitamos una cuerda, por favor.",
+          "accepted": [
+            "favor"
+          ],
+          "id": "course:es-a1-09:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nNecesitamos una cuerda, por favor.\nQual material o grupo precisa?",
+          "reference": "cuerda",
+          "accepted": [
+            "cuerda"
+          ],
+          "id": "course:es-a1-09:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Por favor torna o pedido cordial. Quiero e necesito têm usos diferentes, mas ambos podem apresentar uma necessidade. Em espanhol, vaso é copo, não vaso de plantas.\nObjetivo: Pedir um item de forma simples com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nNecesitamos una cuerda, por favor.",
+          "reference": "Necesitamos una cuerda, por favor.",
+          "speakText": "Necesitamos una cuerda, por favor.",
+          "accepted": [
+            "Necesitamos una cuerda, por favor."
+          ],
+          "id": "course:es-a1-09:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir um item de forma simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

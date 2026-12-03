@@ -1,0 +1,1028 @@
+{
+  "id": "fr-a1-u08",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Compras e preços",
+  "objective": "Perguntar preços, apontar produtos com demonstrativos, falar de tamanho e cor e pagar.",
+  "description": "Perguntar preços, apontar produtos com demonstrativos, falar de tamanho e cor e pagar.\nCombien coûte… ? e c'est combien ? perguntam o preço. Demonstrativos: ce sac, cet anorak, cette veste, ces chaussures. Taille para roupas e pointure para calçados. Payer par carte ou en espèces. Preços e lojas são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u08"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u08:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras e preços",
+        "summary": "Perguntar preços, apontar produtos com demonstrativos, falar de tamanho e cor e pagar.",
+        "notes": [
+          "C'est combien ? é a forma oral mais comum de perguntar o preço. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u08:fr-a1-u08:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u08:fr-a1-u08:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "C'est combien ? é a forma oral mais comum de perguntar o preço. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante.",
+            "examples": [
+              [
+                "C'est combien, le kilo de tomates ?",
+                "Feira livre"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Feira livre\n____ coûte ce pull, s'il vous plaît ?",
+              "options": [
+                "Combien",
+                "Où",
+                "Quand",
+                "Comment"
+              ],
+              "answer": "Combien",
+              "feedback": "Combien coûte ce pull, s'il vous plaît ?\nCombien coûte… ? = quanto custa…? Comment pergunta o modo, quand o tempo e où o lugar. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f9ac0d4f43df7d7f8143d404d866eefbceb7375e7c927b625d21cd1fbb8a54f8"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u08-l1-01",
+          "kind": "CHOICE",
+          "context": "Feira livre",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLes pommes sont à 2,50 euros le kilo. Les fraises coûtent 4 euros la barquette.\nQuanto custa o quilo de maçãs?",
+          "reference": "2,50 €",
+          "accepted": [
+            "2,50 €"
+          ],
+          "options": [
+            "2,50 €",
+            "5,20 €",
+            "2,15 €",
+            "4 €"
+          ],
+          "correctIndex": 0,
+          "explanation": "Les pommes sont à 2,50 euros le kilo; lê-se deux euros cinquante. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l1-02",
+          "kind": "LISTEN",
+          "context": "Feira livre",
+          "locale": "fr-FR",
+          "prompt": "Situação: Feira livre. Ouça. Quanto o cliente deve pagar?",
+          "reference": "Ça fait douze euros quatre-vingts, s'il vous plaît.",
+          "speakText": "Ça fait douze euros quatre-vingts, s'il vous plaît.",
+          "accepted": [
+            "12,80 €."
+          ],
+          "options": [
+            "12,80 €.",
+            "2,80 €.",
+            "20,80 €.",
+            "12,20 €."
+          ],
+          "correctIndex": 0,
+          "explanation": "Douze euros quatre-vingts = 12,80 €; quatre-vingts = 80. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l1-03",
+          "kind": "GAP",
+          "context": "Feira livre",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Où · Quand · Comment · Combien\n____ coûte ce pull, s'il vous plaît ?",
+          "reference": "Combien coûte ce pull, s'il vous plaît ?",
+          "accepted": [
+            "Combien"
+          ],
+          "explanation": "Combien coûte… ? = quanto custa…? Comment pergunta o modo, quand o tempo e où o lugar. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l1-04",
+          "kind": "TEXT",
+          "context": "Feira livre",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLes pommes sont à 2,50 euros le kilo. Les fraises coûtent 4 euros la barquette.\nEm que embalagem os morangos são vendidos? Copie com o artigo.",
+          "reference": "la barquette",
+          "accepted": [
+            "la barquette"
+          ],
+          "explanation": "Les fraises coûtent 4 euros la barquette: o preço é por caixinha. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l1-05",
+          "kind": "SPEAK",
+          "context": "Feira livre",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nC'est combien, le kilo de tomates ?",
+          "reference": "C'est combien, le kilo de tomates ?",
+          "speakText": "C'est combien, le kilo de tomates ?",
+          "accepted": [
+            "C'est combien, le kilo de tomates ?",
+            "C'est combien, le kilo de tomates?",
+            "C'est combien le kilo de tomates?"
+          ],
+          "explanation": "C'est combien ? é a forma oral mais comum de perguntar o preço. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u08:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras e preços",
+        "summary": "Perguntar preços, apontar produtos com demonstrativos, falar de tamanho e cor e pagar.",
+        "notes": [
+          "Ce manteau (masculino); essayer = experimentar. Demonstrativos: ce (masculino), cet (masculino antes de vogal), cette (feminino), ces (plural). Concordam com o produto."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u08:fr-a1-u08:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u08:fr-a1-u08:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ce manteau (masculino); essayer = experimentar. Demonstrativos: ce (masculino), cet (masculino antes de vogal), cette (feminino), ces (plural). Concordam com o produto.",
+            "examples": [
+              [
+                "Je voudrais essayer ce manteau, s'il vous plaît.",
+                "Loja de roupas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Loja de roupas\nCombien coûte ____ sac noir ?",
+              "options": [
+                "ce",
+                "ces",
+                "cet",
+                "cette"
+              ],
+              "answer": "ce",
+              "feedback": "Combien coûte ce sac noir ?\nSac é masculino e começa por consoante: ce sac. Cet só antes de vogal ou h mudo. Demonstrativos: ce (masculino), cet (masculino antes de vogal), cette (feminino), ces (plural). Concordam com o produto."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "79d4a0c09364b9e54bbb3070cc44709d27e6fc5e61d7f324c4d6ccd87de40b83"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u08-l2-01",
+          "kind": "CHOICE",
+          "context": "Loja de roupas",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJ'aime bien cette veste, mais ce pantalon est trop cher. Et ces chaussures sont jolies !\nO que a pessoa acha caro demais?",
+          "reference": "A calça",
+          "accepted": [
+            "A calça"
+          ],
+          "options": [
+            "A camisa",
+            "A jaqueta",
+            "A calça",
+            "Os sapatos"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ce pantalon est trop cher = esta calça é cara demais; pantalon é masculino em francês. Demonstrativos: ce (masculino), cet (masculino antes de vogal), cette (feminino), ces (plural). Concordam com o produto.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l2-02",
+          "kind": "LISTEN",
+          "context": "Loja de roupas",
+          "locale": "fr-FR",
+          "prompt": "Situação: Loja de roupas. Ouça. O que a cliente quer fazer?",
+          "reference": "Je peux essayer cette robe ?",
+          "speakText": "Je peux essayer cette robe ?",
+          "accepted": [
+            "Experimentar um vestido."
+          ],
+          "options": [
+            "Experimentar um vestido.",
+            "Comprar um casaco.",
+            "Trocar uma saia.",
+            "Devolver um vestido."
+          ],
+          "correctIndex": 0,
+          "explanation": "Essayer = experimentar; cette robe = este vestido (robe é feminino). Demonstrativos: ce (masculino), cet (masculino antes de vogal), cette (feminino), ces (plural). Concordam com o produto.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l2-03",
+          "kind": "GAP",
+          "context": "Loja de roupas",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ces · cet · ce · cette\nCombien coûte ____ sac noir ?",
+          "reference": "Combien coûte ce sac noir ?",
+          "accepted": [
+            "ce"
+          ],
+          "explanation": "Sac é masculino e começa por consoante: ce sac. Cet só antes de vogal ou h mudo. Demonstrativos: ce (masculino), cet (masculino antes de vogal), cette (feminino), ces (plural). Concordam com o produto.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l2-04",
+          "kind": "TEXT",
+          "context": "Loja de roupas",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJ'aime bien cette veste, mais ce pantalon est trop cher. Et ces chaussures sont jolies !\nDo que a pessoa gosta bastante? Copie com o demonstrativo.",
+          "reference": "cette veste",
+          "accepted": [
+            "cette veste"
+          ],
+          "explanation": "Cette veste = esta jaqueta; veste é feminino. Demonstrativos: ce (masculino), cet (masculino antes de vogal), cette (feminino), ces (plural). Concordam com o produto.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l2-05",
+          "kind": "SPEAK",
+          "context": "Loja de roupas",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais essayer ce manteau, s'il vous plaît.",
+          "reference": "Je voudrais essayer ce manteau, s'il vous plaît.",
+          "speakText": "Je voudrais essayer ce manteau, s'il vous plaît.",
+          "accepted": [
+            "Je voudrais essayer ce manteau, s'il vous plaît.",
+            "Je voudrais essayer ce manteau s'il vous plaît."
+          ],
+          "explanation": "Ce manteau (masculino); essayer = experimentar. Demonstrativos: ce (masculino), cet (masculino antes de vogal), cette (feminino), ces (plural). Concordam com o produto.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u08:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras e preços",
+        "summary": "Perguntar preços, apontar produtos com demonstrativos, falar de tamanho e cor e pagar.",
+        "notes": [
+          "L' retoma o produto; en + cor pergunta por outra cor. Taille é para roupas e pointure para calçados; trop + adjetivo = demais; en + cor ou tamanho pede outra opção."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u08:fr-a1-u08:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u08:fr-a1-u08:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "L' retoma o produto; en + cor pergunta por outra cor. Taille é para roupas e pointure para calçados; trop + adjetivo = demais; en + cor ou tamanho pede outra opção.",
+            "examples": [
+              [
+                "Vous l'avez en bleu, s'il vous plaît ?",
+                "Provador da loja"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Provador da loja\nCes chaussures sont trop ____ : je voudrais la pointure au-dessus.",
+              "options": [
+                "petites",
+                "longues",
+                "grandes",
+                "chères"
+              ],
+              "answer": "petites",
+              "feedback": "Ces chaussures sont trop petites : je voudrais la pointure au-dessus.\nPedir a numeração acima só faz sentido se os sapatos estão pequenos; petites concorda com chaussures (feminino plural). Taille é para roupas e pointure para calçados; trop + adjetivo = demais; en + cor ou tamanho pede outra opção."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "13969bb6c5ba9434d980e4622f0347c8f8f9bcc682d63a4c28480baaab9ea94d"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u08-l3-01",
+          "kind": "CHOICE",
+          "context": "Provador da loja",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nCette chemise en taille M est trop petite. Vous l'avez en L, en bleu ou en blanc ?\nQual é o problema da camisa?",
+          "reference": "É pequena demais",
+          "accepted": [
+            "É pequena demais"
+          ],
+          "options": [
+            "Está manchada",
+            "É grande demais",
+            "É pequena demais",
+            "A cor é feia"
+          ],
+          "correctIndex": 2,
+          "explanation": "Trop petite = pequena demais; por isso o cliente pede o tamanho L. Taille é para roupas e pointure para calçados; trop + adjetivo = demais; en + cor ou tamanho pede outra opção.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l3-02",
+          "kind": "LISTEN",
+          "context": "Provador da loja",
+          "locale": "fr-FR",
+          "prompt": "Situação: Provador da loja. Ouça. O que o vendedor diz?",
+          "reference": "Désolé, nous n'avons plus cette taille en rouge.",
+          "speakText": "Désolé, nous n'avons plus cette taille en rouge.",
+          "accepted": [
+            "Não há mais esse tamanho em vermelho."
+          ],
+          "options": [
+            "O vermelho está em promoção.",
+            "A loja vai fechar.",
+            "Só há em vermelho.",
+            "Não há mais esse tamanho em vermelho."
+          ],
+          "correctIndex": 3,
+          "explanation": "Nous n'avons plus = não temos mais; en rouge = em vermelho. Taille é para roupas e pointure para calçados; trop + adjetivo = demais; en + cor ou tamanho pede outra opção.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l3-03",
+          "kind": "GAP",
+          "context": "Provador da loja",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: longues · petites · grandes · chères\nCes chaussures sont trop ____ : je voudrais la pointure au-dessus.",
+          "reference": "Ces chaussures sont trop petites : je voudrais la pointure au-dessus.",
+          "accepted": [
+            "petites"
+          ],
+          "explanation": "Pedir a numeração acima só faz sentido se os sapatos estão pequenos; petites concorda com chaussures (feminino plural). Taille é para roupas e pointure para calçados; trop + adjetivo = demais; en + cor ou tamanho pede outra opção.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l3-04",
+          "kind": "TEXT",
+          "context": "Provador da loja",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nCette chemise en taille M est trop petite. Vous l'avez en L, en bleu ou en blanc ?\nEm que tamanho o cliente quer a camisa? Copie a expressão.",
+          "reference": "en L",
+          "accepted": [
+            "en L"
+          ],
+          "explanation": "Vous l'avez en L ? = vocês têm em L?; l' retoma la chemise. Taille é para roupas e pointure para calçados; trop + adjetivo = demais; en + cor ou tamanho pede outra opção.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l3-05",
+          "kind": "SPEAK",
+          "context": "Provador da loja",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nVous l'avez en bleu, s'il vous plaît ?",
+          "reference": "Vous l'avez en bleu, s'il vous plaît ?",
+          "speakText": "Vous l'avez en bleu, s'il vous plaît ?",
+          "accepted": [
+            "Vous l'avez en bleu, s'il vous plaît ?",
+            "Vous l'avez en bleu, s'il vous plaît?",
+            "Vous l'avez en bleu s'il vous plaît?"
+          ],
+          "explanation": "L' retoma o produto; en + cor pergunta por outra cor. Taille é para roupas e pointure para calçados; trop + adjetivo = demais; en + cor ou tamanho pede outra opção.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u08:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras e preços",
+        "summary": "Perguntar preços, apontar produtos com demonstrativos, falar de tamanho e cor e pagar.",
+        "notes": [
+          "Je peux + infinitivo pede permissão: posso pagar com cartão? Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u08:fr-a1-u08:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u08:fr-a1-u08:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Je peux + infinitivo pede permissão: posso pagar com cartão? Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom.",
+            "examples": [
+              [
+                "Je peux payer par carte ?",
+                "Caixa do supermercado"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Caixa do supermercado\nJe préfère payer ____ espèces.",
+              "options": [
+                "en",
+                "par",
+                "avec",
+                "à"
+              ],
+              "answer": "en",
+              "feedback": "Je préfère payer en espèces.\nPagar em dinheiro: payer en espèces. Com cartão usa-se par: par carte. Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "211b151dc83a1f374e181a9ce28b4597f7d23dbf2369301c68c6bdde7f5ce4c0"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u08-l4-01",
+          "kind": "CHOICE",
+          "context": "Caixa do supermercado",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nVous payez par carte ou en espèces ? — Par carte. — D'accord. Votre ticket est dans le sac.\nComo o cliente paga?",
+          "reference": "Com cartão",
+          "accepted": [
+            "Com cartão"
+          ],
+          "options": [
+            "Com cartão",
+            "Com cheque",
+            "Pelo celular",
+            "Em dinheiro"
+          ],
+          "correctIndex": 0,
+          "explanation": "Par carte = com cartão; en espèces seria em dinheiro. Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l4-02",
+          "kind": "LISTEN",
+          "context": "Caixa do supermercado",
+          "locale": "fr-FR",
+          "prompt": "Situação: Caixa do supermercado. Ouça. O que o cliente pergunta?",
+          "reference": "Vous avez la monnaie sur vingt euros ?",
+          "speakText": "Vous avez la monnaie sur vingt euros ?",
+          "accepted": [
+            "Se há troco para 20 euros."
+          ],
+          "options": [
+            "Se há sacola.",
+            "Se há troco para 20 euros.",
+            "Se a loja aceita cartão.",
+            "Quanto custa o produto."
+          ],
+          "correctIndex": 1,
+          "explanation": "Avoir la monnaie sur vingt euros = ter troco para uma nota de 20. Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l4-03",
+          "kind": "GAP",
+          "context": "Caixa do supermercado",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: par · en · avec · à\nJe préfère payer ____ espèces.",
+          "reference": "Je préfère payer en espèces.",
+          "accepted": [
+            "en"
+          ],
+          "explanation": "Pagar em dinheiro: payer en espèces. Com cartão usa-se par: par carte. Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l4-04",
+          "kind": "TEXT",
+          "context": "Caixa do supermercado",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nVous payez par carte ou en espèces ? — Par carte. — D'accord. Votre ticket est dans le sac.\nOnde está o cupom? Copie o objeto.",
+          "reference": "sac",
+          "accepted": [
+            "sac"
+          ],
+          "explanation": "Votre ticket est dans le sac = seu cupom está na sacola. Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-l4-05",
+          "kind": "SPEAK",
+          "context": "Caixa do supermercado",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe peux payer par carte ?",
+          "reference": "Je peux payer par carte ?",
+          "speakText": "Je peux payer par carte ?",
+          "accepted": [
+            "Je peux payer par carte ?",
+            "Je peux payer par carte?"
+          ],
+          "explanation": "Je peux + infinitivo pede permissão: posso pagar com cartão? Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u08:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u08:fr-a1-u08:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u08:fr-a1-u08:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "C'est combien ? é a forma oral mais comum de perguntar o preço. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante.",
+            "examples": [
+              [
+                "C'est combien, le kilo de tomates ?",
+                "Feira livre"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Feira livre\n____ coûte ce pull, s'il vous plaît ?",
+              "options": [
+                "Combien",
+                "Où",
+                "Quand",
+                "Comment"
+              ],
+              "answer": "Combien",
+              "feedback": "Combien coûte ce pull, s'il vous plaît ?\nCombien coûte… ? = quanto custa…? Comment pergunta o modo, quand o tempo e où o lugar. Preço: combien coûte… ?, c'est combien ? ou ça fait… O euro usa vírgula: 2,50 € lê-se deux euros cinquante."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A1:fr-a1-u08:fr-a1-u08:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Je peux + infinitivo pede permissão: posso pagar com cartão? Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom.",
+            "examples": [
+              [
+                "Je peux payer par carte ?",
+                "Caixa do supermercado"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Caixa do supermercado\nJe préfère payer ____ espèces.",
+              "options": [
+                "en",
+                "par",
+                "avec",
+                "à"
+              ],
+              "answer": "en",
+              "feedback": "Je préfère payer en espèces.\nPagar em dinheiro: payer en espèces. Com cartão usa-se par: par carte. Pagamento: par carte (cartão) e en espèces (dinheiro); la monnaie = o troco; le ticket = o cupom."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "64637441d59822d89e0476f2c437c4225d555fbe9f6cb425b297f6918855ff8f"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u08-cp-01",
+          "kind": "CHOICE",
+          "context": "Mercado de bairro no sábado",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nCes tomates coûtent 3 euros le kilo. J'en prends deux kilos et je paie en espèces avec un billet de dix euros.\nQuanto a pessoa gasta com os tomates?",
+          "reference": "6 €",
+          "accepted": [
+            "6 €"
+          ],
+          "options": [
+            "10 €",
+            "6 €",
+            "3 €",
+            "2 €"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dois quilos a 3 euros = 6 euros; j'en prends deux kilos = levo dois quilos deles. Retomada: preço com coûter e combien, demonstrativos, quantidade com de (deux kilos de) e pagamento en espèces ou par carte.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-cp-02",
+          "kind": "LISTEN",
+          "context": "Mercado de bairro no sábado",
+          "locale": "fr-FR",
+          "prompt": "Situação: Mercado de bairro no sábado. Ouça. O que a pessoa pergunta?",
+          "reference": "Cet ananas est à combien ?",
+          "speakText": "Cet ananas est à combien ?",
+          "accepted": [
+            "O preço do abacaxi."
+          ],
+          "options": [
+            "O preço do abacaxi.",
+            "Quantos abacaxis há.",
+            "Se o abacaxi está maduro.",
+            "Onde fica o abacaxi."
+          ],
+          "correctIndex": 0,
+          "explanation": "Cet ananas: cet antes de vogal; à combien ? pergunta o preço. Retomada: preço com coûter e combien, demonstrativos, quantidade com de (deux kilos de) e pagamento en espèces ou par carte.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-cp-03",
+          "kind": "GAP",
+          "context": "Mercado de bairro no sábado",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Cet · Ces · Cette · Ce\n____ fraises sont délicieuses, je les prends.",
+          "reference": "Ces fraises sont délicieuses, je les prends.",
+          "accepted": [
+            "Ces"
+          ],
+          "explanation": "Fraises está no plural: ces fraises. Les retoma os morangos na segunda parte. Retomada: preço com coûter e combien, demonstrativos, quantidade com de (deux kilos de) e pagamento en espèces ou par carte.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-cp-04",
+          "kind": "TEXT",
+          "context": "Mercado de bairro no sábado",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nCes tomates coûtent 3 euros le kilo. J'en prends deux kilos et je paie en espèces avec un billet de dix euros.\nCom que nota a pessoa paga? Copie a expressão.",
+          "reference": "un billet de dix euros",
+          "accepted": [
+            "un billet de dix euros"
+          ],
+          "explanation": "Un billet de dix euros = uma nota de 10 euros; ela paga en espèces. Retomada: preço com coûter e combien, demonstrativos, quantidade com de (deux kilos de) e pagamento en espèces ou par carte.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u08-cp-05",
+          "kind": "SPEAK",
+          "context": "Mercado de bairro no sábado",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais deux kilos de tomates, s'il vous plaît.",
+          "reference": "Je voudrais deux kilos de tomates, s'il vous plaît.",
+          "speakText": "Je voudrais deux kilos de tomates, s'il vous plaît.",
+          "accepted": [
+            "Je voudrais deux kilos de tomates, s'il vous plaît.",
+            "Je voudrais deux kilos de tomates s'il vous plaît."
+          ],
+          "explanation": "Quantidade + de + produto: deux kilos de tomates. Retomada: preço com coûter e combien, demonstrativos, quantidade com de (deux kilos de) e pagamento en espèces ou par carte.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Compras e preços",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

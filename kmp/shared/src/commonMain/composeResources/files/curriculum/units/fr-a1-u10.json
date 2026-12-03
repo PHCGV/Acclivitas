@@ -1,0 +1,997 @@
+{
+  "id": "fr-a1-u10",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Transportes",
+  "objective": "Dizer como se desloca, comprar passagem, entender avisos de atraso e plataforma e usar o metrô.",
+  "description": "Dizer como se desloca, comprar passagem, entender avisos de atraso e plataforma e usar o metrô.\nEn bus, en métro, en train, en voiture; à pied, à vélo. Un aller simple = só ida; un aller-retour = ida e volta. Avisos: à destination de, voie, retard. No metrô: prendre la ligne, changer à, descendre à. Horários e estações são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u10"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes",
+        "summary": "Dizer como se desloca, comprar passagem, entender avisos de atraso e plataforma e usar o metrô.",
+        "notes": [
+          "En train: veículo em que se entra usa en. Veículo em que se entra usa en (en métro, en bus, en train, en voiture); à pied, à vélo, à moto. Venir = vir; aller = ir."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u10:fr-a1-u10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u10:fr-a1-u10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "En train: veículo em que se entra usa en. Veículo em que se entra usa en (en métro, en bus, en train, en voiture); à pied, à vélo, à moto. Venir = vir; aller = ir.",
+            "examples": [
+              [
+                "Je vais au travail en train.",
+                "Pesquisa sobre transporte no escritório"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Pesquisa sobre transporte no escritório\nLe dimanche, je me promène ____ pied dans le parc.",
+              "options": [
+                "à",
+                "en",
+                "par",
+                "de"
+              ],
+              "answer": "à",
+              "feedback": "Le dimanche, je me promène à pied dans le parc.\nÀ pied = a pé; à também vale para vélo e moto. En é para veículos fechados. Veículo em que se entra usa en (en métro, en bus, en train, en voiture); à pied, à vélo, à moto. Venir = vir; aller = ir."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6c2a78d0dc600fd51e2cdf029ec91d63e0219fb57c82e8dde06bce47bf20219d"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u10-l1-01",
+          "kind": "CHOICE",
+          "context": "Pesquisa sobre transporte no escritório",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJe vais au bureau en métro. Ma collègue vient à vélo et notre chef vient en voiture.\nComo a colega chega?",
+          "reference": "De bicicleta",
+          "accepted": [
+            "De bicicleta"
+          ],
+          "options": [
+            "De metrô",
+            "A pé",
+            "De carro",
+            "De bicicleta"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ma collègue vient à vélo = minha colega vem de bicicleta. Veículo em que se entra usa en (en métro, en bus, en train, en voiture); à pied, à vélo, à moto. Venir = vir; aller = ir.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l1-02",
+          "kind": "LISTEN",
+          "context": "Pesquisa sobre transporte no escritório",
+          "locale": "fr-FR",
+          "prompt": "Situação: Pesquisa sobre transporte no escritório. Ouça. Como a pessoa volta para casa?",
+          "reference": "Je rentre chez moi en bus.",
+          "speakText": "Je rentre chez moi en bus.",
+          "accepted": [
+            "De ônibus."
+          ],
+          "options": [
+            "De ônibus.",
+            "De trem.",
+            "A pé.",
+            "De táxi."
+          ],
+          "correctIndex": 0,
+          "explanation": "En bus = de ônibus; rentrer chez moi = voltar para casa. Veículo em que se entra usa en (en métro, en bus, en train, en voiture); à pied, à vélo, à moto. Venir = vir; aller = ir.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l1-03",
+          "kind": "GAP",
+          "context": "Pesquisa sobre transporte no escritório",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: en · par · de · à\nLe dimanche, je me promène ____ pied dans le parc.",
+          "reference": "Le dimanche, je me promène à pied dans le parc.",
+          "accepted": [
+            "à"
+          ],
+          "explanation": "À pied = a pé; à também vale para vélo e moto. En é para veículos fechados. Veículo em que se entra usa en (en métro, en bus, en train, en voiture); à pied, à vélo, à moto. Venir = vir; aller = ir.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l1-04",
+          "kind": "TEXT",
+          "context": "Pesquisa sobre transporte no escritório",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJe vais au bureau en métro. Ma collègue vient à vélo et notre chef vient en voiture.\nComo o chefe vem? Copie a expressão.",
+          "reference": "en voiture",
+          "accepted": [
+            "en voiture"
+          ],
+          "explanation": "Notre chef vient en voiture = nosso chefe vem de carro. Veículo em que se entra usa en (en métro, en bus, en train, en voiture); à pied, à vélo, à moto. Venir = vir; aller = ir.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l1-05",
+          "kind": "SPEAK",
+          "context": "Pesquisa sobre transporte no escritório",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe vais au travail en train.",
+          "reference": "Je vais au travail en train.",
+          "speakText": "Je vais au travail en train.",
+          "accepted": [
+            "Je vais au travail en train."
+          ],
+          "explanation": "En train: veículo em que se entra usa en. Veículo em que se entra usa en (en métro, en bus, en train, en voiture); à pied, à vélo, à moto. Venir = vir; aller = ir.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes",
+        "summary": "Dizer como se desloca, comprar passagem, entender avisos de atraso e plataforma e usar o metrô.",
+        "notes": [
+          "Aller-retour = ida e volta; pour + cidade indica o destino. Na estação: un aller simple (só ida), un aller-retour (ida e volta), en première ou deuxième classe; partir = sair, arriver = chegar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u10:fr-a1-u10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u10:fr-a1-u10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Aller-retour = ida e volta; pour + cidade indica o destino. Na estação: un aller simple (só ida), un aller-retour (ida e volta), en première ou deuxième classe; partir = sair, arriver = chegar.",
+            "examples": [
+              [
+                "Un aller-retour pour Marseille, s'il vous plaît.",
+                "Guichê da estação"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Guichê da estação\nJe ne reviens pas : je voudrais un aller ____ pour Bordeaux.",
+              "options": [
+                "simple",
+                "billet",
+                "retour",
+                "classe"
+              ],
+              "answer": "simple",
+              "feedback": "Je ne reviens pas : je voudrais un aller simple pour Bordeaux.\nQuem não volta compra un aller simple (só ida). Na estação: un aller simple (só ida), un aller-retour (ida e volta), en première ou deuxième classe; partir = sair, arriver = chegar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "120490e9de7337362b4f05e391d71d16deb13529b712fb20121e4393a14146d5"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u10-l2-01",
+          "kind": "CHOICE",
+          "context": "Guichê da estação",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nUn aller-retour pour Lyon, s'il vous plaît. — Pour quand ? — Pour demain matin, en deuxième classe.\nQue tipo de passagem a pessoa compra?",
+          "reference": "Ida e volta",
+          "accepted": [
+            "Ida e volta"
+          ],
+          "options": [
+            "Só ida",
+            "Ida e volta",
+            "Passe mensal",
+            "Primeira classe"
+          ],
+          "correctIndex": 1,
+          "explanation": "Un aller-retour = passagem de ida e volta. Na estação: un aller simple (só ida), un aller-retour (ida e volta), en première ou deuxième classe; partir = sair, arriver = chegar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l2-02",
+          "kind": "LISTEN",
+          "context": "Guichê da estação",
+          "locale": "fr-FR",
+          "prompt": "Situação: Guichê da estação. Ouça. A que horas sai o trem?",
+          "reference": "Le prochain train pour Nantes part à quatorze heures dix.",
+          "speakText": "Le prochain train pour Nantes part à quatorze heures dix.",
+          "accepted": [
+            "Às 14h10."
+          ],
+          "options": [
+            "Às 4h10.",
+            "Às 14h00.",
+            "Às 14h10.",
+            "Às 10h14."
+          ],
+          "correctIndex": 2,
+          "explanation": "Quatorze heures dix = 14h10; le prochain train = o próximo trem. Na estação: un aller simple (só ida), un aller-retour (ida e volta), en première ou deuxième classe; partir = sair, arriver = chegar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l2-03",
+          "kind": "GAP",
+          "context": "Guichê da estação",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: billet · simple · retour · classe\nJe ne reviens pas : je voudrais un aller ____ pour Bordeaux.",
+          "reference": "Je ne reviens pas : je voudrais un aller simple pour Bordeaux.",
+          "accepted": [
+            "simple"
+          ],
+          "explanation": "Quem não volta compra un aller simple (só ida). Na estação: un aller simple (só ida), un aller-retour (ida e volta), en première ou deuxième classe; partir = sair, arriver = chegar.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l2-04",
+          "kind": "TEXT",
+          "context": "Guichê da estação",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nUn aller-retour pour Lyon, s'il vous plaît. — Pour quand ? — Pour demain matin, en deuxième classe.\nQuando a pessoa quer viajar? Copie em francês.",
+          "reference": "demain matin",
+          "accepted": [
+            "demain matin"
+          ],
+          "explanation": "Pour demain matin = para amanhã de manhã. Na estação: un aller simple (só ida), un aller-retour (ida e volta), en première ou deuxième classe; partir = sair, arriver = chegar.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l2-05",
+          "kind": "SPEAK",
+          "context": "Guichê da estação",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nUn aller-retour pour Marseille, s'il vous plaît.",
+          "reference": "Un aller-retour pour Marseille, s'il vous plaît.",
+          "speakText": "Un aller-retour pour Marseille, s'il vous plaît.",
+          "accepted": [
+            "Un aller-retour pour Marseille, s'il vous plaît.",
+            "Un aller-retour pour Marseille s'il vous plaît."
+          ],
+          "explanation": "Aller-retour = ida e volta; pour + cidade indica o destino. Na estação: un aller simple (só ida), un aller-retour (ida e volta), en première ou deuxième classe; partir = sair, arriver = chegar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes",
+        "summary": "Dizer como se desloca, comprar passagem, entender avisos de atraso e plataforma e usar o metrô.",
+        "notes": [
+          "De quelle voie ? = de qual plataforma? Avisos: à destination de (com destino a), voie (plataforma), un retard (um atraso), être en retard (estar atrasado)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u10:fr-a1-u10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u10:fr-a1-u10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "De quelle voie ? = de qual plataforma? Avisos: à destination de (com destino a), voie (plataforma), un retard (um atraso), être en retard (estar atrasado).",
+            "examples": [
+              [
+                "Excusez-moi, le train pour Lille part de quelle voie ?",
+                "Aviso sonoro na plataforma"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Aviso sonoro na plataforma\nLe bus est en ____ à cause de la neige.",
+              "options": [
+                "retard",
+                "avance",
+                "voie",
+                "gare"
+              ],
+              "answer": "retard",
+              "feedback": "Le bus est en retard à cause de la neige.\nÊtre en retard = estar atrasado; à cause de la neige explica o motivo. Avisos: à destination de (com destino a), voie (plataforma), un retard (um atraso), être en retard (estar atrasado)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "976753e6d243a13c790088731a0f8d0f5a3b0366dfad293ee127dc13ae99357c"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u10-l3-01",
+          "kind": "CHOICE",
+          "context": "Aviso sonoro na plataforma",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLe train de 9 h 40 à destination de Lille a un retard de vingt minutes. Il part de la voie 3.\nQual é o problema com o trem?",
+          "reference": "Está 20 minutos atrasado",
+          "accepted": [
+            "Está 20 minutos atrasado"
+          ],
+          "options": [
+            "Mudou de destino",
+            "Está lotado",
+            "Foi cancelado",
+            "Está 20 minutos atrasado"
+          ],
+          "correctIndex": 3,
+          "explanation": "Un retard de vingt minutes = um atraso de vinte minutos. Avisos: à destination de (com destino a), voie (plataforma), un retard (um atraso), être en retard (estar atrasado).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l3-02",
+          "kind": "LISTEN",
+          "context": "Aviso sonoro na plataforma",
+          "locale": "fr-FR",
+          "prompt": "Situação: Aviso sonoro na plataforma. Ouça. Que informação o aviso dá?",
+          "reference": "Attention, le train pour Rennes part voie 5.",
+          "speakText": "Attention, le train pour Rennes part voie 5.",
+          "accepted": [
+            "A plataforma é a 5."
+          ],
+          "options": [
+            "O trem tem 5 vagões.",
+            "A plataforma é a 5.",
+            "O trem sai às 5h.",
+            "Há 5 minutos de atraso."
+          ],
+          "correctIndex": 1,
+          "explanation": "Voie 5 = plataforma 5; é dali que o trem parte. Avisos: à destination de (com destino a), voie (plataforma), un retard (um atraso), être en retard (estar atrasado).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l3-03",
+          "kind": "GAP",
+          "context": "Aviso sonoro na plataforma",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: avance · voie · gare · retard\nLe bus est en ____ à cause de la neige.",
+          "reference": "Le bus est en retard à cause de la neige.",
+          "accepted": [
+            "retard"
+          ],
+          "explanation": "Être en retard = estar atrasado; à cause de la neige explica o motivo. Avisos: à destination de (com destino a), voie (plataforma), un retard (um atraso), être en retard (estar atrasado).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l3-04",
+          "kind": "TEXT",
+          "context": "Aviso sonoro na plataforma",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLe train de 9 h 40 à destination de Lille a un retard de vingt minutes. Il part de la voie 3.\nDe que plataforma o trem parte? Copie em francês.",
+          "reference": "la voie 3",
+          "accepted": [
+            "la voie 3",
+            "voie 3"
+          ],
+          "explanation": "Il part de la voie 3 = parte da plataforma 3. Avisos: à destination de (com destino a), voie (plataforma), un retard (um atraso), être en retard (estar atrasado).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l3-05",
+          "kind": "SPEAK",
+          "context": "Aviso sonoro na plataforma",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nExcusez-moi, le train pour Lille part de quelle voie ?",
+          "reference": "Excusez-moi, le train pour Lille part de quelle voie ?",
+          "speakText": "Excusez-moi, le train pour Lille part de quelle voie ?",
+          "accepted": [
+            "Excusez-moi, le train pour Lille part de quelle voie ?",
+            "Excusez-moi, le train pour Lille part de quelle voie?",
+            "Excusez-moi le train pour Lille part de quelle voie?"
+          ],
+          "explanation": "De quelle voie ? = de qual plataforma? Avisos: à destination de (com destino a), voie (plataforma), un retard (um atraso), être en retard (estar atrasado).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes",
+        "summary": "Dizer como se desloca, comprar passagem, entender avisos de atraso e plataforma e usar o metrô.",
+        "notes": [
+          "Changer de ligne = trocar de linha, sem artigo depois de de. No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u10:fr-a1-u10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u10:fr-a1-u10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Changer de ligne = trocar de linha, sem artigo depois de de. No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido.",
+            "examples": [
+              [
+                "Je change de ligne à la prochaine station.",
+                "Mapa do metrô"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mapa do metrô\nPour aller au musée, tu ____ la ligne 1.",
+              "options": [
+                "prends",
+                "arrives",
+                "changes",
+                "descends"
+              ],
+              "answer": "prends",
+              "feedback": "Pour aller au musée, tu prends la ligne 1.\nPrendre la ligne = pegar a linha; descendre e changer pedem um lugar (à + estação). No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2fe4592f061334c757ec3f447fab6cadb9d057616a1f10c39ec15fc706445d40"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u10-l4-01",
+          "kind": "CHOICE",
+          "context": "Mapa do metrô",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nPrends la ligne 4 direction Montrouge, change à Châtelet et descends à la station Cité.\nOnde a pessoa deve trocar de linha?",
+          "reference": "Em Châtelet",
+          "accepted": [
+            "Em Châtelet"
+          ],
+          "options": [
+            "Na linha 4",
+            "Em Cité",
+            "Em Châtelet",
+            "Em Montrouge"
+          ],
+          "correctIndex": 2,
+          "explanation": "Change à Châtelet = faça a baldeação em Châtelet. No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l4-02",
+          "kind": "LISTEN",
+          "context": "Mapa do metrô",
+          "locale": "fr-FR",
+          "prompt": "Situação: Mapa do metrô. Ouça. O que eles vão fazer?",
+          "reference": "On descend au prochain arrêt.",
+          "speakText": "On descend au prochain arrêt.",
+          "accepted": [
+            "Descer na próxima parada."
+          ],
+          "options": [
+            "Descer na próxima parada.",
+            "Trocar de linha.",
+            "Esperar o próximo ônibus.",
+            "Comprar bilhete."
+          ],
+          "correctIndex": 0,
+          "explanation": "On descend = a gente desce; au prochain arrêt = na próxima parada. No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l4-03",
+          "kind": "GAP",
+          "context": "Mapa do metrô",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: prends · arrives · changes · descends\nPour aller au musée, tu ____ la ligne 1.",
+          "reference": "Pour aller au musée, tu prends la ligne 1.",
+          "accepted": [
+            "prends"
+          ],
+          "explanation": "Prendre la ligne = pegar a linha; descendre e changer pedem um lugar (à + estação). No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l4-04",
+          "kind": "TEXT",
+          "context": "Mapa do metrô",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nPrends la ligne 4 direction Montrouge, change à Châtelet et descends à la station Cité.\nEm que estação a pessoa desce? Copie o nome.",
+          "reference": "Cité",
+          "accepted": [
+            "Cité"
+          ],
+          "explanation": "Descends à la station Cité = desça na estação Cité. No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-l4-05",
+          "kind": "SPEAK",
+          "context": "Mapa do metrô",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe change de ligne à la prochaine station.",
+          "reference": "Je change de ligne à la prochaine station.",
+          "speakText": "Je change de ligne à la prochaine station.",
+          "accepted": [
+            "Je change de ligne à la prochaine station."
+          ],
+          "explanation": "Changer de ligne = trocar de linha, sem artigo depois de de. No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u10:fr-a1-u10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u10:fr-a1-u10:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Changer de ligne = trocar de linha, sem artigo depois de de. No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido.",
+            "examples": [
+              [
+                "Je change de ligne à la prochaine station.",
+                "Mapa do metrô"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mapa do metrô\nPour aller au musée, tu ____ la ligne 1.",
+              "options": [
+                "prends",
+                "arrives",
+                "changes",
+                "descends"
+              ],
+              "answer": "prends",
+              "feedback": "Pour aller au musée, tu prends la ligne 1.\nPrendre la ligne = pegar a linha; descendre e changer pedem um lugar (à + estação). No transporte: prendre (pegar), changer (fazer baldeação), descendre (descer); direction + estação final indica o sentido."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e665541d8efb63aef10475240398c5c95f40a4f77f934e8e19bf3b1bf649fb1d"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u10-cp-01",
+          "kind": "CHOICE",
+          "context": "Viagem de fim de semana a Bordeaux",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nNous partons vendredi en train. Le train arrive à Bordeaux à 21 h, puis nous prenons un taxi jusqu'à l'hôtel.\nComo eles vão da estação ao hotel?",
+          "reference": "De táxi",
+          "accepted": [
+            "De táxi"
+          ],
+          "options": [
+            "De táxi",
+            "A pé",
+            "De ônibus",
+            "De trem"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nous prenons un taxi jusqu'à l'hôtel = pegamos um táxi até o hotel. Retomada: en e à com transportes, prendre, partir e arriver, e retard para atrasos.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-cp-02",
+          "kind": "LISTEN",
+          "context": "Viagem de fim de semana a Bordeaux",
+          "locale": "fr-FR",
+          "prompt": "Situação: Viagem de fim de semana a Bordeaux. Ouça. O que aconteceu com o voo?",
+          "reference": "Mon vol a trois heures de retard !",
+          "speakText": "Mon vol a trois heures de retard !",
+          "accepted": [
+            "Atrasou três horas."
+          ],
+          "options": [
+            "Foi cancelado.",
+            "Saiu três horas antes.",
+            "Dura três horas.",
+            "Atrasou três horas."
+          ],
+          "correctIndex": 3,
+          "explanation": "Trois heures de retard = três horas de atraso; vol = voo. Retomada: en e à com transportes, prendre, partir e arriver, e retard para atrasos.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-cp-03",
+          "kind": "GAP",
+          "context": "Viagem de fim de semana a Bordeaux",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: dans · au · en · à\nNous allons à Bordeaux ____ train.",
+          "reference": "Nous allons à Bordeaux en train.",
+          "accepted": [
+            "en"
+          ],
+          "explanation": "Train é veículo em que se entra: en train. Retomada: en e à com transportes, prendre, partir e arriver, e retard para atrasos.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-cp-04",
+          "kind": "TEXT",
+          "context": "Viagem de fim de semana a Bordeaux",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nNous partons vendredi en train. Le train arrive à Bordeaux à 21 h, puis nous prenons un taxi jusqu'à l'hôtel.\nEm que dia eles partem? Copie em francês.",
+          "reference": "vendredi",
+          "accepted": [
+            "vendredi"
+          ],
+          "explanation": "Nous partons vendredi = partimos na sexta. Retomada: en e à com transportes, prendre, partir e arriver, e retard para atrasos.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u10-cp-05",
+          "kind": "SPEAK",
+          "context": "Viagem de fim de semana a Bordeaux",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nNous prenons un taxi jusqu'à l'hôtel.",
+          "reference": "Nous prenons un taxi jusqu'à l'hôtel.",
+          "speakText": "Nous prenons un taxi jusqu'à l'hôtel.",
+          "accepted": [
+            "Nous prenons un taxi jusqu'à l'hôtel."
+          ],
+          "explanation": "Jusqu'à = até; prendre un taxi = pegar um táxi. Retomada: en e à com transportes, prendre, partir e arriver, e retard para atrasos.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Transportes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1011 @@
+{
+  "id": "ja-a1-u06",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A1",
+  "title": "Comida, gostos e pedidos",
+  "objective": "Dizer do que gosta, pedir comida e bebida com ください e おねがいします, comentar o sabor e explicar uma restrição simples.",
+  "description": "Dizer do que gosta, pedir comida e bebida com ください e おねがいします, comentar o sabor e explicar uma restrição simples.\nすき (gostar) e きらい (não gostar) são adjetivos em な: o que se gosta vem com が: さかながすきです. だいすき = adorar. Pedido: coisa + を + quantidade + ください, ou coisa + をおねがいします. Sabores são adjetivos em い: おいしい (gostoso), からい (picante), あまい (doce); a negação troca い por くない: あまくない. Verbos: たべます (comer), のみます (beber), ません na negativa. Novo kanji: 水 (みず, água); お水 é a forma educada. Contadores: ひとつ, ふたつ, みっつ, よっつ para pratos; はい (杯) para copos: いっぱい, にはい. から depois de uma frase dá a razão. いただきます antes de comer; ごちそうさまでした depois.\nAplicação aberta (reflexão, sem correção automática): Anote em japonês, só para você, um pedido de restaurante com um prato, uma bebida e a quantidade.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a1-u06:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida, gostos e pedidos",
+        "summary": "Dizer do que gosta, pedir comida e bebida com ください e おねがいします, comentar o sabor e explicar uma restrição simples.",
+        "notes": [
+          "Coisa + が + すきです diz do que se gosta. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u06:ja-a1-u06:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u06:ja-a1-u06:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Coisa + が + すきです diz do que se gosta. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar.",
+            "examples": [
+              [
+                "さかながすきです。",
+                "Conversa no refeitório de uma faculdade em Tsukuba"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no refeitório de uma faculdade em Tsukuba\nわたしはさかな____すきです。",
+              "options": [
+                "が",
+                "に",
+                "へ",
+                "で"
+              ],
+              "answer": "が",
+              "feedback": "わたしはさかながすきです。\nCom すき, aquilo de que se gosta recebe が. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a09eeb3b04ce83e1e515bc98fb820394249bc7a78deecc379e3e9fc94acbc2bb"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u06-l1-01",
+          "kind": "CHOICE",
+          "context": "Conversa no refeitório de uma faculdade em Tsukuba",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nわたしはさかながすきです。でも、にくはあまりすきじゃありません。やさいはだいすきです。\nDo que a pessoa não gosta muito?",
+          "reference": "Carne",
+          "accepted": [
+            "Carne"
+          ],
+          "options": [
+            "Peixe",
+            "Carne",
+            "Arroz",
+            "Verduras"
+          ],
+          "correctIndex": 1,
+          "explanation": "にくはあまりすきじゃありません: é a carne que ela não aprecia muito. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l1-02",
+          "kind": "LISTEN",
+          "context": "Conversa no refeitório de uma faculdade em Tsukuba",
+          "locale": "ja-JP",
+          "prompt": "Situação: Conversa no refeitório de uma faculdade em Tsukuba. Ouça. O que a pessoa adora?",
+          "reference": "あまいものがだいすきです。",
+          "speakText": "あまいものがだいすきです。",
+          "accepted": [
+            "Doces"
+          ],
+          "options": [
+            "Doces",
+            "Café amargo",
+            "Carne",
+            "Comidas apimentadas"
+          ],
+          "correctIndex": 0,
+          "explanation": "あまいもの = coisas doces; だいすき = adorar. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l1-03",
+          "kind": "GAP",
+          "context": "Conversa no refeitório de uma faculdade em Tsukuba",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: に · が · へ · で\nわたしはさかな____すきです。",
+          "reference": "わたしはさかながすきです。",
+          "accepted": [
+            "が"
+          ],
+          "explanation": "Com すき, aquilo de que se gosta recebe が. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar.",
+          "helpPt": "Com すき, o objeto do gosto recebe uma partícula própria.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l1-04",
+          "kind": "TEXT",
+          "context": "Conversa no refeitório de uma faculdade em Tsukuba",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nわたしはさかながすきです。でも、にくはあまりすきじゃありません。やさいはだいすきです。\nCopie a frase sobre as verduras.",
+          "reference": "やさいはだいすきです",
+          "accepted": [
+            "やさいはだいすきです"
+          ],
+          "explanation": "やさいはだいすきです é a última frase: ela adora verduras. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l1-05",
+          "kind": "SPEAK",
+          "context": "Conversa no refeitório de uma faculdade em Tsukuba",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nさかながすきです。",
+          "reference": "さかながすきです。",
+          "speakText": "さかながすきです。",
+          "accepted": [
+            "さかながすきです。"
+          ],
+          "explanation": "Coisa + が + すきです diz do que se gosta. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u06:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida, gostos e pedidos",
+        "summary": "Dizer do que gosta, pedir comida e bebida com ください e おねがいします, comentar o sabor e explicar uma restrição simples.",
+        "notes": [
+          "Prato + を + ひとつ + ください é o pedido básico no balcão. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u06:ja-a1-u06:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u06:ja-a1-u06:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Prato + を + ひとつ + ください é o pedido básico no balcão. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega.",
+            "examples": [
+              [
+                "みそラーメンをひとつください。",
+                "Balcão de um restaurante de lámen em Sapporo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de um restaurante de lámen em Sapporo\nみそラーメンをひとつ____。",
+              "options": [
+                "ください",
+                "いらっしゃいませ",
+                "あります",
+                "すきです"
+              ],
+              "answer": "ください",
+              "feedback": "みそラーメンをひとつください。\nDepois de coisa + を + quantidade, ください completa o pedido. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "69965eacd3397f6503a92bbe3a08c54062cef1da7e34705bc13bcc26b5dc858e"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u06-l2-01",
+          "kind": "CHOICE",
+          "context": "Balcão de um restaurante de lámen em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nてんいん：いらっしゃいませ。ごちゅうもんは？きゃく：みそラーメンをひとつと、ぎょうざをひとつください。それから、お水をおねがいします。\nO que o cliente pede para beber?",
+          "reference": "Água",
+          "accepted": [
+            "Água"
+          ],
+          "options": [
+            "Cerveja",
+            "Chá verde",
+            "Água",
+            "Nada"
+          ],
+          "correctIndex": 2,
+          "explanation": "それから、お水をおねがいします: ele pede água. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l2-02",
+          "kind": "LISTEN",
+          "context": "Balcão de um restaurante de lámen em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Situação: Balcão de um restaurante de lámen em Sapporo. Ouça. O que a pessoa pede?",
+          "reference": "コーヒーをふたつください。",
+          "speakText": "コーヒーをふたつください。",
+          "accepted": [
+            "Dois cafés"
+          ],
+          "options": [
+            "Dois cafés",
+            "Um café",
+            "Duas águas",
+            "Um café e uma água"
+          ],
+          "correctIndex": 0,
+          "explanation": "コーヒーをふたつ: dois cafés; ください faz o pedido. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l2-03",
+          "kind": "GAP",
+          "context": "Balcão de um restaurante de lámen em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: いらっしゃいませ · ください · あります · すきです\nみそラーメンをひとつ____。",
+          "reference": "みそラーメンをひとつください。",
+          "accepted": [
+            "ください"
+          ],
+          "explanation": "Depois de coisa + を + quantidade, ください completa o pedido. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega.",
+          "helpPt": "Pedido educado: coisa + を + quantidade + …",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l2-04",
+          "kind": "TEXT",
+          "context": "Balcão de um restaurante de lámen em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nてんいん：いらっしゃいませ。ごちゅうもんは？きゃく：みそラーメンをひとつと、ぎょうざをひとつください。それから、お水をおねがいします。\nCopie o nome do prato que o cliente pede além do lámen.",
+          "reference": "ぎょうざ",
+          "accepted": [
+            "ぎょうざ"
+          ],
+          "explanation": "みそラーメンをひとつと、ぎょうざをひとつ: o segundo prato é ぎょうざ. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l2-05",
+          "kind": "SPEAK",
+          "context": "Balcão de um restaurante de lámen em Sapporo",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nみそラーメンをひとつください。",
+          "reference": "みそラーメンをひとつください。",
+          "speakText": "みそラーメンをひとつください。",
+          "accepted": [
+            "みそラーメンをひとつください。"
+          ],
+          "explanation": "Prato + を + ひとつ + ください é o pedido básico no balcão. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u06:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida, gostos e pedidos",
+        "summary": "Dizer do que gosta, pedir comida e bebida com ください e おねがいします, comentar o sabor e explicar uma restrição simples.",
+        "notes": [
+          "この + comida + は + とても + adjetivo elogia o prato. おいしい e からい são adjetivos em い. もういっぱい = mais um copo; はい conta copos e xícaras: いっぱい, にはい."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u06:ja-a1-u06:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u06:ja-a1-u06:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "この + comida + は + とても + adjetivo elogia o prato. おいしい e からい são adjetivos em い. もういっぱい = mais um copo; はい conta copos e xícaras: いっぱい, にはい.",
+            "examples": [
+              [
+                "このカレーはとてもおいしいです。",
+                "Jantar na casa de uma amiga em Kumamoto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Jantar na casa de uma amiga em Kumamoto\nこのカレーはとてもおいしいです。でも、ちょっと____です。",
+              "options": [
+                "からい",
+                "すき",
+                "ください",
+                "あまり"
+              ],
+              "answer": "からい",
+              "feedback": "このカレーはとてもおいしいです。でも、ちょっとからいです。\nDepois de でも vem uma ressalva sobre o sabor: からい, picante. おいしい e からい são adjetivos em い. もういっぱい = mais um copo; はい conta copos e xícaras: いっぱい, にはい."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "01e50081e4db7207557b98e3199a50b4ffc79af4dae35bf5966b66d601e42e40"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u06-l3-01",
+          "kind": "CHOICE",
+          "context": "Jantar na casa de uma amiga em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nこのカレーはとてもおいしいです。でも、ちょっとからいです。お水をもういっぱいください。\nPor que a pessoa pede mais água?",
+          "reference": "Porque o curry está um pouco picante",
+          "accepted": [
+            "Porque o curry está um pouco picante"
+          ],
+          "options": [
+            "Porque terminou de comer",
+            "Porque está com frio",
+            "Porque o curry está ruim",
+            "Porque o curry está um pouco picante"
+          ],
+          "correctIndex": 3,
+          "explanation": "でも、ちょっとからいです, e logo depois vem o pedido de água. おいしい e からい são adjetivos em い. もういっぱい = mais um copo; はい conta copos e xícaras: いっぱい, にはい.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l3-02",
+          "kind": "LISTEN",
+          "context": "Jantar na casa de uma amiga em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Situação: Jantar na casa de uma amiga em Kumamoto. Ouça. Como é o bolo?",
+          "reference": "このケーキはあまくないです。",
+          "speakText": "このケーキはあまくないです。",
+          "accepted": [
+            "Não é doce"
+          ],
+          "options": [
+            "Salgado demais",
+            "Picante",
+            "Muito doce",
+            "Não é doce"
+          ],
+          "correctIndex": 3,
+          "explanation": "あまくない é a negação de あまい: não é doce. おいしい e からい são adjetivos em い. もういっぱい = mais um copo; はい conta copos e xícaras: いっぱい, にはい.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l3-03",
+          "kind": "GAP",
+          "context": "Jantar na casa de uma amiga em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: すき · ください · あまり · からい\nこのカレーはとてもおいしいです。でも、ちょっと____です。",
+          "reference": "このカレーはとてもおいしいです。でも、ちょっとからいです。",
+          "accepted": [
+            "からい"
+          ],
+          "explanation": "Depois de でも vem uma ressalva sobre o sabor: からい, picante. おいしい e からい são adjetivos em い. もういっぱい = mais um copo; はい conta copos e xícaras: いっぱい, にはい.",
+          "helpPt": "Depois de でも vem algo negativo sobre o sabor.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l3-04",
+          "kind": "TEXT",
+          "context": "Jantar na casa de uma amiga em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nこのカレーはとてもおいしいです。でも、ちょっとからいです。お水をもういっぱいください。\nCopie o pedido que a pessoa faz no fim.",
+          "reference": "お水をもういっぱいください",
+          "accepted": [
+            "お水をもういっぱいください"
+          ],
+          "explanation": "A última frase é お水をもういっぱいください. おいしい e からい são adjetivos em い. もういっぱい = mais um copo; はい conta copos e xícaras: いっぱい, にはい.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l3-05",
+          "kind": "SPEAK",
+          "context": "Jantar na casa de uma amiga em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nこのカレーはとてもおいしいです。",
+          "reference": "このカレーはとてもおいしいです。",
+          "speakText": "このカレーはとてもおいしいです。",
+          "accepted": [
+            "このカレーはとてもおいしいです。"
+          ],
+          "explanation": "この + comida + は + とても + adjetivo elogia o prato. おいしい e からい são adjetivos em い. もういっぱい = mais um copo; はい conta copos e xícaras: いっぱい, にはい.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u06:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida, gostos e pedidos",
+        "summary": "Dizer do que gosta, pedir comida e bebida com ください e おねがいします, comentar o sabor e explicar uma restrição simples.",
+        "notes": [
+          "Coisa + は + verbo em ません nega com contraste. ません é a negação de ます: たべません, のみません. いただきます é dito antes de comer e ごちそうさまでした ao terminar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u06:ja-a1-u06:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u06:ja-a1-u06:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Coisa + は + verbo em ません nega com contraste. ません é a negação de ます: たべません, のみません. いただきます é dito antes de comer e ごちそうさまでした ao terminar.",
+            "examples": [
+              [
+                "コーヒーはのみません。",
+                "Café da manhã em uma pousada de Nikko"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Café da manhã em uma pousada de Nikko\nコーヒーはのみません。おちゃ____のみます。",
+              "options": [
+                "を",
+                "に",
+                "で",
+                "が"
+              ],
+              "answer": "を",
+              "feedback": "コーヒーはのみません。おちゃをのみます。\nおちゃ é o objeto direto de のみます e recebe を. ません é a negação de ます: たべません, のみません. いただきます é dito antes de comer e ごちそうさまでした ao terminar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "509cb2caddff4af535a05050bc0091f7d343b1c1c6980377b5e71b800413ff9f"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u06-l4-01",
+          "kind": "CHOICE",
+          "context": "Café da manhã em uma pousada de Nikko",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nあさはパンをたべません。ごはんとみそしるをたべます。コーヒーはのみません。おちゃをのみます。\nO que a pessoa bebe de manhã?",
+          "reference": "Chá",
+          "accepted": [
+            "Chá"
+          ],
+          "options": [
+            "Leite",
+            "Chá",
+            "Café",
+            "Água"
+          ],
+          "correctIndex": 1,
+          "explanation": "コーヒーはのみません。おちゃをのみます: bebe chá, não café. ません é a negação de ます: たべません, のみません. いただきます é dito antes de comer e ごちそうさまでした ao terminar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l4-02",
+          "kind": "LISTEN",
+          "context": "Café da manhã em uma pousada de Nikko",
+          "locale": "ja-JP",
+          "prompt": "Situação: Café da manhã em uma pousada de Nikko. Ouça. Quando essa fala é dita?",
+          "reference": "ごちそうさまでした。とてもおいしかったです。",
+          "speakText": "ごちそうさまでした。とてもおいしかったです。",
+          "accepted": [
+            "Ao terminar uma refeição"
+          ],
+          "options": [
+            "Ao fazer o pedido",
+            "Antes de começar a comer",
+            "Ao terminar uma refeição",
+            "Ao entrar em uma loja"
+          ],
+          "correctIndex": 2,
+          "explanation": "ごちそうさまでした agradece ao fim da refeição; おいしかった é o passado de おいしい. ません é a negação de ます: たべません, のみません. いただきます é dito antes de comer e ごちそうさまでした ao terminar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l4-03",
+          "kind": "GAP",
+          "context": "Café da manhã em uma pousada de Nikko",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: を · に · で · が\nコーヒーはのみません。おちゃ____のみます。",
+          "reference": "コーヒーはのみません。おちゃをのみます。",
+          "accepted": [
+            "を"
+          ],
+          "explanation": "おちゃ é o objeto direto de のみます e recebe を. ません é a negação de ます: たべません, のみません. いただきます é dito antes de comer e ごちそうさまでした ao terminar.",
+          "helpPt": "おちゃ é o objeto direto do verbo beber.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l4-04",
+          "kind": "TEXT",
+          "context": "Café da manhã em uma pousada de Nikko",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nあさはパンをたべません。ごはんとみそしるをたべます。コーヒーはのみません。おちゃをのみます。\nCopie as duas coisas que a pessoa come de manhã, ligadas por と.",
+          "reference": "ごはんとみそしる",
+          "accepted": [
+            "ごはんとみそしる"
+          ],
+          "explanation": "ごはんとみそしるをたべます: arroz e sopa de missô. ません é a negação de ます: たべません, のみません. いただきます é dito antes de comer e ごちそうさまでした ao terminar.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-l4-05",
+          "kind": "SPEAK",
+          "context": "Café da manhã em uma pousada de Nikko",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nコーヒーはのみません。",
+          "reference": "コーヒーはのみません。",
+          "speakText": "コーヒーはのみません。",
+          "accepted": [
+            "コーヒーはのみません。"
+          ],
+          "explanation": "Coisa + は + verbo em ません nega com contraste. ません é a negação de ます: たべません, のみません. いただきます é dito antes de comer e ごちそうさまでした ao terminar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u06:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A1:ja-a1-u06:ja-a1-u06:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u06:ja-a1-u06:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Coisa + が + すきです diz do que se gosta. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar.",
+            "examples": [
+              [
+                "さかながすきです。",
+                "Conversa no refeitório de uma faculdade em Tsukuba"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no refeitório de uma faculdade em Tsukuba\nわたしはさかな____すきです。",
+              "options": [
+                "が",
+                "に",
+                "へ",
+                "で"
+              ],
+              "answer": "が",
+              "feedback": "わたしはさかながすきです。\nCom すき, aquilo de que se gosta recebe が. Com すき, o que se gosta recebe が: さかながすきです. あまりすきじゃありません = não gostar muito; だいすき = adorar."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A1:ja-a1-u06:ja-a1-u06:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Prato + を + ひとつ + ください é o pedido básico no balcão. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega.",
+            "examples": [
+              [
+                "みそラーメンをひとつください。",
+                "Balcão de um restaurante de lámen em Sapporo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de um restaurante de lámen em Sapporo\nみそラーメンをひとつ____。",
+              "options": [
+                "ください",
+                "いらっしゃいませ",
+                "あります",
+                "すきです"
+              ],
+              "answer": "ください",
+              "feedback": "みそラーメンをひとつください。\nDepois de coisa + を + quantidade, ください completa o pedido. Coisa + を + quantidade + ください é um pedido educado; おねがいします também pede algo. いらっしゃいませ é a saudação de quem atende a um cliente que chega."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4e92fc8067d75c6852b914929e31583ad5afb4ba8da882b53f532220068f109d"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u06-cp-01",
+          "kind": "CHOICE",
+          "context": "Pedido para um grupo em um restaurante de Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nわたしたちはよにんです。おこのみやきをみっつと、やきそばをひとつください。のみものはおちゃをよっつおねがいします。ひとりはにくをたべませんから、やきそばはにくなしでおねがいします。\nPor que o yakissoba é pedido sem carne?",
+          "reference": "Porque uma pessoa do grupo não come carne",
+          "accepted": [
+            "Porque uma pessoa do grupo não come carne"
+          ],
+          "options": [
+            "Porque o grupo tem só três pessoas",
+            "Porque uma pessoa do grupo não come carne",
+            "Porque a carne acabou",
+            "Porque é mais barato"
+          ],
+          "correctIndex": 1,
+          "explanation": "ひとりはにくをたべませんから: uma pessoa não come carne, e から dá a razão. から depois de uma frase dá a razão: にくをたべませんから = como não come carne. なしで = sem. のみものは apresenta o tema das bebidas.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-cp-02",
+          "kind": "LISTEN",
+          "context": "Pedido para um grupo em um restaurante de Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Situação: Pedido para um grupo em um restaurante de Hiroshima. Ouça. Quantas bebidas são pedidas ao todo?",
+          "reference": "のみものはおちゃをみっつと、ジュースをひとつおねがいします。",
+          "speakText": "のみものはおちゃをみっつと、ジュースをひとつおねがいします。",
+          "accepted": [
+            "Quatro"
+          ],
+          "options": [
+            "Três",
+            "Uma",
+            "Cinco",
+            "Quatro"
+          ],
+          "correctIndex": 3,
+          "explanation": "おちゃをみっつ (três chás) e ジュースをひとつ (um suco) somam quatro. から depois de uma frase dá a razão: にくをたべませんから = como não come carne. なしで = sem. のみものは apresenta o tema das bebidas.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-cp-03",
+          "kind": "GAP",
+          "context": "Pedido para um grupo em um restaurante de Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: でも · まで · と · から\nひとりはにくをたべません____、にくなしでおねがいします。",
+          "reference": "ひとりはにくをたべませんから、にくなしでおねがいします。",
+          "accepted": [
+            "から"
+          ],
+          "explanation": "A primeira parte explica o pedido sem carne: から marca a razão. から depois de uma frase dá a razão: にくをたべませんから = como não come carne. なしで = sem. のみものは apresenta o tema das bebidas.",
+          "helpPt": "A primeira parte explica o motivo do pedido.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-cp-04",
+          "kind": "TEXT",
+          "context": "Pedido para um grupo em um restaurante de Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nわたしたちはよにんです。おこのみやきをみっつと、やきそばをひとつください。のみものはおちゃをよっつおねがいします。ひとりはにくをたべませんから、やきそばはにくなしでおねがいします。\nCopie a expressão que significa sem carne, sem で.",
+          "reference": "にくなし",
+          "accepted": [
+            "にくなし"
+          ],
+          "explanation": "やきそばはにくなしでおねがいします: にくなし = sem carne. から depois de uma frase dá a razão: にくをたべませんから = como não come carne. なしで = sem. のみものは apresenta o tema das bebidas.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u06-cp-05",
+          "kind": "SPEAK",
+          "context": "Pedido para um grupo em um restaurante de Hiroshima",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nおこのみやきをみっつください。",
+          "reference": "おこのみやきをみっつください。",
+          "speakText": "おこのみやきをみっつください。",
+          "accepted": [
+            "おこのみやきをみっつください。"
+          ],
+          "explanation": "Prato + を + みっつ + ください pede três porções. から depois de uma frase dá a razão: にくをたべませんから = como não come carne. なしで = sem. のみものは apresenta o tema das bebidas.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comida, gostos e pedidos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

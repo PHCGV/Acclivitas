@@ -1,0 +1,918 @@
+{
+  "id": "es-a2-05",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Comparar opções familiares",
+  "objective": "Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+  "description": "Comparar opções familiares em trocas cotidianas simples e situações previsíveis.\nMás... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Informal discussion (with friends); pp. 74–75; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 2. Expresar opiniones, actitudes y conocimientos; valoración"
+    }
+  ],
+  "application": {
+    "prompt": "Compare duas opções conhecidas, como dois transportes ou duas atividades. Escolha uma e dê uma razão simples.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "El tren es más rápido que el autobús, pero cuesta más. Prefiero el autobús porque no tengo prisa y puedo ahorrar dinero.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-05:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar opções familiares",
+        "summary": "Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-05:es-a2-05:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-05:es-a2-05:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Prefiero la bicicleta porque es más barata que el autobús.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: por video.\nSituação: Trabalho e colaboração\nLa reunión por video es ____ práctica que viajar hoy.",
+              "options": [
+                "más",
+                "menos",
+                "mejor"
+              ],
+              "answer": "más",
+              "feedback": "La reunión por video es más práctica que viajar hoy.\nMás... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c4773ba857c3ce4478977051465dbd757e713e20b58bb9685a97ee2270e9e50a"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nPrefiero la bicicleta porque es más barata que el autobús.\nQual opção a pessoa prefere?",
+          "reference": "la bicicleta",
+          "accepted": [
+            "la bicicleta"
+          ],
+          "options": [
+            "la bicicleta",
+            "el digital",
+            "por video",
+            "el tren"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-05:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Elijo el libro digital porque pesa menos que el de papel.",
+          "speakText": "Elijo el libro digital porque pesa menos que el de papel.",
+          "accepted": [
+            "Comparar opções para escolher uma delas."
+          ],
+          "options": [
+            "Agradecer uma ajuda.",
+            "Comparar opções para escolher uma delas.",
+            "Pedir desculpas por um atraso.",
+            "Anunciar o encerramento de uma reunião."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-05:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: por video. Banco: más · menos · mejor\nLa reunión por video es ____ práctica que viajar hoy.",
+          "reference": "La reunión por video es más práctica que viajar hoy.",
+          "accepted": [
+            "más"
+          ],
+          "id": "course:es-a2-05:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl tren es más rápido que el autobús en esta ruta.\nQual transporte é mais rápido nessa rota?",
+          "reference": "el tren",
+          "accepted": [
+            "el tren"
+          ],
+          "id": "course:es-a2-05:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nPrefiero la bicicleta porque es más barata que el autobús.",
+          "reference": "Prefiero la bicicleta porque es más barata que el autobús.",
+          "speakText": "Prefiero la bicicleta porque es más barata que el autobús.",
+          "accepted": [
+            "Prefiero la bicicleta porque es más barata que el autobús."
+          ],
+          "id": "course:es-a2-05:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-05:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar opções familiares",
+        "summary": "Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-05:es-a2-05:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-05:es-a2-05:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Elijo el libro digital porque pesa menos que el de papel.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el tren.\nSituação: Viagem e serviços\nEl tren es ____ rápido que el autobús en esta ruta.",
+              "options": [
+                "más",
+                "menos",
+                "mejor"
+              ],
+              "answer": "más",
+              "feedback": "El tren es más rápido que el autobús en esta ruta.\nMás... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0f3c345af04465de8e8b87dd4a7b3151c314904b816f298574aa1f9f8104fd74"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nElijo el libro digital porque pesa menos que el de papel.\nQual formato de livro a pessoa escolhe?",
+          "reference": "el digital",
+          "accepted": [
+            "el digital"
+          ],
+          "options": [
+            "la bicicleta",
+            "el digital",
+            "por video",
+            "el tren"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-05:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La reunión por video es más práctica que viajar hoy.",
+          "speakText": "La reunión por video es más práctica que viajar hoy.",
+          "accepted": [
+            "Comparar opções para escolher uma delas."
+          ],
+          "options": [
+            "Agradecer uma ajuda.",
+            "Pedir desculpas por um atraso.",
+            "Comparar opções para escolher uma delas.",
+            "Anunciar o encerramento de uma reunião."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-05:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el tren. Banco: más · menos · mejor\nEl tren es ____ rápido que el autobús en esta ruta.",
+          "reference": "El tren es más rápido que el autobús en esta ruta.",
+          "accepted": [
+            "más"
+          ],
+          "id": "course:es-a2-05:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPrefiero la bicicleta porque es más barata que el autobús.\nQual opção a pessoa prefere?",
+          "reference": "la bicicleta",
+          "accepted": [
+            "la bicicleta"
+          ],
+          "id": "course:es-a2-05:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nElijo el libro digital porque pesa menos que el de papel.",
+          "reference": "Elijo el libro digital porque pesa menos que el de papel.",
+          "speakText": "Elijo el libro digital porque pesa menos que el de papel.",
+          "accepted": [
+            "Elijo el libro digital porque pesa menos que el de papel."
+          ],
+          "id": "course:es-a2-05:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-05:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar opções familiares",
+        "summary": "Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-05:es-a2-05:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-05:es-a2-05:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "La reunión por video es más práctica que viajar hoy.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: la bicicleta.\nSituação: Conversa e convivência\nPrefiero la bicicleta porque es ____ barata que el autobús.",
+              "options": [
+                "más",
+                "menos",
+                "mejor"
+              ],
+              "answer": "más",
+              "feedback": "Prefiero la bicicleta porque es más barata que el autobús.\nMás... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "eae6e3d8f88d89d8ea0c6f003c4eb4078186070c06fbd9c072f30af21fb3e6d7"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nLa reunión por video es más práctica que viajar hoy.\nQual formato de reunião é considerado mais prático?",
+          "reference": "por video",
+          "accepted": [
+            "por video"
+          ],
+          "options": [
+            "la bicicleta",
+            "el digital",
+            "por video",
+            "el tren"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-05:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El tren es más rápido que el autobús en esta ruta.",
+          "speakText": "El tren es más rápido que el autobús en esta ruta.",
+          "accepted": [
+            "Comparar opções para escolher uma delas."
+          ],
+          "options": [
+            "Agradecer uma ajuda.",
+            "Pedir desculpas por um atraso.",
+            "Anunciar o encerramento de uma reunião.",
+            "Comparar opções para escolher uma delas."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-05:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: la bicicleta. Banco: más · menos · mejor\nPrefiero la bicicleta porque es ____ barata que el autobús.",
+          "reference": "Prefiero la bicicleta porque es más barata que el autobús.",
+          "accepted": [
+            "más"
+          ],
+          "id": "course:es-a2-05:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nElijo el libro digital porque pesa menos que el de papel.\nQual formato de livro a pessoa escolhe?",
+          "reference": "el digital",
+          "accepted": [
+            "el digital"
+          ],
+          "id": "course:es-a2-05:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nLa reunión por video es más práctica que viajar hoy.",
+          "reference": "La reunión por video es más práctica que viajar hoy.",
+          "speakText": "La reunión por video es más práctica que viajar hoy.",
+          "accepted": [
+            "La reunión por video es más práctica que viajar hoy."
+          ],
+          "id": "course:es-a2-05:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-05:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparar opções familiares",
+        "summary": "Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-05:es-a2-05:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-05:es-a2-05:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "El tren es más rápido que el autobús en esta ruta.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el digital.\nSituação: Estudo e cultura\nElijo el libro digital porque pesa ____ que el de papel.",
+              "options": [
+                "menos",
+                "más",
+                "mejor"
+              ],
+              "answer": "menos",
+              "feedback": "Elijo el libro digital porque pesa menos que el de papel.\nMás... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1c28d777e22d313d209eb2136f975fba047ef6bbfe028b360a8c7f1dc8644a11"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEl tren es más rápido que el autobús en esta ruta.\nQual transporte é mais rápido nessa rota?",
+          "reference": "el tren",
+          "accepted": [
+            "el tren"
+          ],
+          "options": [
+            "la bicicleta",
+            "el digital",
+            "por video",
+            "el tren"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-05:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Prefiero la bicicleta porque es más barata que el autobús.",
+          "speakText": "Prefiero la bicicleta porque es más barata que el autobús.",
+          "accepted": [
+            "Comparar opções para escolher uma delas."
+          ],
+          "options": [
+            "Comparar opções para escolher uma delas.",
+            "Agradecer uma ajuda.",
+            "Pedir desculpas por um atraso.",
+            "Anunciar o encerramento de uma reunião."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-05:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el digital. Banco: más · menos · mejor\nElijo el libro digital porque pesa ____ que el de papel.",
+          "reference": "Elijo el libro digital porque pesa menos que el de papel.",
+          "accepted": [
+            "menos"
+          ],
+          "id": "course:es-a2-05:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa reunión por video es más práctica que viajar hoy.\nQual formato de reunião é considerado mais prático?",
+          "reference": "por video",
+          "accepted": [
+            "por video"
+          ],
+          "id": "course:es-a2-05:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEl tren es más rápido que el autobús en esta ruta.",
+          "reference": "El tren es más rápido que el autobús en esta ruta.",
+          "speakText": "El tren es más rápido que el autobús en esta ruta.",
+          "accepted": [
+            "El tren es más rápido que el autobús en esta ruta."
+          ],
+          "id": "course:es-a2-05:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-05:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-05:es-a2-05:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "a8402bb02be0b91c0fefcecb16649d47ea9bdf1556542ca700c930f01cb77bda"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nLa sala pequeña es mejor para nuestro grupo de cinco.\nQual sala é melhor para esse grupo?",
+          "reference": "la pequeña",
+          "accepted": [
+            "la pequeña"
+          ],
+          "options": [
+            "la pequeña",
+            "la bicicleta",
+            "el digital",
+            "por video"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-05:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La sala pequeña es mejor para nuestro grupo de cinco.",
+          "speakText": "La sala pequeña es mejor para nuestro grupo de cinco.",
+          "accepted": [
+            "Comparar opções para escolher uma delas."
+          ],
+          "options": [
+            "Agradecer uma ajuda.",
+            "Comparar opções para escolher uma delas.",
+            "Pedir desculpas por um atraso.",
+            "Anunciar o encerramento de uma reunião."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-05:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: la pequeña. Banco: más · menos · mejor\nLa sala pequeña es ____ para nuestro grupo de cinco.",
+          "reference": "La sala pequeña es mejor para nuestro grupo de cinco.",
+          "accepted": [
+            "mejor"
+          ],
+          "id": "course:es-a2-05:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa sala pequeña es mejor para nuestro grupo de cinco.\nQual sala é melhor para esse grupo?",
+          "reference": "la pequeña",
+          "accepted": [
+            "la pequeña"
+          ],
+          "id": "course:es-a2-05:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Más... que e menos... que comparam características. Mejor e peor são formas comparativas próprias. A alternativa escolhida deve seguir a informação expressa.\nObjetivo: Comparar opções familiares em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nLa sala pequeña es mejor para nuestro grupo de cinco.",
+          "reference": "La sala pequeña es mejor para nuestro grupo de cinco.",
+          "speakText": "La sala pequeña es mejor para nuestro grupo de cinco.",
+          "accepted": [
+            "La sala pequeña es mejor para nuestro grupo de cinco."
+          ],
+          "id": "course:es-a2-05:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Comparar opções familiares",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

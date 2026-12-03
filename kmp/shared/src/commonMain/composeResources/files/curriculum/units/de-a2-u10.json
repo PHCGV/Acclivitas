@@ -1,0 +1,1010 @@
+{
+  "id": "de-a2-u10",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "A2",
+  "title": "Serviços e informações do bairro",
+  "objective": "Consultar funcionamento, empréstimos e atendimento em serviços fictícios, distinguindo prazos de condições não informadas.",
+  "description": "Consultar funcionamento, empréstimos e atendimento em serviços fictícios, distinguindo prazos de condições não informadas.\nGeöffnet e geschlossen descrevem funcionamento. Dürfen exprime permissão nos exemplos; müssen, uma obrigação. Bis marca o limite de prazo indicado. Informações sobre documentos, tarifas e regras valem apenas para os serviços fictícios destas cenas, sem orientação legal ou administrativa geral.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-a2-u10"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-a2-u10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços e informações do bairro",
+        "summary": "Consultar funcionamento, empréstimos e atendimento em serviços fictícios, distinguindo prazos de condições não informadas.",
+        "notes": [
+          "A pergunta solicita um horário de retirada. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u10:de-a2-u10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u10:de-a2-u10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A pergunta solicita um horário de retirada. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação.",
+            "examples": [
+              [
+                "Wann kann ich meine Wäsche abholen?",
+                "Aviso fictício de uma lavanderia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Aviso fictício de uma lavanderia\nAm Donnerstag ____ die Wäscherei erst um elf.",
+              "options": [
+                "öffnet",
+                "öffne",
+                "öffnen",
+                "öffnest"
+              ],
+              "answer": "öffnet",
+              "feedback": "Am Donnerstag öffnet die Wäscherei erst um elf.\nWäscherei é singular e pede öffnet. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "fa73561e3dbb196315aed9d46e481ea2378e209507a8540e5f943c385c69c62d"
+      },
+      "items": [
+        {
+          "id": "de-a2-u10-l1-01",
+          "kind": "CHOICE",
+          "context": "Aviso fictício de uma lavanderia",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Wäscherei öffnet normalerweise um neun Uhr. Am Donnerstag öffnet sie wegen einer Reparatur erst um elf. Die Abholung ist an diesem Tag bis achtzehn Uhr möglich.\nQuando a lavanderia abre nesta quinta?",
+          "reference": "Às onze",
+          "accepted": [
+            "Às onze"
+          ],
+          "options": [
+            "Às dezoito",
+            "Não abre",
+            "Às onze",
+            "Às nove"
+          ],
+          "correctIndex": 2,
+          "explanation": "A exceção informa abertura apenas às onze. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l1-02",
+          "kind": "LISTEN",
+          "context": "Aviso fictício de uma lavanderia",
+          "locale": "de-DE",
+          "prompt": "Situação: Aviso fictício de uma lavanderia. Ouça. A abertura de quinta será em que horário?",
+          "reference": "Am Donnerstag öffnet die Wäscherei erst um elf Uhr vormittags.",
+          "speakText": "Am Donnerstag öffnet die Wäscherei erst um elf Uhr vormittags.",
+          "accepted": [
+            "Onze da manhã"
+          ],
+          "options": [
+            "Oito horas",
+            "Nove horas",
+            "Onze da manhã",
+            "Dezoito horas"
+          ],
+          "correctIndex": 2,
+          "explanation": "Elf Uhr vormittags situa a abertura às onze da manhã; erst indica que ela não abre antes desse horário. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l1-03",
+          "kind": "GAP",
+          "context": "Aviso fictício de uma lavanderia",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: öffne · öffnen · öffnet · öffnest\nAm Donnerstag ____ die Wäscherei erst um elf.",
+          "reference": "Am Donnerstag öffnet die Wäscherei erst um elf.",
+          "accepted": [
+            "öffnet"
+          ],
+          "explanation": "Wäscherei é singular e pede öffnet. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l1-04",
+          "kind": "TEXT",
+          "context": "Aviso fictício de uma lavanderia",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Wäscherei öffnet normalerweise um neun Uhr. Am Donnerstag öffnet sie wegen einer Reparatur erst um elf. Die Abholung ist an diesem Tag bis achtzehn Uhr möglich.\nCopie até quando será possível retirar roupas.",
+          "reference": "bis achtzehn Uhr",
+          "accepted": [
+            "bis achtzehn Uhr"
+          ],
+          "explanation": "Bis estabelece o limite de retirada daquele dia. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l1-05",
+          "kind": "SPEAK",
+          "context": "Aviso fictício de uma lavanderia",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWann kann ich meine Wäsche abholen?",
+          "reference": "Wann kann ich meine Wäsche abholen?",
+          "speakText": "Wann kann ich meine Wäsche abholen?",
+          "accepted": [
+            "Wann kann ich meine Wäsche abholen?"
+          ],
+          "explanation": "A pergunta solicita um horário de retirada. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços e informações do bairro",
+        "summary": "Consultar funcionamento, empréstimos e atendimento em serviços fictícios, distinguindo prazos de condições não informadas.",
+        "notes": [
+          "A pergunta busca o prazo de empréstimo. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u10:de-a2-u10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u10:de-a2-u10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A pergunta busca o prazo de empréstimo. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício.",
+            "examples": [
+              [
+                "Wie lange darf ich die Bücher behalten?",
+                "Biblioteca fictícia do bairro Sonnenhof"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Biblioteca fictícia do bairro Sonnenhof\nBücher ____ Sie drei Wochen behalten.",
+              "options": [
+                "dürfen",
+                "darf",
+                "darfst",
+                "dürft"
+              ],
+              "answer": "dürfen",
+              "feedback": "Bücher dürfen Sie drei Wochen behalten.\nO sujeito formal Sie exige dürfen com infinitivo final. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "014e65af2dd9ece73fa2680e898865a3f4d7cebdf6a03388d0c68c0c75362c36"
+      },
+      "items": [
+        {
+          "id": "de-a2-u10-l2-01",
+          "kind": "CHOICE",
+          "context": "Biblioteca fictícia do bairro Sonnenhof",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nFür den ersten Bibliotheksausweis bringen Sie bitte einen Ausweis mit Foto mit. Die Anmeldung dauert etwa zehn Minuten. Bücher dürfen Sie drei Wochen behalten.\nQual é o prazo informado para ficar com livros?",
+          "reference": "Três semanas",
+          "accepted": [
+            "Três semanas"
+          ],
+          "options": [
+            "Dez dias",
+            "Três meses",
+            "Dez minutos",
+            "Três semanas"
+          ],
+          "correctIndex": 3,
+          "explanation": "Drei Wochen pertence ao empréstimo, não à inscrição. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l2-02",
+          "kind": "LISTEN",
+          "context": "Biblioteca fictícia do bairro Sonnenhof",
+          "locale": "de-DE",
+          "prompt": "Situação: Biblioteca fictícia do bairro Sonnenhof. Ouça. Quanto tempo leva a inscrição?",
+          "reference": "Die Anmeldung dauert etwa zehn Minuten.",
+          "speakText": "Die Anmeldung dauert etwa zehn Minuten.",
+          "accepted": [
+            "Cerca de dez minutos"
+          ],
+          "options": [
+            "Exatamente três semanas",
+            "Cerca de dez minutos",
+            "Três dias",
+            "Uma hora"
+          ],
+          "correctIndex": 1,
+          "explanation": "Etwa zehn Minuten é uma duração aproximada. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l2-03",
+          "kind": "GAP",
+          "context": "Biblioteca fictícia do bairro Sonnenhof",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: darf · darfst · dürft · dürfen\nBücher ____ Sie drei Wochen behalten.",
+          "reference": "Bücher dürfen Sie drei Wochen behalten.",
+          "accepted": [
+            "dürfen"
+          ],
+          "explanation": "O sujeito formal Sie exige dürfen com infinitivo final. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l2-04",
+          "kind": "TEXT",
+          "context": "Biblioteca fictícia do bairro Sonnenhof",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nFür den ersten Bibliotheksausweis bringen Sie bitte einen Ausweis mit Foto mit. Die Anmeldung dauert etwa zehn Minuten. Bücher dürfen Sie drei Wochen behalten.\nCopie o documento solicitado, incluindo o artigo.",
+          "reference": "einen Ausweis mit Foto",
+          "accepted": [
+            "einen Ausweis mit Foto"
+          ],
+          "explanation": "O grupo nominal especifica o documento pedido nesta cena. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l2-05",
+          "kind": "SPEAK",
+          "context": "Biblioteca fictícia do bairro Sonnenhof",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWie lange darf ich die Bücher behalten?",
+          "reference": "Wie lange darf ich die Bücher behalten?",
+          "speakText": "Wie lange darf ich die Bücher behalten?",
+          "accepted": [
+            "Wie lange darf ich die Bücher behalten?"
+          ],
+          "explanation": "A pergunta busca o prazo de empréstimo. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços e informações do bairro",
+        "summary": "Consultar funcionamento, empréstimos e atendimento em serviços fictícios, distinguindo prazos de condições não informadas.",
+        "notes": [
+          "O pedido corresponde ao serviço que exige combinação prévia. A consulta sem agendamento não elimina a ligação exigida para reparos; a gratuidade não se estende ao conserto."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u10:de-a2-u10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u10:de-a2-u10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O pedido corresponde ao serviço que exige combinação prévia. A consulta sem agendamento não elimina a ligação exigida para reparos; a gratuidade não se estende ao conserto.",
+            "examples": [
+              [
+                "Ich möchte einen Termin für die Reparatur vereinbaren.",
+                "Oficina fictícia de pequenos reparos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Oficina fictícia de pequenos reparos\nFür die Reparatur müssen Sie vorher ____.",
+              "options": [
+                "anrufen",
+                "anruft",
+                "ruft",
+                "rufe"
+              ],
+              "answer": "anrufen",
+              "feedback": "Für die Reparatur müssen Sie vorher anrufen.\nMüssen exige anrufen como infinitivo final. A consulta sem agendamento não elimina a ligação exigida para reparos; a gratuidade não se estende ao conserto."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4a2812e1cf5b9a157a08275a99ab5216ab80a7ec9e644aae3907b8b79ff3105b"
+      },
+      "items": [
+        {
+          "id": "de-a2-u10-l3-01",
+          "kind": "CHOICE",
+          "context": "Oficina fictícia de pequenos reparos",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nFür eine Beratung brauchen Sie keinen Termin. Für die Reparatur eines Geräts müssen Sie vorher anrufen. Die Beratung ist kostenlos; die Reparatur wird nach Aufwand berechnet.\nQuem quer consertar um aparelho precisa fazer o quê?",
+          "reference": "Telefonar antes",
+          "accepted": [
+            "Telefonar antes"
+          ],
+          "options": [
+            "Aparecer sem avisar",
+            "Pagar a consulta gratuita",
+            "Cancelar qualquer atendimento",
+            "Telefonar antes"
+          ],
+          "correctIndex": 3,
+          "explanation": "Für die Reparatur… vorher anrufen especifica a exigência. A consulta sem agendamento não elimina a ligação exigida para reparos; a gratuidade não se estende ao conserto.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l3-02",
+          "kind": "LISTEN",
+          "context": "Oficina fictícia de pequenos reparos",
+          "locale": "de-DE",
+          "prompt": "Situação: Oficina fictícia de pequenos reparos. Ouça. Qual atendimento dispensa horário marcado?",
+          "reference": "Für die Beratung brauchen Sie keinen Termin.",
+          "speakText": "Für die Beratung brauchen Sie keinen Termin.",
+          "accepted": [
+            "A orientação"
+          ],
+          "options": [
+            "O reparo",
+            "Ambos os serviços",
+            "Nenhum serviço",
+            "A orientação"
+          ],
+          "correctIndex": 3,
+          "explanation": "O áudio restringe a dispensa à Beratung. A consulta sem agendamento não elimina a ligação exigida para reparos; a gratuidade não se estende ao conserto.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l3-03",
+          "kind": "GAP",
+          "context": "Oficina fictícia de pequenos reparos",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: anruft · anrufen · ruft · rufe\nFür die Reparatur müssen Sie vorher ____.",
+          "reference": "Für die Reparatur müssen Sie vorher anrufen.",
+          "accepted": [
+            "anrufen"
+          ],
+          "explanation": "Müssen exige anrufen como infinitivo final. A consulta sem agendamento não elimina a ligação exigida para reparos; a gratuidade não se estende ao conserto.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l3-04",
+          "kind": "TEXT",
+          "context": "Oficina fictícia de pequenos reparos",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nFür eine Beratung brauchen Sie keinen Termin. Für die Reparatur eines Geräts müssen Sie vorher anrufen. Die Beratung ist kostenlos; die Reparatur wird nach Aufwand berechnet.\nCopie como o valor do reparo é calculado.",
+          "reference": "nach Aufwand",
+          "accepted": [
+            "nach Aufwand"
+          ],
+          "explanation": "Nach Aufwand indica cálculo conforme o trabalho necessário. A consulta sem agendamento não elimina a ligação exigida para reparos; a gratuidade não se estende ao conserto.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l3-05",
+          "kind": "SPEAK",
+          "context": "Oficina fictícia de pequenos reparos",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch möchte einen Termin für die Reparatur vereinbaren.",
+          "reference": "Ich möchte einen Termin für die Reparatur vereinbaren.",
+          "speakText": "Ich möchte einen Termin für die Reparatur vereinbaren.",
+          "accepted": [
+            "Ich möchte einen Termin für die Reparatur vereinbaren."
+          ],
+          "explanation": "O pedido corresponde ao serviço que exige combinação prévia. A consulta sem agendamento não elimina a ligação exigida para reparos; a gratuidade não se estende ao conserto.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Serviços e informações do bairro",
+        "summary": "Consultar funcionamento, empréstimos e atendimento em serviços fictícios, distinguindo prazos de condições não informadas.",
+        "notes": [
+          "A pergunta busca o horário efetivo da retirada. Bis Freitag é o limite da reserva; nur restringe a retirada ao horário de funcionamento, não informado aqui."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u10:de-a2-u10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u10:de-a2-u10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A pergunta busca o horário efetivo da retirada. Bis Freitag é o limite da reserva; nur restringe a retirada ao horário de funcionamento, não informado aqui.",
+            "examples": [
+              [
+                "Wann kann ich den Bohrer abholen?",
+                "Empréstimo fictício de ferramentas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Empréstimo fictício de ferramentas\nBitte bringen Sie bei der Rückgabe alle Aufsätze ____.",
+              "options": [
+                "mit",
+                "mitgebracht",
+                "mitbringen",
+                "mitzubringen"
+              ],
+              "answer": "mit",
+              "feedback": "Bitte bringen Sie bei der Rückgabe alle Aufsätze mit.\nNa devolução, pede-se trazer os acessórios junto; no imperativo formal, bringen Sie … mit separa o prefixo de mitbringen. Bis Freitag é o limite da reserva; nur restringe a retirada ao horário de funcionamento, não informado aqui."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f6e1357dc33886943eabbfe8223ed22a2a0f5a471405a8cd1d965bc3cb3f734e"
+      },
+      "items": [
+        {
+          "id": "de-a2-u10-l4-01",
+          "kind": "CHOICE",
+          "context": "Empréstimo fictício de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDas Werkzeughaus reserviert den Bohrer bis Freitag. Abholen können Sie ihn nur während der Öffnungszeiten. Bitte bringen Sie bei der Rückgabe alle Aufsätze mit.\nO texto permite escolher qualquer horário de sexta?",
+          "reference": "Não; a retirada depende do horário de funcionamento",
+          "accepted": [
+            "Não; a retirada depende do horário de funcionamento"
+          ],
+          "options": [
+            "Não; sexta já está excluída da reserva",
+            "Não; a retirada depende do horário de funcionamento",
+            "Sim; a reserva garante abertura vinte e quatro horas",
+            "Sim; sexta não tem restrições"
+          ],
+          "correctIndex": 1,
+          "explanation": "A reserva não elimina a restrição das Öffnungszeiten. Bis Freitag é o limite da reserva; nur restringe a retirada ao horário de funcionamento, não informado aqui.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l4-02",
+          "kind": "LISTEN",
+          "context": "Empréstimo fictício de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Situação: Empréstimo fictício de ferramentas. Ouça. O que deve acompanhar a devolução?",
+          "reference": "Bei der Rückgabe bringen Sie bitte alle Aufsätze mit.",
+          "speakText": "Bei der Rückgabe bringen Sie bitte alle Aufsätze mit.",
+          "accepted": [
+            "Todos os acessórios"
+          ],
+          "options": [
+            "Todos os acessórios",
+            "Somente a caixa vazia",
+            "Uma ferramenta nova",
+            "Um comprovante de residência"
+          ],
+          "correctIndex": 0,
+          "explanation": "Alle Aufsätze são os acessórios mencionados. Bis Freitag é o limite da reserva; nur restringe a retirada ao horário de funcionamento, não informado aqui.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l4-03",
+          "kind": "GAP",
+          "context": "Empréstimo fictício de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: mitgebracht · mitbringen · mit · mitzubringen\nBitte bringen Sie bei der Rückgabe alle Aufsätze ____.",
+          "reference": "Bitte bringen Sie bei der Rückgabe alle Aufsätze mit.",
+          "accepted": [
+            "mit"
+          ],
+          "explanation": "Na devolução, pede-se trazer os acessórios junto; no imperativo formal, bringen Sie … mit separa o prefixo de mitbringen. Bis Freitag é o limite da reserva; nur restringe a retirada ao horário de funcionamento, não informado aqui.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l4-04",
+          "kind": "TEXT",
+          "context": "Empréstimo fictício de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDas Werkzeughaus reserviert den Bohrer bis Freitag. Abholen können Sie ihn nur während der Öffnungszeiten. Bitte bringen Sie bei der Rückgabe alle Aufsätze mit.\nCopie o limite da reserva.",
+          "reference": "bis Freitag",
+          "accepted": [
+            "bis Freitag"
+          ],
+          "explanation": "O trecho delimita a reserva na primeira frase. Bis Freitag é o limite da reserva; nur restringe a retirada ao horário de funcionamento, não informado aqui.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-l4-05",
+          "kind": "SPEAK",
+          "context": "Empréstimo fictício de ferramentas",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWann kann ich den Bohrer abholen?",
+          "reference": "Wann kann ich den Bohrer abholen?",
+          "speakText": "Wann kann ich den Bohrer abholen?",
+          "accepted": [
+            "Wann kann ich den Bohrer abholen?"
+          ],
+          "explanation": "A pergunta busca o horário efetivo da retirada. Bis Freitag é o limite da reserva; nur restringe a retirada ao horário de funcionamento, não informado aqui.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:A2:de-a2-u10:de-a2-u10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u10:de-a2-u10:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "A pergunta solicita um horário de retirada. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação.",
+            "examples": [
+              [
+                "Wann kann ich meine Wäsche abholen?",
+                "Aviso fictício de uma lavanderia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Aviso fictício de uma lavanderia\nAm Donnerstag ____ die Wäscherei erst um elf.",
+              "options": [
+                "öffnet",
+                "öffne",
+                "öffnen",
+                "öffnest"
+              ],
+              "answer": "öffnet",
+              "feedback": "Am Donnerstag öffnet die Wäscherei erst um elf.\nWäscherei é singular e pede öffnet. Normalerweise marca a rotina; am Donnerstag delimita a exceção causada pela reparação."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:A2:de-a2-u10:de-a2-u10:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "A pergunta busca o prazo de empréstimo. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício.",
+            "examples": [
+              [
+                "Wie lange darf ich die Bücher behalten?",
+                "Biblioteca fictícia do bairro Sonnenhof"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Biblioteca fictícia do bairro Sonnenhof\nBücher ____ Sie drei Wochen behalten.",
+              "options": [
+                "dürfen",
+                "darf",
+                "darfst",
+                "dürft"
+              ],
+              "answer": "dürfen",
+              "feedback": "Bücher dürfen Sie drei Wochen behalten.\nO sujeito formal Sie exige dürfen com infinitivo final. Etwa expressa aproximação; dürfen indica permissão de retenção por três semanas neste serviço fictício."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "eee17cf85bb7f57902509030574c913c80c16613cca32fe7151bf5303888b82c"
+      },
+      "items": [
+        {
+          "id": "de-a2-u10-cp-01",
+          "kind": "CHOICE",
+          "context": "Atendimento fictício em um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nRavi möchte einen Sprachkurs besuchen. Im Zentrum gibt es eine kostenlose Beratung, aber die Kursgebühren stehen nur im Kursplan. Der Kursplan liegt am Empfang.\nComo Ravi pode verificar quanto custa o curso?",
+          "reference": "Consultar o plano de cursos na recepção",
+          "accepted": [
+            "Consultar o plano de cursos na recepção"
+          ],
+          "options": [
+            "Concluir que o curso é grátis pela consulta gratuita",
+            "Consultar o plano de cursos na recepção",
+            "Reservar sem consultar valores porque não foram citados",
+            "Deduzir o valor pela duração da conversa"
+          ],
+          "correctIndex": 1,
+          "explanation": "As tarifas estão explicitamente localizadas no Kursplan. Kostenlose Beratung descreve apenas a orientação; as tarifas dos cursos precisam ser consultadas no plano.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-cp-02",
+          "kind": "LISTEN",
+          "context": "Atendimento fictício em um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Situação: Atendimento fictício em um centro de bairro. Ouça. Onde está o plano de cursos?",
+          "reference": "Der Kursplan liegt am Empfang.",
+          "speakText": "Der Kursplan liegt am Empfang.",
+          "accepted": [
+            "Na recepção"
+          ],
+          "options": [
+            "Na recepção",
+            "Na oficina",
+            "Na sala de aula",
+            "Na biblioteca"
+          ],
+          "correctIndex": 0,
+          "explanation": "Am Empfang informa o local de consulta. Kostenlose Beratung descreve apenas a orientação; as tarifas dos cursos precisam ser consultadas no plano.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-cp-03",
+          "kind": "GAP",
+          "context": "Atendimento fictício em um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: im · ins · den · das\nDie Kursgebühren stehen ____ Kursplan.",
+          "reference": "Die Kursgebühren stehen im Kursplan.",
+          "accepted": [
+            "im"
+          ],
+          "explanation": "Stehen localiza informação em um documento: im Kursplan. Kostenlose Beratung descreve apenas a orientação; as tarifas dos cursos precisam ser consultadas no plano.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-cp-04",
+          "kind": "TEXT",
+          "context": "Atendimento fictício em um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nRavi möchte einen Sprachkurs besuchen. Im Zentrum gibt es eine kostenlose Beratung, aber die Kursgebühren stehen nur im Kursplan. Der Kursplan liegt am Empfang.\nCopie o serviço explicitamente gratuito, incluindo o artigo.",
+          "reference": "eine kostenlose Beratung",
+          "accepted": [
+            "eine kostenlose Beratung"
+          ],
+          "explanation": "O trecho limita a gratuidade à orientação. Kostenlose Beratung descreve apenas a orientação; as tarifas dos cursos precisam ser consultadas no plano.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u10-cp-05",
+          "kind": "SPEAK",
+          "context": "Atendimento fictício em um centro de bairro",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWo finde ich die Kursgebühren?",
+          "reference": "Wo finde ich die Kursgebühren?",
+          "speakText": "Wo finde ich die Kursgebühren?",
+          "accepted": [
+            "Wo finde ich die Kursgebühren?"
+          ],
+          "explanation": "O modelo pede a informação que ainda falta. Kostenlose Beratung descreve apenas a orientação; as tarifas dos cursos precisam ser consultadas no plano.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Serviços e informações do bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

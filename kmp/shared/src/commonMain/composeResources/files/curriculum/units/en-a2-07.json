@@ -1,0 +1,946 @@
+{
+  "id": "en-a2-07",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A2",
+  "title": "Combinar e alterar horários",
+  "objective": "Propor um horário e entender uma alteração simples de compromisso.",
+  "description": "Propor um horário e entender uma alteração simples de compromisso.\nO presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Conversation'; páginas impressas 73–74; descritor-alvo: bloco inferior da faixa A2, imediatamente acima da faixa A1; primeiro descritor desse bloco, excluindo a subfaixa A2+; associação editorial: Propor um horário e entender uma alteração simples de compromisso."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: FUTURE / Present continuous for future use. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Escreva em inglês uma mensagem alterando um compromisso. Diga qual era a opção, proponha outra e peça confirmação.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "Hi, can we meet on Thursday instead of Tuesday? I have a class on Tuesday. Is four o'clock OK for you?",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-US"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a2-07:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar e alterar horários",
+        "summary": "Propor um horário e entender uma alteração simples de compromisso.",
+        "notes": [
+          "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-07:en-a2-07:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-07:en-a2-07:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+            "examples": [
+              [
+                "We're meeting at three instead of two because lunch is late.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'ten' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nI'm seeing the manager at ____ instead of nine tomorrow.",
+              "options": [
+                "ten",
+                "three",
+                "Thursday",
+                "Friday"
+              ],
+              "answer": "ten",
+              "feedback": "I'm seeing the manager at ten instead of nine tomorrow.\nO presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f2a402bbd312c7029db936274597e6704205d8d7d683eb86030b9adf340cf203"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Qual é o novo horário? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe're meeting at three instead of two because lunch is late.\nQual é o novo horário?",
+          "reference": "three",
+          "accepted": [
+            "three"
+          ],
+          "options": [
+            "ten",
+            "Thursday",
+            "three",
+            "larger"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-07:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Qual é o novo dia de estudo? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é o novo dia de estudo?",
+          "reference": "We're studying on Thursday instead of Wednesday. Our tutor is free then.",
+          "speakText": "We're studying on Thursday instead of Wednesday. Our tutor is free then.",
+          "accepted": [
+            "Thursday"
+          ],
+          "options": [
+            "Thursday",
+            "ten",
+            "three",
+            "a shared summary"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-07:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Complete a lacuna com a expressão 'ten' do banco. Observe como ela funciona na frase. Banco: three · Thursday · ten · Friday · six\nI'm seeing the manager at ____ instead of nine tomorrow.",
+          "reference": "I'm seeing the manager at ten instead of nine tomorrow.",
+          "accepted": [
+            "ten"
+          ],
+          "id": "course:en-a2-07:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Em qual dia eles vão viajar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe're taking the Friday train instead of the Saturday one.\nEm qual dia eles vão viajar?",
+          "reference": "Friday",
+          "accepted": [
+            "Friday"
+          ],
+          "id": "course:en-a2-07:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Repita a frase em inglês.\nWe're meeting at three instead of two because lunch is late.",
+          "reference": "We're meeting at three instead of two because lunch is late.",
+          "speakText": "We're meeting at three instead of two because lunch is late.",
+          "accepted": [
+            "We're meeting at three instead of two because lunch is late."
+          ],
+          "id": "course:en-a2-07:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-07:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar e alterar horários",
+        "summary": "Propor um horário e entender uma alteração simples de compromisso.",
+        "notes": [
+          "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-07:en-a2-07:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-07:en-a2-07:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+            "examples": [
+              [
+                "We're studying on Thursday instead of Wednesday. Our tutor is free then.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'Friday' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nWe're taking the ____ train instead of the Saturday one.",
+              "options": [
+                "Friday",
+                "three",
+                "Thursday",
+                "ten"
+              ],
+              "answer": "Friday",
+              "feedback": "We're taking the Friday train instead of the Saturday one.\nO presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "3ede10ce644a6f2c5166103b38ccd574a2a7f7ab890644d6a9f63a15e23088fa"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Qual é o novo dia de estudo? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe're studying on Thursday instead of Wednesday. Our tutor is free then.\nQual é o novo dia de estudo?",
+          "reference": "Thursday",
+          "accepted": [
+            "Thursday"
+          ],
+          "options": [
+            "ten",
+            "Thursday",
+            "three",
+            "a shared summary"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-07:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Qual é o novo horário da reunião? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é o novo horário da reunião?",
+          "reference": "I'm seeing the manager at ten instead of nine tomorrow.",
+          "speakText": "I'm seeing the manager at ten instead of nine tomorrow.",
+          "accepted": [
+            "ten"
+          ],
+          "options": [
+            "three",
+            "ten",
+            "Thursday",
+            "larger"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-07:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Complete a lacuna com a expressão 'Friday' do banco. Observe como ela funciona na frase. Banco: three · Thursday · ten · Friday · six\nWe're taking the ____ train instead of the Saturday one.",
+          "reference": "We're taking the Friday train instead of the Saturday one.",
+          "accepted": [
+            "Friday"
+          ],
+          "id": "course:en-a2-07:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Qual é o novo horário? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe're meeting at three instead of two because lunch is late.\nQual é o novo horário?",
+          "reference": "three",
+          "accepted": [
+            "three"
+          ],
+          "id": "course:en-a2-07:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Repita a frase em inglês.\nWe're studying on Thursday instead of Wednesday. Our tutor is free then.",
+          "reference": "We're studying on Thursday instead of Wednesday. Our tutor is free then.",
+          "speakText": "We're studying on Thursday instead of Wednesday. Our tutor is free then.",
+          "accepted": [
+            "We're studying on Thursday instead of Wednesday. Our tutor is free then."
+          ],
+          "id": "course:en-a2-07:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-07:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar e alterar horários",
+        "summary": "Propor um horário e entender uma alteração simples de compromisso.",
+        "notes": [
+          "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-07:en-a2-07:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-07:en-a2-07:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+            "examples": [
+              [
+                "I'm seeing the manager at ten instead of nine tomorrow.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'three' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nWe're meeting at ____ instead of two because lunch is late.",
+              "options": [
+                "three",
+                "Thursday",
+                "ten",
+                "Friday"
+              ],
+              "answer": "three",
+              "feedback": "We're meeting at three instead of two because lunch is late.\nO presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a46e5d0da6027fba56887542dab1fc4038ed360f6986bfa0fb6bc80fa2ce1e62"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Qual é o novo horário da reunião? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nI'm seeing the manager at ten instead of nine tomorrow.\nQual é o novo horário da reunião?",
+          "reference": "ten",
+          "accepted": [
+            "ten"
+          ],
+          "options": [
+            "three",
+            "Thursday",
+            "larger",
+            "ten"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-07:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Em qual dia eles vão viajar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Em qual dia eles vão viajar?",
+          "reference": "We're taking the Friday train instead of the Saturday one.",
+          "speakText": "We're taking the Friday train instead of the Saturday one.",
+          "accepted": [
+            "Friday"
+          ],
+          "options": [
+            "Sunday",
+            "Saturday",
+            "Friday",
+            "Thursday"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-07:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Complete a lacuna com a expressão 'three' do banco. Observe como ela funciona na frase. Banco: three · Thursday · ten · Friday · six\nWe're meeting at ____ instead of two because lunch is late.",
+          "reference": "We're meeting at three instead of two because lunch is late.",
+          "accepted": [
+            "three"
+          ],
+          "id": "course:en-a2-07:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Qual é o novo dia de estudo? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe're studying on Thursday instead of Wednesday. Our tutor is free then.\nQual é o novo dia de estudo?",
+          "reference": "Thursday",
+          "accepted": [
+            "Thursday"
+          ],
+          "id": "course:en-a2-07:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Repita a frase em inglês.\nI'm seeing the manager at ten instead of nine tomorrow.",
+          "reference": "I'm seeing the manager at ten instead of nine tomorrow.",
+          "speakText": "I'm seeing the manager at ten instead of nine tomorrow.",
+          "accepted": [
+            "I'm seeing the manager at ten instead of nine tomorrow."
+          ],
+          "id": "course:en-a2-07:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-07:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar e alterar horários",
+        "summary": "Propor um horário e entender uma alteração simples de compromisso.",
+        "notes": [
+          "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-07:en-a2-07:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-07:en-a2-07:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+            "examples": [
+              [
+                "We're taking the Friday train instead of the Saturday one.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'Thursday' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nWe're studying on ____ instead of Wednesday. Our tutor is free then.",
+              "options": [
+                "Thursday",
+                "three",
+                "ten",
+                "Friday"
+              ],
+              "answer": "Thursday",
+              "feedback": "We're studying on Thursday instead of Wednesday. Our tutor is free then.\nO presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "266dee05a09a33ab7ffc7750783322f9a60596f8418cbffc97f07978746caf02"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Em qual dia eles vão viajar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe're taking the Friday train instead of the Saturday one.\nEm qual dia eles vão viajar?",
+          "reference": "Friday",
+          "accepted": [
+            "Friday"
+          ],
+          "options": [
+            "Sunday",
+            "Saturday",
+            "Friday",
+            "Thursday"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-07:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Qual é o novo horário? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Qual é o novo horário?",
+          "reference": "We're meeting at three instead of two because lunch is late.",
+          "speakText": "We're meeting at three instead of two because lunch is late.",
+          "accepted": [
+            "three"
+          ],
+          "options": [
+            "ten",
+            "Thursday",
+            "three",
+            "larger"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-07:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Complete a lacuna com a expressão 'Thursday' do banco. Observe como ela funciona na frase. Banco: three · Thursday · ten · Friday · six\nWe're studying on ____ instead of Wednesday. Our tutor is free then.",
+          "reference": "We're studying on Thursday instead of Wednesday. Our tutor is free then.",
+          "accepted": [
+            "Thursday"
+          ],
+          "id": "course:en-a2-07:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Qual é o novo horário da reunião? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nI'm seeing the manager at ten instead of nine tomorrow.\nQual é o novo horário da reunião?",
+          "reference": "ten",
+          "accepted": [
+            "ten"
+          ],
+          "id": "course:en-a2-07:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Repita a frase em inglês.\nWe're taking the Friday train instead of the Saturday one.",
+          "reference": "We're taking the Friday train instead of the Saturday one.",
+          "speakText": "We're taking the Friday train instead of the Saturday one.",
+          "accepted": [
+            "We're taking the Friday train instead of the Saturday one."
+          ],
+          "id": "course:en-a2-07:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-07:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A2:en-a2-07:en-a2-07:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "8dfa02c8cae3b1cfabcd6060387f60d1c5911075aa598d4fe30375cebf25371d"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "A que horas o clube se encontrará? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe club is meeting at six instead of five this evening.\nA que horas o clube se encontrará?",
+          "reference": "six",
+          "accepted": [
+            "six"
+          ],
+          "options": [
+            "seven",
+            "noon",
+            "nine",
+            "six"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-07:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "A que horas o clube se encontrará? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. A que horas o clube se encontrará?",
+          "reference": "The club is meeting at six instead of five this evening.",
+          "speakText": "The club is meeting at six instead of five this evening.",
+          "accepted": [
+            "six"
+          ],
+          "options": [
+            "seven",
+            "six",
+            "noon",
+            "nine"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-07:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Complete a lacuna com a expressão 'six' do banco. Observe como ela funciona na frase. Banco: three · Thursday · ten · Friday · six\nThe club is meeting at ____ instead of five this evening.",
+          "reference": "The club is meeting at six instead of five this evening.",
+          "accepted": [
+            "six"
+          ],
+          "id": "course:en-a2-07:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "A que horas o clube se encontrará? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe club is meeting at six instead of five this evening.\nA que horas o clube se encontrará?",
+          "reference": "six",
+          "accepted": [
+            "six"
+          ],
+          "id": "course:en-a2-07:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.\nObjetivo: Propor um horário e entender uma alteração simples de compromisso.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente contínuo pode expressar compromisso combinado. Instead sinaliza substituição. Confirme o horário novo para não manter a opção cancelada.",
+          "prompt": "Repita a frase em inglês.\nThe club is meeting at six instead of five this evening.",
+          "reference": "The club is meeting at six instead of five this evening.",
+          "speakText": "The club is meeting at six instead of five this evening.",
+          "accepted": [
+            "The club is meeting at six instead of five this evening."
+          ],
+          "id": "course:en-a2-07:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar e alterar horários",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

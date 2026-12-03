@@ -1,0 +1,932 @@
+{
+  "id": "de-a2-u02",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "A2",
+  "title": "Antes e agora no bairro",
+  "objective": "Comparar hábitos e estados anteriores com a situação atual usando früher, jetzt e formas frequentes do Präteritum.",
+  "description": "Comparar hábitos e estados anteriores com a situação atual usando früher, jetzt e formas frequentes do Präteritum.\nFrüher e jetzt organizam o contraste temporal. War e hatte são formas frequentes de sein e haben no passado. Com wir usam-se waren e hatten. Não se deduz a duração exata de um hábito apenas de früher. A frase principal mantém o verbo conjugado na segunda posição.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-a2-u02"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-a2-u02:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Antes e agora no bairro",
+        "summary": "Comparar hábitos e estados anteriores com a situação atual usando früher, jetzt e formas frequentes do Präteritum.",
+        "notes": [
+          "Jetzt ocupa a primeira posição e ist a segunda. War marca o estado anterior; jetzt introduz o atual. Umgezogen relata a mudança concluída."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u02:de-a2-u02:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u02:de-a2-u02:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Jetzt ocupa a primeira posição e ist a segunda. War marca o estado anterior; jetzt introduz o atual. Umgezogen relata a mudança concluída.",
+            "examples": [
+              [
+                "Jetzt ist hier ein Fahrradladen.",
+                "Fotografia de uma rua de Lübeck"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Fotografia de uma rua de Lübeck\nFrüher ____ hier eine Bäckerei.",
+              "options": [
+                "war",
+                "hattest",
+                "waren",
+                "hatten"
+              ],
+              "answer": "war",
+              "feedback": "Früher war hier eine Bäckerei.\nEine Bäckerei é singular e pede war. War marca o estado anterior; jetzt introduz o atual. Umgezogen relata a mudança concluída."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "39592a4ddfaf2db21129124fbef94943a94b0c49d7516eb1282d0b21754b39d9"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nFrüher war hier eine Bäckerei. Jetzt ist hier ein Fahrradladen. Die Bäckerei ist in die Marktstraße umgezogen.\nO que existe hoje no local da antiga padaria?",
+          "reference": "Uma loja de bicicletas",
+          "accepted": [
+            "Uma loja de bicicletas"
+          ],
+          "options": [
+            "Um mercado",
+            "Uma escola",
+            "Uma nova padaria",
+            "Uma loja de bicicletas"
+          ],
+          "correctIndex": 3,
+          "explanation": "Jetzt ist hier ein Fahrradladen descreve o uso atual. War marca o estado anterior; jetzt introduz o atual. Umgezogen relata a mudança concluída.",
+          "context": "Fotografia de uma rua de Lübeck",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u02:0",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Fotografia de uma rua de Lübeck. Ouça. O que havia aqui antes?",
+          "reference": "Früher war hier eine Bäckerei.",
+          "accepted": [
+            "Uma padaria"
+          ],
+          "options": [
+            "Uma loja de bicicletas",
+            "Uma padaria",
+            "Uma oficina",
+            "Um café"
+          ],
+          "correctIndex": 1,
+          "speakText": "Früher war hier eine Bäckerei.",
+          "explanation": "War situa a padaria no passado. War marca o estado anterior; jetzt introduz o atual. Umgezogen relata a mudança concluída.",
+          "context": "Fotografia de uma rua de Lübeck",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u02:1",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: hattest · war · waren · hatten\nFrüher ____ hier eine Bäckerei.",
+          "reference": "Früher war hier eine Bäckerei.",
+          "accepted": [
+            "war"
+          ],
+          "explanation": "Eine Bäckerei é singular e pede war. War marca o estado anterior; jetzt introduz o atual. Umgezogen relata a mudança concluída.",
+          "context": "Fotografia de uma rua de Lübeck",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u02:2",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nFrüher war hier eine Bäckerei. Jetzt ist hier ein Fahrradladen. Die Bäckerei ist in die Marktstraße umgezogen.\nCopie o destino da padaria, começando por in.",
+          "reference": "in die Marktstraße",
+          "accepted": [
+            "in die Marktstraße"
+          ],
+          "explanation": "O trecho indica para onde a padaria se mudou. War marca o estado anterior; jetzt introduz o atual. Umgezogen relata a mudança concluída.",
+          "context": "Fotografia de uma rua de Lübeck",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u02:3",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nJetzt ist hier ein Fahrradladen.",
+          "reference": "Jetzt ist hier ein Fahrradladen.",
+          "accepted": [
+            "Jetzt ist hier ein Fahrradladen."
+          ],
+          "speakText": "Jetzt ist hier ein Fahrradladen.",
+          "explanation": "Jetzt ocupa a primeira posição e ist a segunda. War marca o estado anterior; jetzt introduz o atual. Umgezogen relata a mudança concluída.",
+          "context": "Fotografia de uma rua de Lübeck",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u02:4",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u02:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Antes e agora no bairro",
+        "summary": "Comparar hábitos e estados anteriores com a situação atual usando früher, jetzt e formas frequentes do Präteritum.",
+        "notes": [
+          "Keinen acompanha o masculino Balkon no acusativo. Hatten é o passado de haben com wir; aber apresenta uma desvantagem da nova situação."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u02:de-a2-u02:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u02:de-a2-u02:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Keinen acompanha o masculino Balkon no acusativo. Hatten é o passado de haben com wir; aber apresenta uma desvantagem da nova situação.",
+            "examples": [
+              [
+                "Früher hatten wir keinen Balkon.",
+                "Álbum de família de Pavel"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Álbum de família de Pavel\nFrüher ____ wir eine kleine Wohnung.",
+              "options": [
+                "hatten",
+                "hatte",
+                "war",
+                "hattest"
+              ],
+              "answer": "hatten",
+              "feedback": "Früher hatten wir eine kleine Wohnung.\nO sujeito wir exige hatten no Präteritum. Hatten é o passado de haben com wir; aber apresenta uma desvantagem da nova situação."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c6875d2fd5cb40e0c8977700a3ec41bd6ec4655489185f3691aaa93a7448fcdb"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nFrüher hatten wir eine kleine Wohnung ohne Balkon. Jetzt haben wir drei Zimmer und einen Balkon. Der Weg zur Arbeit ist aber länger.\nQual desvantagem da mudança é citada?",
+          "reference": "O trajeto ao trabalho ficou maior",
+          "accepted": [
+            "O trajeto ao trabalho ficou maior"
+          ],
+          "options": [
+            "O aluguel dobrou",
+            "O apartamento perdeu a varanda",
+            "Há menos cômodos",
+            "O trajeto ao trabalho ficou maior"
+          ],
+          "correctIndex": 3,
+          "explanation": "Der Weg zur Arbeit ist länger informa o trajeto maior. Hatten é o passado de haben com wir; aber apresenta uma desvantagem da nova situação.",
+          "context": "Álbum de família de Pavel",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u02:5",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Álbum de família de Pavel. Ouça. O que faltava na moradia anterior?",
+          "reference": "Früher hatten wir keinen Balkon.",
+          "accepted": [
+            "Varanda"
+          ],
+          "options": [
+            "Cozinha",
+            "Varanda",
+            "Banheiro",
+            "Quarto"
+          ],
+          "correctIndex": 1,
+          "speakText": "Früher hatten wir keinen Balkon.",
+          "explanation": "Keinen Balkon nega a existência de varanda. Hatten é o passado de haben com wir; aber apresenta uma desvantagem da nova situação.",
+          "context": "Álbum de família de Pavel",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u02:6",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: hatte · hatten · war · hattest\nFrüher ____ wir eine kleine Wohnung.",
+          "reference": "Früher hatten wir eine kleine Wohnung.",
+          "accepted": [
+            "hatten"
+          ],
+          "explanation": "O sujeito wir exige hatten no Präteritum. Hatten é o passado de haben com wir; aber apresenta uma desvantagem da nova situação.",
+          "context": "Álbum de família de Pavel",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u02:7",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nFrüher hatten wir eine kleine Wohnung ohne Balkon. Jetzt haben wir drei Zimmer und einen Balkon. Der Weg zur Arbeit ist aber länger.\nCopie o que a moradia atual tem, de drei até Balkon.",
+          "reference": "drei Zimmer und einen Balkon",
+          "accepted": [
+            "drei Zimmer und einen Balkon"
+          ],
+          "explanation": "O trecho reúne os cômodos e a varanda atuais. Hatten é o passado de haben com wir; aber apresenta uma desvantagem da nova situação.",
+          "context": "Álbum de família de Pavel",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u02:8",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nFrüher hatten wir keinen Balkon.",
+          "reference": "Früher hatten wir keinen Balkon.",
+          "accepted": [
+            "Früher hatten wir keinen Balkon."
+          ],
+          "speakText": "Früher hatten wir keinen Balkon.",
+          "explanation": "Keinen acompanha o masculino Balkon no acusativo. Hatten é o passado de haben com wir; aber apresenta uma desvantagem da nova situação.",
+          "context": "Álbum de família de Pavel",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u02:9",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u02:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Antes e agora no bairro",
+        "summary": "Comparar hábitos e estados anteriores com a situação atual usando früher, jetzt e formas frequentes do Präteritum.",
+        "notes": [
+          "O presente descreve o hábito atual. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u02:de-a2-u02:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u02:de-a2-u02:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O presente descreve o hábito atual. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração.",
+            "examples": [
+              [
+                "Heute fahre ich mit dem Rad zur Arbeit.",
+                "Conversa de bicicleta entre amigas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa de bicicleta entre amigas\nAls Kind ____ ich nicht Rad fahren.",
+              "options": [
+                "konnte",
+                "konntet",
+                "konntest",
+                "konnten"
+              ],
+              "answer": "konnte",
+              "feedback": "Als Kind konnte ich nicht Rad fahren.\nIch pede konnte, forma singular do passado. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8f34391638ea798f568d481e2986cad150a8203d67b19eff3d7d666d8b8de8bf"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nAls Kind konnte ich nicht Rad fahren. Mein Vater hat es mir später gezeigt. Heute fahre ich jeden Tag mit dem Rad zur Arbeit.\nQuem ensinou a pessoa a andar de bicicleta?",
+          "reference": "O pai",
+          "accepted": [
+            "O pai"
+          ],
+          "options": [
+            "Uma professora",
+            "Uma amiga",
+            "O pai",
+            "Um colega"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mein Vater hat es mir gezeigt identifica quem ensinou. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração.",
+          "context": "Conversa de bicicleta entre amigas",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u02:10",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Conversa de bicicleta entre amigas. Ouça. O que a pessoa não sabia fazer na infância?",
+          "reference": "Als Kind konnte ich nicht Rad fahren.",
+          "accepted": [
+            "Andar de bicicleta"
+          ],
+          "options": [
+            "Cozinhar",
+            "Andar de bicicleta",
+            "Nadar",
+            "Dirigir"
+          ],
+          "correctIndex": 1,
+          "speakText": "Als Kind konnte ich nicht Rad fahren.",
+          "explanation": "Nicht Rad fahren nega essa capacidade na infância. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração.",
+          "context": "Conversa de bicicleta entre amigas",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u02:11",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: konntet · konntest · konnten · konnte\nAls Kind ____ ich nicht Rad fahren.",
+          "reference": "Als Kind konnte ich nicht Rad fahren.",
+          "accepted": [
+            "konnte"
+          ],
+          "explanation": "Ich pede konnte, forma singular do passado. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração.",
+          "context": "Conversa de bicicleta entre amigas",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u02:12",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAls Kind konnte ich nicht Rad fahren. Mein Vater hat es mir später gezeigt. Heute fahre ich jeden Tag mit dem Rad zur Arbeit.\nCopie a frequência atual, de jeden até Tag.",
+          "reference": "jeden Tag",
+          "accepted": [
+            "jeden Tag"
+          ],
+          "explanation": "Jeden Tag indica frequência diária. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração.",
+          "context": "Conversa de bicicleta entre amigas",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u02:13",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nHeute fahre ich mit dem Rad zur Arbeit.",
+          "reference": "Heute fahre ich mit dem Rad zur Arbeit.",
+          "accepted": [
+            "Heute fahre ich mit dem Rad zur Arbeit."
+          ],
+          "speakText": "Heute fahre ich mit dem Rad zur Arbeit.",
+          "explanation": "O presente descreve o hábito atual. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração.",
+          "context": "Conversa de bicicleta entre amigas",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u02:14",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u02:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Antes e agora no bairro",
+        "summary": "Comparar hábitos e estados anteriores com a situação atual usando früher, jetzt e formas frequentes do Präteritum.",
+        "notes": [
+          "Sind marca o estado presente dos bancos. Waren concorda com Bänke no plural; war concorda com Hof no singular."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u02:de-a2-u02:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u02:de-a2-u02:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Sind marca o estado presente dos bancos. Waren concorda com Bänke no plural; war concorda com Hof no singular.",
+            "examples": [
+              [
+                "Jetzt sind die Bänke repariert.",
+                "Reabertura de um pátio comunitário"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Reabertura de um pátio comunitário\nLetzten Winter ____ die Bänke kaputt.",
+              "options": [
+                "waren",
+                "war",
+                "wart",
+                "warst"
+              ],
+              "answer": "waren",
+              "feedback": "Letzten Winter waren die Bänke kaputt.\nO plural die Bänke exige waren. Waren concorda com Bänke no plural; war concorda com Hof no singular."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "398cc1a07e8efd5d3716a0df350906cd79f44aac7a45abb7ec2bd1d4d0cf33d7"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nLetzten Winter waren die Bänke kaputt. Jetzt sind sie repariert. Früher war der Hof oft leer; heute treffen sich dort viele Nachbarn.\nComo estão os bancos agora?",
+          "reference": "Consertados",
+          "accepted": [
+            "Consertados"
+          ],
+          "options": [
+            "À venda",
+            "Retirados",
+            "Quebrados",
+            "Consertados"
+          ],
+          "correctIndex": 3,
+          "explanation": "Jetzt sind sie repariert retoma os bancos. Waren concorda com Bänke no plural; war concorda com Hof no singular.",
+          "context": "Reabertura de um pátio comunitário",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u02:15",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Reabertura de um pátio comunitário. Ouça. Quando os bancos estavam quebrados?",
+          "reference": "Die Bänke waren letzten Winter kaputt.",
+          "accepted": [
+            "No inverno passado"
+          ],
+          "options": [
+            "Nesta manhã",
+            "No próximo inverno",
+            "Hoje",
+            "No inverno passado"
+          ],
+          "correctIndex": 3,
+          "speakText": "Die Bänke waren letzten Winter kaputt.",
+          "explanation": "Letzten Winter situa o estado no inverno passado. Waren concorda com Bänke no plural; war concorda com Hof no singular.",
+          "context": "Reabertura de um pátio comunitário",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u02:16",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: war · waren · wart · warst\nLetzten Winter ____ die Bänke kaputt.",
+          "reference": "Letzten Winter waren die Bänke kaputt.",
+          "accepted": [
+            "waren"
+          ],
+          "explanation": "O plural die Bänke exige waren. Waren concorda com Bänke no plural; war concorda com Hof no singular.",
+          "context": "Reabertura de um pátio comunitário",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u02:17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLetzten Winter waren die Bänke kaputt. Jetzt sind sie repariert. Früher war der Hof oft leer; heute treffen sich dort viele Nachbarn.\nCopie quem se encontra hoje no pátio.",
+          "reference": "viele Nachbarn",
+          "accepted": [
+            "viele Nachbarn"
+          ],
+          "explanation": "Viele Nachbarn é o sujeito da ação atual. Waren concorda com Bänke no plural; war concorda com Hof no singular.",
+          "context": "Reabertura de um pátio comunitário",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u02:18",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nJetzt sind die Bänke repariert.",
+          "reference": "Jetzt sind die Bänke repariert.",
+          "accepted": [
+            "Jetzt sind die Bänke repariert."
+          ],
+          "speakText": "Jetzt sind die Bänke repariert.",
+          "explanation": "Sind marca o estado presente dos bancos. Waren concorda com Bänke no plural; war concorda com Hof no singular.",
+          "context": "Reabertura de um pátio comunitário",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u02:19",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u02:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:A2:de-a2-u02:de-a2-u02:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u02:de-a2-u02:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O presente descreve o hábito atual. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração.",
+            "examples": [
+              [
+                "Heute fahre ich mit dem Rad zur Arbeit.",
+                "Conversa de bicicleta entre amigas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa de bicicleta entre amigas\nAls Kind ____ ich nicht Rad fahren.",
+              "options": [
+                "konnte",
+                "konntet",
+                "konntest",
+                "konnten"
+              ],
+              "answer": "konnte",
+              "feedback": "Als Kind konnte ich nicht Rad fahren.\nIch pede konnte, forma singular do passado. Konnte é passado de können com ich; o infinitivo fahren fecha o grupo verbal desta oração."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b587ed3e799f6837fbc3630b62b79a23061b4d2df08cdb6eda0581ecd02a1581"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nFrüher war die Bibliothek nur vormittags offen. Jetzt öffnet sie auch am Abend. Die Anmeldung ist wie früher kostenlos; für Kopien bezahlt man weiterhin.\nO que mudou na biblioteca?",
+          "reference": "Passou a abrir também à noite",
+          "accepted": [
+            "Passou a abrir também à noite"
+          ],
+          "options": [
+            "As cópias ficaram gratuitas",
+            "Passou a abrir também à noite",
+            "Deixou de abrir de manhã",
+            "A inscrição passou a ser paga"
+          ],
+          "correctIndex": 1,
+          "explanation": "Auch am Abend amplia o horário sem eliminar a manhã. Auch acrescenta um período; wie früher marca permanência. Gratuidade da inscrição não implica cópias gratuitas.",
+          "context": "Retorno de Leandro a uma biblioteca",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a2-u02:20",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Retorno de Leandro a uma biblioteca. Ouça. O que já era gratuito?",
+          "reference": "Die Anmeldung war schon früher kostenlos.",
+          "accepted": [
+            "A inscrição"
+          ],
+          "options": [
+            "Todos os serviços",
+            "As cópias",
+            "A inscrição",
+            "O transporte"
+          ],
+          "correctIndex": 2,
+          "speakText": "Die Anmeldung war schon früher kostenlos.",
+          "explanation": "Anmeldung é o serviço explicitamente gratuito. Auch acrescenta um período; wie früher marca permanência. Gratuidade da inscrição não implica cópias gratuitas.",
+          "context": "Retorno de Leandro a uma biblioteca",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a2-u02:21",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: war · hatten · hattest · waren\nFrüher ____ die Bibliothek nur vormittags offen.",
+          "reference": "Früher war die Bibliothek nur vormittags offen.",
+          "accepted": [
+            "war"
+          ],
+          "explanation": "Die Bibliothek é singular; o estado anterior usa war. Auch acrescenta um período; wie früher marca permanência. Gratuidade da inscrição não implica cópias gratuitas.",
+          "context": "Retorno de Leandro a uma biblioteca",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a2-u02:22",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nFrüher war die Bibliothek nur vormittags offen. Jetzt öffnet sie auch am Abend. Die Anmeldung ist wie früher kostenlos; für Kopien bezahlt man weiterhin.\nCopie o novo período de abertura, começando por am.",
+          "reference": "am Abend",
+          "accepted": [
+            "am Abend"
+          ],
+          "explanation": "Am Abend é o período acrescentado ao funcionamento. Auch acrescenta um período; wie früher marca permanência. Gratuidade da inscrição não implica cópias gratuitas.",
+          "context": "Retorno de Leandro a uma biblioteca",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a2-u02:23",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nJetzt öffnet die Bibliothek auch am Abend.",
+          "reference": "Jetzt öffnet die Bibliothek auch am Abend.",
+          "accepted": [
+            "Jetzt öffnet die Bibliothek auch am Abend."
+          ],
+          "speakText": "Jetzt öffnet die Bibliothek auch am Abend.",
+          "explanation": "Auch indica adição, sem excluir o horário antigo. Auch acrescenta um período; wie früher marca permanência. Gratuidade da inscrição não implica cópias gratuitas.",
+          "context": "Retorno de Leandro a uma biblioteca",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a2-u02:24",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Antes e agora no bairro",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

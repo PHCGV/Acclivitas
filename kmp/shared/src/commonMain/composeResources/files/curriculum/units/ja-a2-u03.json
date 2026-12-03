@@ -1,0 +1,1017 @@
+{
+  "id": "ja-a2-u03",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A2",
+  "title": "Comparações e escolhas",
+  "objective": "Comparar duas opções com より e ほうが, perguntar qual com どちら, indicar o máximo com いちばん e dizer que algo não é tão… quanto.",
+  "description": "Comparar duas opções com より e ほうが, perguntar qual com どちら, indicar o máximo com いちばん e dizer que algo não é tão… quanto.\nA は B より + adjetivo = A é mais … que B. A と B と どちらが…ですか = qual dos dois; resposta: B のほうが…. 〜の中で〜がいちばん… = o mais … entre. 同じぐらい (おなじぐらい) = mais ou menos igual. A は B ほど + negação = A não é tão … quanto B. Novos kanji: 高い (たかい, caro), 安い (やすい, barato), 近い (ちかい, perto), 遠い (とおい, longe), 中 (なか), 多い (おおい, muitos), 少ない (すくない, poucos), 来 (く em 来る, vir), 同じ (おなじ), 所 (ところ, lugar). A comparação em japonês não muda a forma do adjetivo: quem compara são より, ほう e ほど.\nAplicação aberta (reflexão, sem correção automática): Compare em japonês, só para você, dois lugares onde já morou ou que conhece, com uma vantagem de cada.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a2-u03:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparações e escolhas",
+        "summary": "Comparar duas opções com より e ほうが, perguntar qual com どちら, indicar o máximo com いちばん e dizer que algo não é tão… quanto.",
+        "notes": [
+          "Bのほうが + adjetivo destaca a opção que vence a comparação. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u03:ja-a2-u03:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u03:ja-a2-u03:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Bのほうが + adjetivo destaca a opção que vence a comparação. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda.",
+            "examples": [
+              [
+                "Bのアパートのほうがひろいです。",
+                "Escolha de apartamento em Nagoya"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Escolha de apartamento em Nagoya\nBのアパートは遠いですが、A____ひろいです。",
+              "options": [
+                "より",
+                "から",
+                "だけ",
+                "まで"
+              ],
+              "answer": "より",
+              "feedback": "Bのアパートは遠いですが、Aよりひろいです。\nより marca o termo com que se compara: Aより. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ff0cdab45937312fab283e3fa75a08fef4abba10209ae5d645637aa13a24207c"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u03-l1-01",
+          "kind": "CHOICE",
+          "context": "Escolha de apartamento em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nAのアパートは駅から近いですが、Bのアパートより高いです。Bのアパートは遠いですが、Aよりひろいです。\nQual apartamento é mais barato?",
+          "reference": "O B",
+          "accepted": [
+            "O B"
+          ],
+          "options": [
+            "Os dois custam o mesmo",
+            "O A",
+            "O B",
+            "O texto não compara preços"
+          ],
+          "correctIndex": 2,
+          "explanation": "A é mais caro que B (Bのアパートより高い); logo B é mais barato. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l1-02",
+          "kind": "LISTEN",
+          "context": "Escolha de apartamento em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Situação: Escolha de apartamento em Nagoya. Ouça. O que é mais barato?",
+          "reference": "バスはでんしゃよりやすいです。",
+          "speakText": "バスはでんしゃよりやすいです。",
+          "accepted": [
+            "O ônibus"
+          ],
+          "options": [
+            "Os dois iguais",
+            "Nenhum",
+            "O ônibus",
+            "O trem"
+          ],
+          "correctIndex": 2,
+          "explanation": "バスはでんしゃより + やすい: o ônibus é mais barato. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l1-03",
+          "kind": "GAP",
+          "context": "Escolha de apartamento em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: から · より · だけ · まで\nBのアパートは遠いですが、A____ひろいです。",
+          "reference": "Bのアパートは遠いですが、Aよりひろいです。",
+          "accepted": [
+            "より"
+          ],
+          "explanation": "より marca o termo com que se compara: Aより. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda.",
+          "helpPt": "Marque o termo de comparação.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l1-04",
+          "kind": "TEXT",
+          "context": "Escolha de apartamento em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nAのアパートは駅から近いですが、Bのアパートより高いです。Bのアパートは遠いですが、Aよりひろいです。\nCopie a vantagem do apartamento A, sem が.",
+          "reference": "駅から近いです",
+          "accepted": [
+            "駅から近いです"
+          ],
+          "explanation": "Aのアパートは駅から近いですが: a vantagem é estar perto da estação. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l1-05",
+          "kind": "SPEAK",
+          "context": "Escolha de apartamento em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nBのアパートのほうがひろいです。",
+          "reference": "Bのアパートのほうがひろいです。",
+          "speakText": "Bのアパートのほうがひろいです。",
+          "accepted": [
+            "Bのアパートのほうがひろいです。"
+          ],
+          "explanation": "Bのほうが + adjetivo destaca a opção que vence a comparação. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u03:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparações e escolhas",
+        "summary": "Comparar duas opções com より e ほうが, perguntar qual com どちら, indicar o máximo com いちばん e dizer que algo não é tão… quanto.",
+        "notes": [
+          "〜のほうがすきです responde a uma escolha entre dois. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u03:ja-a2-u03:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u03:ja-a2-u03:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "〜のほうがすきです responde a uma escolha entre dois. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir.",
+            "examples": [
+              [
+                "こうちゃのほうがすきです。",
+                "Cafeteria de uma livraria em Sendai"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Cafeteria de uma livraria em Sendai\nA：コーヒーとこうちゃとどちらがすきですか。B：こうちゃの____がすきです。",
+              "options": [
+                "ほう",
+                "いちばん",
+                "どちら",
+                "より"
+              ],
+              "answer": "ほう",
+              "feedback": "A：コーヒーとこうちゃとどちらがすきですか。B：こうちゃのほうがすきです。\nNa resposta a どちら, o escolhido vem com のほうが. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8d73f49ce13b4e02626665c801c42517f1a3ce77501e8db7cdeb834e15a9661d"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u03-l2-01",
+          "kind": "CHOICE",
+          "context": "Cafeteria de uma livraria em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：コーヒーとこうちゃとどちらがすきですか。B：こうちゃのほうがすきです。コーヒーはよるねむれませんから。\nPor que B prefere chá?",
+          "reference": "Porque o café atrapalha o sono à noite",
+          "accepted": [
+            "Porque o café atrapalha o sono à noite"
+          ],
+          "options": [
+            "Porque não tem café",
+            "Porque o café é doce demais",
+            "Porque o café atrapalha o sono à noite",
+            "Porque o chá é mais barato"
+          ],
+          "correctIndex": 2,
+          "explanation": "コーヒーはよるねむれませんから. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l2-02",
+          "kind": "LISTEN",
+          "context": "Cafeteria de uma livraria em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Situação: Cafeteria de uma livraria em Sendai. Ouça. O que a pessoa prefere?",
+          "reference": "やまよりうみのほうがすきです。",
+          "speakText": "やまよりうみのほうがすきです。",
+          "accepted": [
+            "O mar"
+          ],
+          "options": [
+            "Nenhum",
+            "O mar",
+            "A montanha",
+            "Os dois igualmente"
+          ],
+          "correctIndex": 1,
+          "explanation": "うみのほうがすき: prefere o mar à montanha. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l2-03",
+          "kind": "GAP",
+          "context": "Cafeteria de uma livraria em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: いちばん · どちら · より · ほう\nA：コーヒーとこうちゃとどちらがすきですか。B：こうちゃの____がすきです。",
+          "reference": "A：コーヒーとこうちゃとどちらがすきですか。B：こうちゃのほうがすきです。",
+          "accepted": [
+            "ほう"
+          ],
+          "explanation": "Na resposta a どちら, o escolhido vem com のほうが. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir.",
+          "helpPt": "Na resposta a どちら, o escolhido recebe の + … + が.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l2-04",
+          "kind": "TEXT",
+          "context": "Cafeteria de uma livraria em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：コーヒーとこうちゃとどちらがすきですか。B：こうちゃのほうがすきです。コーヒーはよるねむれませんから。\nCopie a pergunta de A.",
+          "reference": "コーヒーとこうちゃとどちらがすきですか",
+          "accepted": [
+            "コーヒーとこうちゃとどちらがすきですか"
+          ],
+          "explanation": "A primeira fala é a pergunta com どちら. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l2-05",
+          "kind": "SPEAK",
+          "context": "Cafeteria de uma livraria em Sendai",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nこうちゃのほうがすきです。",
+          "reference": "こうちゃのほうがすきです。",
+          "speakText": "こうちゃのほうがすきです。",
+          "accepted": [
+            "こうちゃのほうがすきです。"
+          ],
+          "explanation": "〜のほうがすきです responde a uma escolha entre dois. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u03:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparações e escolhas",
+        "summary": "Comparar duas opções com より e ほうが, perguntar qual com どちら, indicar o máximo com いちばん e dizer que algo não é tão… quanto.",
+        "notes": [
+          "〜がいちばん多いです indica o maior grupo. 〜の中で〜がいちばん… = o mais … entre. 多い = muitos; 少ない = poucos. 来る (くる) é a forma de dicionário de 来ます (きます) e modifica 人: じてんしゃで来る人."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u03:ja-a2-u03:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u03:ja-a2-u03:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "〜がいちばん多いです indica o maior grupo. 〜の中で〜がいちばん… = o mais … entre. 多い = muitos; 少ない = poucos. 来る (くる) é a forma de dicionário de 来ます (きます) e modifica 人: じてんしゃで来る人.",
+            "examples": [
+              [
+                "じてんしゃで来る人がいちばん多いです。",
+                "Pesquisa da turma sobre transporte em Okayama"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Pesquisa da turma sobre transporte em Okayama\nバスで来る人と、あるいて来る人は____です。",
+              "options": [
+                "同じぐらい",
+                "ほう",
+                "いちばん",
+                "より"
+              ],
+              "answer": "同じぐらい",
+              "feedback": "バスで来る人と、あるいて来る人は同じぐらいです。\nOs dois grupos têm oito alunos: 同じぐらい. 〜の中で〜がいちばん… = o mais … entre. 多い = muitos; 少ない = poucos. 来る (くる) é a forma de dicionário de 来ます (きます) e modifica 人: じてんしゃで来る人."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "311b5aba2140a694410b3d52c576c493dead60fc73c330d1e67f797572c61cb2"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u03-l3-01",
+          "kind": "CHOICE",
+          "context": "Pesquisa da turma sobre transporte em Okayama",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nクラスの中で、じてんしゃで来る人がいちばん多いです。バスで来る人は八人で、あるいて来る人も八人です。でんしゃで来る人はいちばん少ないです。\nComo vêm menos alunos?",
+          "reference": "De trem",
+          "accepted": [
+            "De trem"
+          ],
+          "options": [
+            "De bicicleta",
+            "De ônibus",
+            "A pé",
+            "De trem"
+          ],
+          "correctIndex": 3,
+          "explanation": "でんしゃで来る人はいちばん少ないです. 〜の中で〜がいちばん… = o mais … entre. 多い = muitos; 少ない = poucos. 来る (くる) é a forma de dicionário de 来ます (きます) e modifica 人: じてんしゃで来る人.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l3-02",
+          "kind": "LISTEN",
+          "context": "Pesquisa da turma sobre transporte em Okayama",
+          "locale": "ja-JP",
+          "prompt": "Situação: Pesquisa da turma sobre transporte em Okayama. Ouça. Quem é o mais alto da família?",
+          "reference": "かぞくの中で、ちちがいちばんせがたかいです。",
+          "speakText": "かぞくの中で、ちちがいちばんせがたかいです。",
+          "accepted": [
+            "O pai"
+          ],
+          "options": [
+            "O pai",
+            "A mãe",
+            "O irmão",
+            "Quem fala"
+          ],
+          "correctIndex": 0,
+          "explanation": "かぞくの中で、ちちがいちばん…: o pai. 〜の中で〜がいちばん… = o mais … entre. 多い = muitos; 少ない = poucos. 来る (くる) é a forma de dicionário de 来ます (きます) e modifica 人: じてんしゃで来る人.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l3-03",
+          "kind": "GAP",
+          "context": "Pesquisa da turma sobre transporte em Okayama",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ほう · 同じぐらい · いちばん · より\nバスで来る人と、あるいて来る人は____です。",
+          "reference": "バスで来る人と、あるいて来る人は同じぐらいです。",
+          "accepted": [
+            "同じぐらい"
+          ],
+          "explanation": "Os dois grupos têm oito alunos: 同じぐらい. 〜の中で〜がいちばん… = o mais … entre. 多い = muitos; 少ない = poucos. 来る (くる) é a forma de dicionário de 来ます (きます) e modifica 人: じてんしゃで来る人.",
+          "helpPt": "Os dois grupos têm o mesmo número de alunos.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l3-04",
+          "kind": "TEXT",
+          "context": "Pesquisa da turma sobre transporte em Okayama",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nクラスの中で、じてんしゃで来る人がいちばん多いです。バスで来る人は八人で、あるいて来る人も八人です。でんしゃで来る人はいちばん少ないです。\nCopie o número de alunos que vêm de ônibus.",
+          "reference": "八人",
+          "accepted": [
+            "八人"
+          ],
+          "explanation": "バスで来る人は八人で: oito pessoas. 〜の中で〜がいちばん… = o mais … entre. 多い = muitos; 少ない = poucos. 来る (くる) é a forma de dicionário de 来ます (きます) e modifica 人: じてんしゃで来る人.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l3-05",
+          "kind": "SPEAK",
+          "context": "Pesquisa da turma sobre transporte em Okayama",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nじてんしゃで来る人がいちばん多いです。",
+          "reference": "じてんしゃで来る人がいちばん多いです。",
+          "speakText": "じてんしゃで来る人がいちばん多いです。",
+          "accepted": [
+            "じてんしゃで来る人がいちばん多いです。"
+          ],
+          "explanation": "〜がいちばん多いです indica o maior grupo. 〜の中で〜がいちばん… = o mais … entre. 多い = muitos; 少ない = poucos. 来る (くる) é a forma de dicionário de 来ます (きます) e modifica 人: じてんしゃで来る人.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u03:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comparações e escolhas",
+        "summary": "Comparar duas opções com より e ほうが, perguntar qual com どちら, indicar o máximo com いちばん e dizer que algo não é tão… quanto.",
+        "notes": [
+          "同じぐらい diz que não há diferença relevante. ねだん = preço; かるい = leve; でんちがもちます = a bateria dura. が no meio da frase marca contraste."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A2:ja-a2-u03:ja-a2-u03:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u03:ja-a2-u03:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "同じぐらい diz que não há diferença relevante. ねだん = preço; かるい = leve; でんちがもちます = a bateria dura. が no meio da frase marca contraste.",
+            "examples": [
+              [
+                "ねだんは同じぐらいです。",
+                "Comparação de dois celulares em uma loja de Osaka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Comparação de dois celulares em uma loja de Osaka\nこちらはカメラがいいですが、すこし____です。",
+              "options": [
+                "おもい",
+                "同じ",
+                "ほう",
+                "おもく"
+              ],
+              "answer": "おもい",
+              "feedback": "こちらはカメラがいいですが、すこしおもいです。\nおもい significa pesado e completa o predicado com です. おもく é uma forma de ligação do adjetivo; が não obriga, por si só, que a informação seguinte seja negativa. ねだん = preço; かるい = leve; でんちがもちます = a bateria dura. が no meio da frase marca contraste."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ac63d05cb7e0ca6c2f0b1eb4bda82991147c786b461e0493f5e149967ba6d9d0"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u03-l4-01",
+          "kind": "CHOICE",
+          "context": "Comparação de dois celulares em uma loja de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nてんいん：こちらはカメラがいいですが、すこしおもいです。そちらはかるくて、でんちがながくもちます。ねだんは同じぐらいです。\nO que o texto diz que é parecido entre os dois celulares?",
+          "reference": "O preço",
+          "accepted": [
+            "O preço"
+          ],
+          "options": [
+            "A câmera",
+            "O peso",
+            "O preço",
+            "A bateria"
+          ],
+          "correctIndex": 2,
+          "explanation": "ねだんは同じぐらいです: o preço é parecido. ねだん = preço; かるい = leve; でんちがもちます = a bateria dura. が no meio da frase marca contraste.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l4-02",
+          "kind": "LISTEN",
+          "context": "Comparação de dois celulares em uma loja de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Situação: Comparação de dois celulares em uma loja de Osaka. Ouça. O que se diz sobre este produto?",
+          "reference": "こっちのほうがかるいけど、すこし高いよ。",
+          "speakText": "こっちのほうがかるいけど、すこし高いよ。",
+          "accepted": [
+            "É mais leve, mas um pouco mais caro"
+          ],
+          "options": [
+            "É mais pesado e mais barato",
+            "É mais leve e mais barato",
+            "É igual ao outro",
+            "É mais leve, mas um pouco mais caro"
+          ],
+          "correctIndex": 3,
+          "explanation": "かるい = leve; けど = mas; 高い = caro. ねだん = preço; かるい = leve; でんちがもちます = a bateria dura. が no meio da frase marca contraste.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l4-03",
+          "kind": "GAP",
+          "context": "Comparação de dois celulares em uma loja de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 同じ · ほう · おもい · おもく\nこちらはカメラがいいですが、すこし____です。",
+          "reference": "こちらはカメラがいいですが、すこしおもいです。",
+          "accepted": [
+            "おもい"
+          ],
+          "explanation": "おもい significa pesado e completa o predicado com です. おもく é uma forma de ligação do adjetivo; が não obriga, por si só, que a informação seguinte seja negativa. ねだん = preço; かるい = leve; でんちがもちます = a bateria dura. が no meio da frase marca contraste.",
+          "helpPt": "Antes de です, complete com o adjetivo na forma em い.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l4-04",
+          "kind": "TEXT",
+          "context": "Comparação de dois celulares em uma loja de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nてんいん：こちらはカメラがいいですが、すこしおもいです。そちらはかるくて、でんちがながくもちます。ねだんは同じぐらいです。\nCopie a vantagem de bateria do segundo celular.",
+          "reference": "でんちがながくもちます",
+          "accepted": [
+            "でんちがながくもちます"
+          ],
+          "explanation": "そちらはかるくて、でんちがながくもちます. ねだん = preço; かるい = leve; でんちがもちます = a bateria dura. が no meio da frase marca contraste.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-l4-05",
+          "kind": "SPEAK",
+          "context": "Comparação de dois celulares em uma loja de Osaka",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nねだんは同じぐらいです。",
+          "reference": "ねだんは同じぐらいです。",
+          "speakText": "ねだんは同じぐらいです。",
+          "accepted": [
+            "ねだんは同じぐらいです。"
+          ],
+          "explanation": "同じぐらい diz que não há diferença relevante. ねだん = preço; かるい = leve; でんちがもちます = a bateria dura. が no meio da frase marca contraste.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a2-u03:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A2:ja-a2-u03:ja-a2-u03:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A2:ja-a2-u03:ja-a2-u03:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Bのほうが + adjetivo destaca a opção que vence a comparação. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda.",
+            "examples": [
+              [
+                "Bのアパートのほうがひろいです。",
+                "Escolha de apartamento em Nagoya"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Escolha de apartamento em Nagoya\nBのアパートは遠いですが、A____ひろいです。",
+              "options": [
+                "より",
+                "から",
+                "だけ",
+                "まで"
+              ],
+              "answer": "より",
+              "feedback": "Bのアパートは遠いですが、Aよりひろいです。\nより marca o termo com que se compara: Aより. A は B より + adjetivo: A é mais … que B. より marca o termo de comparação; o adjetivo não muda."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A2:ja-a2-u03:ja-a2-u03:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "〜のほうがすきです responde a uma escolha entre dois. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir.",
+            "examples": [
+              [
+                "こうちゃのほうがすきです。",
+                "Cafeteria de uma livraria em Sendai"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Cafeteria de uma livraria em Sendai\nA：コーヒーとこうちゃとどちらがすきですか。B：こうちゃの____がすきです。",
+              "options": [
+                "ほう",
+                "いちばん",
+                "どちら",
+                "より"
+              ],
+              "answer": "ほう",
+              "feedback": "A：コーヒーとこうちゃとどちらがすきですか。B：こうちゃのほうがすきです。\nNa resposta a どちら, o escolhido vem com のほうが. A と B と どちらが…ですか pergunta qual dos dois; B のほうが… responde. ねむれません = não consigo dormir."
+            },
+            "readingAid": "です · desu",
+            "readingAidCollapsed": true,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b2d4c0466ba300f9bf6300dd815fed58487c50e50f00d419dce6e3d829dc53bc"
+      },
+      "items": [
+        {
+          "id": "ja-a2-u03-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem sobre duas opções de viagem de formatura em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nおおさかとふくおかと、どちらにしますか。おおさかのほうがおもしろい所が多いですが、こうつうひはふくおかより高いです。ふくおかはおおさかほどにぎやかじゃありませんが、たべものがおいしくて安いです。\nQue argumento favorece Fukuoka?",
+          "reference": "Comida gostosa e barata, e transporte mais barato",
+          "accepted": [
+            "Comida gostosa e barata, e transporte mais barato"
+          ],
+          "options": [
+            "É mais animada que Osaka",
+            "Transporte mais caro, mas mais rápido",
+            "Comida gostosa e barata, e transporte mais barato",
+            "Mais lugares interessantes"
+          ],
+          "correctIndex": 2,
+          "explanation": "Osaka tem こうつうひ mais alto; ふくおか tem たべものがおいしくて安い. A は B ほど + negação = A não é tão … quanto B. こうつうひ = gasto com transporte. 〜にします = decidir por.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem sobre duas opções de viagem de formatura em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mensagem sobre duas opções de viagem de formatura em Kumamoto. Ouça. O que a pessoa diz sobre a cidade?",
+          "reference": "このまちはとうきょうほどにぎやかじゃありません。",
+          "speakText": "このまちはとうきょうほどにぎやかじゃありません。",
+          "accepted": [
+            "Que não é tão movimentada quanto Tóquio"
+          ],
+          "options": [
+            "Que é mais movimentada que Tóquio",
+            "Que não é tão movimentada quanto Tóquio",
+            "Que é mais barata que Tóquio",
+            "Que é tão movimentada quanto Tóquio"
+          ],
+          "correctIndex": 1,
+          "explanation": "AはBほど〜じゃありません. A は B ほど + negação = A não é tão … quanto B. こうつうひ = gasto com transporte. 〜にします = decidir por.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem sobre duas opções de viagem de formatura em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ほう · ほど · だけ · いちばん\nふくおかはおおさか____にぎやかじゃありません。",
+          "reference": "ふくおかはおおさかほどにぎやかじゃありません。",
+          "accepted": [
+            "ほど"
+          ],
+          "explanation": "Comparação negativa: B ほど + negação = não tão … quanto B. A は B ほど + negação = A não é tão … quanto B. こうつうひ = gasto com transporte. 〜にします = decidir por.",
+          "helpPt": "Comparação negativa: não é tão … quanto.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem sobre duas opções de viagem de formatura em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nおおさかとふくおかと、どちらにしますか。おおさかのほうがおもしろい所が多いですが、こうつうひはふくおかより高いです。ふくおかはおおさかほどにぎやかじゃありませんが、たべものがおいしくて安いです。\nCopie a pergunta inicial da mensagem.",
+          "reference": "おおさかとふくおかと、どちらにしますか",
+          "accepted": [
+            "おおさかとふくおかと、どちらにしますか"
+          ],
+          "explanation": "A mensagem abre com a pergunta de escolha. A は B ほど + negação = A não é tão … quanto B. こうつうひ = gasto com transporte. 〜にします = decidir por.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a2-u03-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem sobre duas opções de viagem de formatura em Kumamoto",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nふくおかはたべものがおいしくて安いです。",
+          "reference": "ふくおかはたべものがおいしくて安いです。",
+          "speakText": "ふくおかはたべものがおいしくて安いです。",
+          "accepted": [
+            "ふくおかはたべものがおいしくて安いです。"
+          ],
+          "explanation": "Dois adjetivos em い ligados por くて somam vantagens. A は B ほど + negação = A não é tão … quanto B. こうつうひ = gasto com transporte. 〜にします = decidir por.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Comparações e escolhas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

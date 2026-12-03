@@ -1,0 +1,1022 @@
+{
+  "id": "fr-a1-u05",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Horas, dias e datas",
+  "objective": "Perguntar e dizer as horas, nomear dias e meses, dizer datas e entender horários de funcionamento.",
+  "description": "Perguntar e dizer as horas, nomear dias e meses, dizer datas e entender horários de funcionamento.\nIl est + hora: il est huit heures et quart. À marca o horário de um evento (à 15 h). Dias e meses são minúsculos; le lundi = toda segunda; en juillet = em julho; le 16 juillet = em 16 de julho. Horários e datas são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u05"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u05:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e datas",
+        "summary": "Perguntar e dizer as horas, nomear dias e meses, dizer datas e entender horários de funcionamento.",
+        "notes": [
+          "Moins le quart = menos quinze: dix heures moins le quart = 9h45. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u05:fr-a1-u05:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u05:fr-a1-u05:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Moins le quart = menos quinze: dix heures moins le quart = 9h45. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze.",
+            "examples": [
+              [
+                "Il est dix heures moins le quart.",
+                "Na parada de ônibus"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na parada de ônibus\nLe film commence à neuf ____ du soir.",
+              "options": [
+                "heures",
+                "fois",
+                "minutes",
+                "heure"
+              ],
+              "answer": "heures",
+              "feedback": "Le film commence à neuf heures du soir.\nDepois de um número maior que um, heure vai para o plural: neuf heures. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "761163e9298811ac8c08df2e373bc4308d45baaa832a6e91c8369add48a88fe1"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u05-l1-01",
+          "kind": "CHOICE",
+          "context": "Na parada de ônibus",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nPardon, quelle heure est-il ? — Il est huit heures et quart. Le bus arrive à huit heures trente.\nQue horas são agora?",
+          "reference": "8h15",
+          "accepted": [
+            "8h15"
+          ],
+          "options": [
+            "8h45",
+            "8h30",
+            "8h15",
+            "7h15"
+          ],
+          "correctIndex": 2,
+          "explanation": "Huit heures et quart = 8h15; et quart soma quinze minutos à hora. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l1-02",
+          "kind": "LISTEN",
+          "context": "Na parada de ônibus",
+          "locale": "fr-FR",
+          "prompt": "Situação: Na parada de ônibus. Ouça. Que horas são?",
+          "reference": "Il est midi et demi, on mange ?",
+          "speakText": "Il est midi et demi, on mange ?",
+          "accepted": [
+            "12h30."
+          ],
+          "options": [
+            "12h30.",
+            "11h30.",
+            "0h30.",
+            "12h15."
+          ],
+          "correctIndex": 0,
+          "explanation": "Midi et demi = meio-dia e meia; minuit seria meia-noite. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l1-03",
+          "kind": "GAP",
+          "context": "Na parada de ônibus",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: heures · fois · minutes · heure\nLe film commence à neuf ____ du soir.",
+          "reference": "Le film commence à neuf heures du soir.",
+          "accepted": [
+            "heures"
+          ],
+          "explanation": "Depois de um número maior que um, heure vai para o plural: neuf heures. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l1-04",
+          "kind": "TEXT",
+          "context": "Na parada de ônibus",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nPardon, quelle heure est-il ? — Il est huit heures et quart. Le bus arrive à huit heures trente.\nA que horas o ônibus chega? Copie em francês.",
+          "reference": "huit heures trente",
+          "accepted": [
+            "huit heures trente"
+          ],
+          "explanation": "Le bus arrive à huit heures trente: o ônibus chega às 8h30. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l1-05",
+          "kind": "SPEAK",
+          "context": "Na parada de ônibus",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nIl est dix heures moins le quart.",
+          "reference": "Il est dix heures moins le quart.",
+          "speakText": "Il est dix heures moins le quart.",
+          "accepted": [
+            "Il est dix heures moins le quart."
+          ],
+          "explanation": "Moins le quart = menos quinze: dix heures moins le quart = 9h45. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u05:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e datas",
+        "summary": "Perguntar e dizer as horas, nomear dias e meses, dizer datas e entender horários de funcionamento.",
+        "notes": [
+          "Du … au … = de … a …: du lundi au vendredi, de segunda a sexta. Dias da semana são minúsculos: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Le mardi = toda terça; mardi = nesta terça."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u05:fr-a1-u05:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u05:fr-a1-u05:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Du … au … = de … a …: du lundi au vendredi, de segunda a sexta. Dias da semana são minúsculos: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Le mardi = toda terça; mardi = nesta terça.",
+            "examples": [
+              [
+                "Je travaille du lundi au vendredi.",
+                "Agenda do curso de dança"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agenda do curso de dança\nLe musée est fermé le lundi, mais il est ouvert le ____.",
+              "options": [
+                "mardi",
+                "hier",
+                "demain",
+                "mois"
+              ],
+              "answer": "mardi",
+              "feedback": "Le musée est fermé le lundi, mais il est ouvert le mardi.\nLe + dia indica hábito e contrasta com le lundi. Demain e hier não levam artigo; le mois não indica um dia. Dias da semana são minúsculos: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Le mardi = toda terça; mardi = nesta terça."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "29423dd9ea589f95835e3b2c3e9b97bad0f1fb16d0a5f1aeb9bd5ba2201b3f06"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u05-l2-01",
+          "kind": "CHOICE",
+          "context": "Agenda do curso de dança",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLe cours de danse a lieu le mardi et le jeudi. Cette semaine, il y a aussi un cours samedi matin.\nEm que dias o curso acontece normalmente?",
+          "reference": "Terça e quinta",
+          "accepted": [
+            "Terça e quinta"
+          ],
+          "options": [
+            "Segunda e quarta",
+            "Terça e quinta",
+            "Sábado e domingo",
+            "Quarta e sexta"
+          ],
+          "correctIndex": 1,
+          "explanation": "Le mardi et le jeudi = às terças e às quintas; o artigo le indica hábito. Dias da semana são minúsculos: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Le mardi = toda terça; mardi = nesta terça.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l2-02",
+          "kind": "LISTEN",
+          "context": "Agenda do curso de dança",
+          "locale": "fr-FR",
+          "prompt": "Situação: Agenda do curso de dança. Ouça. Quando a pessoa propõe o encontro?",
+          "reference": "On se voit vendredi après le travail ?",
+          "speakText": "On se voit vendredi après le travail ?",
+          "accepted": [
+            "Na sexta, depois do trabalho."
+          ],
+          "options": [
+            "Na sexta, na hora do almoço.",
+            "No sábado de manhã.",
+            "Na quinta, antes do trabalho.",
+            "Na sexta, depois do trabalho."
+          ],
+          "correctIndex": 3,
+          "explanation": "Vendredi = sexta-feira; après le travail = depois do trabalho. Dias da semana são minúsculos: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Le mardi = toda terça; mardi = nesta terça.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l2-03",
+          "kind": "GAP",
+          "context": "Agenda do curso de dança",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: hier · demain · mois · mardi\nLe musée est fermé le lundi, mais il est ouvert le ____.",
+          "reference": "Le musée est fermé le lundi, mais il est ouvert le mardi.",
+          "accepted": [
+            "mardi"
+          ],
+          "explanation": "Le + dia indica hábito e contrasta com le lundi. Demain e hier não levam artigo; le mois não indica um dia. Dias da semana são minúsculos: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Le mardi = toda terça; mardi = nesta terça.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l2-04",
+          "kind": "TEXT",
+          "context": "Agenda do curso de dança",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLe cours de danse a lieu le mardi et le jeudi. Cette semaine, il y a aussi un cours samedi matin.\nQuando há uma aula extra nesta semana? Copie em francês.",
+          "reference": "samedi matin",
+          "accepted": [
+            "samedi matin"
+          ],
+          "explanation": "Il y a aussi un cours samedi matin: sábado de manhã, só nesta semana. Dias da semana são minúsculos: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Le mardi = toda terça; mardi = nesta terça.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l2-05",
+          "kind": "SPEAK",
+          "context": "Agenda do curso de dança",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe travaille du lundi au vendredi.",
+          "reference": "Je travaille du lundi au vendredi.",
+          "speakText": "Je travaille du lundi au vendredi.",
+          "accepted": [
+            "Je travaille du lundi au vendredi."
+          ],
+          "explanation": "Du … au … = de … a …: du lundi au vendredi, de segunda a sexta. Dias da semana são minúsculos: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Le mardi = toda terça; mardi = nesta terça.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u05:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e datas",
+        "summary": "Perguntar e dizer as horas, nomear dias e meses, dizer datas e entender horários de funcionamento.",
+        "notes": [
+          "Nous sommes le + número + mês é um jeito comum de dizer a data de hoje. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u05:fr-a1-u05:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u05:fr-a1-u05:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Nous sommes le + número + mês é um jeito comum de dizer a data de hoje. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet.",
+            "examples": [
+              [
+                "Aujourd'hui, nous sommes le vingt mars.",
+                "Convite de aniversário"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Convite de aniversário\nNous partons en vacances ____ juin.",
+              "options": [
+                "en",
+                "à",
+                "le",
+                "au"
+              ],
+              "answer": "en",
+              "feedback": "Nous partons en vacances en juin.\nCom o mês sozinho usa-se en: en juin. Le só aparece com a data completa: le 3 juin. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7a14af46fe6dee1a3187c863bf6b8f7ba6861f83762388d767e20f76f7970f2b"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u05-l3-01",
+          "kind": "CHOICE",
+          "context": "Convite de aniversário",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nMon anniversaire, c'est le 14 juillet. Cette année, je fais une fête le samedi 16 juillet chez moi.\nEm que dia é a festa?",
+          "reference": "16 de julho",
+          "accepted": [
+            "16 de julho"
+          ],
+          "options": [
+            "14 de junho",
+            "16 de julho",
+            "14 de julho",
+            "16 de junho"
+          ],
+          "correctIndex": 1,
+          "explanation": "Je fais une fête le samedi 16 juillet: a festa é no dia 16; o aniversário é no dia 14. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l3-02",
+          "kind": "LISTEN",
+          "context": "Convite de aniversário",
+          "locale": "fr-FR",
+          "prompt": "Situação: Convite de aniversário. Ouça. Quando começam as férias?",
+          "reference": "Les vacances commencent le premier août.",
+          "speakText": "Les vacances commencent le premier août.",
+          "accepted": [
+            "Em 1º de agosto."
+          ],
+          "options": [
+            "Em 1º de agosto.",
+            "No fim de agosto.",
+            "Em outubro.",
+            "Em 1º de abril."
+          ],
+          "correctIndex": 0,
+          "explanation": "Le premier août = 1º de agosto; só o dia 1 usa premier. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l3-03",
+          "kind": "GAP",
+          "context": "Convite de aniversário",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: à · le · en · au\nNous partons en vacances ____ juin.",
+          "reference": "Nous partons en vacances en juin.",
+          "accepted": [
+            "en"
+          ],
+          "explanation": "Com o mês sozinho usa-se en: en juin. Le só aparece com a data completa: le 3 juin. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l3-04",
+          "kind": "TEXT",
+          "context": "Convite de aniversário",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMon anniversaire, c'est le 14 juillet. Cette année, je fais une fête le samedi 16 juillet chez moi.\nEm que mês é o aniversário? Copie em francês.",
+          "reference": "juillet",
+          "accepted": [
+            "juillet"
+          ],
+          "explanation": "Le 14 juillet = 14 de julho; os meses também são escritos com minúscula. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l3-05",
+          "kind": "SPEAK",
+          "context": "Convite de aniversário",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nAujourd'hui, nous sommes le vingt mars.",
+          "reference": "Aujourd'hui, nous sommes le vingt mars.",
+          "speakText": "Aujourd'hui, nous sommes le vingt mars.",
+          "accepted": [
+            "Aujourd'hui, nous sommes le vingt mars.",
+            "Aujourd'hui nous sommes le vingt mars."
+          ],
+          "explanation": "Nous sommes le + número + mês é um jeito comum de dizer a data de hoje. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u05:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Horas, dias e datas",
+        "summary": "Perguntar e dizer as horas, nomear dias e meses, dizer datas e entender horários de funcionamento.",
+        "notes": [
+          "Jusqu'à = até; ouvert = aberto. Vingt heures = 20h. Horários: à + hora (à 15 h), de … à … para intervalos e jusqu'à para o limite. Ouvert(e) = aberto; fermé(e) = fechado."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u05:fr-a1-u05:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u05:fr-a1-u05:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Jusqu'à = até; ouvert = aberto. Vingt heures = 20h. Horários: à + hora (à 15 h), de … à … para intervalos e jusqu'à para o limite. Ouvert(e) = aberto; fermé(e) = fechado.",
+            "examples": [
+              [
+                "Le magasin est ouvert jusqu'à vingt heures.",
+                "Placa da biblioteca"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Placa da biblioteca\nLa pharmacie ouvre ____ neuf heures.",
+              "options": [
+                "à",
+                "de",
+                "le",
+                "en"
+              ],
+              "answer": "à",
+              "feedback": "La pharmacie ouvre à neuf heures.\nUm horário pontual usa à: ouvre à neuf heures = abre às nove. Horários: à + hora (à 15 h), de … à … para intervalos e jusqu'à para o limite. Ouvert(e) = aberto; fermé(e) = fechado."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "33649764bd99d42fc76a276edbbc8e1dba8db47858ee3681f384af2a8fcbe9eb"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u05-l4-01",
+          "kind": "CHOICE",
+          "context": "Placa da biblioteca",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nBibliothèque municipale : ouverte du mardi au samedi, de 10 h à 18 h. Fermée le dimanche et le lundi.\nEm que dias a biblioteca fecha?",
+          "reference": "Domingo e segunda",
+          "accepted": [
+            "Domingo e segunda"
+          ],
+          "options": [
+            "Segunda e terça",
+            "Só no domingo",
+            "Sábado e domingo",
+            "Domingo e segunda"
+          ],
+          "correctIndex": 3,
+          "explanation": "Fermée le dimanche et le lundi = fechada aos domingos e às segundas. Horários: à + hora (à 15 h), de … à … para intervalos e jusqu'à para o limite. Ouvert(e) = aberto; fermé(e) = fechado.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l4-02",
+          "kind": "LISTEN",
+          "context": "Placa da biblioteca",
+          "locale": "fr-FR",
+          "prompt": "Situação: Placa da biblioteca. Ouça. A que horas é a consulta?",
+          "reference": "Le rendez-vous chez le dentiste est à quinze heures.",
+          "speakText": "Le rendez-vous chez le dentiste est à quinze heures.",
+          "accepted": [
+            "Às 15h."
+          ],
+          "options": [
+            "Às 16h.",
+            "Às 14h.",
+            "Às 5h.",
+            "Às 15h."
+          ],
+          "correctIndex": 3,
+          "explanation": "Quinze heures = 15h; na França o relógio de 24 horas é muito usado. Horários: à + hora (à 15 h), de … à … para intervalos e jusqu'à para o limite. Ouvert(e) = aberto; fermé(e) = fechado.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l4-03",
+          "kind": "GAP",
+          "context": "Placa da biblioteca",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: à · de · le · en\nLa pharmacie ouvre ____ neuf heures.",
+          "reference": "La pharmacie ouvre à neuf heures.",
+          "accepted": [
+            "à"
+          ],
+          "explanation": "Um horário pontual usa à: ouvre à neuf heures = abre às nove. Horários: à + hora (à 15 h), de … à … para intervalos e jusqu'à para o limite. Ouvert(e) = aberto; fermé(e) = fechado.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l4-04",
+          "kind": "TEXT",
+          "context": "Placa da biblioteca",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nBibliothèque municipale : ouverte du mardi au samedi, de 10 h à 18 h. Fermée le dimanche et le lundi.\nQue palavra da placa indica que a biblioteca não abre em certos dias? Copie.",
+          "reference": "Fermée",
+          "accepted": [
+            "Fermée"
+          ],
+          "explanation": "Fermée = fechada; está no feminino porque concorda com bibliothèque. Horários: à + hora (à 15 h), de … à … para intervalos e jusqu'à para o limite. Ouvert(e) = aberto; fermé(e) = fechado.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-l4-05",
+          "kind": "SPEAK",
+          "context": "Placa da biblioteca",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nLe magasin est ouvert jusqu'à vingt heures.",
+          "reference": "Le magasin est ouvert jusqu'à vingt heures.",
+          "speakText": "Le magasin est ouvert jusqu'à vingt heures.",
+          "accepted": [
+            "Le magasin est ouvert jusqu'à vingt heures."
+          ],
+          "explanation": "Jusqu'à = até; ouvert = aberto. Vingt heures = 20h. Horários: à + hora (à 15 h), de … à … para intervalos e jusqu'à para o limite. Ouvert(e) = aberto; fermé(e) = fechado.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u05:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u05:fr-a1-u05:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u05:fr-a1-u05:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Moins le quart = menos quinze: dix heures moins le quart = 9h45. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze.",
+            "examples": [
+              [
+                "Il est dix heures moins le quart.",
+                "Na parada de ônibus"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Na parada de ônibus\nLe film commence à neuf ____ du soir.",
+              "options": [
+                "heures",
+                "fois",
+                "minutes",
+                "heure"
+              ],
+              "answer": "heures",
+              "feedback": "Le film commence à neuf heures du soir.\nDepois de um número maior que um, heure vai para o plural: neuf heures. Para a hora usa-se il est + número + heure(s); et quart = e quinze, et demie = e meia, moins le quart = menos quinze."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A1:fr-a1-u05:fr-a1-u05:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Nous sommes le + número + mês é um jeito comum de dizer a data de hoje. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet.",
+            "examples": [
+              [
+                "Aujourd'hui, nous sommes le vingt mars.",
+                "Convite de aniversário"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Convite de aniversário\nNous partons en vacances ____ juin.",
+              "options": [
+                "en",
+                "à",
+                "le",
+                "au"
+              ],
+              "answer": "en",
+              "feedback": "Nous partons en vacances en juin.\nCom o mês sozinho usa-se en: en juin. Le só aparece com a data completa: le 3 juin. Datas: le + número + mês (le 16 juillet), com premier para o dia 1 (le premier août). Mês sozinho usa en: en juillet."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ee193f9bdbbb335c823fd5dec8e63cec090f60e094c4583ddaea99abbde95e98"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u05-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem de uma colega sobre a reunião",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nSalut Inès ! La réunion de jeudi est déplacée au vendredi 3 mai, à neuf heures et demie. Bonne journée !\nQuando é a reunião agora?",
+          "reference": "Sexta, 3 de maio, às 9h30",
+          "accepted": [
+            "Sexta, 3 de maio, às 9h30"
+          ],
+          "options": [
+            "Sexta, 3 de maio, às 9h30",
+            "Sexta, 3 de março, às 9h",
+            "Quinta, 2 de maio, às 9h30",
+            "Quinta, 3 de maio, às 9h30"
+          ],
+          "correctIndex": 0,
+          "explanation": "Déplacée au vendredi 3 mai = transferida para sexta, 3 de maio; neuf heures et demie = 9h30. Retomada: hora com il est ou à, dias minúsculos com le para hábito e datas com le + número + mês.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem de uma colega sobre a reunião",
+          "locale": "fr-FR",
+          "prompt": "Situação: Mensagem de uma colega sobre a reunião. Ouça. Quando é a aula?",
+          "reference": "On a cours tous les mercredis à dix-sept heures.",
+          "speakText": "On a cours tous les mercredis à dix-sept heures.",
+          "accepted": [
+            "Toda quarta, às 17h."
+          ],
+          "options": [
+            "Só nesta quarta, às 17h.",
+            "Toda quarta, às 17h.",
+            "Toda quinta, às 17h.",
+            "Toda quarta, às 7h."
+          ],
+          "correctIndex": 1,
+          "explanation": "Tous les mercredis = todas as quartas; dix-sept heures = 17h. Retomada: hora com il est ou à, dias minúsculos com le para hábito e datas com le + número + mês.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem de uma colega sobre a reunião",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: matin · lundi · décembre · janvier\nNous sommes le premier ____ : c'est le début de l'année.",
+          "reference": "Nous sommes le premier janvier : c'est le début de l'année.",
+          "accepted": [
+            "janvier"
+          ],
+          "explanation": "O começo do ano é 1º de janvier; décembre é o fim do ano e lundi não é mês. Retomada: hora com il est ou à, dias minúsculos com le para hábito e datas com le + número + mês.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem de uma colega sobre a reunião",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nSalut Inès ! La réunion de jeudi est déplacée au vendredi 3 mai, à neuf heures et demie. Bonne journée !\nEm que dia da semana era a reunião antes da mudança? Copie em francês.",
+          "reference": "jeudi",
+          "accepted": [
+            "jeudi"
+          ],
+          "explanation": "La réunion de jeudi = a reunião de quinta, que foi transferida. Retomada: hora com il est ou à, dias minúsculos com le para hábito e datas com le + número + mês.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u05-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem de uma colega sobre a reunião",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nLa réunion est à neuf heures et demie.",
+          "reference": "La réunion est à neuf heures et demie.",
+          "speakText": "La réunion est à neuf heures et demie.",
+          "accepted": [
+            "La réunion est à neuf heures et demie."
+          ],
+          "explanation": "Et demie concorda com heure, que é feminino: neuf heures et demie. Retomada: hora com il est ou à, dias minúsculos com le para hábito e datas com le + número + mês.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Horas, dias e datas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

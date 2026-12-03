@@ -1,0 +1,946 @@
+{
+  "id": "en-a2-11",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A2",
+  "title": "Explicar um problema simples",
+  "objective": "Descrever um problema cotidiano e solicitar uma solução previsível.",
+  "description": "Descrever um problema cotidiano e solicitar uma solução previsível.\nDoesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Obtaining goods and services'; páginas impressas 77–78; descritor-alvo: bloco inferior da faixa A2, imediatamente acima da faixa A1; primeiro descritor desse bloco, excluindo a subfaixa A2+; associação editorial: Descrever um problema cotidiano e solicitar uma solução previsível."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: NEGATION; MODALITY / Can; VERBS / Types. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Descreva em inglês um problema em casa, estudo ou serviço. Diga o que aconteceu e peça uma solução simples.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "Hello. My room key doesn't work. I can't open the door. Could you give me another key, please? My room is number twelve.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-US"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a2-11:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Explicar um problema simples",
+        "summary": "Descrever um problema cotidiano e solicitar uma solução previsível.",
+        "notes": [
+          "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-11:en-a2-11:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-11:en-a2-11:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+            "examples": [
+              [
+                "The lamp doesn't work. Can I use the other one?",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'empty' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nThis file is ____. Could you send it again?",
+              "options": [
+                "empty",
+                "doesn't work",
+                "missing",
+                "wrong day"
+              ],
+              "answer": "empty",
+              "feedback": "This file is empty. Could you send it again?\nDoesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ca0d02906e3016cceda2b9881e8192241c2e08ef94f92c5f53fd0fa6fc3c2b11"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema da luminária? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe lamp doesn't work. Can I use the other one?\nQual é o problema da luminária?",
+          "reference": "doesn't work",
+          "accepted": [
+            "doesn't work"
+          ],
+          "options": [
+            "wrong day",
+            "doesn't work",
+            "empty",
+            "cold"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-11:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema com o nome na lista? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é o problema com o nome na lista?",
+          "reference": "My name is missing from the class list. Can you check it?",
+          "speakText": "My name is missing from the class list. Can you check it?",
+          "accepted": [
+            "missing"
+          ],
+          "options": [
+            "missing",
+            "Maya",
+            "the audience",
+            "new staff"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-11:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Complete a lacuna com a expressão 'empty' do banco. Observe como ela funciona na frase. Banco: doesn't work · missing · empty · wrong day · cold\nThis file is ____. Could you send it again?",
+          "reference": "This file is empty. Could you send it again?",
+          "accepted": [
+            "empty"
+          ],
+          "id": "course:en-a2-11:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema da passagem? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThis ticket is for the wrong day. Can I change it?\nQual é o problema da passagem?",
+          "reference": "wrong day",
+          "accepted": [
+            "wrong day"
+          ],
+          "id": "course:en-a2-11:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Repita a frase em inglês.\nThe lamp doesn't work. Can I use the other one?",
+          "reference": "The lamp doesn't work. Can I use the other one?",
+          "speakText": "The lamp doesn't work. Can I use the other one?",
+          "accepted": [
+            "The lamp doesn't work. Can I use the other one?"
+          ],
+          "id": "course:en-a2-11:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-11:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Explicar um problema simples",
+        "summary": "Descrever um problema cotidiano e solicitar uma solução previsível.",
+        "notes": [
+          "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-11:en-a2-11:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-11:en-a2-11:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+            "examples": [
+              [
+                "My name is missing from the class list. Can you check it?",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'wrong day' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nThis ticket is for the ____. Can I change it?",
+              "options": [
+                "wrong day",
+                "doesn't work",
+                "missing",
+                "empty"
+              ],
+              "answer": "wrong day",
+              "feedback": "This ticket is for the wrong day. Can I change it?\nDoesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "053ea93bdfb3f57d6e31dab637447b00c1d39125434dd00690eba77e24ddab7f"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema com o nome na lista? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nMy name is missing from the class list. Can you check it?\nQual é o problema com o nome na lista?",
+          "reference": "missing",
+          "accepted": [
+            "missing"
+          ],
+          "options": [
+            "missing",
+            "Maya",
+            "the audience",
+            "new staff"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-11:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema do arquivo? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é o problema do arquivo?",
+          "reference": "This file is empty. Could you send it again?",
+          "speakText": "This file is empty. Could you send it again?",
+          "accepted": [
+            "empty"
+          ],
+          "options": [
+            "doesn't work",
+            "empty",
+            "cold",
+            "wrong day"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-11:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Complete a lacuna com a expressão 'wrong day' do banco. Observe como ela funciona na frase. Banco: doesn't work · missing · empty · wrong day · cold\nThis ticket is for the ____. Can I change it?",
+          "reference": "This ticket is for the wrong day. Can I change it?",
+          "accepted": [
+            "wrong day"
+          ],
+          "id": "course:en-a2-11:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema da luminária? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe lamp doesn't work. Can I use the other one?\nQual é o problema da luminária?",
+          "reference": "doesn't work",
+          "accepted": [
+            "doesn't work"
+          ],
+          "id": "course:en-a2-11:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Repita a frase em inglês.\nMy name is missing from the class list. Can you check it?",
+          "reference": "My name is missing from the class list. Can you check it?",
+          "speakText": "My name is missing from the class list. Can you check it?",
+          "accepted": [
+            "My name is missing from the class list. Can you check it?"
+          ],
+          "id": "course:en-a2-11:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-11:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Explicar um problema simples",
+        "summary": "Descrever um problema cotidiano e solicitar uma solução previsível.",
+        "notes": [
+          "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-11:en-a2-11:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-11:en-a2-11:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+            "examples": [
+              [
+                "This file is empty. Could you send it again?",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'doesn't work' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nThe lamp ____. Can I use the other one?",
+              "options": [
+                "doesn't work",
+                "missing",
+                "empty",
+                "wrong day"
+              ],
+              "answer": "doesn't work",
+              "feedback": "The lamp doesn't work. Can I use the other one?\nDoesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "59c84ca37cfb9f8a43b045fd22a060e6ff4cc0fd20697e64b4b6f9c5898000e5"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema do arquivo? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThis file is empty. Could you send it again?\nQual é o problema do arquivo?",
+          "reference": "empty",
+          "accepted": [
+            "empty"
+          ],
+          "options": [
+            "doesn't work",
+            "cold",
+            "empty",
+            "wrong day"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-11:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema da passagem? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é o problema da passagem?",
+          "reference": "This ticket is for the wrong day. Can I change it?",
+          "speakText": "This ticket is for the wrong day. Can I change it?",
+          "accepted": [
+            "wrong day"
+          ],
+          "options": [
+            "cold",
+            "wrong day",
+            "doesn't work",
+            "empty"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-11:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Complete a lacuna com a expressão 'doesn't work' do banco. Observe como ela funciona na frase. Banco: doesn't work · missing · empty · wrong day · cold\nThe lamp ____. Can I use the other one?",
+          "reference": "The lamp doesn't work. Can I use the other one?",
+          "accepted": [
+            "doesn't work"
+          ],
+          "id": "course:en-a2-11:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema com o nome na lista? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nMy name is missing from the class list. Can you check it?\nQual é o problema com o nome na lista?",
+          "reference": "missing",
+          "accepted": [
+            "missing"
+          ],
+          "id": "course:en-a2-11:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Repita a frase em inglês.\nThis file is empty. Could you send it again?",
+          "reference": "This file is empty. Could you send it again?",
+          "speakText": "This file is empty. Could you send it again?",
+          "accepted": [
+            "This file is empty. Could you send it again?"
+          ],
+          "id": "course:en-a2-11:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-11:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Explicar um problema simples",
+        "summary": "Descrever um problema cotidiano e solicitar uma solução previsível.",
+        "notes": [
+          "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-11:en-a2-11:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-11:en-a2-11:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+            "examples": [
+              [
+                "This ticket is for the wrong day. Can I change it?",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'missing' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nMy name is ____ from the class list. Can you check it?",
+              "options": [
+                "missing",
+                "doesn't work",
+                "empty",
+                "wrong day"
+              ],
+              "answer": "missing",
+              "feedback": "My name is missing from the class list. Can you check it?\nDoesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5d2443b2255c0d2a98b6412a1c6f47a00afb179283d4fa18534c9b4a806e136a"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema da passagem? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThis ticket is for the wrong day. Can I change it?\nQual é o problema da passagem?",
+          "reference": "wrong day",
+          "accepted": [
+            "wrong day"
+          ],
+          "options": [
+            "cold",
+            "wrong day",
+            "doesn't work",
+            "empty"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-11:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema da luminária? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Qual é o problema da luminária?",
+          "reference": "The lamp doesn't work. Can I use the other one?",
+          "speakText": "The lamp doesn't work. Can I use the other one?",
+          "accepted": [
+            "doesn't work"
+          ],
+          "options": [
+            "wrong day",
+            "doesn't work",
+            "empty",
+            "cold"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-11:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Complete a lacuna com a expressão 'missing' do banco. Observe como ela funciona na frase. Banco: doesn't work · missing · empty · wrong day · cold\nMy name is ____ from the class list. Can you check it?",
+          "reference": "My name is missing from the class list. Can you check it?",
+          "accepted": [
+            "missing"
+          ],
+          "id": "course:en-a2-11:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema do arquivo? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThis file is empty. Could you send it again?\nQual é o problema do arquivo?",
+          "reference": "empty",
+          "accepted": [
+            "empty"
+          ],
+          "id": "course:en-a2-11:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Repita a frase em inglês.\nThis ticket is for the wrong day. Can I change it?",
+          "reference": "This ticket is for the wrong day. Can I change it?",
+          "speakText": "This ticket is for the wrong day. Can I change it?",
+          "accepted": [
+            "This ticket is for the wrong day. Can I change it?"
+          ],
+          "id": "course:en-a2-11:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-11:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A2:en-a2-11:en-a2-11:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "25b7ad0514e099b49a40120d5ea3ecc683baf992ddadd864ec1a542e7cf1f70f"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema da bebida? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nMy drink is cold. Could I have a hot one, please?\nQual é o problema da bebida?",
+          "reference": "cold",
+          "accepted": [
+            "cold"
+          ],
+          "options": [
+            "doesn't work",
+            "cold",
+            "wrong day",
+            "empty"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-11:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema da bebida? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. Qual é o problema da bebida?",
+          "reference": "My drink is cold. Could I have a hot one, please?",
+          "speakText": "My drink is cold. Could I have a hot one, please?",
+          "accepted": [
+            "cold"
+          ],
+          "options": [
+            "doesn't work",
+            "cold",
+            "wrong day",
+            "empty"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-11:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Complete a lacuna com a expressão 'cold' do banco. Observe como ela funciona na frase. Banco: doesn't work · missing · empty · wrong day · cold\nMy drink is ____. Could I have a hot one, please?",
+          "reference": "My drink is cold. Could I have a hot one, please?",
+          "accepted": [
+            "cold"
+          ],
+          "id": "course:en-a2-11:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Qual é o problema da bebida? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nMy drink is cold. Could I have a hot one, please?\nQual é o problema da bebida?",
+          "reference": "cold",
+          "accepted": [
+            "cold"
+          ],
+          "id": "course:en-a2-11:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.\nObjetivo: Descrever um problema cotidiano e solicitar uma solução previsível.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Doesn't work identifica falha; is missing identifica falta. Diga qual é o problema antes de pedir ajuda. A solução pedida deve corresponder ao problema descrito.",
+          "prompt": "Repita a frase em inglês.\nMy drink is cold. Could I have a hot one, please?",
+          "reference": "My drink is cold. Could I have a hot one, please?",
+          "speakText": "My drink is cold. Could I have a hot one, please?",
+          "accepted": [
+            "My drink is cold. Could I have a hot one, please?"
+          ],
+          "id": "course:en-a2-11:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Explicar um problema simples",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

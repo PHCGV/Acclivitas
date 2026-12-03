@@ -1,0 +1,1023 @@
+{
+  "id": "it-a1-u07",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A1",
+  "title": "Comida, bar e restaurante",
+  "objective": "Pedir comida e bebida no bar e no restaurante, falar de quantidades e dizer do que gosta ou não gosta.",
+  "description": "Pedir comida e bebida no bar e no restaurante, falar de quantidades e dizer do que gosta ou não gosta.\nPara pedir: per me…, prendo…, vorrei… Partitivo: del pane, delle uova; com medidas usa-se di (un chilo di mele). Piacere concorda com a coisa: mi piace la pizza, mi piacciono i funghi. No cardápio: primo (massa, sopa), secondo (carne, peixe), dolce.\nAplicação aberta (reflexão, sem correção automática): Monte em italiano o pedido de uma refeição de que você gosta, com prato e bebida.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a1-u07"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a1-u07:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida, bar e restaurante",
+        "summary": "Pedir comida e bebida no bar e no restaurante, falar de quantidades e dizer do que gosta ou não gosta.",
+        "notes": [
+          "Per me introduz o próprio pedido de forma natural. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u07:it-a1-u07:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u07:it-a1-u07:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Per me introduz o próprio pedido de forma natural. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar.",
+            "examples": [
+              [
+                "Per me un cappuccino e un cornetto alla crema.",
+                "Balcão de um bar em Palermo, de manhã"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de um bar em Palermo, de manhã\nIl mio amico ____ un caffè macchiato.",
+              "options": [
+                "prende",
+                "prendo",
+                "prendono",
+                "prendi"
+              ],
+              "answer": "prende",
+              "feedback": "Il mio amico prende un caffè macchiato.\nIl mio amico é 3ª pessoa do singular: prende. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "83caee8452e0eb9d9a5f3722bf39bd09a15c8e52a5a11a818b75366467f482de"
+      },
+      "items": [
+        {
+          "id": "it-a1-u07-l1-01",
+          "kind": "CHOICE",
+          "context": "Balcão de um bar em Palermo, de manhã",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nBuongiorno! Per me un cappuccino e un cornetto alla crema. Il mio amico prende un caffè macchiato. Quanto le devo?\nO que o amigo pede?",
+          "reference": "Um café macchiato",
+          "accepted": [
+            "Um café macchiato"
+          ],
+          "options": [
+            "Um cornetto de creme",
+            "Um suco",
+            "Um café macchiato",
+            "Um cappuccino"
+          ],
+          "correctIndex": 2,
+          "explanation": "Il mio amico prende un caffè macchiato. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l1-02",
+          "kind": "LISTEN",
+          "context": "Balcão de um bar em Palermo, de manhã",
+          "locale": "it-IT",
+          "prompt": "Situação: Balcão de um bar em Palermo, de manhã. Ouça. O que a pessoa pede?",
+          "reference": "Un tè freddo e una spremuta d'arancia, per favore.",
+          "speakText": "Un tè freddo e una spremuta d'arancia, per favore.",
+          "accepted": [
+            "Chá gelado e suco de laranja"
+          ],
+          "options": [
+            "Chá quente e uma laranja",
+            "Chá gelado e suco de laranja",
+            "Água e chá gelado",
+            "Café e suco de laranja"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tè freddo é chá gelado; spremuta d'arancia, suco de laranja espremido. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l1-03",
+          "kind": "GAP",
+          "context": "Balcão de um bar em Palermo, de manhã",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: prendo · prende · prendono · prendi\nIl mio amico ____ un caffè macchiato.",
+          "reference": "Il mio amico prende un caffè macchiato.",
+          "accepted": [
+            "prende"
+          ],
+          "explanation": "Il mio amico é 3ª pessoa do singular: prende. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l1-04",
+          "kind": "TEXT",
+          "context": "Balcão de um bar em Palermo, de manhã",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBuongiorno! Per me un cappuccino e un cornetto alla crema. Il mio amico prende un caffè macchiato. Quanto le devo?\nCopie a pergunta usada para saber quanto pagar.",
+          "reference": "Quanto le devo?",
+          "accepted": [
+            "Quanto le devo?"
+          ],
+          "explanation": "Quanto le devo? pede o valor da conta com cortesia. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l1-05",
+          "kind": "SPEAK",
+          "context": "Balcão de um bar em Palermo, de manhã",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nPer me un cappuccino e un cornetto alla crema.",
+          "reference": "Per me un cappuccino e un cornetto alla crema.",
+          "speakText": "Per me un cappuccino e un cornetto alla crema.",
+          "accepted": [
+            "Per me un cappuccino e un cornetto alla crema."
+          ],
+          "explanation": "Per me introduz o próprio pedido de forma natural. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u07:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida, bar e restaurante",
+        "summary": "Pedir comida e bebida no bar e no restaurante, falar de quantidades e dizer do que gosta ou não gosta.",
+        "notes": [
+          "Da bere introduz a escolha da bebida. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u07:it-a1-u07:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u07:it-a1-u07:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Da bere introduz a escolha da bebida. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida.",
+            "examples": [
+              [
+                "Da bere, acqua frizzante, per favore.",
+                "Mesa de uma trattoria em Bolonha, no almoço"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mesa de uma trattoria em Bolonha, no almoço\nCome ____ prendo le tagliatelle al ragù, poi la carne.",
+              "options": [
+                "primo",
+                "contorno",
+                "dolce",
+                "secondo"
+              ],
+              "answer": "primo",
+              "feedback": "Come primo prendo le tagliatelle al ragù, poi la carne.\nMassa como tagliatelle é o primo; a carne vem depois, como secondo. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1f74d2d42e3a4eeecfad1289c7ff11aa6551e3f4d44544dc4e17b15173f6b05a"
+      },
+      "items": [
+        {
+          "id": "it-a1-u07-l2-01",
+          "kind": "CHOICE",
+          "context": "Mesa de uma trattoria em Bolonha, no almoço",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nCome primo prendo le tagliatelle al ragù, come secondo una cotoletta con insalata. Da bere, acqua frizzante. Il dolce no, grazie.\nO que a pessoa recusa?",
+          "reference": "A sobremesa",
+          "accepted": [
+            "A sobremesa"
+          ],
+          "options": [
+            "A salada",
+            "A sobremesa",
+            "O primeiro prato",
+            "A água com gás"
+          ],
+          "correctIndex": 1,
+          "explanation": "Il dolce no, grazie: recusa a sobremesa. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l2-02",
+          "kind": "LISTEN",
+          "context": "Mesa de uma trattoria em Bolonha, no almoço",
+          "locale": "it-IT",
+          "prompt": "Situação: Mesa de uma trattoria em Bolonha, no almoço. Ouça. O que a pessoa quer como segundo prato?",
+          "reference": "Come secondo vorrei il pesce alla griglia.",
+          "speakText": "Come secondo vorrei il pesce alla griglia.",
+          "accepted": [
+            "Peixe grelhado"
+          ],
+          "options": [
+            "Massa com peixe",
+            "Salada de peixe",
+            "Peixe grelhado",
+            "Carne grelhada"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pesce alla griglia é peixe grelhado. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l2-03",
+          "kind": "GAP",
+          "context": "Mesa de uma trattoria em Bolonha, no almoço",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: contorno · dolce · secondo · primo\nCome ____ prendo le tagliatelle al ragù, poi la carne.",
+          "reference": "Come primo prendo le tagliatelle al ragù, poi la carne.",
+          "accepted": [
+            "primo"
+          ],
+          "explanation": "Massa como tagliatelle é o primo; a carne vem depois, como secondo. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l2-04",
+          "kind": "TEXT",
+          "context": "Mesa de uma trattoria em Bolonha, no almoço",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nCome primo prendo le tagliatelle al ragù, come secondo una cotoletta con insalata. Da bere, acqua frizzante. Il dolce no, grazie.\nQue bebida a pessoa pede?",
+          "reference": "acqua frizzante",
+          "accepted": [
+            "acqua frizzante"
+          ],
+          "explanation": "Da bere, acqua frizzante: água com gás. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l2-05",
+          "kind": "SPEAK",
+          "context": "Mesa de uma trattoria em Bolonha, no almoço",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nDa bere, acqua frizzante, per favore.",
+          "reference": "Da bere, acqua frizzante, per favore.",
+          "speakText": "Da bere, acqua frizzante, per favore.",
+          "accepted": [
+            "Da bere, acqua frizzante, per favore.",
+            "Da bere acqua frizzante per favore."
+          ],
+          "explanation": "Da bere introduz a escolha da bebida. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u07:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida, bar e restaurante",
+        "summary": "Pedir comida e bebida no bar e no restaurante, falar de quantidades e dizer do que gosta ou não gosta.",
+        "notes": [
+          "Del e delle são partitivos: um pouco de, alguns. O partitivo (del pane, delle uova) indica quantidade indefinida; com medidas usa-se só di: un chilo di mele."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u07:it-a1-u07:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u07:it-a1-u07:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Del e delle são partitivos: um pouco de, alguns. O partitivo (del pane, delle uova) indica quantidade indefinida; com medidas usa-se só di: un chilo di mele.",
+            "examples": [
+              [
+                "Devo comprare del pane e delle uova.",
+                "Lista de compras de Gianni no supermercado em Brescia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Lista de compras de Gianni no supermercado em Brescia\nGianni compra un chilo ____ mele.",
+              "options": [
+                "di",
+                "con",
+                "delle",
+                "alle"
+              ],
+              "answer": "di",
+              "feedback": "Gianni compra un chilo di mele.\nDepois de uma medida como un chilo usa-se só di. O partitivo (del pane, delle uova) indica quantidade indefinida; com medidas usa-se só di: un chilo di mele."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "dce9ae39ccc5487010a9e9f10f7f5aa435a7c64815bbdbe12bb442c9471a8ee9"
+      },
+      "items": [
+        {
+          "id": "it-a1-u07-l3-01",
+          "kind": "CHOICE",
+          "context": "Lista de compras de Gianni no supermercado em Brescia",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nDevo comprare del pane, delle uova, un chilo di mele e mezzo litro di latte. Il formaggio c'è già.\nO que Gianni não precisa comprar?",
+          "reference": "Queijo",
+          "accepted": [
+            "Queijo"
+          ],
+          "options": [
+            "Pão",
+            "Queijo",
+            "Maçãs",
+            "Ovos"
+          ],
+          "correctIndex": 1,
+          "explanation": "Il formaggio c'è già: o queijo já está em casa. O partitivo (del pane, delle uova) indica quantidade indefinida; com medidas usa-se só di: un chilo di mele.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l3-02",
+          "kind": "LISTEN",
+          "context": "Lista de compras de Gianni no supermercado em Brescia",
+          "locale": "it-IT",
+          "prompt": "Situação: Lista de compras de Gianni no supermercado em Brescia. Ouça. Quanto presunto a pessoa pede?",
+          "reference": "Prendo due etti di prosciutto crudo.",
+          "speakText": "Prendo due etti di prosciutto crudo.",
+          "accepted": [
+            "200 gramas"
+          ],
+          "options": [
+            "200 gramas",
+            "2 quilos",
+            "20 gramas",
+            "2 fatias"
+          ],
+          "correctIndex": 0,
+          "explanation": "Un etto são 100 gramas; due etti, 200 gramas. O partitivo (del pane, delle uova) indica quantidade indefinida; com medidas usa-se só di: un chilo di mele.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l3-03",
+          "kind": "GAP",
+          "context": "Lista de compras de Gianni no supermercado em Brescia",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: con · di · delle · alle\nGianni compra un chilo ____ mele.",
+          "reference": "Gianni compra un chilo di mele.",
+          "accepted": [
+            "di"
+          ],
+          "explanation": "Depois de uma medida como un chilo usa-se só di. O partitivo (del pane, delle uova) indica quantidade indefinida; com medidas usa-se só di: un chilo di mele.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l3-04",
+          "kind": "TEXT",
+          "context": "Lista de compras de Gianni no supermercado em Brescia",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDevo comprare del pane, delle uova, un chilo di mele e mezzo litro di latte. Il formaggio c'è già.\nQuanto leite Gianni precisa comprar?",
+          "reference": "mezzo litro",
+          "accepted": [
+            "mezzo litro"
+          ],
+          "explanation": "Mezzo litro di latte: meio litro. O partitivo (del pane, delle uova) indica quantidade indefinida; com medidas usa-se só di: un chilo di mele.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l3-05",
+          "kind": "SPEAK",
+          "context": "Lista de compras de Gianni no supermercado em Brescia",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nDevo comprare del pane e delle uova.",
+          "reference": "Devo comprare del pane e delle uova.",
+          "speakText": "Devo comprare del pane e delle uova.",
+          "accepted": [
+            "Devo comprare del pane e delle uova."
+          ],
+          "explanation": "Del e delle são partitivos: um pouco de, alguns. O partitivo (del pane, delle uova) indica quantidade indefinida; com medidas usa-se só di: un chilo di mele.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u07:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Comida, bar e restaurante",
+        "summary": "Pedir comida e bebida no bar e no restaurante, falar de quantidades e dizer do que gosta ou não gosta.",
+        "notes": [
+          "Piace com singular e piacciono com plural. Piacere concorda com a coisa de que se gosta: mi piace la pizza (singular), mi piacciono i funghi (plural)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u07:it-a1-u07:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u07:it-a1-u07:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Piace com singular e piacciono com plural. Piacere concorda com a coisa de que se gosta: mi piace la pizza (singular), mi piacciono i funghi (plural).",
+            "examples": [
+              [
+                "Mi piace la pizza, ma non mi piacciono i funghi.",
+                "Jantar na casa de amigos em Nápoles"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Jantar na casa de amigos em Nápoles\nA Carla ____ le verdure.",
+              "options": [
+                "piacciono",
+                "piacete",
+                "piaccio",
+                "piace"
+              ],
+              "answer": "piacciono",
+              "feedback": "A Carla piacciono le verdure.\nVerdure é plural, então piacere vai para o plural. Piacere concorda com a coisa de que se gosta: mi piace la pizza (singular), mi piacciono i funghi (plural)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4c44bd936ebdf1829ac2203f7e6537316c65e409deab0a1997add9313abe5b81"
+      },
+      "items": [
+        {
+          "id": "it-a1-u07-l4-01",
+          "kind": "CHOICE",
+          "context": "Jantar na casa de amigos em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nMi piace molto la pizza, ma non mi piacciono i funghi. A Carla piacciono le verdure, a Marco no.\nDe que Marco não gosta?",
+          "reference": "Verduras",
+          "accepted": [
+            "Verduras"
+          ],
+          "options": [
+            "Verduras",
+            "Pizza",
+            "Cogumelos",
+            "De nada no jantar"
+          ],
+          "correctIndex": 0,
+          "explanation": "A Carla piacciono le verdure, a Marco no: Marco não gosta de verduras. Piacere concorda com a coisa de que se gosta: mi piace la pizza (singular), mi piacciono i funghi (plural).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l4-02",
+          "kind": "LISTEN",
+          "context": "Jantar na casa de amigos em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Situação: Jantar na casa de amigos em Nápoles. Ouça. O que a pessoa diz?",
+          "reference": "Non mi piace il pesce crudo.",
+          "speakText": "Non mi piace il pesce crudo.",
+          "accepted": [
+            "Não gosta de peixe cru"
+          ],
+          "options": [
+            "Não gosta de peixe cru",
+            "Prefere carne crua",
+            "Não gosta de peixe frito",
+            "Gosta de peixe cru"
+          ],
+          "correctIndex": 0,
+          "explanation": "Non mi piace: não gosto de; crudo é cru. Piacere concorda com a coisa de que se gosta: mi piace la pizza (singular), mi piacciono i funghi (plural).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l4-03",
+          "kind": "GAP",
+          "context": "Jantar na casa de amigos em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: piacete · piaccio · piace · piacciono\nA Carla ____ le verdure.",
+          "reference": "A Carla piacciono le verdure.",
+          "accepted": [
+            "piacciono"
+          ],
+          "explanation": "Verdure é plural, então piacere vai para o plural. Piacere concorda com a coisa de que se gosta: mi piace la pizza (singular), mi piacciono i funghi (plural).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l4-04",
+          "kind": "TEXT",
+          "context": "Jantar na casa de amigos em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nMi piace molto la pizza, ma non mi piacciono i funghi. A Carla piacciono le verdure, a Marco no.\nDe que a pessoa que fala não gosta?",
+          "reference": "i funghi",
+          "accepted": [
+            "i funghi"
+          ],
+          "explanation": "Non mi piacciono i funghi. Piacere concorda com a coisa de que se gosta: mi piace la pizza (singular), mi piacciono i funghi (plural).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-l4-05",
+          "kind": "SPEAK",
+          "context": "Jantar na casa de amigos em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nMi piace la pizza, ma non mi piacciono i funghi.",
+          "reference": "Mi piace la pizza, ma non mi piacciono i funghi.",
+          "speakText": "Mi piace la pizza, ma non mi piacciono i funghi.",
+          "accepted": [
+            "Mi piace la pizza, ma non mi piacciono i funghi.",
+            "Mi piace la pizza ma non mi piacciono i funghi."
+          ],
+          "explanation": "Piace com singular e piacciono com plural. Piacere concorda com a coisa de que se gosta: mi piace la pizza (singular), mi piacciono i funghi (plural).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u07:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A1:it-a1-u07:it-a1-u07:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u07:it-a1-u07:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Per me introduz o próprio pedido de forma natural. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar.",
+            "examples": [
+              [
+                "Per me un cappuccino e un cornetto alla crema.",
+                "Balcão de um bar em Palermo, de manhã"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de um bar em Palermo, de manhã\nIl mio amico ____ un caffè macchiato.",
+              "options": [
+                "prende",
+                "prendo",
+                "prendono",
+                "prendi"
+              ],
+              "answer": "prende",
+              "feedback": "Il mio amico prende un caffè macchiato.\nIl mio amico é 3ª pessoa do singular: prende. Prendere é usado para pedir comida ou bebida (prendo un caffè); Quanto le devo? é a forma educada de perguntar quanto pagar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A1:it-a1-u07:it-a1-u07:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Da bere introduz a escolha da bebida. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida.",
+            "examples": [
+              [
+                "Da bere, acqua frizzante, per favore.",
+                "Mesa de uma trattoria em Bolonha, no almoço"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mesa de uma trattoria em Bolonha, no almoço\nCome ____ prendo le tagliatelle al ragù, poi la carne.",
+              "options": [
+                "primo",
+                "contorno",
+                "dolce",
+                "secondo"
+              ],
+              "answer": "primo",
+              "feedback": "Come primo prendo le tagliatelle al ragù, poi la carne.\nMassa como tagliatelle é o primo; a carne vem depois, como secondo. No cardápio italiano, primo é o prato de massa ou sopa e secondo o de carne ou peixe; da bere introduz a bebida."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "072146fd938e61864bd4501d75aa177c4dc860dbf1bf6dd9c0afcbc515d60406"
+      },
+      "items": [
+        {
+          "id": "it-a1-u07-cp-01",
+          "kind": "CHOICE",
+          "context": "Pedido por telefone a uma pizzaria de Salerno",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nVorrei ordinare due pizze margherita e una capricciosa senza olive. Da bere, tre lattine di aranciata. Le passo a prendere io alle otto.\nComo a pessoa vai receber o pedido?",
+          "reference": "Vai buscar às oito",
+          "accepted": [
+            "Vai buscar às oito"
+          ],
+          "options": [
+            "Pede entrega às oito",
+            "Vai buscar às oito",
+            "Recebe às sete",
+            "Come na pizzaria"
+          ],
+          "correctIndex": 1,
+          "explanation": "Le passo a prendere io alle otto: ela mesma vai buscar. Vorrei é o condicional de cortesia para pedidos; passare a prendere significa ir buscar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-cp-02",
+          "kind": "LISTEN",
+          "context": "Pedido por telefone a uma pizzaria de Salerno",
+          "locale": "it-IT",
+          "prompt": "Situação: Pedido por telefone a uma pizzaria de Salerno. Ouça. Que mudança a pessoa pede?",
+          "reference": "Una pizza ai funghi, ma senza mozzarella.",
+          "speakText": "Una pizza ai funghi, ma senza mozzarella.",
+          "accepted": [
+            "Sem mozzarella"
+          ],
+          "options": [
+            "Com mais mozzarella",
+            "Sem cogumelos",
+            "Sem mozzarella",
+            "Com azeitonas"
+          ],
+          "correctIndex": 2,
+          "explanation": "Senza mozzarella retira o queijo. Vorrei é o condicional de cortesia para pedidos; passare a prendere significa ir buscar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-cp-03",
+          "kind": "GAP",
+          "context": "Pedido por telefone a uma pizzaria de Salerno",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: di · con · senza · per\nNon mi piacciono le olive: vorrei una capricciosa ____ olive.",
+          "reference": "Non mi piacciono le olive: vorrei una capricciosa senza olive.",
+          "accepted": [
+            "senza"
+          ],
+          "explanation": "Quem não gosta de azeitonas pede a pizza sem elas. Vorrei é o condicional de cortesia para pedidos; passare a prendere significa ir buscar.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-cp-04",
+          "kind": "TEXT",
+          "context": "Pedido por telefone a uma pizzaria de Salerno",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nVorrei ordinare due pizze margherita e una capricciosa senza olive. Da bere, tre lattine di aranciata. Le passo a prendere io alle otto.\nQuantas latas de laranjada a pessoa pede? Copie o número e a palavra lattine.",
+          "reference": "tre lattine",
+          "accepted": [
+            "tre lattine"
+          ],
+          "explanation": "Tre lattine di aranciata. Vorrei é o condicional de cortesia para pedidos; passare a prendere significa ir buscar.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u07-cp-05",
+          "kind": "SPEAK",
+          "context": "Pedido por telefone a uma pizzaria de Salerno",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nVorrei ordinare due pizze margherita.",
+          "reference": "Vorrei ordinare due pizze margherita.",
+          "speakText": "Vorrei ordinare due pizze margherita.",
+          "accepted": [
+            "Vorrei ordinare due pizze margherita."
+          ],
+          "explanation": "Vorrei + infinitivo é um pedido cortês. Vorrei é o condicional de cortesia para pedidos; passare a prendere significa ir buscar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Comida, bar e restaurante",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

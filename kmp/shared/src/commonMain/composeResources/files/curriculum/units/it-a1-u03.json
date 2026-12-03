@@ -1,0 +1,1023 @@
+{
+  "id": "it-a1-u03",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A1",
+  "title": "Família e pessoas próximas",
+  "objective": "Apresentar membros da família, dizer idades e descrever pessoas próximas com adjetivos simples e possessivos.",
+  "description": "Apresentar membros da família, dizer idades e descrever pessoas próximas com adjetivos simples e possessivos.\nCom parentes no singular o possessivo dispensa o artigo (mia madre, mio zio); no plural ele volta (i miei nonni). A idade usa avere: ha nove anni. Adjetivos concordam com o substantivo: capelli bianchi, nonna paziente.\nAplicação aberta (reflexão, sem correção automática): Pense em uma pessoa da sua família e anote, em italiano, nome, parentesco, idade e duas características.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a1-u03"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a1-u03:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Família e pessoas próximas",
+        "summary": "Apresentar membros da família, dizer idades e descrever pessoas próximas com adjetivos simples e possessivos.",
+        "notes": [
+          "No plural, o possessivo vem com artigo: i miei nonni. Com nomes de parentes no singular o possessivo não leva artigo (mia madre, mio padre); no plural leva (i miei nonni)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u03:it-a1-u03:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u03:it-a1-u03:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "No plural, o possessivo vem com artigo: i miei nonni. Com nomes de parentes no singular o possessivo não leva artigo (mia madre, mio padre); no plural leva (i miei nonni).",
+            "examples": [
+              [
+                "I miei nonni abitano in campagna.",
+                "Álbum de fotos na casa de Chiara, em Ancona"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Álbum de fotos na casa de Chiara, em Ancona\nQuesti sono ____ genitori, Anna e Franco.",
+              "options": [
+                "i miei",
+                "il mio",
+                "miei",
+                "mia"
+              ],
+              "answer": "i miei",
+              "feedback": "Questi sono i miei genitori, Anna e Franco.\nGenitori é masculino plural: o possessivo plural leva artigo, i miei. Com nomes de parentes no singular o possessivo não leva artigo (mia madre, mio padre); no plural leva (i miei nonni)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e9462b609817497b162cb1c79981854437b82de3175c7db6168ad6370badb445"
+      },
+      "items": [
+        {
+          "id": "it-a1-u03-l1-01",
+          "kind": "CHOICE",
+          "context": "Álbum de fotos na casa de Chiara, em Ancona",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nQuesta è mia madre, Anna, e questo è mio padre, Franco. I miei nonni abitano in campagna, vicino a Macerata.\nOnde moram os avós de Chiara?",
+          "reference": "No campo, perto de Macerata",
+          "accepted": [
+            "No campo, perto de Macerata"
+          ],
+          "options": [
+            "No centro de Ancona",
+            "Na casa de Chiara",
+            "No centro de Macerata",
+            "No campo, perto de Macerata"
+          ],
+          "correctIndex": 3,
+          "explanation": "O texto diz in campagna, vicino a Macerata: no campo, não dentro da cidade. Com nomes de parentes no singular o possessivo não leva artigo (mia madre, mio padre); no plural leva (i miei nonni).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l1-02",
+          "kind": "LISTEN",
+          "context": "Álbum de fotos na casa de Chiara, em Ancona",
+          "locale": "it-IT",
+          "prompt": "Situação: Álbum de fotos na casa de Chiara, em Ancona. Ouça. Quem é Pietro?",
+          "reference": "Questo è mio zio Pietro, il fratello di mia madre.",
+          "speakText": "Questo è mio zio Pietro, il fratello di mia madre.",
+          "accepted": [
+            "O tio, irmão da mãe"
+          ],
+          "options": [
+            "O avô materno",
+            "O primo da mãe",
+            "O irmão do pai",
+            "O tio, irmão da mãe"
+          ],
+          "correctIndex": 3,
+          "explanation": "Zio é tio, e il fratello di mia madre o identifica como irmão da mãe. Com nomes de parentes no singular o possessivo não leva artigo (mia madre, mio padre); no plural leva (i miei nonni).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l1-03",
+          "kind": "GAP",
+          "context": "Álbum de fotos na casa de Chiara, em Ancona",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: il mio · i miei · miei · mia\nQuesti sono ____ genitori, Anna e Franco.",
+          "reference": "Questi sono i miei genitori, Anna e Franco.",
+          "accepted": [
+            "i miei"
+          ],
+          "explanation": "Genitori é masculino plural: o possessivo plural leva artigo, i miei. Com nomes de parentes no singular o possessivo não leva artigo (mia madre, mio padre); no plural leva (i miei nonni).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l1-04",
+          "kind": "TEXT",
+          "context": "Álbum de fotos na casa de Chiara, em Ancona",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nQuesta è mia madre, Anna, e questo è mio padre, Franco. I miei nonni abitano in campagna, vicino a Macerata.\nQual é o nome do pai de Chiara?",
+          "reference": "Franco",
+          "accepted": [
+            "Franco"
+          ],
+          "explanation": "Mio padre, Franco: o nome vem depois de pai. Com nomes de parentes no singular o possessivo não leva artigo (mia madre, mio padre); no plural leva (i miei nonni).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l1-05",
+          "kind": "SPEAK",
+          "context": "Álbum de fotos na casa de Chiara, em Ancona",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nI miei nonni abitano in campagna.",
+          "reference": "I miei nonni abitano in campagna.",
+          "speakText": "I miei nonni abitano in campagna.",
+          "accepted": [
+            "I miei nonni abitano in campagna."
+          ],
+          "explanation": "No plural, o possessivo vem com artigo: i miei nonni. Com nomes de parentes no singular o possessivo não leva artigo (mia madre, mio padre); no plural leva (i miei nonni).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u03:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Família e pessoas próximas",
+        "summary": "Apresentar membros da família, dizer idades e descrever pessoas próximas com adjetivos simples e possessivos.",
+        "notes": [
+          "Più piccolo indica o irmão mais novo; solo reforça a pouca idade. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u03:it-a1-u03:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u03:it-a1-u03:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Più piccolo indica o irmão mais novo; solo reforça a pouca idade. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade.",
+            "examples": [
+              [
+                "Mio fratello più piccolo ha solo nove anni.",
+                "Mensagem de voz de Davide para um colega novo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem de voz de Davide para um colega novo\nMio fratello Luca ____ nove anni.",
+              "options": [
+                "ha",
+                "sta",
+                "è",
+                "hanno"
+              ],
+              "answer": "ha",
+              "feedback": "Mio fratello Luca ha nove anni.\nA idade se expressa com avere: Luca ha nove anni. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9a9d1230557c50735776199187212eb9c54bf851fe27c6c2cb0cf9aa317f5d68"
+      },
+      "items": [
+        {
+          "id": "it-a1-u03-l2-01",
+          "kind": "CHOICE",
+          "context": "Mensagem de voz de Davide para um colega novo",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nHo due sorelle e un fratello. Mia sorella Elisa ha ventitré anni e studia medicina; mio fratello Luca ha solo nove anni.\nQuantos irmãos e irmãs Davide tem ao todo?",
+          "reference": "Três",
+          "accepted": [
+            "Três"
+          ],
+          "options": [
+            "Três",
+            "Dois",
+            "Quatro",
+            "Um"
+          ],
+          "correctIndex": 0,
+          "explanation": "Due sorelle e un fratello somam três irmãos. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l2-02",
+          "kind": "LISTEN",
+          "context": "Mensagem de voz de Davide para um colega novo",
+          "locale": "it-IT",
+          "prompt": "Situação: Mensagem de voz de Davide para um colega novo. Ouça. Qual é a idade do primo?",
+          "reference": "Mio cugino ha diciassette anni.",
+          "speakText": "Mio cugino ha diciassette anni.",
+          "accepted": [
+            "17"
+          ],
+          "options": [
+            "27",
+            "70",
+            "17",
+            "16"
+          ],
+          "correctIndex": 2,
+          "explanation": "Diciassette é 17; settanta seria 70. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l2-03",
+          "kind": "GAP",
+          "context": "Mensagem de voz de Davide para um colega novo",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sta · ha · è · hanno\nMio fratello Luca ____ nove anni.",
+          "reference": "Mio fratello Luca ha nove anni.",
+          "accepted": [
+            "ha"
+          ],
+          "explanation": "A idade se expressa com avere: Luca ha nove anni. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l2-04",
+          "kind": "TEXT",
+          "context": "Mensagem de voz de Davide para um colega novo",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nHo due sorelle e un fratello. Mia sorella Elisa ha ventitré anni e studia medicina; mio fratello Luca ha solo nove anni.\nO que Elisa estuda?",
+          "reference": "medicina",
+          "accepted": [
+            "medicina"
+          ],
+          "explanation": "Studia medicina: a palavra vem depois do verbo. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l2-05",
+          "kind": "SPEAK",
+          "context": "Mensagem de voz de Davide para um colega novo",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nMio fratello più piccolo ha solo nove anni.",
+          "reference": "Mio fratello più piccolo ha solo nove anni.",
+          "speakText": "Mio fratello più piccolo ha solo nove anni.",
+          "accepted": [
+            "Mio fratello più piccolo ha solo nove anni."
+          ],
+          "explanation": "Più piccolo indica o irmão mais novo; solo reforça a pouca idade. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u03:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Família e pessoas próximas",
+        "summary": "Apresentar membros da família, dizer idades e descrever pessoas próximas com adjetivos simples e possessivos.",
+        "notes": [
+          "Adjetivos femininos em -a concordam com nonna. Avere i capelli + cor descreve o cabelo; o adjetivo concorda com o substantivo: capelli bianchi (masculino plural). Compiere anni é fazer aniversário."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u03:it-a1-u03:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u03:it-a1-u03:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Adjetivos femininos em -a concordam com nonna. Avere i capelli + cor descreve o cabelo; o adjetivo concorda com o substantivo: capelli bianchi (masculino plural). Compiere anni é fazer aniversário.",
+            "examples": [
+              [
+                "Mia nonna è simpatica e molto paziente.",
+                "Festa de aniversário da avó Rosa em Lecce"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Festa de aniversário da avó Rosa em Lecce\nLa nonna ha i capelli ____ e gli occhi azzurri.",
+              "options": [
+                "bianchi",
+                "bianche",
+                "bianca",
+                "bianco"
+              ],
+              "answer": "bianchi",
+              "feedback": "La nonna ha i capelli bianchi e gli occhi azzurri.\nCapelli é masculino plural; o adjetivo fica bianchi. Avere i capelli + cor descreve o cabelo; o adjetivo concorda com o substantivo: capelli bianchi (masculino plural). Compiere anni é fazer aniversário."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "afaea024a221259885be58abb2adefb9c920f3b9b9c7b9e0e09b10e042bd87f9"
+      },
+      "items": [
+        {
+          "id": "it-a1-u03-l3-01",
+          "kind": "CHOICE",
+          "context": "Festa de aniversário da avó Rosa em Lecce",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nMia nonna Rosa è alta e ha i capelli bianchi. È simpatica e molto paziente. Oggi compie ottantacinque anni.\nPor que há uma festa?",
+          "reference": "A avó faz 85 anos",
+          "accepted": [
+            "A avó faz 85 anos"
+          ],
+          "options": [
+            "A avó muda de casa",
+            "A avó se aposenta",
+            "A avó volta de viagem",
+            "A avó faz 85 anos"
+          ],
+          "correctIndex": 3,
+          "explanation": "Oggi compie ottantacinque anni: hoje ela faz 85 anos. Avere i capelli + cor descreve o cabelo; o adjetivo concorda com o substantivo: capelli bianchi (masculino plural). Compiere anni é fazer aniversário.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l3-02",
+          "kind": "LISTEN",
+          "context": "Festa de aniversário da avó Rosa em Lecce",
+          "locale": "it-IT",
+          "prompt": "Situação: Festa de aniversário da avó Rosa em Lecce. Ouça. Como é o avô?",
+          "reference": "Mio nonno è basso e porta gli occhiali.",
+          "speakText": "Mio nonno è basso e porta gli occhiali.",
+          "accepted": [
+            "Baixo e usa óculos"
+          ],
+          "options": [
+            "Alto e tem cabelos brancos",
+            "Baixo e tem barba",
+            "Alto e usa óculos",
+            "Baixo e usa óculos"
+          ],
+          "correctIndex": 3,
+          "explanation": "Basso é baixo e porta gli occhiali, usa óculos. Avere i capelli + cor descreve o cabelo; o adjetivo concorda com o substantivo: capelli bianchi (masculino plural). Compiere anni é fazer aniversário.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l3-03",
+          "kind": "GAP",
+          "context": "Festa de aniversário da avó Rosa em Lecce",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: bianche · bianchi · bianca · bianco\nLa nonna ha i capelli ____ e gli occhi azzurri.",
+          "reference": "La nonna ha i capelli bianchi e gli occhi azzurri.",
+          "accepted": [
+            "bianchi"
+          ],
+          "explanation": "Capelli é masculino plural; o adjetivo fica bianchi. Avere i capelli + cor descreve o cabelo; o adjetivo concorda com o substantivo: capelli bianchi (masculino plural). Compiere anni é fazer aniversário.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l3-04",
+          "kind": "TEXT",
+          "context": "Festa de aniversário da avó Rosa em Lecce",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nMia nonna Rosa è alta e ha i capelli bianchi. È simpatica e molto paziente. Oggi compie ottantacinque anni.\nCopie as duas qualidades de caráter da avó.",
+          "reference": "simpatica e molto paziente",
+          "accepted": [
+            "simpatica e molto paziente"
+          ],
+          "explanation": "Simpatica e paziente descrevem o caráter; alta descreve a aparência. Avere i capelli + cor descreve o cabelo; o adjetivo concorda com o substantivo: capelli bianchi (masculino plural). Compiere anni é fazer aniversário.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l3-05",
+          "kind": "SPEAK",
+          "context": "Festa de aniversário da avó Rosa em Lecce",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nMia nonna è simpatica e molto paziente.",
+          "reference": "Mia nonna è simpatica e molto paziente.",
+          "speakText": "Mia nonna è simpatica e molto paziente.",
+          "accepted": [
+            "Mia nonna è simpatica e molto paziente."
+          ],
+          "explanation": "Adjetivos femininos em -a concordam com nonna. Avere i capelli + cor descreve o cabelo; o adjetivo concorda com o substantivo: capelli bianchi (masculino plural). Compiere anni é fazer aniversário.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u03:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Família e pessoas próximas",
+        "summary": "Apresentar membros da família, dizer idades e descrever pessoas próximas com adjetivos simples e possessivos.",
+        "notes": [
+          "Però marca contraste: não tem irmãos, mas tem primos. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u03:it-a1-u03:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u03:it-a1-u03:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Però marca contraste: não tem irmãos, mas tem primos. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém.",
+            "examples": [
+              [
+                "Sono figlio unico, però ho sei cugini.",
+                "Conversa no recreio de uma escola em Údine"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no recreio de uma escola em Údine\nTommaso passa le vacanze ____ zii, in montagna.",
+              "options": [
+                "dagli",
+                "degli",
+                "agli",
+                "dai"
+              ],
+              "answer": "dagli",
+              "feedback": "Tommaso passa le vacanze dagli zii, in montagna.\nDa + gli = dagli indica a casa de alguém; zii começa com z, por isso o artigo é gli. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "fe9007e1c3b7cae15607fd006d7b4772cac9a16f0a12293f5749e7ba3f45cfd4"
+      },
+      "items": [
+        {
+          "id": "it-a1-u03-l4-01",
+          "kind": "CHOICE",
+          "context": "Conversa no recreio de uma escola em Údine",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nTommaso non ha fratelli: è figlio unico. Però ha sei cugini e passa le vacanze con loro dagli zii, in montagna.\nCom quem Tommaso passa as férias?",
+          "reference": "Com os primos, na casa dos tios",
+          "accepted": [
+            "Com os primos, na casa dos tios"
+          ],
+          "options": [
+            "Com os primos, na casa dos tios",
+            "Com os irmãos, na praia",
+            "Com os avós, na cidade",
+            "Sozinho, na montanha"
+          ],
+          "correctIndex": 0,
+          "explanation": "Passa le vacanze con loro (os primos) dagli zii: na casa dos tios. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l4-02",
+          "kind": "LISTEN",
+          "context": "Conversa no recreio de uma escola em Údine",
+          "locale": "it-IT",
+          "prompt": "Situação: Conversa no recreio de uma escola em Údine. Ouça. O que a pessoa diz sobre a família?",
+          "reference": "Sono figlia unica, ma ho tante amiche.",
+          "speakText": "Sono figlia unica, ma ho tante amiche.",
+          "accepted": [
+            "Que não tem irmãos"
+          ],
+          "options": [
+            "Que não tem irmãos",
+            "Que tem uma irmã",
+            "Que tem uma filha",
+            "Que é casada"
+          ],
+          "correctIndex": 0,
+          "explanation": "Figlia unica significa filha única, sem irmãos. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l4-03",
+          "kind": "GAP",
+          "context": "Conversa no recreio de uma escola em Údine",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: degli · agli · dagli · dai\nTommaso passa le vacanze ____ zii, in montagna.",
+          "reference": "Tommaso passa le vacanze dagli zii, in montagna.",
+          "accepted": [
+            "dagli"
+          ],
+          "explanation": "Da + gli = dagli indica a casa de alguém; zii começa com z, por isso o artigo é gli. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l4-04",
+          "kind": "TEXT",
+          "context": "Conversa no recreio de uma escola em Údine",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nTommaso non ha fratelli: è figlio unico. Però ha sei cugini e passa le vacanze con loro dagli zii, in montagna.\nQuantos primos Tommaso tem? Copie o número por extenso.",
+          "reference": "sei",
+          "accepted": [
+            "sei"
+          ],
+          "explanation": "Ha sei cugini: seis primos. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-l4-05",
+          "kind": "SPEAK",
+          "context": "Conversa no recreio de uma escola em Údine",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nSono figlio unico, però ho sei cugini.",
+          "reference": "Sono figlio unico, però ho sei cugini.",
+          "speakText": "Sono figlio unico, però ho sei cugini.",
+          "accepted": [
+            "Sono figlio unico, però ho sei cugini.",
+            "Sono figlio unico però ho sei cugini."
+          ],
+          "explanation": "Però marca contraste: não tem irmãos, mas tem primos. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u03:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A1:it-a1-u03:it-a1-u03:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u03:it-a1-u03:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Più piccolo indica o irmão mais novo; solo reforça a pouca idade. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade.",
+            "examples": [
+              [
+                "Mio fratello più piccolo ha solo nove anni.",
+                "Mensagem de voz de Davide para um colega novo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem de voz de Davide para um colega novo\nMio fratello Luca ____ nove anni.",
+              "options": [
+                "ha",
+                "sta",
+                "è",
+                "hanno"
+              ],
+              "answer": "ha",
+              "feedback": "Mio fratello Luca ha nove anni.\nA idade se expressa com avere: Luca ha nove anni. A idade em italiano usa avere: ha ventitré anni. Não se usa essere para dizer a idade."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A1:it-a1-u03:it-a1-u03:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Però marca contraste: não tem irmãos, mas tem primos. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém.",
+            "examples": [
+              [
+                "Sono figlio unico, però ho sei cugini.",
+                "Conversa no recreio de uma escola em Údine"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no recreio de uma escola em Údine\nTommaso passa le vacanze ____ zii, in montagna.",
+              "options": [
+                "dagli",
+                "degli",
+                "agli",
+                "dai"
+              ],
+              "answer": "dagli",
+              "feedback": "Tommaso passa le vacanze dagli zii, in montagna.\nDa + gli = dagli indica a casa de alguém; zii começa com z, por isso o artigo é gli. Figlio unico ou figlia unica indica quem não tem irmãos; da + artigo (dagli zii) indica a casa de alguém."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "755a7142158c185ddea8e54d666835776b21c3e378a92ff4f834f2731be1b895"
+      },
+      "items": [
+        {
+          "id": "it-a1-u03-cp-01",
+          "kind": "CHOICE",
+          "context": "Apresentação de famílias em uma aula noturna em Pádua",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nVi presento la mia famiglia. Mia moglie si chiama Irene e fa la farmacista. Abbiamo due figli: Matteo, che ha otto anni, e Sara, che ne ha cinque.\nQual frase está de acordo com o texto?",
+          "reference": "Sara é a filha mais nova",
+          "accepted": [
+            "Sara é a filha mais nova"
+          ],
+          "options": [
+            "Matteo tem cinco anos",
+            "Sara é a filha mais nova",
+            "O casal tem três filhos",
+            "Irene é médica"
+          ],
+          "correctIndex": 1,
+          "explanation": "Matteo tem oito anos e Sara cinco, então Sara é a mais nova. Ne retoma anni para não repetir a palavra: Sara ne ha cinque significa que ela tem cinco anos.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-cp-02",
+          "kind": "LISTEN",
+          "context": "Apresentação de famílias em uma aula noturna em Pádua",
+          "locale": "it-IT",
+          "prompt": "Situação: Apresentação de famílias em uma aula noturna em Pádua. Ouça. Quem vai para a educação infantil?",
+          "reference": "Mio marito lavora in banca e mia figlia va all'asilo.",
+          "speakText": "Mio marito lavora in banca e mia figlia va all'asilo.",
+          "accepted": [
+            "A filha"
+          ],
+          "options": [
+            "A esposa",
+            "A filha",
+            "O marido",
+            "O filho"
+          ],
+          "correctIndex": 1,
+          "explanation": "Va all'asilo refere-se a mia figlia; o marido trabalha em banco. Ne retoma anni para não repetir a palavra: Sara ne ha cinque significa que ela tem cinco anos.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-cp-03",
+          "kind": "GAP",
+          "context": "Apresentação de famílias em uma aula noturna em Pádua",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: mia · le mie · mio · la mia\nIrene è ____ moglie e fa la farmacista.",
+          "reference": "Irene è mia moglie e fa la farmacista.",
+          "accepted": [
+            "mia"
+          ],
+          "explanation": "Moglie é parente no singular, por isso o possessivo dispensa o artigo. Ne retoma anni para não repetir a palavra: Sara ne ha cinque significa que ela tem cinco anos.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-cp-04",
+          "kind": "TEXT",
+          "context": "Apresentação de famílias em uma aula noturna em Pádua",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nVi presento la mia famiglia. Mia moglie si chiama Irene e fa la farmacista. Abbiamo due figli: Matteo, che ha otto anni, e Sara, che ne ha cinque.\nQual é a profissão de Irene?",
+          "reference": "farmacista",
+          "accepted": [
+            "farmacista"
+          ],
+          "explanation": "Fa la farmacista indica a profissão. Ne retoma anni para não repetir a palavra: Sara ne ha cinque significa que ela tem cinco anos.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a1-u03-cp-05",
+          "kind": "SPEAK",
+          "context": "Apresentação de famílias em uma aula noturna em Pádua",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nAbbiamo due figli, un maschio e una femmina.",
+          "reference": "Abbiamo due figli, un maschio e una femmina.",
+          "speakText": "Abbiamo due figli, un maschio e una femmina.",
+          "accepted": [
+            "Abbiamo due figli, un maschio e una femmina.",
+            "Abbiamo due figli un maschio e una femmina."
+          ],
+          "explanation": "Abbiamo é a 1ª pessoa do plural de avere. Ne retoma anni para não repetir a palavra: Sara ne ha cinque significa que ela tem cinco anos.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Família e pessoas próximas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

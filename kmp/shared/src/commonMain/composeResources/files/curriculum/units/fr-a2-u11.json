@@ -1,0 +1,1025 @@
+{
+  "id": "fr-a2-u11",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Problemas com compras",
+  "objective": "Explicar defeitos, entender políticas de troca, reclamar por e-mail e negociar uma solução.",
+  "description": "Explicar defeitos, entender políticas de troca, reclamar por e-mail e negociar uma solução.\nIl y a un problème avec…, ne marche pas / ne fonctionne pas, ne … plus. Soluções: échanger, être remboursé(e), un avoir (crédito na loja). Contar com passé composé (j'ai commandé, j'ai reçu); ne … toujours pas = ainda não. Le ticket de caisse = cupom fiscal. Lojas e valores fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u11"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u11:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Problemas com compras",
+        "summary": "Explicar defeitos, entender políticas de troca, reclamar por e-mail e negociar uma solução.",
+        "notes": [
+          "Échanger = trocar; il ne marche pas = não funciona. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u11:fr-a2-u11:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u11:fr-a2-u11:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Échanger = trocar; il ne marche pas = não funciona. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer.",
+            "examples": [
+              [
+                "Je voudrais échanger cet article, il ne marche pas.",
+                "Troca numa loja de eletrônicos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Troca numa loja de eletrônicos\nLe téléphone ne ____ plus depuis hier.",
+              "options": [
+                "marche",
+                "marcher",
+                "marché",
+                "marches"
+              ],
+              "answer": "marche",
+              "feedback": "Le téléphone ne marche plus depuis hier.\nNe marche plus = não funciona mais; presente com sujeito il. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1af2a4a88a6fc2ecac8e18b4ef28ad8c17f7b90b9688685dcd569fb0c87cd924"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u11-l1-01",
+          "kind": "CHOICE",
+          "context": "Troca numa loja de eletrônicos",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJ'ai acheté ce casque samedi, mais le côté gauche ne marche pas. Je voudrais l'échanger, s'il vous plaît. Voici le ticket.\nQual é o problema do fone?",
+          "reference": "O lado esquerdo não funciona",
+          "accepted": [
+            "O lado esquerdo não funciona"
+          ],
+          "options": [
+            "O lado esquerdo não funciona",
+            "Está quebrado ao meio",
+            "Veio sem cabo",
+            "É do tamanho errado"
+          ],
+          "correctIndex": 0,
+          "explanation": "Le côté gauche ne marche pas = o lado esquerdo não funciona. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l1-02",
+          "kind": "LISTEN",
+          "context": "Troca numa loja de eletrônicos",
+          "locale": "fr-FR",
+          "prompt": "Situação: Troca numa loja de eletrônicos. Ouça. Qual é o problema?",
+          "reference": "La machine à laver fait un bruit bizarre.",
+          "speakText": "La machine à laver fait un bruit bizarre.",
+          "accepted": [
+            "A máquina faz um barulho estranho."
+          ],
+          "options": [
+            "A máquina não chegou.",
+            "A máquina faz um barulho estranho.",
+            "A máquina não liga.",
+            "A máquina vaza água."
+          ],
+          "correctIndex": 1,
+          "explanation": "Fait un bruit bizarre = faz um barulho estranho. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l1-03",
+          "kind": "GAP",
+          "context": "Troca numa loja de eletrônicos",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: marcher · marché · marche · marches\nLe téléphone ne ____ plus depuis hier.",
+          "reference": "Le téléphone ne marche plus depuis hier.",
+          "accepted": [
+            "marche"
+          ],
+          "explanation": "Ne marche plus = não funciona mais; presente com sujeito il. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l1-04",
+          "kind": "TEXT",
+          "context": "Troca numa loja de eletrônicos",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJ'ai acheté ce casque samedi, mais le côté gauche ne marche pas. Je voudrais l'échanger, s'il vous plaît. Voici le ticket.\nO que a pessoa quer fazer com o fone? Copie o verbo com o pronome.",
+          "reference": "l'échanger",
+          "accepted": [
+            "l'échanger"
+          ],
+          "explanation": "Je voudrais l'échanger = gostaria de trocá-lo. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l1-05",
+          "kind": "SPEAK",
+          "context": "Troca numa loja de eletrônicos",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais échanger cet article, il ne marche pas.",
+          "reference": "Je voudrais échanger cet article, il ne marche pas.",
+          "speakText": "Je voudrais échanger cet article, il ne marche pas.",
+          "accepted": [
+            "Je voudrais échanger cet article, il ne marche pas.",
+            "Je voudrais échanger cet article il ne marche pas."
+          ],
+          "explanation": "Échanger = trocar; il ne marche pas = não funciona. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u11:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Problemas com compras",
+        "summary": "Explicar defeitos, entender políticas de troca, reclamar por e-mail e negociar uma solução.",
+        "notes": [
+          "Être remboursé(e) = ser reembolsado; concorda com quem fala. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u11:fr-a2-u11:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u11:fr-a2-u11:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Être remboursé(e) = ser reembolsado; concorda com quem fala. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta).",
+            "examples": [
+              [
+                "Je voudrais être remboursé, s'il vous plaît.",
+                "Política de trocas no balcão"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Política de trocas no balcão\nSans le ticket ____ caisse, on ne peut pas vous rembourser.",
+              "options": [
+                "de",
+                "en",
+                "à",
+                "du"
+              ],
+              "answer": "de",
+              "feedback": "Sans le ticket de caisse, on ne peut pas vous rembourser.\nA expressão fixa é le ticket de caisse = cupom fiscal. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f42a7ce8f6bfa92b9a621d810a55d6a7bf0b650a494714f9d71884dafafc7657"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u11-l2-01",
+          "kind": "CHOICE",
+          "context": "Política de trocas no balcão",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nVous pouvez être remboursé dans un délai de trente jours, avec le ticket de caisse. Les articles en promotion ne sont ni repris ni échangés.\nO que acontece com produtos em promoção?",
+          "reference": "Não são trocados nem aceitos de volta",
+          "accepted": [
+            "Não são trocados nem aceitos de volta"
+          ],
+          "options": [
+            "Podem ser trocados",
+            "Não são trocados nem aceitos de volta",
+            "Têm 60 dias de prazo",
+            "São reembolsados em dobro"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ni repris ni échangés = nem aceitos de volta nem trocados. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l2-02",
+          "kind": "LISTEN",
+          "context": "Política de trocas no balcão",
+          "locale": "fr-FR",
+          "prompt": "Situação: Política de trocas no balcão. Ouça. O que a cliente pede?",
+          "reference": "Je voudrais être remboursée, l'article est arrivé cassé.",
+          "speakText": "Je voudrais être remboursée, l'article est arrivé cassé.",
+          "accepted": [
+            "Reembolso, porque chegou quebrado."
+          ],
+          "options": [
+            "Desconto.",
+            "Troca por outro modelo.",
+            "Reembolso, porque chegou quebrado.",
+            "Conserto."
+          ],
+          "correctIndex": 2,
+          "explanation": "Être remboursée = ser reembolsada; cassé = quebrado. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l2-03",
+          "kind": "GAP",
+          "context": "Política de trocas no balcão",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: en · à · du · de\nSans le ticket ____ caisse, on ne peut pas vous rembourser.",
+          "reference": "Sans le ticket de caisse, on ne peut pas vous rembourser.",
+          "accepted": [
+            "de"
+          ],
+          "explanation": "A expressão fixa é le ticket de caisse = cupom fiscal. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l2-04",
+          "kind": "TEXT",
+          "context": "Política de trocas no balcão",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nVous pouvez être remboursé dans un délai de trente jours, avec le ticket de caisse. Les articles en promotion ne sont ni repris ni échangés.\nQual é o prazo para reembolso? Copie em francês.",
+          "reference": "trente jours",
+          "accepted": [
+            "trente jours",
+            "dans un délai de trente jours"
+          ],
+          "explanation": "Dans un délai de trente jours = num prazo de trinta dias. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l2-05",
+          "kind": "SPEAK",
+          "context": "Política de trocas no balcão",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais être remboursé, s'il vous plaît.",
+          "reference": "Je voudrais être remboursé, s'il vous plaît.",
+          "speakText": "Je voudrais être remboursé, s'il vous plaît.",
+          "accepted": [
+            "Je voudrais être remboursé, s'il vous plaît.",
+            "Je voudrais être remboursé s'il vous plaît."
+          ],
+          "explanation": "Être remboursé(e) = ser reembolsado; concorda com quem fala. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u11:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Problemas com compras",
+        "summary": "Explicar defeitos, entender políticas de troca, reclamar por e-mail e negociar uma solução.",
+        "notes": [
+          "Ne … toujours pas = ainda não; arrivée concorda com commande. Contar o problema com passé composé (j'ai commandé, j'ai reçu) e ne … toujours pas para algo que ainda não ocorreu. Le bon = o certo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u11:fr-a2-u11:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u11:fr-a2-u11:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ne … toujours pas = ainda não; arrivée concorda com commande. Contar o problema com passé composé (j'ai commandé, j'ai reçu) e ne … toujours pas para algo que ainda não ocorreu. Le bon = o certo.",
+            "examples": [
+              [
+                "Ma commande n'est toujours pas arrivée.",
+                "E-mail para uma loja on-line"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: E-mail para uma loja on-line\nJ'ai reçu la commande, mais ce n'est pas le ____ modèle.",
+              "options": [
+                "bon",
+                "bien",
+                "bons",
+                "bonne"
+              ],
+              "answer": "bon",
+              "feedback": "J'ai reçu la commande, mais ce n'est pas le bon modèle.\nLe bon modèle = o modelo certo. Modèle é masculino singular: bonne e bons não concordam; bien é advérbio. Contar o problema com passé composé (j'ai commandé, j'ai reçu) e ne … toujours pas para algo que ainda não ocorreu. Le bon = o certo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "16c8d00b8ddb962d900b9a5428af9f53e37b0d2de90d0cb30e59fc042cd322d2"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u11-l3-01",
+          "kind": "CHOICE",
+          "context": "E-mail para uma loja on-line",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nMadame, Monsieur, j'ai commandé une lampe le 2 mai. J'ai reçu la commande hier, mais ce n'est pas le bon modèle. Que dois-je faire ?\nQual é o problema da entrega?",
+          "reference": "Chegou o modelo errado",
+          "accepted": [
+            "Chegou o modelo errado"
+          ],
+          "options": [
+            "Chegou o modelo errado",
+            "Chegou um mês atrasada",
+            "Chegou quebrada",
+            "Não chegou"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ce n'est pas le bon modèle = não é o modelo certo. Contar o problema com passé composé (j'ai commandé, j'ai reçu) e ne … toujours pas para algo que ainda não ocorreu. Le bon = o certo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l3-02",
+          "kind": "LISTEN",
+          "context": "E-mail para uma loja on-line",
+          "locale": "fr-FR",
+          "prompt": "Situação: E-mail para uma loja on-line. Ouça. Qual é a situação?",
+          "reference": "Mon colis n'est toujours pas arrivé.",
+          "speakText": "Mon colis n'est toujours pas arrivé.",
+          "accepted": [
+            "O pacote ainda não chegou."
+          ],
+          "options": [
+            "O pacote foi devolvido.",
+            "O pacote chegou aberto.",
+            "O pacote ainda não chegou.",
+            "O pacote chegou ontem."
+          ],
+          "correctIndex": 2,
+          "explanation": "N'est toujours pas arrivé = ainda não chegou. Contar o problema com passé composé (j'ai commandé, j'ai reçu) e ne … toujours pas para algo que ainda não ocorreu. Le bon = o certo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l3-03",
+          "kind": "GAP",
+          "context": "E-mail para uma loja on-line",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: bien · bon · bons · bonne\nJ'ai reçu la commande, mais ce n'est pas le ____ modèle.",
+          "reference": "J'ai reçu la commande, mais ce n'est pas le bon modèle.",
+          "accepted": [
+            "bon"
+          ],
+          "explanation": "Le bon modèle = o modelo certo. Modèle é masculino singular: bonne e bons não concordam; bien é advérbio. Contar o problema com passé composé (j'ai commandé, j'ai reçu) e ne … toujours pas para algo que ainda não ocorreu. Le bon = o certo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l3-04",
+          "kind": "TEXT",
+          "context": "E-mail para uma loja on-line",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nMadame, Monsieur, j'ai commandé une lampe le 2 mai. J'ai reçu la commande hier, mais ce n'est pas le bon modèle. Que dois-je faire ?\nQuando a pessoa fez o pedido? Copie em francês.",
+          "reference": "le 2 mai",
+          "accepted": [
+            "le 2 mai"
+          ],
+          "explanation": "J'ai commandé une lampe le 2 mai = pedi uma luminária em 2 de maio. Contar o problema com passé composé (j'ai commandé, j'ai reçu) e ne … toujours pas para algo que ainda não ocorreu. Le bon = o certo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l3-05",
+          "kind": "SPEAK",
+          "context": "E-mail para uma loja on-line",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nMa commande n'est toujours pas arrivée.",
+          "reference": "Ma commande n'est toujours pas arrivée.",
+          "speakText": "Ma commande n'est toujours pas arrivée.",
+          "accepted": [
+            "Ma commande n'est toujours pas arrivée."
+          ],
+          "explanation": "Ne … toujours pas = ainda não; arrivée concorda com commande. Contar o problema com passé composé (j'ai commandé, j'ai reçu) e ne … toujours pas para algo que ainda não ocorreu. Le bon = o certo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u11:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Problemas com compras",
+        "summary": "Explicar defeitos, entender políticas de troca, reclamar por e-mail e negociar uma solução.",
+        "notes": [
+          "Je préfère + escolha; similaire = parecido. Soluções: un avoir (crédito na loja), un remboursement, un échange. Plutôt que = em vez de; ne … plus = não … mais."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u11:fr-a2-u11:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u11:fr-a2-u11:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Je préfère + escolha; similaire = parecido. Soluções: un avoir (crédito na loja), un remboursement, un échange. Plutôt que = em vez de; ne … plus = não … mais.",
+            "examples": [
+              [
+                "Je préfère un modèle similaire, s'il vous plaît.",
+                "Atendimento por telefone da loja"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Atendimento por telefone da loja\nNous n'avons ____ ce modèle en stock.",
+              "options": [
+                "plus",
+                "rien",
+                "personne",
+                "aucun"
+              ],
+              "answer": "plus",
+              "feedback": "Nous n'avons plus ce modèle en stock.\nNe … plus = não … mais: o modelo esgotou. Rien, personne e aucun não se combinam com ce modèle aqui. Soluções: un avoir (crédito na loja), un remboursement, un échange. Plutôt que = em vez de; ne … plus = não … mais."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7423cb98fbca606323f85be42a9d23a7d470da83bc8a0145f5a424257cb0de9f"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u11-l4-01",
+          "kind": "CHOICE",
+          "context": "Atendimento por telefone da loja",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nNous n'avons plus ce modèle. Nous pouvons vous proposer un avoir de 45 euros ou un modèle similaire, un peu plus cher.\nQue opções a loja oferece?",
+          "reference": "Um crédito de 45 € ou um modelo parecido",
+          "accepted": [
+            "Um crédito de 45 € ou um modelo parecido"
+          ],
+          "options": [
+            "Reembolso em dinheiro",
+            "Um crédito de 45 € ou um modelo parecido",
+            "Entrega expressa",
+            "Conserto grátis"
+          ],
+          "correctIndex": 1,
+          "explanation": "Un avoir de 45 euros ou un modèle similaire. Soluções: un avoir (crédito na loja), un remboursement, un échange. Plutôt que = em vez de; ne … plus = não … mais.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l4-02",
+          "kind": "LISTEN",
+          "context": "Atendimento por telefone da loja",
+          "locale": "fr-FR",
+          "prompt": "Situação: Atendimento por telefone da loja. Ouça. O que o cliente prefere?",
+          "reference": "Je préfère être remboursé plutôt qu'avoir un avoir.",
+          "speakText": "Je préfère être remboursé plutôt qu'avoir un avoir.",
+          "accepted": [
+            "Reembolso em vez de crédito."
+          ],
+          "options": [
+            "Reembolso em vez de crédito.",
+            "Crédito em vez de reembolso.",
+            "Outro modelo.",
+            "Esperar o mesmo modelo."
+          ],
+          "correctIndex": 0,
+          "explanation": "Plutôt que = em vez de; un avoir = um crédito na loja. Soluções: un avoir (crédito na loja), un remboursement, un échange. Plutôt que = em vez de; ne … plus = não … mais.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l4-03",
+          "kind": "GAP",
+          "context": "Atendimento por telefone da loja",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: plus · rien · personne · aucun\nNous n'avons ____ ce modèle en stock.",
+          "reference": "Nous n'avons plus ce modèle en stock.",
+          "accepted": [
+            "plus"
+          ],
+          "explanation": "Ne … plus = não … mais: o modelo esgotou. Rien, personne e aucun não se combinam com ce modèle aqui. Soluções: un avoir (crédito na loja), un remboursement, un échange. Plutôt que = em vez de; ne … plus = não … mais.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l4-04",
+          "kind": "TEXT",
+          "context": "Atendimento por telefone da loja",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nNous n'avons plus ce modèle. Nous pouvons vous proposer un avoir de 45 euros ou un modèle similaire, un peu plus cher.\nQual é o valor do crédito? Copie em francês.",
+          "reference": "45 euros",
+          "accepted": [
+            "45 euros"
+          ],
+          "explanation": "Un avoir de 45 euros = um crédito de 45 euros (valor fictício). Soluções: un avoir (crédito na loja), un remboursement, un échange. Plutôt que = em vez de; ne … plus = não … mais.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-l4-05",
+          "kind": "SPEAK",
+          "context": "Atendimento por telefone da loja",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe préfère un modèle similaire, s'il vous plaît.",
+          "reference": "Je préfère un modèle similaire, s'il vous plaît.",
+          "speakText": "Je préfère un modèle similaire, s'il vous plaît.",
+          "accepted": [
+            "Je préfère un modèle similaire, s'il vous plaît.",
+            "Je préfère un modèle similaire s'il vous plaît."
+          ],
+          "explanation": "Je préfère + escolha; similaire = parecido. Soluções: un avoir (crédito na loja), un remboursement, un échange. Plutôt que = em vez de; ne … plus = não … mais.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u11:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u11:fr-a2-u11:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u11:fr-a2-u11:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Échanger = trocar; il ne marche pas = não funciona. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer.",
+            "examples": [
+              [
+                "Je voudrais échanger cet article, il ne marche pas.",
+                "Troca numa loja de eletrônicos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Troca numa loja de eletrônicos\nLe téléphone ne ____ plus depuis hier.",
+              "options": [
+                "marche",
+                "marcher",
+                "marché",
+                "marches"
+              ],
+              "answer": "marche",
+              "feedback": "Le téléphone ne marche plus depuis hier.\nNe marche plus = não funciona mais; presente com sujeito il. Explicar defeito: ne marche pas ou ne fonctionne pas, ne … plus (não mais). Pedir solução: échanger, être remboursé(e), réparer."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A2:fr-a2-u11:fr-a2-u11:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Être remboursé(e) = ser reembolsado; concorda com quem fala. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta).",
+            "examples": [
+              [
+                "Je voudrais être remboursé, s'il vous plaît.",
+                "Política de trocas no balcão"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Política de trocas no balcão\nSans le ticket ____ caisse, on ne peut pas vous rembourser.",
+              "options": [
+                "de",
+                "en",
+                "à",
+                "du"
+              ],
+              "answer": "de",
+              "feedback": "Sans le ticket de caisse, on ne peut pas vous rembourser.\nA expressão fixa é le ticket de caisse = cupom fiscal. Política de loja: dans un délai de (num prazo de), le ticket de caisse, ni … ni (nem … nem), repris (aceito de volta)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "28020d57797e2452239e312a9a1a60a8e1b1acdb65c661d8ecff77ae8144aa0d"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u11-cp-01",
+          "kind": "CHOICE",
+          "context": "Reclamação numa loja de esportes",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJ'ai acheté ces chaussures de course il y a une semaine, et la semelle s'est déjà décollée. Je les ai très peu portées. Je voudrais un remboursement.\nO que aconteceu com os tênis?",
+          "reference": "A sola descolou",
+          "accepted": [
+            "A sola descolou"
+          ],
+          "options": [
+            "Ficaram pequenos",
+            "Rasgaram em cima",
+            "Perderam a cor",
+            "A sola descolou"
+          ],
+          "correctIndex": 3,
+          "explanation": "La semelle s'est décollée = a sola descolou. Retomada: passé composé com avoir e com verbos pronominais, il y a + duração e pedido de solução (remboursement, échange).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-cp-02",
+          "kind": "LISTEN",
+          "context": "Reclamação numa loja de esportes",
+          "locale": "fr-FR",
+          "prompt": "Situação: Reclamação numa loja de esportes. Ouça. O que o vendedor oferece?",
+          "reference": "Vous avez le ticket ? Alors je peux vous les échanger.",
+          "speakText": "Vous avez le ticket ? Alors je peux vous les échanger.",
+          "accepted": [
+            "Trocar os tênis."
+          ],
+          "options": [
+            "Nada.",
+            "Consertar a sola.",
+            "Reembolsar em dinheiro.",
+            "Trocar os tênis."
+          ],
+          "correctIndex": 3,
+          "explanation": "Je peux vous les échanger = posso trocá-los para você; les = os tênis. Retomada: passé composé com avoir e com verbos pronominais, il y a + duração e pedido de solução (remboursement, échange).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-cp-03",
+          "kind": "GAP",
+          "context": "Reclamação numa loja de esportes",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: portées · porter · portés · porté\nCes chaussures sont presque neuves : je les ai très peu ____.",
+          "reference": "Ces chaussures sont presque neuves : je les ai très peu portées.",
+          "accepted": [
+            "portées"
+          ],
+          "explanation": "Com avoir, o particípio concorda com o objeto direto que vem antes: les (chaussures, feminino plural) → portées. Retomada: passé composé com avoir e com verbos pronominais, il y a + duração e pedido de solução (remboursement, échange).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-cp-04",
+          "kind": "TEXT",
+          "context": "Reclamação numa loja de esportes",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJ'ai acheté ces chaussures de course il y a une semaine, et la semelle s'est déjà décollée. Je les ai très peu portées. Je voudrais un remboursement.\nHá quanto tempo a pessoa comprou os tênis? Copie em francês.",
+          "reference": "il y a une semaine",
+          "accepted": [
+            "il y a une semaine"
+          ],
+          "explanation": "Il y a une semaine = há uma semana. Retomada: passé composé com avoir e com verbos pronominais, il y a + duração e pedido de solução (remboursement, échange).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u11-cp-05",
+          "kind": "SPEAK",
+          "context": "Reclamação numa loja de esportes",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nLa semelle s'est décollée après une semaine.",
+          "reference": "La semelle s'est décollée après une semaine.",
+          "speakText": "La semelle s'est décollée après une semaine.",
+          "accepted": [
+            "La semelle s'est décollée après une semaine."
+          ],
+          "explanation": "Verbo pronominal no passé composé usa être: s'est décollée. Retomada: passé composé com avoir e com verbos pronominais, il y a + duração e pedido de solução (remboursement, échange).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Problemas com compras",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

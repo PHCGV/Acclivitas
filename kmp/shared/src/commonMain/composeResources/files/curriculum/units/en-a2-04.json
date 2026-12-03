@@ -1,0 +1,946 @@
+{
+  "id": "en-a2-04",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A2",
+  "title": "Pedir ajuda e responder com cortesia",
+  "objective": "Fazer um pedido cotidiano e indicar uma necessidade específica.",
+  "description": "Fazer um pedido cotidiano e indicar uma necessidade específica.\nCould you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Obtaining goods and services'; páginas impressas 77–78; descritor-alvo: bloco inferior da faixa A2, imediatamente acima da faixa A1; primeiro descritor desse bloco, excluindo a subfaixa A2+; associação editorial: Fazer um pedido cotidiano e indicar uma necessidade específica."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: MODALITY / Could; QUESTIONS / Yes/no. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Escreva em inglês um pedido de ajuda em dois contextos de sua escolha. Em cada um, diga o que precisa e por quê.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "Could you explain this exercise, please? I don't understand the last question. Could you send me the timetable? I need to plan my journey.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-GB"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a2-04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir ajuda e responder com cortesia",
+        "summary": "Fazer um pedido cotidiano e indicar uma necessidade específica.",
+        "notes": [
+          "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-04:en-a2-04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-04:en-a2-04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+            "examples": [
+              [
+                "Could you help me carry this box upstairs, please? It is heavy.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'send' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nCould you ____ the file again, please? I can't open it.",
+              "options": [
+                "send",
+                "carry",
+                "explain",
+                "show"
+              ],
+              "answer": "send",
+              "feedback": "Could you send the file again, please? I can't open it.\nCould you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "597c1be122664ea5c5d232d0d9cad33c76e69327abc8b9c35bd03bc6624558ec"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Para qual ação a pessoa pede ajuda? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nCould you help me carry this box upstairs, please? It is heavy.\nPara qual ação a pessoa pede ajuda?",
+          "reference": "carry",
+          "accepted": [
+            "carry"
+          ],
+          "options": [
+            "today",
+            "carry",
+            "doing the same work twice",
+            "quiet time"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-04:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "O que o professor deve fazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. O que o professor deve fazer?",
+          "reference": "Could you explain this word, please? I don't understand it.",
+          "speakText": "Could you explain this word, please? I don't understand it.",
+          "accepted": [
+            "explain"
+          ],
+          "options": [
+            "bring",
+            "move",
+            "carry",
+            "explain"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-04:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Complete a lacuna com a expressão 'send' do banco. Observe como ela funciona na frase. Banco: carry · explain · send · show · move\nCould you ____ the file again, please? I can't open it.",
+          "reference": "Could you send the file again, please? I can't open it.",
+          "accepted": [
+            "send"
+          ],
+          "id": "course:en-a2-04:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "O que o viajante pede que alguém faça? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nCould you show me the way to the platform, please?\nO que o viajante pede que alguém faça?",
+          "reference": "show",
+          "accepted": [
+            "show"
+          ],
+          "id": "course:en-a2-04:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Repita a frase em inglês.\nCould you help me carry this box upstairs, please? It is heavy.",
+          "reference": "Could you help me carry this box upstairs, please? It is heavy.",
+          "speakText": "Could you help me carry this box upstairs, please? It is heavy.",
+          "accepted": [
+            "Could you help me carry this box upstairs, please? It is heavy."
+          ],
+          "id": "course:en-a2-04:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir ajuda e responder com cortesia",
+        "summary": "Fazer um pedido cotidiano e indicar uma necessidade específica.",
+        "notes": [
+          "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-04:en-a2-04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-04:en-a2-04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+            "examples": [
+              [
+                "Could you explain this word, please? I don't understand it.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'show' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nCould you ____ me the way to the platform, please?",
+              "options": [
+                "show",
+                "carry",
+                "explain",
+                "send"
+              ],
+              "answer": "show",
+              "feedback": "Could you show me the way to the platform, please?\nCould you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c430c276e187d7790dbf7593347364e1a8e66921628a024cf75972c8ef19fe64"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "O que o professor deve fazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nCould you explain this word, please? I don't understand it.\nO que o professor deve fazer?",
+          "reference": "explain",
+          "accepted": [
+            "explain"
+          ],
+          "options": [
+            "explain",
+            "bring",
+            "move",
+            "carry"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-04:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Qual ação é solicitada? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual ação é solicitada?",
+          "reference": "Could you send the file again, please? I can't open it.",
+          "speakText": "Could you send the file again, please? I can't open it.",
+          "accepted": [
+            "send"
+          ],
+          "options": [
+            "send",
+            "move",
+            "wash",
+            "the word limit"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-04:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Complete a lacuna com a expressão 'show' do banco. Observe como ela funciona na frase. Banco: carry · explain · send · show · move\nCould you ____ me the way to the platform, please?",
+          "reference": "Could you show me the way to the platform, please?",
+          "accepted": [
+            "show"
+          ],
+          "id": "course:en-a2-04:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Para qual ação a pessoa pede ajuda? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nCould you help me carry this box upstairs, please? It is heavy.\nPara qual ação a pessoa pede ajuda?",
+          "reference": "carry",
+          "accepted": [
+            "carry"
+          ],
+          "id": "course:en-a2-04:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Repita a frase em inglês.\nCould you explain this word, please? I don't understand it.",
+          "reference": "Could you explain this word, please? I don't understand it.",
+          "speakText": "Could you explain this word, please? I don't understand it.",
+          "accepted": [
+            "Could you explain this word, please? I don't understand it."
+          ],
+          "id": "course:en-a2-04:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir ajuda e responder com cortesia",
+        "summary": "Fazer um pedido cotidiano e indicar uma necessidade específica.",
+        "notes": [
+          "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-04:en-a2-04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-04:en-a2-04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+            "examples": [
+              [
+                "Could you send the file again, please? I can't open it.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'carry' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nCould you help me ____ this box upstairs, please? It is heavy.",
+              "options": [
+                "carry",
+                "explain",
+                "send",
+                "show"
+              ],
+              "answer": "carry",
+              "feedback": "Could you help me carry this box upstairs, please? It is heavy.\nCould you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0d33a594ec7a63dd62d1d781a54dfb1ea1007bbfa9f834a9aaa71aae433114e8"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Qual ação é solicitada? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nCould you send the file again, please? I can't open it.\nQual ação é solicitada?",
+          "reference": "send",
+          "accepted": [
+            "send"
+          ],
+          "options": [
+            "send",
+            "move",
+            "wash",
+            "the word limit"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-04:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "O que o viajante pede que alguém faça? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. O que o viajante pede que alguém faça?",
+          "reference": "Could you show me the way to the platform, please?",
+          "speakText": "Could you show me the way to the platform, please?",
+          "accepted": [
+            "show"
+          ],
+          "options": [
+            "ticket",
+            "water",
+            "notebook",
+            "show"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-04:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Complete a lacuna com a expressão 'carry' do banco. Observe como ela funciona na frase. Banco: carry · explain · send · show · move\nCould you help me ____ this box upstairs, please? It is heavy.",
+          "reference": "Could you help me carry this box upstairs, please? It is heavy.",
+          "accepted": [
+            "carry"
+          ],
+          "id": "course:en-a2-04:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "O que o professor deve fazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nCould you explain this word, please? I don't understand it.\nO que o professor deve fazer?",
+          "reference": "explain",
+          "accepted": [
+            "explain"
+          ],
+          "id": "course:en-a2-04:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Repita a frase em inglês.\nCould you send the file again, please? I can't open it.",
+          "reference": "Could you send the file again, please? I can't open it.",
+          "speakText": "Could you send the file again, please? I can't open it.",
+          "accepted": [
+            "Could you send the file again, please? I can't open it."
+          ],
+          "id": "course:en-a2-04:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir ajuda e responder com cortesia",
+        "summary": "Fazer um pedido cotidiano e indicar uma necessidade específica.",
+        "notes": [
+          "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-04:en-a2-04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-04:en-a2-04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+            "examples": [
+              [
+                "Could you show me the way to the platform, please?",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'explain' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nCould you ____ this word, please? I don't understand it.",
+              "options": [
+                "explain",
+                "carry",
+                "send",
+                "show"
+              ],
+              "answer": "explain",
+              "feedback": "Could you explain this word, please? I don't understand it.\nCould you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c3bca35a135e5851b44cc554f607cff07a6fafba4b1154e0e2295c92f4378472"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "O que o viajante pede que alguém faça? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nCould you show me the way to the platform, please?\nO que o viajante pede que alguém faça?",
+          "reference": "show",
+          "accepted": [
+            "show"
+          ],
+          "options": [
+            "show",
+            "ticket",
+            "water",
+            "notebook"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-04:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Para qual ação a pessoa pede ajuda? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Para qual ação a pessoa pede ajuda?",
+          "reference": "Could you help me carry this box upstairs, please? It is heavy.",
+          "speakText": "Could you help me carry this box upstairs, please? It is heavy.",
+          "accepted": [
+            "carry"
+          ],
+          "options": [
+            "carry",
+            "today",
+            "doing the same work twice",
+            "quiet time"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-04:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Complete a lacuna com a expressão 'explain' do banco. Observe como ela funciona na frase. Banco: carry · explain · send · show · move\nCould you ____ this word, please? I don't understand it.",
+          "reference": "Could you explain this word, please? I don't understand it.",
+          "accepted": [
+            "explain"
+          ],
+          "id": "course:en-a2-04:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Qual ação é solicitada? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nCould you send the file again, please? I can't open it.\nQual ação é solicitada?",
+          "reference": "send",
+          "accepted": [
+            "send"
+          ],
+          "id": "course:en-a2-04:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Repita a frase em inglês.\nCould you show me the way to the platform, please?",
+          "reference": "Could you show me the way to the platform, please?",
+          "speakText": "Could you show me the way to the platform, please?",
+          "accepted": [
+            "Could you show me the way to the platform, please?"
+          ],
+          "id": "course:en-a2-04:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A2:en-a2-04:en-a2-04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "d3a31d7948331dd2b226d27edd932ba166c03338303bcb15e9b71fa46606633b"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Qual ação a pessoa solicita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nCould you move your chair a little, please? I need more space.\nQual ação a pessoa solicita?",
+          "reference": "move",
+          "accepted": [
+            "move"
+          ],
+          "options": [
+            "bring",
+            "send",
+            "move",
+            "wash"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-04:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Qual ação a pessoa solicita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. Qual ação a pessoa solicita?",
+          "reference": "Could you move your chair a little, please? I need more space.",
+          "speakText": "Could you move your chair a little, please? I need more space.",
+          "accepted": [
+            "move"
+          ],
+          "options": [
+            "bring",
+            "send",
+            "wash",
+            "move"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-04:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Complete a lacuna com a expressão 'move' do banco. Observe como ela funciona na frase. Banco: carry · explain · send · show · move\nCould you ____ your chair a little, please? I need more space.",
+          "reference": "Could you move your chair a little, please? I need more space.",
+          "accepted": [
+            "move"
+          ],
+          "id": "course:en-a2-04:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Qual ação a pessoa solicita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nCould you move your chair a little, please? I need more space.\nQual ação a pessoa solicita?",
+          "reference": "move",
+          "accepted": [
+            "move"
+          ],
+          "id": "course:en-a2-04:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.\nObjetivo: Fazer um pedido cotidiano e indicar uma necessidade específica.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Could you...? é um pedido cortês. Help me with identifica em que é necessária ajuda. Nem todo pedido é sobre capacidade literal.",
+          "prompt": "Repita a frase em inglês.\nCould you move your chair a little, please? I need more space.",
+          "reference": "Could you move your chair a little, please? I need more space.",
+          "speakText": "Could you move your chair a little, please? I need more space.",
+          "accepted": [
+            "Could you move your chair a little, please? I need more space."
+          ],
+          "id": "course:en-a2-04:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Pedir ajuda e responder com cortesia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

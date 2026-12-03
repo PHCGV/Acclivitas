@@ -1,0 +1,1008 @@
+{
+  "id": "ja-a1-u07",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A1",
+  "title": "Compras, preços e tamanhos",
+  "objective": "Perguntar preços, apontar objetos com これ/それ/あれ, pedir tamanhos, pagar e propor um preço em uma feira.",
+  "description": "Perguntar preços, apontar objetos com これ/それ/あれ, pedir tamanhos, pagar e propor um preço em uma feira.\nNovos kanji: 円 (えん, iene), 百 (ひゃく, cem), 千 (せん, mil); os preços costumam aparecer em algarismos: 150円 ひゃくごじゅうえん, 800円 はっぴゃくえん, 1,280円 せんにひゃくはちじゅうえん. いくらですか pergunta o preço. これ (isto, perto de quem fala), それ (isso, perto de quem ouve), あれ (aquilo, longe dos dois); antes de um substantivo: この, その, あの. 〜はありますか pergunta se a loja tem algo; Lなら = se for L. ぜんぶで = no total. で marca o meio: カードで. 〜はどうですか propõe; 〜でいいです aceita. たかい = caro, やすい = barato.\nAplicação aberta (reflexão, sem correção automática): Anote em japonês, só para você, como perguntaria o preço de um objeto e pediria duas unidades.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a1-u07:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras, preços e tamanhos",
+        "summary": "Perguntar preços, apontar objetos com これ/それ/あれ, pedir tamanhos, pagar e propor um preço em uma feira.",
+        "notes": [
+          "じゃあ anuncia a decisão e みっつください pede três. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u07:ja-a1-u07:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u07:ja-a1-u07:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "じゃあ anuncia a decisão e みっつください pede três. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão.",
+            "examples": [
+              [
+                "じゃあ、みっつください。",
+                "Barraca de frutas em um mercado de Kyoto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Barraca de frutas em um mercado de Kyoto\nきゃく：すみません、このりんごは____ですか。みせのひと：ひとつ150円です。",
+              "options": [
+                "いくら",
+                "いくつ",
+                "どこ",
+                "だれ"
+              ],
+              "answer": "いくら",
+              "feedback": "きゃく：すみません、このりんごはいくらですか。みせのひと：ひとつ150円です。\nPara saber o preço usa-se いくら; いくつ pergunta quantidade ou idade. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a2e9a6ff0e88a3eeb4db4ca53727b8ab39835220bdd2c66c7c86201c1109b2e1"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u07-l1-01",
+          "kind": "CHOICE",
+          "context": "Barraca de frutas em um mercado de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nきゃく：このりんごはいくらですか。みせのひと：ひとつ150円です。きゃく：じゃあ、みっつください。\nQuanto o cliente vai pagar pelas maçãs?",
+          "reference": "450 ienes",
+          "accepted": [
+            "450 ienes"
+          ],
+          "options": [
+            "500 ienes",
+            "300 ienes",
+            "150 ienes",
+            "450 ienes"
+          ],
+          "correctIndex": 3,
+          "explanation": "Cada maçã custa 150円 e ele pede みっつ, três: 450 ienes. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l1-02",
+          "kind": "LISTEN",
+          "context": "Barraca de frutas em um mercado de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Situação: Barraca de frutas em um mercado de Kyoto. Ouça. Quanto custa o guarda-chuva?",
+          "reference": "このかさは800円です。",
+          "speakText": "このかさは800円です。",
+          "accepted": [
+            "800 ienes"
+          ],
+          "options": [
+            "80 ienes",
+            "800 ienes",
+            "180 ienes",
+            "8.000 ienes"
+          ],
+          "correctIndex": 1,
+          "explanation": "800円 se lê はっぴゃくえん; かさ = guarda-chuva. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l1-03",
+          "kind": "GAP",
+          "context": "Barraca de frutas em um mercado de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: いくつ · どこ · だれ · いくら\nきゃく：すみません、このりんごは____ですか。みせのひと：ひとつ150円です。",
+          "reference": "きゃく：すみません、このりんごはいくらですか。みせのひと：ひとつ150円です。",
+          "accepted": [
+            "いくら"
+          ],
+          "explanation": "Para saber o preço usa-se いくら; いくつ pergunta quantidade ou idade. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão.",
+          "helpPt": "A pergunta é sobre preço, não sobre quantidade.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l1-04",
+          "kind": "TEXT",
+          "context": "Barraca de frutas em um mercado de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nきゃく：このりんごはいくらですか。みせのひと：ひとつ150円です。きゃく：じゃあ、みっつください。\nCopie o preço de uma maçã.",
+          "reference": "150円",
+          "accepted": [
+            "150円"
+          ],
+          "explanation": "ひとつ150円です: o preço de cada uma é 150円. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l1-05",
+          "kind": "SPEAK",
+          "context": "Barraca de frutas em um mercado de Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nじゃあ、みっつください。",
+          "reference": "じゃあ、みっつください。",
+          "speakText": "じゃあ、みっつください。",
+          "accepted": [
+            "じゃあ、みっつください。"
+          ],
+          "explanation": "じゃあ anuncia a decisão e みっつください pede três. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u07:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras, preços e tamanhos",
+        "summary": "Perguntar preços, apontar objetos com これ/それ/あれ, pedir tamanhos, pagar e propor um preço em uma feira.",
+        "notes": [
+          "あの + objeto + をみせてください pede para ver algo distante. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u07:ja-a1-u07:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u07:ja-a1-u07:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "あの + objeto + をみせてください pede para ver algo distante. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul.",
+            "examples": [
+              [
+                "あのぼうしをみせてください。",
+                "Loja de lembranças em uma rua comercial de Tóquio"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Loja de lembranças em uma rua comercial de Tóquio\nいいえ、その____のあおいぼうしです。",
+              "options": [
+                "となり",
+                "ください",
+                "これ",
+                "いくら"
+              ],
+              "answer": "となり",
+              "feedback": "いいえ、そのとなりのあおいぼうしです。\nその + となり = ao lado desse: indica a posição do chapéu azul. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f1192340342ee0625166b50413a2610ff332beccaf0cddd23d9aa4840174e64e"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u07-l2-01",
+          "kind": "CHOICE",
+          "context": "Loja de lembranças em uma rua comercial de Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nきゃく：すみません、あのぼうしをみせてください。てんいん：これですか。きゃく：いいえ、そのとなりのあおいぼうしです。\nQue chapéu o cliente quer ver?",
+          "reference": "O azul, ao lado do que o vendedor mostra",
+          "accepted": [
+            "O azul, ao lado do que o vendedor mostra"
+          ],
+          "options": [
+            "Nenhum: ele quer uma bolsa",
+            "Um chapéu vermelho",
+            "O que o vendedor já segura",
+            "O azul, ao lado do que o vendedor mostra"
+          ],
+          "correctIndex": 3,
+          "explanation": "いいえ、そのとなりのあおいぼうし: o azul, ao lado. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l2-02",
+          "kind": "LISTEN",
+          "context": "Loja de lembranças em uma rua comercial de Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Situação: Loja de lembranças em uma rua comercial de Tóquio. Ouça. O que a pessoa pergunta?",
+          "reference": "それはいくらですか。",
+          "speakText": "それはいくらですか。",
+          "accepted": [
+            "O preço do objeto indicado"
+          ],
+          "options": [
+            "O preço do objeto indicado",
+            "O nome da loja",
+            "Onde fica algo distante",
+            "Quantas peças há"
+          ],
+          "correctIndex": 0,
+          "explanation": "いくらですか pergunta quanto custa. それ indica de qual objeto se fala. A fala isolada não informa a posição dele. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l2-03",
+          "kind": "GAP",
+          "context": "Loja de lembranças em uma rua comercial de Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ください · これ · となり · いくら\nいいえ、その____のあおいぼうしです。",
+          "reference": "いいえ、そのとなりのあおいぼうしです。",
+          "accepted": [
+            "となり"
+          ],
+          "explanation": "その + となり = ao lado desse: indica a posição do chapéu azul. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul.",
+          "helpPt": "Falta uma palavra de posição: ao lado.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l2-04",
+          "kind": "TEXT",
+          "context": "Loja de lembranças em uma rua comercial de Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nきゃく：すみません、あのぼうしをみせてください。てんいん：これですか。きゃく：いいえ、そのとなりのあおいぼうしです。\nCopie a cor e o objeto que o cliente quer.",
+          "reference": "あおいぼうし",
+          "accepted": [
+            "あおいぼうし"
+          ],
+          "explanation": "そのとなりのあおいぼうしです: o chapéu azul. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l2-05",
+          "kind": "SPEAK",
+          "context": "Loja de lembranças em uma rua comercial de Tóquio",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nあのぼうしをみせてください。",
+          "reference": "あのぼうしをみせてください。",
+          "speakText": "あのぼうしをみせてください。",
+          "accepted": [
+            "あのぼうしをみせてください。"
+          ],
+          "explanation": "あの + objeto + をみせてください pede para ver algo distante. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u07:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras, preços e tamanhos",
+        "summary": "Perguntar preços, apontar objetos com これ/それ/あれ, pedir tamanhos, pagar e propor um preço em uma feira.",
+        "notes": [
+          "Nome + なら + あります oferece o que existe no lugar do pedido. 〜はありますか pergunta se há algo na loja. Nome + なら oferece uma alternativa: Lならあります = se for L, temos."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u07:ja-a1-u07:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u07:ja-a1-u07:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Nome + なら + あります oferece o que existe no lugar do pedido. 〜はありますか pergunta se há algo na loja. Nome + なら oferece uma alternativa: Lならあります = se for L, temos.",
+            "examples": [
+              [
+                "Lならあります。",
+                "Loja de roupas em Nagoya"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Loja de roupas em Nagoya\nMはいまありません。L____あります。",
+              "options": [
+                "なら",
+                "を",
+                "へ",
+                "と"
+              ],
+              "answer": "なら",
+              "feedback": "Mはいまありません。Lならあります。\nなら apresenta uma alternativa: se for L, há. 〜はありますか pergunta se há algo na loja. Nome + なら oferece uma alternativa: Lならあります = se for L, temos."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8f2a7d9a68c5a197ca766eb0ba8dc2581a87657602376992c92afe250fdff7e7"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u07-l3-01",
+          "kind": "CHOICE",
+          "context": "Loja de roupas em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nきゃく：このシャツのMサイズはありますか。てんいん：すみません、Mはいまありません。Lならあります。\nO que a loja tem agora?",
+          "reference": "A camisa no tamanho L",
+          "accepted": [
+            "A camisa no tamanho L"
+          ],
+          "options": [
+            "A camisa no tamanho M",
+            "Nenhuma camisa",
+            "Só calças no tamanho M",
+            "A camisa no tamanho L"
+          ],
+          "correctIndex": 3,
+          "explanation": "Mはいまありません。Lならあります: o tamanho M não está disponível agora, e o tamanho L está. 〜はありますか pergunta se há algo na loja. Nome + なら oferece uma alternativa: Lならあります = se for L, temos.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l3-02",
+          "kind": "LISTEN",
+          "context": "Loja de roupas em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Situação: Loja de roupas em Nagoya. Ouça. O que a pessoa procura?",
+          "reference": "くろいくつはありますか。",
+          "speakText": "くろいくつはありますか。",
+          "accepted": [
+            "Sapatos pretos"
+          ],
+          "options": [
+            "Sapatos brancos",
+            "Meias pretas",
+            "Sapatos pretos",
+            "Uma bolsa preta"
+          ],
+          "correctIndex": 2,
+          "explanation": "くろい = preto; くつ = sapatos; ありますか pergunta se há. 〜はありますか pergunta se há algo na loja. Nome + なら oferece uma alternativa: Lならあります = se for L, temos.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l3-03",
+          "kind": "GAP",
+          "context": "Loja de roupas em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: なら · を · へ · と\nMはいまありません。L____あります。",
+          "reference": "Mはいまありません。Lならあります。",
+          "accepted": [
+            "なら"
+          ],
+          "explanation": "なら apresenta uma alternativa: se for L, há. 〜はありますか pergunta se há algo na loja. Nome + なら oferece uma alternativa: Lならあります = se for L, temos.",
+          "helpPt": "A vendedora oferece uma alternativa: se for L…",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l3-04",
+          "kind": "TEXT",
+          "context": "Loja de roupas em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nきゃく：このシャツのMサイズはありますか。てんいん：すみません、Mはいまありません。Lならあります。\nCopie a pergunta do cliente.",
+          "reference": "このシャツのMサイズはありますか",
+          "accepted": [
+            "このシャツのMサイズはありますか"
+          ],
+          "explanation": "A única fala do cliente é このシャツのMサイズはありますか. 〜はありますか pergunta se há algo na loja. Nome + なら oferece uma alternativa: Lならあります = se for L, temos.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l3-05",
+          "kind": "SPEAK",
+          "context": "Loja de roupas em Nagoya",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nLならあります。",
+          "reference": "Lならあります。",
+          "speakText": "Lならあります。",
+          "accepted": [
+            "Lならあります。"
+          ],
+          "explanation": "Nome + なら + あります oferece o que existe no lugar do pedido. 〜はありますか pergunta se há algo na loja. Nome + なら oferece uma alternativa: Lならあります = se for L, temos.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u07:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compras, preços e tamanhos",
+        "summary": "Perguntar preços, apontar objetos com これ/それ/あれ, pedir tamanhos, pagar e propor um preço em uma feira.",
+        "notes": [
+          "Meio + で + おねがいします diz como se quer pagar. ぜんぶで = no total. で marca o meio de pagamento: カードで. いいえ、だいじょうぶです recusa algo oferecido com educação."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u07:ja-a1-u07:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u07:ja-a1-u07:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Meio + で + おねがいします diz como se quer pagar. ぜんぶで = no total. で marca o meio de pagamento: カードで. いいえ、だいじょうぶです recusa algo oferecido com educação.",
+            "examples": [
+              [
+                "カードでおねがいします。",
+                "Caixa de uma loja de conveniência em Osaka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Caixa de uma loja de conveniência em Osaka\nげんきんじゃありません。カード____はらいます。",
+              "options": [
+                "で",
+                "に",
+                "が",
+                "を"
+              ],
+              "answer": "で",
+              "feedback": "げんきんじゃありません。カードではらいます。\nO cartão é o meio de pagamento, marcado com で. ぜんぶで = no total. で marca o meio de pagamento: カードで. いいえ、だいじょうぶです recusa algo oferecido com educação."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9deb63b4d5bc0e8122bf8d358184c9b32e5b38dad02d645f328d9a72deafe3c9"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u07-l4-01",
+          "kind": "CHOICE",
+          "context": "Caixa de uma loja de conveniência em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nてんいん：ぜんぶで1,280円です。ふくろはいりますか。きゃく：いいえ、だいじょうぶです。カードでおねがいします。\nComo o cliente vai pagar?",
+          "reference": "Com cartão",
+          "accepted": [
+            "Com cartão"
+          ],
+          "options": [
+            "Pelo celular",
+            "Ainda não decidiu",
+            "Com cartão",
+            "Em dinheiro"
+          ],
+          "correctIndex": 2,
+          "explanation": "カードでおねがいします: で marca o meio, o cartão. ぜんぶで = no total. で marca o meio de pagamento: カードで. いいえ、だいじょうぶです recusa algo oferecido com educação.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l4-02",
+          "kind": "LISTEN",
+          "context": "Caixa de uma loja de conveniência em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Situação: Caixa de uma loja de conveniência em Osaka. Ouça. Qual é o total?",
+          "reference": "ぜんぶで3,500円です。",
+          "speakText": "ぜんぶで3,500円です。",
+          "accepted": [
+            "3.500 ienes"
+          ],
+          "options": [
+            "3.500 ienes",
+            "35.000 ienes",
+            "5.300 ienes",
+            "350 ienes"
+          ],
+          "correctIndex": 0,
+          "explanation": "3,500円 se lê さんぜんごひゃくえん; ぜんぶで indica o total. ぜんぶで = no total. で marca o meio de pagamento: カードで. いいえ、だいじょうぶです recusa algo oferecido com educação.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l4-03",
+          "kind": "GAP",
+          "context": "Caixa de uma loja de conveniência em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: に · が · で · を\nげんきんじゃありません。カード____はらいます。",
+          "reference": "げんきんじゃありません。カードではらいます。",
+          "accepted": [
+            "で"
+          ],
+          "explanation": "O cartão é o meio de pagamento, marcado com で. ぜんぶで = no total. で marca o meio de pagamento: カードで. いいえ、だいじょうぶです recusa algo oferecido com educação.",
+          "helpPt": "Marque o meio usado para pagar.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l4-04",
+          "kind": "TEXT",
+          "context": "Caixa de uma loja de conveniência em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nてんいん：ぜんぶで1,280円です。ふくろはいりますか。きゃく：いいえ、だいじょうぶです。カードでおねがいします。\nCopie o total da compra.",
+          "reference": "1,280円",
+          "accepted": [
+            "1,280円",
+            "1280円"
+          ],
+          "explanation": "ぜんぶで1,280円です: o total vem depois de ぜんぶで. ぜんぶで = no total. で marca o meio de pagamento: カードで. いいえ、だいじょうぶです recusa algo oferecido com educação.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-l4-05",
+          "kind": "SPEAK",
+          "context": "Caixa de uma loja de conveniência em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nカードでおねがいします。",
+          "reference": "カードでおねがいします。",
+          "speakText": "カードでおねがいします。",
+          "accepted": [
+            "カードでおねがいします。"
+          ],
+          "explanation": "Meio + で + おねがいします diz como se quer pagar. ぜんぶで = no total. で marca o meio de pagamento: カードで. いいえ、だいじょうぶです recusa algo oferecido com educação.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u07:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A1:ja-a1-u07:ja-a1-u07:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u07:ja-a1-u07:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "じゃあ anuncia a decisão e みっつください pede três. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão.",
+            "examples": [
+              [
+                "じゃあ、みっつください。",
+                "Barraca de frutas em um mercado de Kyoto"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Barraca de frutas em um mercado de Kyoto\nきゃく：すみません、このりんごは____ですか。みせのひと：ひとつ150円です。",
+              "options": [
+                "いくら",
+                "いくつ",
+                "どこ",
+                "だれ"
+              ],
+              "answer": "いくら",
+              "feedback": "きゃく：すみません、このりんごはいくらですか。みせのひと：ひとつ150円です。\nPara saber o preço usa-se いくら; いくつ pergunta quantidade ou idade. いくらですか pergunta o preço. この + coisa indica algo perto de quem fala. じゃあ = então, introduz a decisão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A1:ja-a1-u07:ja-a1-u07:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "あの + objeto + をみせてください pede para ver algo distante. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul.",
+            "examples": [
+              [
+                "あのぼうしをみせてください。",
+                "Loja de lembranças em uma rua comercial de Tóquio"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Loja de lembranças em uma rua comercial de Tóquio\nいいえ、その____のあおいぼうしです。",
+              "options": [
+                "となり",
+                "ください",
+                "これ",
+                "いくら"
+              ],
+              "answer": "となり",
+              "feedback": "いいえ、そのとなりのあおいぼうしです。\nその + となり = ao lado desse: indica a posição do chapéu azul. Neste diálogo, あのぼうし aponta para o chapéu que o cliente quer ver; これ é o que o vendedor mostra. そのとなり significa ao lado desse objeto. みせてください = mostre, por favor; あおい = azul."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "06be099da1ad7e469f6205701c46f2ddeae44f34231fdc010708853a4edf6905"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u07-cp-01",
+          "kind": "CHOICE",
+          "context": "Feira de usados em um parque de Sendai",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nきゃく：このとけいはいくらですか。うりて：2,000円です。きゃく：うーん、ちょっとたかいですね。1,500円はどうですか。うりて：じゃあ、1,800円でいいですよ。\nQual preço o vendedor aceita no fim?",
+          "reference": "1.800 ienes",
+          "accepted": [
+            "1.800 ienes"
+          ],
+          "options": [
+            "1.500 ienes",
+            "Nenhum: ele não baixa",
+            "1.800 ienes",
+            "2.000 ienes"
+          ],
+          "correctIndex": 2,
+          "explanation": "じゃあ、1,800円でいいですよ: ele aceita 1.800, entre o preço inicial e a proposta. たかい = caro. 〜はどうですか propõe algo; 〜でいいです aceita uma condição; よ reforça a informação para quem ouve.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-cp-02",
+          "kind": "LISTEN",
+          "context": "Feira de usados em um parque de Sendai",
+          "locale": "ja-JP",
+          "prompt": "Situação: Feira de usados em um parque de Sendai. Ouça. O que a pessoa procura?",
+          "reference": "ちょっとたかいですね。もうすこしやすいのはありますか。",
+          "speakText": "ちょっとたかいですね。もうすこしやすいのはありますか。",
+          "accepted": [
+            "Algo um pouco mais barato"
+          ],
+          "options": [
+            "A mesma peça em outra cor",
+            "Algo mais caro e melhor",
+            "Algo maior",
+            "Algo um pouco mais barato"
+          ],
+          "correctIndex": 3,
+          "explanation": "たかい = caro; もうすこしやすいの = algo um pouco mais barato. たかい = caro. 〜はどうですか propõe algo; 〜でいいです aceita uma condição; よ reforça a informação para quem ouve.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-cp-03",
+          "kind": "GAP",
+          "context": "Feira de usados em um parque de Sendai",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: ください · たかい · たかく · いくら\n2,000円はちょっと____ですね。1,500円はどうですか。",
+          "reference": "2,000円はちょっとたかいですね。1,500円はどうですか。",
+          "accepted": [
+            "たかい"
+          ],
+          "explanation": "たかい significa caro e vem antes de ですね. たかく é uma forma de ligação, não a forma que completa esse predicado; いくら e ください também não o completam. たかい = caro. 〜はどうですか propõe algo; 〜でいいです aceita uma condição; よ reforça a informação para quem ouve.",
+          "helpPt": "Para descrever o preço antes de ですね, use o adjetivo na forma em い.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-cp-04",
+          "kind": "TEXT",
+          "context": "Feira de usados em um parque de Sendai",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nきゃく：このとけいはいくらですか。うりて：2,000円です。きゃく：うーん、ちょっとたかいですね。1,500円はどうですか。うりて：じゃあ、1,800円でいいですよ。\nCopie a proposta de preço do cliente.",
+          "reference": "1,500円はどうですか",
+          "accepted": [
+            "1,500円はどうですか",
+            "1500円はどうですか"
+          ],
+          "explanation": "1,500円はどうですか é a contraproposta do cliente. たかい = caro. 〜はどうですか propõe algo; 〜でいいです aceita uma condição; よ reforça a informação para quem ouve.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u07-cp-05",
+          "kind": "SPEAK",
+          "context": "Feira de usados em um parque de Sendai",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n1,500円はどうですか。",
+          "reference": "1,500円はどうですか。",
+          "speakText": "1,500円はどうですか。",
+          "accepted": [
+            "1,500円はどうですか。",
+            "1500円はどうですか。"
+          ],
+          "explanation": "Preço + はどうですか propõe um valor sem ser brusco. たかい = caro. 〜はどうですか propõe algo; 〜でいいです aceita uma condição; よ reforça a informação para quem ouve.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Compras, preços e tamanhos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

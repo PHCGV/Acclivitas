@@ -5,7 +5,7 @@ const vm = require('node:vm');
 
 const root = path.resolve(__dirname, '..');
 const design = path.join(root, 'design/acclivitas');
-const assets = path.join(root, 'android/app/src/main/assets/course');
+const assets = path.join(root, 'legacy/android/app/src/main/assets/course');
 const names = { fr: 'french', it: 'italian', de: 'german' };
 const firstUnits = { fr: 'fr-a1-p01', it: 'it-a1-p01', de: 'de-a1-u01' };
 const levelCounts = { A1: 12, A2: 12, B1: 24, B2: 24 };

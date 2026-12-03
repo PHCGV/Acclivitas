@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "sourceManifest": "design/acclivitas/motion/mobile-first-v2/MANIFESTO.json",
+  "licenseFile": "LICENSE.txt",
+  "assets": [
+    {
+      "file": "reward-clock.json",
+      "type": "lottie",
+      "sha256": "b02b377051d425ef564dfbccdb9c4d2550d7da85f5f8b8b5835fa9db037d3c38",
+      "bytes": 3187,
+      "durationMs": 1000,
+      "canvas": [
+        96,
+        96
+      ],
+      "loop": false
+    },
+    {
+      "file": "card-turn.json",
+      "type": "lottie",
+      "sha256": "6258cd92c012cb528dcdc94380accc597f451fd8a58aea4ca588dec97ac9d083",
+      "bytes": 3200,
+      "durationMs": 500,
+      "canvas": [
+        340,
+        260
+      ],
+      "loop": false
+    }
+  ],
+  "fallback": "Native Compose ClockGlyph and card surface/text",
+  "requiresForegroundVisibleAndNonReducedMotion": true
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "selection": "Uma entrega KMP e o último release Android nativo disponível localmente antes da refatoração.",
+  "apks": [
+    {
+      "file": "acclivitas-kmp-0.0.4-ui.apk",
+      "implementation": "KMP",
+      "package": "br.com.acclivitas.prototype",
+      "versionName": "0.0.4-ui",
+      "versionCode": 5,
+      "bytes": 83630441,
+      "sha256": "4c95dece3b21e1ad8ba4f8a89d0a913c3031396cd96027156440020c0e3b8d57"
+    },
+    {
+      "file": "acclivitas-nativo-0.0.01-code10-release.apk",
+      "implementation": "Android nativo anterior ao KMP",
+      "package": "br.com.pausa",
+      "versionName": "0.0.01",
+      "versionCode": 10,
+      "bytes": 184474441,
+      "sha256": "e8acbae15279e57cf7902332f355551cdbfa77956f3d3b75db799d162d38b378"
+    }
+  ]
+}

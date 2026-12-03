@@ -1,0 +1,946 @@
+{
+  "id": "en-a1-04",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A1",
+  "title": "Descrever minha rotina",
+  "objective": "Informar ações e horários habituais com vocabulário frequente.",
+  "description": "Informar ações e horários habituais com vocabulário frequente.\nO presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.2.1.1; quadro 'Sustained monologue: describing experience'; páginas impressas 62–63; descritor-alvo: faixa A1; primeiro descritor do bloco A1; associação editorial: Informar ações e horários habituais com vocabulário frequente."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: PRESENT / Present simple; PREPOSITIONS. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Descreva três momentos de sua rotina em inglês. Inclua uma ação, um horário e um dia.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "I get up at seven. I study English on Monday. I meet my friends on Saturday.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-GB"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a1-04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever minha rotina",
+        "summary": "Informar ações e horários habituais com vocabulário frequente.",
+        "notes": [
+          "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-04:en-a1-04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-04:en-a1-04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+            "examples": [
+              [
+                "I have breakfast at seven.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'nine' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nI start work at ____.",
+              "options": [
+                "nine",
+                "seven",
+                "Tuesday",
+                "six"
+              ],
+              "answer": "nine",
+              "feedback": "I start work at nine.\nO presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8451c9679e5a64658a3a858026097c13080590fe45b3f63c2d216f8ccea04947"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "A que horas a pessoa toma café? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nI have breakfast at seven.\nA que horas a pessoa toma café?",
+          "reference": "seven",
+          "accepted": [
+            "seven"
+          ],
+          "options": [
+            "noon",
+            "nine",
+            "seven",
+            "six"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-04:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Em que dia eles estudam? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Em que dia eles estudam?",
+          "reference": "We study on Tuesday.",
+          "speakText": "We study on Tuesday.",
+          "accepted": [
+            "Tuesday"
+          ],
+          "options": [
+            "Wednesday",
+            "Saturday",
+            "Sunday",
+            "Tuesday"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a1-04:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Complete a lacuna com a expressão 'nine' do banco. Observe como ela funciona na frase. Banco: seven · Tuesday · nine · six · Saturday\nI start work at ____.",
+          "reference": "I start work at nine.",
+          "accepted": [
+            "nine"
+          ],
+          "id": "course:en-a1-04:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "A que horas sai o ônibus? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe bus leaves at six.\nA que horas sai o ônibus?",
+          "reference": "six",
+          "accepted": [
+            "six"
+          ],
+          "id": "course:en-a1-04:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Repita a frase em inglês.\nI have breakfast at seven.",
+          "reference": "I have breakfast at seven.",
+          "speakText": "I have breakfast at seven.",
+          "accepted": [
+            "I have breakfast at seven."
+          ],
+          "id": "course:en-a1-04:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever minha rotina",
+        "summary": "Informar ações e horários habituais com vocabulário frequente.",
+        "notes": [
+          "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-04:en-a1-04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-04:en-a1-04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+            "examples": [
+              [
+                "We study on Tuesday.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'six' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nThe bus leaves at ____.",
+              "options": [
+                "six",
+                "seven",
+                "Tuesday",
+                "nine"
+              ],
+              "answer": "six",
+              "feedback": "The bus leaves at six.\nO presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7eb859361e355d66f3006e85720288c27f20aa0a1c20ed98e3f539b4365d4dcd"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Em que dia eles estudam? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe study on Tuesday.\nEm que dia eles estudam?",
+          "reference": "Tuesday",
+          "accepted": [
+            "Tuesday"
+          ],
+          "options": [
+            "Wednesday",
+            "Tuesday",
+            "Saturday",
+            "Sunday"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-04:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "A que horas começa o trabalho? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. A que horas começa o trabalho?",
+          "reference": "I start work at nine.",
+          "speakText": "I start work at nine.",
+          "accepted": [
+            "nine"
+          ],
+          "options": [
+            "half past two",
+            "nine",
+            "ten",
+            "eleven"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-04:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Complete a lacuna com a expressão 'six' do banco. Observe como ela funciona na frase. Banco: seven · Tuesday · nine · six · Saturday\nThe bus leaves at ____.",
+          "reference": "The bus leaves at six.",
+          "accepted": [
+            "six"
+          ],
+          "id": "course:en-a1-04:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "A que horas a pessoa toma café? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nI have breakfast at seven.\nA que horas a pessoa toma café?",
+          "reference": "seven",
+          "accepted": [
+            "seven"
+          ],
+          "id": "course:en-a1-04:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Repita a frase em inglês.\nWe study on Tuesday.",
+          "reference": "We study on Tuesday.",
+          "speakText": "We study on Tuesday.",
+          "accepted": [
+            "We study on Tuesday."
+          ],
+          "id": "course:en-a1-04:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever minha rotina",
+        "summary": "Informar ações e horários habituais com vocabulário frequente.",
+        "notes": [
+          "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-04:en-a1-04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-04:en-a1-04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+            "examples": [
+              [
+                "I start work at nine.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'seven' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nI have breakfast at ____.",
+              "options": [
+                "seven",
+                "Tuesday",
+                "nine",
+                "six"
+              ],
+              "answer": "seven",
+              "feedback": "I have breakfast at seven.\nO presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5bc505ca1103b5923bd5db28778c8a90d9d2b4d40479c7c4840927302e0653a2"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "A que horas começa o trabalho? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nI start work at nine.\nA que horas começa o trabalho?",
+          "reference": "nine",
+          "accepted": [
+            "nine"
+          ],
+          "options": [
+            "nine",
+            "half past two",
+            "ten",
+            "eleven"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-04:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "A que horas sai o ônibus? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. A que horas sai o ônibus?",
+          "reference": "The bus leaves at six.",
+          "speakText": "The bus leaves at six.",
+          "accepted": [
+            "six"
+          ],
+          "options": [
+            "eight",
+            "six",
+            "seven",
+            "noon"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-04:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Complete a lacuna com a expressão 'seven' do banco. Observe como ela funciona na frase. Banco: seven · Tuesday · nine · six · Saturday\nI have breakfast at ____.",
+          "reference": "I have breakfast at seven.",
+          "accepted": [
+            "seven"
+          ],
+          "id": "course:en-a1-04:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Em que dia eles estudam? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe study on Tuesday.\nEm que dia eles estudam?",
+          "reference": "Tuesday",
+          "accepted": [
+            "Tuesday"
+          ],
+          "id": "course:en-a1-04:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Repita a frase em inglês.\nI start work at nine.",
+          "reference": "I start work at nine.",
+          "speakText": "I start work at nine.",
+          "accepted": [
+            "I start work at nine."
+          ],
+          "id": "course:en-a1-04:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Descrever minha rotina",
+        "summary": "Informar ações e horários habituais com vocabulário frequente.",
+        "notes": [
+          "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-04:en-a1-04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-04:en-a1-04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+            "examples": [
+              [
+                "The bus leaves at six.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'Tuesday' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nWe study on ____.",
+              "options": [
+                "Tuesday",
+                "seven",
+                "nine",
+                "six"
+              ],
+              "answer": "Tuesday",
+              "feedback": "We study on Tuesday.\nO presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "679d5c527f80a3dc20d1463128a99556eda0056a847e7488457c2fe3b8ebe102"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "A que horas sai o ônibus? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe bus leaves at six.\nA que horas sai o ônibus?",
+          "reference": "six",
+          "accepted": [
+            "six"
+          ],
+          "options": [
+            "eight",
+            "six",
+            "seven",
+            "noon"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-04:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "A que horas a pessoa toma café? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. A que horas a pessoa toma café?",
+          "reference": "I have breakfast at seven.",
+          "speakText": "I have breakfast at seven.",
+          "accepted": [
+            "seven"
+          ],
+          "options": [
+            "noon",
+            "seven",
+            "nine",
+            "six"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-04:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Complete a lacuna com a expressão 'Tuesday' do banco. Observe como ela funciona na frase. Banco: seven · Tuesday · nine · six · Saturday\nWe study on ____.",
+          "reference": "We study on Tuesday.",
+          "accepted": [
+            "Tuesday"
+          ],
+          "id": "course:en-a1-04:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "A que horas começa o trabalho? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nI start work at nine.\nA que horas começa o trabalho?",
+          "reference": "nine",
+          "accepted": [
+            "nine"
+          ],
+          "id": "course:en-a1-04:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Repita a frase em inglês.\nThe bus leaves at six.",
+          "reference": "The bus leaves at six.",
+          "speakText": "The bus leaves at six.",
+          "accepted": [
+            "The bus leaves at six."
+          ],
+          "id": "course:en-a1-04:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A1:en-a1-04:en-a1-04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "692f0a3d322c20c8ae5e65f0281dc7c9420decdb042957f55add93d4653934e7"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Em que dia eles se encontram? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe meet on Saturday.\nEm que dia eles se encontram?",
+          "reference": "Saturday",
+          "accepted": [
+            "Saturday"
+          ],
+          "options": [
+            "Tuesday",
+            "Thursday",
+            "Saturday",
+            "Sunday"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-04:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Em que dia eles se encontram? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. Em que dia eles se encontram?",
+          "reference": "We meet on Saturday.",
+          "speakText": "We meet on Saturday.",
+          "accepted": [
+            "Saturday"
+          ],
+          "options": [
+            "Tuesday",
+            "Saturday",
+            "Thursday",
+            "Sunday"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-04:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Complete a lacuna com a expressão 'Saturday' do banco. Observe como ela funciona na frase. Banco: seven · Tuesday · nine · six · Saturday\nWe meet on ____.",
+          "reference": "We meet on Saturday.",
+          "accepted": [
+            "Saturday"
+          ],
+          "id": "course:en-a1-04:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Em que dia eles se encontram? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe meet on Saturday.\nEm que dia eles se encontram?",
+          "reference": "Saturday",
+          "accepted": [
+            "Saturday"
+          ],
+          "id": "course:en-a1-04:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.\nObjetivo: Informar ações e horários habituais com vocabulário frequente.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. O presente simples descreve rotina. At acompanha hora; on acompanha dia. A pergunta pode pedir a ação ou o horário, portanto leia o foco.",
+          "prompt": "Repita a frase em inglês.\nWe meet on Saturday.",
+          "reference": "We meet on Saturday.",
+          "speakText": "We meet on Saturday.",
+          "accepted": [
+            "We meet on Saturday."
+          ],
+          "id": "course:en-a1-04:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Descrever minha rotina",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

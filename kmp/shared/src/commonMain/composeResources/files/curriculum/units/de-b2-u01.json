@@ -1,0 +1,1037 @@
+{
+  "id": "de-b2-u01",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B2",
+  "title": "Tese e evidência",
+  "objective": "Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.",
+  "description": "Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.\nTextos argumentativos costumam apresentar uma tese (Ich vertrete die These, dass…) seguida de evidências: dados, exemplos ou experiências. Verbos como belegen, zeigen e darauf hinweisen variam em força. Um exemplo isolado ilustra, mas não prova uma regra; uma associação entre dois fatos não estabelece causa. Os dados desta unidade são fictícios e valem só no contexto apresentado.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b2-u01"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b2-u01:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Tese e evidência",
+        "summary": "Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.",
+        "notes": [
+          "O modelo formula uma tese explícita. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u01:de-b2-u01:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma tese explícita. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia.",
+            "examples": [
+              [
+                "Ich vertrete die These, dass Bibliotheken auch sonntags öffnen sollten.",
+                "Artigo fictício sobre bibliotecas abertas aos domingos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Artigo fictício sobre bibliotecas abertas aos domingos\nDie Autorin vertritt die These, dass Bibliotheken sonntags öffnen ____.",
+              "options": [
+                "sollten",
+                "solltet",
+                "solltest",
+                "sollte"
+              ],
+              "answer": "sollten",
+              "feedback": "Die Autorin vertritt die These, dass Bibliotheken sonntags öffnen sollten.\nBibliotheken é plural e pede sollten no fim da oração com dass. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma tese explícita. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia.",
+            "examples": [
+              [
+                "Ich vertrete die These, dass Bibliotheken auch sonntags öffnen sollten.",
+                "Artigo fictício sobre bibliotecas abertas aos domingos"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1698cd9920992883c12ca5ae1c4f236d05113a0fd216b8d74b5e39d5cc27fd1b"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Autorin vertritt die These, dass Stadtbibliotheken auch sonntags öffnen sollten. Als Beleg nennt sie eine fiktive Umfrage in Neustadt, bei der 62 Prozent der Befragten angaben, unter der Woche keine Zeit für einen Besuch zu haben.\nQue tipo de apoio a autora oferece para a tese?",
+          "reference": "Uma pesquisa local sobre falta de tempo durante a semana",
+          "accepted": [
+            "Uma pesquisa local sobre falta de tempo durante a semana"
+          ],
+          "options": [
+            "Uma experiência pessoal na biblioteca",
+            "Uma lei que obriga a abertura aos domingos",
+            "O custo exato de abrir aos domingos",
+            "Uma pesquisa local sobre falta de tempo durante a semana"
+          ],
+          "correctIndex": 3,
+          "explanation": "A evidência é a pesquisa com 62 por cento dos entrevistados. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia.",
+          "context": "Artigo fictício sobre bibliotecas abertas aos domingos",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u01:0",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Artigo fictício sobre bibliotecas abertas aos domingos. Ouça. O que a pesquisa indica?",
+          "reference": "Zweiundsechzig Prozent der Befragten haben unter der Woche keine Zeit.",
+          "accepted": [
+            "62% dizem não ter tempo durante a semana"
+          ],
+          "options": [
+            "62% são contra a abertura",
+            "62% visitam bibliotecas aos domingos",
+            "62% dizem não ter tempo durante a semana",
+            "62% trabalham aos domingos"
+          ],
+          "correctIndex": 2,
+          "speakText": "Zweiundsechzig Prozent der Befragten haben unter der Woche keine Zeit.",
+          "explanation": "O dado se refere à falta de tempo nos dias úteis. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia.",
+          "context": "Artigo fictício sobre bibliotecas abertas aos domingos",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u01:1",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: solltet · solltest · sollte · sollten\nDie Autorin vertritt die These, dass Bibliotheken sonntags öffnen ____.",
+          "reference": "Die Autorin vertritt die These, dass Bibliotheken sonntags öffnen sollten.",
+          "accepted": [
+            "sollten"
+          ],
+          "explanation": "Bibliotheken é plural e pede sollten no fim da oração com dass. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia.",
+          "context": "Artigo fictício sobre bibliotecas abertas aos domingos",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u01:2",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Autorin vertritt die These, dass Stadtbibliotheken auch sonntags öffnen sollten. Als Beleg nennt sie eine fiktive Umfrage in Neustadt, bei der 62 Prozent der Befragten angaben, unter der Woche keine Zeit für einen Besuch zu haben.\nCopie a expressão que introduz a evidência.",
+          "reference": "Als Beleg nennt sie",
+          "accepted": [
+            "Als Beleg nennt sie"
+          ],
+          "explanation": "O trecho sinaliza a passagem da tese para a evidência. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia.",
+          "context": "Artigo fictício sobre bibliotecas abertas aos domingos",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u01:3",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch vertrete die These, dass Bibliotheken auch sonntags öffnen sollten.",
+          "reference": "Ich vertrete die These, dass Bibliotheken auch sonntags öffnen sollten.",
+          "accepted": [
+            "Ich vertrete die These, dass Bibliotheken auch sonntags öffnen sollten.",
+            "Ich vertrete die These dass Bibliotheken auch sonntags öffnen sollten."
+          ],
+          "speakText": "Ich vertrete die These, dass Bibliotheken auch sonntags öffnen sollten.",
+          "explanation": "O modelo formula uma tese explícita. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia.",
+          "context": "Artigo fictício sobre bibliotecas abertas aos domingos",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u01:4",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u01:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Tese e evidência",
+        "summary": "Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.",
+        "notes": [
+          "O modelo aponta o limite da evidência. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u01:de-b2-u01:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo aponta o limite da evidência. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la.",
+            "examples": [
+              [
+                "Ein einzelnes Beispiel reicht nicht, um diese These zu belegen.",
+                "Carta fictícia de leitor sobre trabalho em casa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Carta fictícia de leitor sobre trabalho em casa\nEin Leserbrief behauptet, Homeoffice ____ Teams unproduktiver.",
+              "options": [
+                "mache",
+                "machst",
+                "gemacht",
+                "machen"
+              ],
+              "answer": "mache",
+              "feedback": "Ein Leserbrief behauptet, Homeoffice mache Teams unproduktiver.\nHomeoffice é singular; mache marca a afirmação relatada com Konjunktiv I. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo aponta o limite da evidência. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la.",
+            "examples": [
+              [
+                "Ein einzelnes Beispiel reicht nicht, um diese These zu belegen.",
+                "Carta fictícia de leitor sobre trabalho em casa"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f202385c151126c143900cd601bbe3ea1bb44f2c398db076d98bc2ea99981e9f"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nEin Leserbrief behauptet, Homeoffice mache Teams grundsätzlich unproduktiver. Als einziges Beispiel führt der Verfasser sein eigenes Team an, das nach der Umstellung zwei Projekte verspätet abgeschlossen habe. Weitere Daten oder Vergleiche werden nicht genannt.\nQual é o principal problema do argumento?",
+          "reference": "Generaliza a partir de um único exemplo",
+          "accepted": [
+            "Generaliza a partir de um único exemplo"
+          ],
+          "options": [
+            "Generaliza a partir de um único exemplo",
+            "Cita estudos contraditórios",
+            "Não apresenta nenhuma tese",
+            "Usa dados demais"
+          ],
+          "correctIndex": 0,
+          "explanation": "Uma única equipe não basta para sustentar uma conclusão geral sobre o trabalho em casa. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la.",
+          "context": "Carta fictícia de leitor sobre trabalho em casa",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u01:5",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Carta fictícia de leitor sobre trabalho em casa. Ouça. O que aconteceu com a equipe do autor?",
+          "reference": "Das Team hat zwei Projekte verspätet abgeschlossen.",
+          "accepted": [
+            "Concluiu dois projetos com atraso"
+          ],
+          "options": [
+            "Concluiu dois projetos com atraso",
+            "Concluiu todos os projetos antes do prazo",
+            "Foi dissolvida",
+            "Voltou ao escritório"
+          ],
+          "correctIndex": 0,
+          "speakText": "Das Team hat zwei Projekte verspätet abgeschlossen.",
+          "explanation": "Verspätet abgeschlossen indica conclusão atrasada. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la.",
+          "context": "Carta fictícia de leitor sobre trabalho em casa",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u01:6",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: machst · gemacht · mache · machen\nEin Leserbrief behauptet, Homeoffice ____ Teams unproduktiver.",
+          "reference": "Ein Leserbrief behauptet, Homeoffice mache Teams unproduktiver.",
+          "accepted": [
+            "mache"
+          ],
+          "explanation": "Homeoffice é singular; mache marca a afirmação relatada com Konjunktiv I. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la.",
+          "context": "Carta fictícia de leitor sobre trabalho em casa",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u01:7",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nEin Leserbrief behauptet, Homeoffice mache Teams grundsätzlich unproduktiver. Als einziges Beispiel führt der Verfasser sein eigenes Team an, das nach der Umstellung zwei Projekte verspätet abgeschlossen habe. Weitere Daten oder Vergleiche werden nicht genannt.\nCopie a palavra que torna a afirmação geral.",
+          "reference": "grundsätzlich",
+          "accepted": [
+            "grundsätzlich"
+          ],
+          "explanation": "A palavra apresenta a conclusão como uma tendência geral, além da equipe citada. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la.",
+          "context": "Carta fictícia de leitor sobre trabalho em casa",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u01:8",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nEin einzelnes Beispiel reicht nicht, um diese These zu belegen.",
+          "reference": "Ein einzelnes Beispiel reicht nicht, um diese These zu belegen.",
+          "accepted": [
+            "Ein einzelnes Beispiel reicht nicht, um diese These zu belegen.",
+            "Ein einzelnes Beispiel reicht nicht um diese These zu belegen."
+          ],
+          "speakText": "Ein einzelnes Beispiel reicht nicht, um diese These zu belegen.",
+          "explanation": "O modelo aponta o limite da evidência. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la.",
+          "context": "Carta fictícia de leitor sobre trabalho em casa",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u01:9",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u01:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Tese e evidência",
+        "summary": "Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.",
+        "notes": [
+          "O modelo introduz um fator concorrente. Verbesserten sich descreve o dado; weist darauf hin acrescenta um fator concorrente que limita a conclusão causal."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u01:de-b2-u01:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo introduz um fator concorrente. Verbesserten sich descreve o dado; weist darauf hin acrescenta um fator concorrente que limita a conclusão causal.",
+            "examples": [
+              [
+                "Die Schulleitung weist darauf hin, dass es weitere Faktoren gibt.",
+                "Relatório fictício de uma escola sobre leitura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Relatório fictício de uma escola sobre leitura\nDie Schulleitung weist darauf hin, dass eine neue Lehrkraft die Klasse übernommen ____.",
+              "options": [
+                "hat",
+                "ist",
+                "haben",
+                "wird"
+              ],
+              "answer": "hat",
+              "feedback": "Die Schulleitung weist darauf hin, dass eine neue Lehrkraft die Klasse übernommen hat.\nÜbernehmen forma o Perfekt com haben; eine Lehrkraft pede hat. Verbesserten sich descreve o dado; weist darauf hin acrescenta um fator concorrente que limita a conclusão causal."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo introduz um fator concorrente. Verbesserten sich descreve o dado; weist darauf hin acrescenta um fator concorrente que limita a conclusão causal.",
+            "examples": [
+              [
+                "Die Schulleitung weist darauf hin, dass es weitere Faktoren gibt.",
+                "Relatório fictício de uma escola sobre leitura"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6d39860a65085ebd09ceac48689449eaba2ff5287a211ff7c943c8dd7e7c6d52"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nNach Einführung einer täglichen Lesezeit von zwanzig Minuten verbesserten sich die Ergebnisse der Klasse 6 im Lesetest um durchschnittlich acht Punkte. Die Schulleitung weist darauf hin, dass im selben Jahr auch eine neue Lehrkraft die Klasse übernommen hat.\nPor que não se pode atribuir a melhora só ao tempo de leitura?",
+          "reference": "Houve outra mudança no mesmo ano: uma nova professora",
+          "accepted": [
+            "Houve outra mudança no mesmo ano: uma nova professora"
+          ],
+          "options": [
+            "A melhora de oito pontos é pequena demais para contar",
+            "Houve outra mudança no mesmo ano: uma nova professora",
+            "A leitura diária foi interrompida",
+            "O teste foi aplicado em outra turma"
+          ],
+          "correctIndex": 1,
+          "explanation": "Duas mudanças simultâneas impedem isolar uma única causa. Verbesserten sich descreve o dado; weist darauf hin acrescenta um fator concorrente que limita a conclusão causal.",
+          "context": "Relatório fictício de uma escola sobre leitura",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u01:10",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Relatório fictício de uma escola sobre leitura. Ouça. Quanto os resultados melhoraram em média?",
+          "reference": "Die Ergebnisse verbesserten sich um durchschnittlich acht Punkte.",
+          "accepted": [
+            "Oito pontos"
+          ],
+          "options": [
+            "Seis pontos",
+            "Oitenta pontos",
+            "Oito pontos",
+            "Vinte pontos"
+          ],
+          "correctIndex": 2,
+          "speakText": "Die Ergebnisse verbesserten sich um durchschnittlich acht Punkte.",
+          "explanation": "Acht Punkte é a média informada. Verbesserten sich descreve o dado; weist darauf hin acrescenta um fator concorrente que limita a conclusão causal.",
+          "context": "Relatório fictício de uma escola sobre leitura",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u01:11",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: hat · ist · haben · wird\nDie Schulleitung weist darauf hin, dass eine neue Lehrkraft die Klasse übernommen ____.",
+          "reference": "Die Schulleitung weist darauf hin, dass eine neue Lehrkraft die Klasse übernommen hat.",
+          "accepted": [
+            "hat"
+          ],
+          "explanation": "Übernehmen forma o Perfekt com haben; eine Lehrkraft pede hat. Verbesserten sich descreve o dado; weist darauf hin acrescenta um fator concorrente que limita a conclusão causal.",
+          "context": "Relatório fictício de uma escola sobre leitura",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u01:12",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nNach Einführung einer täglichen Lesezeit von zwanzig Minuten verbesserten sich die Ergebnisse der Klasse 6 im Lesetest um durchschnittlich acht Punkte. Die Schulleitung weist darauf hin, dass im selben Jahr auch eine neue Lehrkraft die Klasse übernommen hat.\nCopie a duração diária da leitura.",
+          "reference": "zwanzig Minuten",
+          "accepted": [
+            "zwanzig Minuten"
+          ],
+          "explanation": "O trecho quantifica a medida introduzida. Verbesserten sich descreve o dado; weist darauf hin acrescenta um fator concorrente que limita a conclusão causal.",
+          "context": "Relatório fictício de uma escola sobre leitura",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u01:13",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Schulleitung weist darauf hin, dass es weitere Faktoren gibt.",
+          "reference": "Die Schulleitung weist darauf hin, dass es weitere Faktoren gibt.",
+          "accepted": [
+            "Die Schulleitung weist darauf hin, dass es weitere Faktoren gibt.",
+            "Die Schulleitung weist darauf hin dass es weitere Faktoren gibt."
+          ],
+          "speakText": "Die Schulleitung weist darauf hin, dass es weitere Faktoren gibt.",
+          "explanation": "O modelo introduz um fator concorrente. Verbesserten sich descreve o dado; weist darauf hin acrescenta um fator concorrente que limita a conclusão causal.",
+          "context": "Relatório fictício de uma escola sobre leitura",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u01:14",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u01:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Tese e evidência",
+        "summary": "Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.",
+        "notes": [
+          "O modelo separa associação e causa. Stützt sich auf indica a base empírica; a última frase reconhece que a associação não estabelece causa."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u01:de-b2-u01:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo separa associação e causa. Stützt sich auf indica a base empírica; a última frase reconhece que a associação não estabelece causa.",
+            "examples": [
+              [
+                "Die Zahlen zeigen einen Zusammenhang, aber keine Ursache.",
+                "Debate fictício sobre lojas de bairro"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Debate fictício sobre lojas de bairro\nDer Stadtrat stützt sich ____ Zählungen der Stadt.",
+              "options": [
+                "auf",
+                "über",
+                "mit",
+                "an"
+              ],
+              "answer": "auf",
+              "feedback": "Der Stadtrat stützt sich auf Zählungen der Stadt.\nSich stützen pede auf para indicar a base do argumento. Stützt sich auf indica a base empírica; a última frase reconhece que a associação não estabelece causa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo separa associação e causa. Stützt sich auf indica a base empírica; a última frase reconhece que a associação não estabelece causa.",
+            "examples": [
+              [
+                "Die Zahlen zeigen einen Zusammenhang, aber keine Ursache.",
+                "Debate fictício sobre lojas de bairro"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Identificar a tese de um texto argumentativo e avaliar se as evidências apresentadas a sustentam, distinguindo dado, exemplo isolado e afirmação geral.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "fe95458126b3ab62927b3a1258a9a335e3027767f370a737b326729eacd256b0"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nEin Stadtrat argumentiert, kleine Läden machten das Viertel lebendiger. Er stützt sich auf Zählungen der Stadt: In Straßen mit vielen Geschäften waren abends mehr Fußgänger unterwegs. Ob die Läden die Ursache sind oder die Straßen ohnehin zentraler liegen, lässt er offen.\nO que os dados de contagem mostram, de fato?",
+          "reference": "Uma associação entre lojas e pedestres, sem definir a causa",
+          "accepted": [
+            "Uma associação entre lojas e pedestres, sem definir a causa"
+          ],
+          "options": [
+            "Que ruas centrais não têm lojas",
+            "Que pedestres evitam lojas pequenas",
+            "Uma associação entre lojas e pedestres, sem definir a causa",
+            "Que as lojas causam mais movimento"
+          ],
+          "correctIndex": 2,
+          "explanation": "O próprio vereador deixa a causa em aberto. Stützt sich auf indica a base empírica; a última frase reconhece que a associação não estabelece causa.",
+          "context": "Debate fictício sobre lojas de bairro",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u01:15",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Debate fictício sobre lojas de bairro. Ouça. O que as contagens registraram?",
+          "reference": "In Straßen mit vielen Geschäften waren abends mehr Fußgänger unterwegs.",
+          "accepted": [
+            "Mais pedestres à noite em ruas com muitas lojas"
+          ],
+          "options": [
+            "Lojas fechadas à noite",
+            "Mais carros à noite",
+            "Menos lojas em ruas movimentadas",
+            "Mais pedestres à noite em ruas com muitas lojas"
+          ],
+          "correctIndex": 3,
+          "speakText": "In Straßen mit vielen Geschäften waren abends mehr Fußgänger unterwegs.",
+          "explanation": "A frase associa lojas e pedestres. Stützt sich auf indica a base empírica; a última frase reconhece que a associação não estabelece causa.",
+          "context": "Debate fictício sobre lojas de bairro",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u01:16",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: über · mit · auf · an\nDer Stadtrat stützt sich ____ Zählungen der Stadt.",
+          "reference": "Der Stadtrat stützt sich auf Zählungen der Stadt.",
+          "accepted": [
+            "auf"
+          ],
+          "explanation": "Sich stützen pede auf para indicar a base do argumento. Stützt sich auf indica a base empírica; a última frase reconhece que a associação não estabelece causa.",
+          "context": "Debate fictício sobre lojas de bairro",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u01:17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nEin Stadtrat argumentiert, kleine Läden machten das Viertel lebendiger. Er stützt sich auf Zählungen der Stadt: In Straßen mit vielen Geschäften waren abends mehr Fußgänger unterwegs. Ob die Läden die Ursache sind oder die Straßen ohnehin zentraler liegen, lässt er offen.\nCopie o que o vereador deixa em aberto, a partir de Ob.",
+          "reference": "Ob die Läden die Ursache sind oder die Straßen ohnehin zentraler liegen",
+          "accepted": [
+            "Ob die Läden die Ursache sind oder die Straßen ohnehin zentraler liegen"
+          ],
+          "explanation": "O trecho formula as duas explicações possíveis. Stützt sich auf indica a base empírica; a última frase reconhece que a associação não estabelece causa.",
+          "context": "Debate fictício sobre lojas de bairro",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u01:18",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Zahlen zeigen einen Zusammenhang, aber keine Ursache.",
+          "reference": "Die Zahlen zeigen einen Zusammenhang, aber keine Ursache.",
+          "accepted": [
+            "Die Zahlen zeigen einen Zusammenhang, aber keine Ursache.",
+            "Die Zahlen zeigen einen Zusammenhang aber keine Ursache."
+          ],
+          "speakText": "Die Zahlen zeigen einen Zusammenhang, aber keine Ursache.",
+          "explanation": "O modelo separa associação e causa. Stützt sich auf indica a base empírica; a última frase reconhece que a associação não estabelece causa.",
+          "context": "Debate fictício sobre lojas de bairro",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u01:19",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u01:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B2:de-b2-u01:de-b2-u01:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo formula uma tese explícita. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia.",
+            "examples": [
+              [
+                "Ich vertrete die These, dass Bibliotheken auch sonntags öffnen sollten.",
+                "Artigo fictício sobre bibliotecas abertas aos domingos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Artigo fictício sobre bibliotecas abertas aos domingos\nDie Autorin vertritt die These, dass Bibliotheken sonntags öffnen ____.",
+              "options": [
+                "sollten",
+                "solltet",
+                "solltest",
+                "sollte"
+              ],
+              "answer": "sollten",
+              "feedback": "Die Autorin vertritt die These, dass Bibliotheken sonntags öffnen sollten.\nBibliotheken é plural e pede sollten no fim da oração com dass. Vertritt die These introduz a posição; als Beleg nennt sie marca a evidência, aqui uma pesquisa local e fictícia."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u01:de-b2-u01:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo aponta o limite da evidência. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la.",
+            "examples": [
+              [
+                "Ein einzelnes Beispiel reicht nicht, um diese These zu belegen.",
+                "Carta fictícia de leitor sobre trabalho em casa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Carta fictícia de leitor sobre trabalho em casa\nEin Leserbrief behauptet, Homeoffice ____ Teams unproduktiver.",
+              "options": [
+                "mache",
+                "machst",
+                "gemacht",
+                "machen"
+              ],
+              "answer": "mache",
+              "feedback": "Ein Leserbrief behauptet, Homeoffice mache Teams unproduktiver.\nHomeoffice é singular; mache marca a afirmação relatada com Konjunktiv I. Grundsätzlich formula uma afirmação geral; o único exemplo citado não basta para sustentá-la."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "24670adfb1e4fc71a672c311fd713871a20ba677b772506396bba808d83dc6a8"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Initiative Grüner Hof fordert mehr Bäume in der Kantstraße, weil sie im Sommer Schatten spenden. Als Beleg legt sie Temperaturmessungen vor: Unter den vorhandenen Bäumen war es an drei Messtagen jeweils etwa vier Grad kühler als auf der offenen Fläche daneben.\nAo defender novas árvores na Kantstraße, qual formulação respeita melhor o alcance das medições?",
+          "reference": "Nas medições locais, sob as árvores estava cerca de quatro graus mais fresco; espera-se efeito semelhante com novas árvores na Kantstraße",
+          "accepted": [
+            "Nas medições locais, sob as árvores estava cerca de quatro graus mais fresco; espera-se efeito semelhante com novas árvores na Kantstraße"
+          ],
+          "options": [
+            "Nas medições locais, sob as árvores estava cerca de quatro graus mais fresco; espera-se efeito semelhante com novas árvores na Kantstraße",
+            "As medições permitem prever uma redução média de quatro graus em toda a Kantstraße, mantendo as condições observadas",
+            "Como o efeito apareceu nos três dias, novas árvores garantirão pelo menos quatro graus de redução no verão",
+            "Como os dados vêm de árvores já existentes, eles não oferecem nenhum apoio à proposta de plantar outras"
+          ],
+          "correctIndex": 0,
+          "explanation": "A resposta mantém a comparação local observada e apresenta sua transferência para novas árvores como expectativa. As medições registram uma diferença local de temperatura; um efeito semelhante com novas árvores na Kantstraße é uma expectativa, não uma medida já confirmada.",
+          "context": "Proposta fictícia para um conselho de bairro",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u01:20",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Proposta fictícia para um conselho de bairro. Ouça. Qual foi a diferença medida?",
+          "reference": "Unter den Bäumen war es etwa vier Grad kühler.",
+          "accepted": [
+            "Cerca de quatro graus a menos"
+          ],
+          "options": [
+            "Nenhuma diferença",
+            "Cerca de quatro graus a menos",
+            "Quatro graus a mais",
+            "Quatorze graus a menos"
+          ],
+          "correctIndex": 1,
+          "speakText": "Unter den Bäumen war es etwa vier Grad kühler.",
+          "explanation": "Vier Grad kühler indica temperatura menor. As medições registram uma diferença local de temperatura; um efeito semelhante com novas árvores na Kantstraße é uma expectativa, não uma medida já confirmada.",
+          "context": "Proposta fictícia para um conselho de bairro",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u01:21",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: am kühlsten · kühl · kühler · kühle\nUnter den Bäumen war es an drei Messtagen jeweils etwa vier Grad ____ als daneben.",
+          "reference": "Unter den Bäumen war es an drei Messtagen jeweils etwa vier Grad kühler als daneben.",
+          "accepted": [
+            "kühler"
+          ],
+          "explanation": "Nesta frase, a comparação de temperatura pede o comparativo kühler. As medições registram uma diferença local de temperatura; um efeito semelhante com novas árvores na Kantstraße é uma expectativa, não uma medida já confirmada.",
+          "context": "Proposta fictícia para um conselho de bairro",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u01:22",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Initiative Grüner Hof fordert mehr Bäume in der Kantstraße, weil sie im Sommer Schatten spenden. Als Beleg legt sie Temperaturmessungen vor: Unter den vorhandenen Bäumen war es an drei Messtagen jeweils etwa vier Grad kühler als auf der offenen Fläche daneben.\nCopie em quantos dias houve medição, com a preposição.",
+          "reference": "an drei Messtagen",
+          "accepted": [
+            "an drei Messtagen"
+          ],
+          "explanation": "O trecho delimita a base das medições. As medições registram uma diferença local de temperatura; um efeito semelhante com novas árvores na Kantstraße é uma expectativa, não uma medida já confirmada.",
+          "context": "Proposta fictícia para um conselho de bairro",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u01:23",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Messungen sprechen dafür, dass Bäume die Straße kühlen.",
+          "reference": "Die Messungen sprechen dafür, dass Bäume die Straße kühlen.",
+          "accepted": [
+            "Die Messungen sprechen dafür, dass Bäume die Straße kühlen.",
+            "Die Messungen sprechen dafür dass Bäume die Straße kühlen."
+          ],
+          "speakText": "Die Messungen sprechen dafür, dass Bäume die Straße kühlen.",
+          "explanation": "Sprechen dafür expressa apoio sem certeza absoluta. As medições registram uma diferença local de temperatura; um efeito semelhante com novas árvores na Kantstraße é uma expectativa, não uma medida já confirmada.",
+          "context": "Proposta fictícia para um conselho de bairro",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u01:24",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Tese e evidência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

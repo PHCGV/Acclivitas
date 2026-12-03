@@ -14,6 +14,6 @@ mkdir -p .tooling
 .tooling/bench-venv/bin/python -m pip install -r bench/requirements.txt
 export JAVA_HOME="${JAVA_HOME:-/usr/lib/jvm/java-17-temurin-jdk}"
 export GRADLE_USER_HOME="${ACCLIVITAS_GRADLE_HOME:-$bench_root/.tooling/bench-gradle}"
-./android/gradlew -p bench/baseline installDist :core:test --console=plain
+./legacy/android/gradlew -p bench/baseline installDist :core:test --console=plain
 PYTHONPATH=bench .tooling/bench-venv/bin/python -m pytest bench/tests -q
 echo "Preparação concluída. Inicie com ./bench/run.sh"

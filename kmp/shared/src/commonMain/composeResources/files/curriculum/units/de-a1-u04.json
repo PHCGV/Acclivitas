@@ -1,0 +1,1011 @@
+{
+  "id": "de-a1-u04",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "A1",
+  "title": "Casa, cômodos e objetos",
+  "objective": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e informar o que falta ou não funciona.",
+  "description": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e informar o que falta ou não funciona.\nEs gibt + acusativo diz o que existe: Es gibt einen Balkon. Para dizer onde algo está, usam-se preposições com dativo: auf dem Tisch, neben dem Sofa, in der Küche. Kein/keine nega substantivos: Es gibt keinen Aufzug. Funktioniert nicht indica um defeito.\nAplicação aberta (reflexão, sem correção automática): Descreva em alemão, só para você, o cômodo onde está agora: três objetos e onde ficam.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-a1-u04"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-a1-u04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e objetos",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e informar o que falta ou não funciona.",
+        "notes": [
+          "O objeto vem na frente para dar destaque; o verbo continua na segunda posição. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u04:de-a1-u04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u04:de-a1-u04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O objeto vem na frente para dar destaque; o verbo continua na segunda posição. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores.",
+            "examples": [
+              [
+                "Küche und Bad teilen wir.",
+                "Anúncio de quarto para alugar em Heidelberg"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Anúncio de quarto para alugar em Heidelberg\nEs gibt einen Balkon, aber ____ Aufzug.",
+              "options": [
+                "keinen",
+                "kein",
+                "keine",
+                "nicht"
+              ],
+              "answer": "keinen",
+              "feedback": "Es gibt einen Balkon, aber keinen Aufzug.\nAufzug é masculino e está no acusativo depois de es gibt: keinen Aufzug. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "468895c1e33e5e2e017a6e45ecc31b87d5ce7b3ff98f6205594f0e56bff22a0f"
+      },
+      "items": [
+        {
+          "id": "de-a1-u04-l1-01",
+          "kind": "CHOICE",
+          "context": "Anúncio de quarto para alugar em Heidelberg",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nZimmer frei in einer WG im dritten Stock. Es gibt einen Balkon, aber keinen Aufzug. Küche und Bad teilen wir.\nO que falta no prédio?",
+          "reference": "Elevador",
+          "accepted": [
+            "Elevador"
+          ],
+          "options": [
+            "Varanda",
+            "Cozinha",
+            "Banheiro",
+            "Elevador"
+          ],
+          "correctIndex": 3,
+          "explanation": "Es gibt … keinen Aufzug: o prédio não tem elevador. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l1-02",
+          "kind": "LISTEN",
+          "context": "Anúncio de quarto para alugar em Heidelberg",
+          "locale": "de-DE",
+          "prompt": "Situação: Anúncio de quarto para alugar em Heidelberg. Ouça. Quantos banheiros há?",
+          "reference": "In der Wohnung gibt es zwei Bäder und eine große Küche.",
+          "speakText": "In der Wohnung gibt es zwei Bäder und eine große Küche.",
+          "accepted": [
+            "Dois"
+          ],
+          "options": [
+            "Um",
+            "Três",
+            "Nenhum",
+            "Dois"
+          ],
+          "correctIndex": 3,
+          "explanation": "Zwei Bäder: dois banheiros. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l1-03",
+          "kind": "GAP",
+          "context": "Anúncio de quarto para alugar em Heidelberg",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: keinen · kein · keine · nicht\nEs gibt einen Balkon, aber ____ Aufzug.",
+          "reference": "Es gibt einen Balkon, aber keinen Aufzug.",
+          "accepted": [
+            "keinen"
+          ],
+          "explanation": "Aufzug é masculino e está no acusativo depois de es gibt: keinen Aufzug. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l1-04",
+          "kind": "TEXT",
+          "context": "Anúncio de quarto para alugar em Heidelberg",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nZimmer frei in einer WG im dritten Stock. Es gibt einen Balkon, aber keinen Aufzug. Küche und Bad teilen wir.\nEm que andar fica a WG? Copie a expressão.",
+          "reference": "im dritten Stock",
+          "accepted": [
+            "im dritten Stock"
+          ],
+          "explanation": "Im dritten Stock indica o terceiro andar. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l1-05",
+          "kind": "SPEAK",
+          "context": "Anúncio de quarto para alugar em Heidelberg",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nKüche und Bad teilen wir.",
+          "reference": "Küche und Bad teilen wir.",
+          "speakText": "Küche und Bad teilen wir.",
+          "accepted": [
+            "Küche und Bad teilen wir."
+          ],
+          "explanation": "O objeto vem na frente para dar destaque; o verbo continua na segunda posição. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e objetos",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e informar o que falta ou não funciona.",
+        "notes": [
+          "Auf dem Tisch e in der Küche usam dativo porque indicam lugar. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u04:de-a1-u04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u04:de-a1-u04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Auf dem Tisch e in der Küche usam dativo porque indicam lugar. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino).",
+            "examples": [
+              [
+                "Der Schlüssel liegt auf dem Tisch in der Küche.",
+                "Mensagem de Nina para a colega de apartamento"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem de Nina para a colega de apartamento\nDer Schlüssel liegt auf ____ Tisch.",
+              "options": [
+                "dem",
+                "den",
+                "das",
+                "der"
+              ],
+              "answer": "dem",
+              "feedback": "Der Schlüssel liegt auf dem Tisch.\nTisch é masculino; com auf indicando lugar (onde?), usa-se o dativo: dem Tisch. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "05fe7dff17122ac8e803e75631bb127f7b3f22465e2029ff1adcb12ab3a0c26f"
+      },
+      "items": [
+        {
+          "id": "de-a1-u04-l2-01",
+          "kind": "CHOICE",
+          "context": "Mensagem de Nina para a colega de apartamento",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDer Schlüssel liegt auf dem Tisch in der Küche. Deine Post ist neben dem Sofa im Wohnzimmer.\nOnde está a correspondência?",
+          "reference": "Ao lado do sofá, na sala",
+          "accepted": [
+            "Ao lado do sofá, na sala"
+          ],
+          "options": [
+            "Embaixo da cama",
+            "Em cima da mesa da cozinha",
+            "Ao lado do sofá, na sala",
+            "Na caixa do correio"
+          ],
+          "correctIndex": 2,
+          "explanation": "Deine Post ist neben dem Sofa im Wohnzimmer. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l2-02",
+          "kind": "LISTEN",
+          "context": "Mensagem de Nina para a colega de apartamento",
+          "locale": "de-DE",
+          "prompt": "Situação: Mensagem de Nina para a colega de apartamento. Ouça. Onde está a luminária?",
+          "reference": "Die Lampe steht hinter dem Sessel.",
+          "speakText": "Die Lampe steht hinter dem Sessel.",
+          "accepted": [
+            "Atrás da poltrona"
+          ],
+          "options": [
+            "Em cima da poltrona",
+            "Na frente da poltrona",
+            "Atrás da poltrona",
+            "Ao lado da janela"
+          ],
+          "correctIndex": 2,
+          "explanation": "Hinter dem Sessel significa atrás da poltrona. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l2-03",
+          "kind": "GAP",
+          "context": "Mensagem de Nina para a colega de apartamento",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: den · das · dem · der\nDer Schlüssel liegt auf ____ Tisch.",
+          "reference": "Der Schlüssel liegt auf dem Tisch.",
+          "accepted": [
+            "dem"
+          ],
+          "explanation": "Tisch é masculino; com auf indicando lugar (onde?), usa-se o dativo: dem Tisch. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l2-04",
+          "kind": "TEXT",
+          "context": "Mensagem de Nina para a colega de apartamento",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDer Schlüssel liegt auf dem Tisch in der Küche. Deine Post ist neben dem Sofa im Wohnzimmer.\nEm que superfície está a chave? Copie as três palavras iniciadas por auf.",
+          "reference": "auf dem Tisch",
+          "accepted": [
+            "auf dem Tisch"
+          ],
+          "explanation": "Auf dem Tisch é o lugar da chave; in der Küche indica o cômodo. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l2-05",
+          "kind": "SPEAK",
+          "context": "Mensagem de Nina para a colega de apartamento",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDer Schlüssel liegt auf dem Tisch in der Küche.",
+          "reference": "Der Schlüssel liegt auf dem Tisch in der Küche.",
+          "speakText": "Der Schlüssel liegt auf dem Tisch in der Küche.",
+          "accepted": [
+            "Der Schlüssel liegt auf dem Tisch in der Küche."
+          ],
+          "explanation": "Auf dem Tisch e in der Küche usam dativo porque indicam lugar. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e objetos",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e informar o que falta ou não funciona.",
+        "notes": [
+          "Dois adjetivos sem terminação depois de ist, ligados por und. Depois de sein o adjetivo não muda: Das Zimmer ist hell. Leider indica algo negativo, do ponto de vista de quem fala."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u04:de-a1-u04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u04:de-a1-u04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Dois adjetivos sem terminação depois de ist, ligados por und. Depois de sein o adjetivo não muda: Das Zimmer ist hell. Leider indica algo negativo, do ponto de vista de quem fala.",
+            "examples": [
+              [
+                "Das Wohnzimmer ist hell und groß.",
+                "Visita a um apartamento para alugar em Potsdam"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Visita a um apartamento para alugar em Potsdam\nDie Küche ist neu, aber das Bad ist leider ____.",
+              "options": [
+                "alt",
+                "alten",
+                "altes",
+                "alte"
+              ],
+              "answer": "alt",
+              "feedback": "Die Küche ist neu, aber das Bad ist leider alt.\nDepois de ist, o adjetivo que descreve das Bad fica sem terminação: alt. As outras formas do banco são declinadas. Depois de sein o adjetivo não muda: Das Zimmer ist hell. Leider indica algo negativo, do ponto de vista de quem fala."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b4682f3e01510338f1424ca9536d7211b103318a7c5f6e81b608ec1599b4b967"
+      },
+      "items": [
+        {
+          "id": "de-a1-u04-l3-01",
+          "kind": "CHOICE",
+          "context": "Visita a um apartamento para alugar em Potsdam",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDas Wohnzimmer ist hell und groß, aber das Schlafzimmer ist ziemlich klein. Die Küche ist neu, das Bad ist leider alt.\nQue cômodo é pequeno?",
+          "reference": "O quarto",
+          "accepted": [
+            "O quarto"
+          ],
+          "options": [
+            "O quarto",
+            "O banheiro",
+            "A cozinha",
+            "A sala"
+          ],
+          "correctIndex": 0,
+          "explanation": "Das Schlafzimmer ist ziemlich klein: o quarto é bem pequeno. Depois de sein o adjetivo não muda: Das Zimmer ist hell. Leider indica algo negativo, do ponto de vista de quem fala.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l3-02",
+          "kind": "LISTEN",
+          "context": "Visita a um apartamento para alugar em Potsdam",
+          "locale": "de-DE",
+          "prompt": "Situação: Visita a um apartamento para alugar em Potsdam. Ouça. Qual é a vantagem do quarto?",
+          "reference": "Mein Zimmer ist dunkel, aber ruhig.",
+          "speakText": "Mein Zimmer ist dunkel, aber ruhig.",
+          "accepted": [
+            "É silencioso"
+          ],
+          "options": [
+            "É grande",
+            "É claro",
+            "É silencioso",
+            "É novo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ruhig é silencioso; dunkel (escuro) é a desvantagem. Depois de sein o adjetivo não muda: Das Zimmer ist hell. Leider indica algo negativo, do ponto de vista de quem fala.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l3-03",
+          "kind": "GAP",
+          "context": "Visita a um apartamento para alugar em Potsdam",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: alten · altes · alte · alt\nDie Küche ist neu, aber das Bad ist leider ____.",
+          "reference": "Die Küche ist neu, aber das Bad ist leider alt.",
+          "accepted": [
+            "alt"
+          ],
+          "explanation": "Depois de ist, o adjetivo que descreve das Bad fica sem terminação: alt. As outras formas do banco são declinadas. Depois de sein o adjetivo não muda: Das Zimmer ist hell. Leider indica algo negativo, do ponto de vista de quem fala.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l3-04",
+          "kind": "TEXT",
+          "context": "Visita a um apartamento para alugar em Potsdam",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDas Wohnzimmer ist hell und groß, aber das Schlafzimmer ist ziemlich klein. Die Küche ist neu, das Bad ist leider alt.\nCopie os dois adjetivos que descrevem a sala.",
+          "reference": "hell und groß",
+          "accepted": [
+            "hell und groß"
+          ],
+          "explanation": "Das Wohnzimmer ist hell und groß: claro e grande. Depois de sein o adjetivo não muda: Das Zimmer ist hell. Leider indica algo negativo, do ponto de vista de quem fala.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l3-05",
+          "kind": "SPEAK",
+          "context": "Visita a um apartamento para alugar em Potsdam",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDas Wohnzimmer ist hell und groß.",
+          "reference": "Das Wohnzimmer ist hell und groß.",
+          "speakText": "Das Wohnzimmer ist hell und groß.",
+          "accepted": [
+            "Das Wohnzimmer ist hell und groß."
+          ],
+          "explanation": "Dois adjetivos sem terminação depois de ist, ligados por und. Depois de sein o adjetivo não muda: Das Zimmer ist hell. Leider indica algo negativo, do ponto de vista de quem fala.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Casa, cômodos e objetos",
+        "summary": "Descrever uma moradia, dizer o que existe e onde ficam os objetos, e informar o que falta ou não funciona.",
+        "notes": [
+          "No pedido com können o infinitivo vai para o fim: schicken. Funktioniert nicht e ist kaputt indicam defeito; Können Sie bitte…? é um pedido cortês com o verbo modal no início."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u04:de-a1-u04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u04:de-a1-u04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "No pedido com können o infinitivo vai para o fim: schicken. Funktioniert nicht e ist kaputt indicam defeito; Können Sie bitte…? é um pedido cortês com o verbo modal no início.",
+            "examples": [
+              [
+                "Können Sie bitte morgen jemanden schicken?",
+                "E-mail de um inquilino para a administração do prédio em Kiel"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: E-mail de um inquilino para a administração do prédio em Kiel\nIn meiner Wohnung ____ die Heizung nicht.",
+              "options": [
+                "funktioniert",
+                "funktionieren",
+                "kaputt",
+                "gibt"
+              ],
+              "answer": "funktioniert",
+              "feedback": "In meiner Wohnung funktioniert die Heizung nicht.\nO sujeito é die Heizung (singular), então o verbo é funktioniert; kaputt pediria ist. Funktioniert nicht e ist kaputt indicam defeito; Können Sie bitte…? é um pedido cortês com o verbo modal no início."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4b9902e2a4eee23757ce9830e57a91d1d7daaa214b9815848fc9f4ef8d60b4e2"
+      },
+      "items": [
+        {
+          "id": "de-a1-u04-l4-01",
+          "kind": "CHOICE",
+          "context": "E-mail de um inquilino para a administração do prédio em Kiel",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nGuten Tag, in meiner Wohnung funktioniert die Heizung nicht und im Bad ist das Licht kaputt. Können Sie bitte morgen jemanden schicken?\nO que o inquilino pede?",
+          "reference": "Que alguém venha no dia seguinte",
+          "accepted": [
+            "Que alguém venha no dia seguinte"
+          ],
+          "options": [
+            "Que alguém venha no dia seguinte",
+            "Que baixem o aluguel",
+            "Que troquem o banheiro inteiro",
+            "Uma chave nova"
+          ],
+          "correctIndex": 0,
+          "explanation": "Können Sie bitte morgen jemanden schicken? pede que mandem alguém amanhã. Funktioniert nicht e ist kaputt indicam defeito; Können Sie bitte…? é um pedido cortês com o verbo modal no início.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l4-02",
+          "kind": "LISTEN",
+          "context": "E-mail de um inquilino para a administração do prédio em Kiel",
+          "locale": "de-DE",
+          "prompt": "Situação: E-mail de um inquilino para a administração do prédio em Kiel. Ouça. O que está quebrado?",
+          "reference": "Der Kühlschrank ist kaputt.",
+          "speakText": "Der Kühlschrank ist kaputt.",
+          "accepted": [
+            "A geladeira"
+          ],
+          "options": [
+            "A geladeira",
+            "A televisão",
+            "A máquina de lavar",
+            "O fogão"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kühlschrank é geladeira. Funktioniert nicht e ist kaputt indicam defeito; Können Sie bitte…? é um pedido cortês com o verbo modal no início.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l4-03",
+          "kind": "GAP",
+          "context": "E-mail de um inquilino para a administração do prédio em Kiel",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: funktioniert · funktionieren · kaputt · gibt\nIn meiner Wohnung ____ die Heizung nicht.",
+          "reference": "In meiner Wohnung funktioniert die Heizung nicht.",
+          "accepted": [
+            "funktioniert"
+          ],
+          "explanation": "O sujeito é die Heizung (singular), então o verbo é funktioniert; kaputt pediria ist. Funktioniert nicht e ist kaputt indicam defeito; Können Sie bitte…? é um pedido cortês com o verbo modal no início.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l4-04",
+          "kind": "TEXT",
+          "context": "E-mail de um inquilino para a administração do prédio em Kiel",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nGuten Tag, in meiner Wohnung funktioniert die Heizung nicht und im Bad ist das Licht kaputt. Können Sie bitte morgen jemanden schicken?\nCopie o pedido do inquilino, da palavra Können até o ponto de interrogação.",
+          "reference": "Können Sie bitte morgen jemanden schicken?",
+          "accepted": [
+            "Können Sie bitte morgen jemanden schicken?",
+            "Können Sie bitte morgen jemanden schicken"
+          ],
+          "explanation": "O pedido começa com o modal Können e termina em schicken?. Funktioniert nicht e ist kaputt indicam defeito; Können Sie bitte…? é um pedido cortês com o verbo modal no início.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-l4-05",
+          "kind": "SPEAK",
+          "context": "E-mail de um inquilino para a administração do prédio em Kiel",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nKönnen Sie bitte morgen jemanden schicken?",
+          "reference": "Können Sie bitte morgen jemanden schicken?",
+          "speakText": "Können Sie bitte morgen jemanden schicken?",
+          "accepted": [
+            "Können Sie bitte morgen jemanden schicken?"
+          ],
+          "explanation": "No pedido com können o infinitivo vai para o fim: schicken. Funktioniert nicht e ist kaputt indicam defeito; Können Sie bitte…? é um pedido cortês com o verbo modal no início.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:A1:de-a1-u04:de-a1-u04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u04:de-a1-u04:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O objeto vem na frente para dar destaque; o verbo continua na segunda posição. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores.",
+            "examples": [
+              [
+                "Küche und Bad teilen wir.",
+                "Anúncio de quarto para alugar em Heidelberg"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Anúncio de quarto para alugar em Heidelberg\nEs gibt einen Balkon, aber ____ Aufzug.",
+              "options": [
+                "keinen",
+                "kein",
+                "keine",
+                "nicht"
+              ],
+              "answer": "keinen",
+              "feedback": "Es gibt einen Balkon, aber keinen Aufzug.\nAufzug é masculino e está no acusativo depois de es gibt: keinen Aufzug. Es gibt pede acusativo: einen Balkon, keinen Aufzug. WG (Wohngemeinschaft) é um apartamento dividido entre moradores."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:A1:de-a1-u04:de-a1-u04:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Auf dem Tisch e in der Küche usam dativo porque indicam lugar. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino).",
+            "examples": [
+              [
+                "Der Schlüssel liegt auf dem Tisch in der Küche.",
+                "Mensagem de Nina para a colega de apartamento"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem de Nina para a colega de apartamento\nDer Schlüssel liegt auf ____ Tisch.",
+              "options": [
+                "dem",
+                "den",
+                "das",
+                "der"
+              ],
+              "answer": "dem",
+              "feedback": "Der Schlüssel liegt auf dem Tisch.\nTisch é masculino; com auf indicando lugar (onde?), usa-se o dativo: dem Tisch. Liegen e sein com auf, neben e in + dativo indicam onde algo está: auf dem Tisch, in der Küche (dem para masculino/neutro, der para feminino)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "fe9f0dc80cb16c0be83b445239f49d779cb2f2d7f0b0d2fd6c0ce85d823f6c18"
+      },
+      "items": [
+        {
+          "id": "de-a1-u04-cp-01",
+          "kind": "CHOICE",
+          "context": "Conversa entre colegas de uma WG em Würzburg",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIm Flur gibt es jetzt ein neues Regal. Die Waschmaschine steht im Keller, aber sie funktioniert seit Montag nicht. Und im Kühlschrank gibt es keine Milch mehr.\nO que provavelmente alguém precisa comprar?",
+          "reference": "Leite",
+          "accepted": [
+            "Leite"
+          ],
+          "options": [
+            "Uma máquina de lavar nova",
+            "Uma geladeira",
+            "Leite",
+            "Uma estante"
+          ],
+          "correctIndex": 2,
+          "explanation": "Keine Milch mehr indica que o leite acabou; a estante é nova e a máquina precisa de conserto. Seit + dia indica desde quando algo acontece; kein… mehr significa que algo acabou.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-cp-02",
+          "kind": "LISTEN",
+          "context": "Conversa entre colegas de uma WG em Würzburg",
+          "locale": "de-DE",
+          "prompt": "Situação: Conversa entre colegas de uma WG em Würzburg. Ouça. Onde fica a estante?",
+          "reference": "Das Regal steht im Flur, neben der Tür.",
+          "speakText": "Das Regal steht im Flur, neben der Tür.",
+          "accepted": [
+            "No corredor, ao lado da porta"
+          ],
+          "options": [
+            "Na sala, atrás do sofá",
+            "No corredor, ao lado da porta",
+            "No porão",
+            "Na cozinha, perto da geladeira"
+          ],
+          "correctIndex": 1,
+          "explanation": "Im Flur, neben der Tür: no corredor, ao lado da porta. Seit + dia indica desde quando algo acontece; kein… mehr significa que algo acabou.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-cp-03",
+          "kind": "GAP",
+          "context": "Conversa entre colegas de uma WG em Würzburg",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: zum · auf den · in die · im\nDie Waschmaschine steht ____ Keller.",
+          "reference": "Die Waschmaschine steht im Keller.",
+          "accepted": [
+            "im"
+          ],
+          "explanation": "Para dizer onde algo está, in + dem vira im: im Keller. Seit + dia indica desde quando algo acontece; kein… mehr significa que algo acabou.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-cp-04",
+          "kind": "TEXT",
+          "context": "Conversa entre colegas de uma WG em Würzburg",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIm Flur gibt es jetzt ein neues Regal. Die Waschmaschine steht im Keller, aber sie funktioniert seit Montag nicht. Und im Kühlschrank gibt es keine Milch mehr.\nDesde quando a máquina de lavar não funciona? Copie a expressão.",
+          "reference": "seit Montag",
+          "accepted": [
+            "seit Montag"
+          ],
+          "explanation": "Seit Montag indica o início do defeito. Seit + dia indica desde quando algo acontece; kein… mehr significa que algo acabou.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u04-cp-05",
+          "kind": "SPEAK",
+          "context": "Conversa entre colegas de uma WG em Würzburg",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIm Kühlschrank gibt es keine Milch mehr.",
+          "reference": "Im Kühlschrank gibt es keine Milch mehr.",
+          "speakText": "Im Kühlschrank gibt es keine Milch mehr.",
+          "accepted": [
+            "Im Kühlschrank gibt es keine Milch mehr."
+          ],
+          "explanation": "Kein… mehr indica que algo acabou. Seit + dia indica desde quando algo acontece; kein… mehr significa que algo acabou.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Casa, cômodos e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

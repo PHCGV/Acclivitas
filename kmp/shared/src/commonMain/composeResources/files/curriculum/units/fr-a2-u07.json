@@ -1,0 +1,1028 @@
+{
+  "id": "fr-a2-u07",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Bem-estar no dia a dia",
+  "objective": "Descrever sensações, hábitos e emoções, marcar uma consulta e usar depuis com o presente.",
+  "description": "Descrever sensações, hábitos e emoções, marcar uma consulta e usar depuis com o presente.\nJe me sens fatigué(e), tu as l'air…, je dors mal depuis une semaine. Depuis + presente = algo que começou e continua. Essayer de + infinitivo; la plupart du temps; trois fois par semaine. Emoções: être nerveux/nerveuse, content(e); avoir peur de. As situações descrevem comunicação; não são orientação médica.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u07"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u07:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Bem-estar no dia a dia",
+        "summary": "Descrever sensações, hábitos e emoções, marcar uma consulta e usar depuis com o presente.",
+        "notes": [
+          "Se sentir + adjetivo; en ce moment = neste momento. Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u07:fr-a2-u07:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u07:fr-a2-u07:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Se sentir + adjetivo; en ce moment = neste momento. Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer.",
+            "examples": [
+              [
+                "Je me sens un peu stressé en ce moment.",
+                "Colegas conversam sobre cansaço"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Colegas conversam sobre cansaço\nJ'ai mal à la tête ____ ce matin.",
+              "options": [
+                "depuis",
+                "dans",
+                "il y a",
+                "pendant"
+              ],
+              "answer": "depuis",
+              "feedback": "J'ai mal à la tête depuis ce matin.\nAlgo que começou e continua: depuis + ponto de partida, com verbo no presente. Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5eab4703ce7ac293468a04c715947450e86d8fec039e0e88215a0b7affd655ac"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u07-l1-01",
+          "kind": "CHOICE",
+          "context": "Colegas conversam sobre cansaço",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nÇa va ? Tu as l'air fatigué. — Oui, je dors mal depuis une semaine, à cause du bruit des travaux.\nPor que a pessoa dorme mal?",
+          "reference": "Por causa do barulho de obras",
+          "accepted": [
+            "Por causa do barulho de obras"
+          ],
+          "options": [
+            "Por causa do calor",
+            "Por causa do barulho de obras",
+            "Por causa do bebê",
+            "Por estresse no trabalho"
+          ],
+          "correctIndex": 1,
+          "explanation": "À cause du bruit des travaux = por causa do barulho das obras. Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l1-02",
+          "kind": "LISTEN",
+          "context": "Colegas conversam sobre cansaço",
+          "locale": "fr-FR",
+          "prompt": "Situação: Colegas conversam sobre cansaço. Ouça. O que mudou para a pessoa?",
+          "reference": "Je me sens beaucoup mieux depuis que je marche le matin.",
+          "speakText": "Je me sens beaucoup mieux depuis que je marche le matin.",
+          "accepted": [
+            "Sente-se melhor desde que caminha de manhã."
+          ],
+          "options": [
+            "Sente-se melhor desde que caminha de manhã.",
+            "Começou a correr à noite.",
+            "Parou de caminhar.",
+            "Sente-se pior."
+          ],
+          "correctIndex": 0,
+          "explanation": "Je me sens mieux = sinto-me melhor; depuis que = desde que. Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l1-03",
+          "kind": "GAP",
+          "context": "Colegas conversam sobre cansaço",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: dans · il y a · pendant · depuis\nJ'ai mal à la tête ____ ce matin.",
+          "reference": "J'ai mal à la tête depuis ce matin.",
+          "accepted": [
+            "depuis"
+          ],
+          "explanation": "Algo que começou e continua: depuis + ponto de partida, com verbo no presente. Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l1-04",
+          "kind": "TEXT",
+          "context": "Colegas conversam sobre cansaço",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nÇa va ? Tu as l'air fatigué. — Oui, je dors mal depuis une semaine, à cause du bruit des travaux.\nHá quanto tempo a pessoa dorme mal? Copie em francês.",
+          "reference": "depuis une semaine",
+          "accepted": [
+            "depuis une semaine",
+            "une semaine"
+          ],
+          "explanation": "Depuis une semaine = há uma semana (e continua). Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l1-05",
+          "kind": "SPEAK",
+          "context": "Colegas conversam sobre cansaço",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe me sens un peu stressé en ce moment.",
+          "reference": "Je me sens un peu stressé en ce moment.",
+          "speakText": "Je me sens un peu stressé en ce moment.",
+          "accepted": [
+            "Je me sens un peu stressé en ce moment."
+          ],
+          "explanation": "Se sentir + adjetivo; en ce moment = neste momento. Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u07:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Bem-estar no dia a dia",
+        "summary": "Descrever sensações, hábitos e emoções, marcar uma consulta e usar depuis com o presente.",
+        "notes": [
+          "Prendre rendez-vous = marcar consulta. Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u07:fr-a2-u07:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u07:fr-a2-u07:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Prendre rendez-vous = marcar consulta. Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico.",
+            "examples": [
+              [
+                "Je voudrais prendre rendez-vous pour jeudi, s'il vous plaît.",
+                "Telefonema para o consultório"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Telefonema para o consultório\nJe voudrais ____ rendez-vous pour lundi.",
+              "options": [
+                "prendre",
+                "prends",
+                "pris",
+                "prenons"
+              ],
+              "answer": "prendre",
+              "feedback": "Je voudrais prendre rendez-vous pour lundi.\nDepois de je voudrais vem o infinitivo: prendre rendez-vous. Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7991b6193631ce0a3a9e664fecf39f5b2dc32d7a9e5936dd77be49ba35952037"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u07-l2-01",
+          "kind": "CHOICE",
+          "context": "Telefonema para o consultório",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nBonjour, je voudrais prendre rendez-vous avec le docteur Martin. J'ai une toux depuis dix jours. Jeudi à 16 h, c'est possible ?\nQual é o motivo da consulta?",
+          "reference": "Tosse há dez dias",
+          "accepted": [
+            "Tosse há dez dias"
+          ],
+          "options": [
+            "Dor de cabeça",
+            "Tosse há dez dias",
+            "Febre alta",
+            "Um exame de rotina"
+          ],
+          "correctIndex": 1,
+          "explanation": "J'ai une toux depuis dix jours = estou com tosse há dez dias. Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l2-02",
+          "kind": "LISTEN",
+          "context": "Telefonema para o consultório",
+          "locale": "fr-FR",
+          "prompt": "Situação: Telefonema para o consultório. Ouça. Quando é a consulta proposta?",
+          "reference": "Le docteur peut vous recevoir mardi à neuf heures.",
+          "speakText": "Le docteur peut vous recevoir mardi à neuf heures.",
+          "accepted": [
+            "Terça às 9h."
+          ],
+          "options": [
+            "Quinta às 16h.",
+            "Terça às 19h.",
+            "Segunda às 9h.",
+            "Terça às 9h."
+          ],
+          "correctIndex": 3,
+          "explanation": "Mardi à neuf heures = terça às 9h; recevoir = atender. Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l2-03",
+          "kind": "GAP",
+          "context": "Telefonema para o consultório",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: prends · pris · prenons · prendre\nJe voudrais ____ rendez-vous pour lundi.",
+          "reference": "Je voudrais prendre rendez-vous pour lundi.",
+          "accepted": [
+            "prendre"
+          ],
+          "explanation": "Depois de je voudrais vem o infinitivo: prendre rendez-vous. Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l2-04",
+          "kind": "TEXT",
+          "context": "Telefonema para o consultório",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBonjour, je voudrais prendre rendez-vous avec le docteur Martin. J'ai une toux depuis dix jours. Jeudi à 16 h, c'est possible ?\nCom que médico a pessoa quer a consulta? Copie.",
+          "reference": "le docteur Martin",
+          "accepted": [
+            "le docteur Martin",
+            "docteur Martin"
+          ],
+          "explanation": "Avec le docteur Martin = com o doutor Martin (fictício). Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l2-05",
+          "kind": "SPEAK",
+          "context": "Telefonema para o consultório",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe voudrais prendre rendez-vous pour jeudi, s'il vous plaît.",
+          "reference": "Je voudrais prendre rendez-vous pour jeudi, s'il vous plaît.",
+          "speakText": "Je voudrais prendre rendez-vous pour jeudi, s'il vous plaît.",
+          "accepted": [
+            "Je voudrais prendre rendez-vous pour jeudi, s'il vous plaît.",
+            "Je voudrais prendre rendez-vous pour jeudi s'il vous plaît."
+          ],
+          "explanation": "Prendre rendez-vous = marcar consulta. Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u07:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Bem-estar no dia a dia",
+        "summary": "Descrever sensações, hábitos e emoções, marcar uma consulta e usar depuis com o presente.",
+        "notes": [
+          "La plupart du temps = na maioria das vezes; par jour = por dia. Hábitos: essayer de + infinitivo (tentar), la plupart du temps (na maioria das vezes), par jour e par nuit (por dia, por noite)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u07:fr-a2-u07:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u07:fr-a2-u07:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "La plupart du temps = na maioria das vezes; par jour = por dia. Hábitos: essayer de + infinitivo (tentar), la plupart du temps (na maioria das vezes), par jour e par nuit (por dia, por noite).",
+            "examples": [
+              [
+                "La plupart du temps, je marche trente minutes par jour.",
+                "Blog sobre rotina tranquila"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Blog sobre rotina tranquila\nJ'essaie ____ me coucher avant onze heures.",
+              "options": [
+                "de",
+                "que",
+                "pour",
+                "à"
+              ],
+              "answer": "de",
+              "feedback": "J'essaie de me coucher avant onze heures.\nEssayer de + infinitivo: j'essaie de me coucher. Hábitos: essayer de + infinitivo (tentar), la plupart du temps (na maioria das vezes), par jour e par nuit (por dia, por noite)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ea6b179d1b2fce32f7bd5dad91977b8b833167088c9c572eedb40a167e604834"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u07-l3-01",
+          "kind": "CHOICE",
+          "context": "Blog sobre rotina tranquila",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJ'essaie de dormir huit heures par nuit. La plupart du temps, je vais au travail à vélo et je bois beaucoup d'eau.\nComo a pessoa vai ao trabalho na maioria das vezes?",
+          "reference": "De bicicleta",
+          "accepted": [
+            "De bicicleta"
+          ],
+          "options": [
+            "De bicicleta",
+            "De carro",
+            "De metrô",
+            "A pé"
+          ],
+          "correctIndex": 0,
+          "explanation": "La plupart du temps, je vais au travail à vélo. Hábitos: essayer de + infinitivo (tentar), la plupart du temps (na maioria das vezes), par jour e par nuit (por dia, por noite).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l3-02",
+          "kind": "LISTEN",
+          "context": "Blog sobre rotina tranquila",
+          "locale": "fr-FR",
+          "prompt": "Situação: Blog sobre rotina tranquila. Ouça. O que a pessoa tenta fazer?",
+          "reference": "J'essaie de manger moins de sucre.",
+          "speakText": "J'essaie de manger moins de sucre.",
+          "accepted": [
+            "Comer menos açúcar."
+          ],
+          "options": [
+            "Cortar todo doce.",
+            "Comer mais frutas.",
+            "Comer menos açúcar.",
+            "Beber menos café."
+          ],
+          "correctIndex": 2,
+          "explanation": "Essayer de + infinitivo = tentar; moins de sucre = menos açúcar. Hábitos: essayer de + infinitivo (tentar), la plupart du temps (na maioria das vezes), par jour e par nuit (por dia, por noite).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l3-03",
+          "kind": "GAP",
+          "context": "Blog sobre rotina tranquila",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: que · pour · à · de\nJ'essaie ____ me coucher avant onze heures.",
+          "reference": "J'essaie de me coucher avant onze heures.",
+          "accepted": [
+            "de"
+          ],
+          "explanation": "Essayer de + infinitivo: j'essaie de me coucher. Hábitos: essayer de + infinitivo (tentar), la plupart du temps (na maioria das vezes), par jour e par nuit (por dia, por noite).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l3-04",
+          "kind": "TEXT",
+          "context": "Blog sobre rotina tranquila",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJ'essaie de dormir huit heures par nuit. La plupart du temps, je vais au travail à vélo et je bois beaucoup d'eau.\nQuantas horas a pessoa tenta dormir? Copie em francês.",
+          "reference": "huit heures par nuit",
+          "accepted": [
+            "huit heures par nuit",
+            "huit heures"
+          ],
+          "explanation": "Dormir huit heures par nuit = dormir oito horas por noite. Hábitos: essayer de + infinitivo (tentar), la plupart du temps (na maioria das vezes), par jour e par nuit (por dia, por noite).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l3-05",
+          "kind": "SPEAK",
+          "context": "Blog sobre rotina tranquila",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nLa plupart du temps, je marche trente minutes par jour.",
+          "reference": "La plupart du temps, je marche trente minutes par jour.",
+          "speakText": "La plupart du temps, je marche trente minutes par jour.",
+          "accepted": [
+            "La plupart du temps, je marche trente minutes par jour.",
+            "La plupart du temps je marche trente minutes par jour."
+          ],
+          "explanation": "La plupart du temps = na maioria das vezes; par jour = por dia. Hábitos: essayer de + infinitivo (tentar), la plupart du temps (na maioria das vezes), par jour e par nuit (por dia, por noite).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u07:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Bem-estar no dia a dia",
+        "summary": "Descrever sensações, hábitos e emoções, marcar uma consulta e usar depuis com o presente.",
+        "notes": [
+          "Être content de + infinitivo = estar contente de. Estados: être + adjetivo (nerveux/nerveuse, content(e), inquiet/inquiète); avoir peur de + infinitivo. O adjetivo concorda com quem sente."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u07:fr-a2-u07:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u07:fr-a2-u07:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Être content de + infinitivo = estar contente de. Estados: être + adjetivo (nerveux/nerveuse, content(e), inquiet/inquiète); avoir peur de + infinitivo. O adjetivo concorda com quem sente.",
+            "examples": [
+              [
+                "Je suis content de te voir.",
+                "Véspera de uma apresentação"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Véspera de uma apresentação\nIl a ____ de prendre l'avion.",
+              "options": [
+                "peur",
+                "triste",
+                "inquiet",
+                "nerveux"
+              ],
+              "answer": "peur",
+              "feedback": "Il a peur de prendre l'avion.\nAvoir peur de = ter medo de; nerveux, inquiet e triste são adjetivos e pedem être. Estados: être + adjetivo (nerveux/nerveuse, content(e), inquiet/inquiète); avoir peur de + infinitivo. O adjetivo concorda com quem sente."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "cb35992055bb32064405060a372dcc7659cbd53951a5b3ca45e6148db5a9b574"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u07-l4-01",
+          "kind": "CHOICE",
+          "context": "Véspera de uma apresentação",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nDemain, je présente mon projet devant toute l'équipe. Je suis un peu nerveuse, j'ai peur d'oublier mes notes.\nDo que a pessoa tem medo?",
+          "reference": "De esquecer as anotações",
+          "accepted": [
+            "De esquecer as anotações"
+          ],
+          "options": [
+            "De perder o emprego",
+            "Da equipe",
+            "De chegar atrasada",
+            "De esquecer as anotações"
+          ],
+          "correctIndex": 3,
+          "explanation": "J'ai peur d'oublier mes notes = tenho medo de esquecer minhas anotações. Estados: être + adjetivo (nerveux/nerveuse, content(e), inquiet/inquiète); avoir peur de + infinitivo. O adjetivo concorda com quem sente.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l4-02",
+          "kind": "LISTEN",
+          "context": "Véspera de uma apresentação",
+          "locale": "fr-FR",
+          "prompt": "Situação: Véspera de uma apresentação. Ouça. Como ela está?",
+          "reference": "Elle est très contente de son nouveau travail.",
+          "speakText": "Elle est très contente de son nouveau travail.",
+          "accepted": [
+            "Muito contente com o novo trabalho."
+          ],
+          "options": [
+            "Preocupada com o trabalho.",
+            "Muito contente com o novo trabalho.",
+            "Procurando trabalho.",
+            "Cansada do trabalho."
+          ],
+          "correctIndex": 1,
+          "explanation": "Être content(e) de = estar contente com. Estados: être + adjetivo (nerveux/nerveuse, content(e), inquiet/inquiète); avoir peur de + infinitivo. O adjetivo concorda com quem sente.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l4-03",
+          "kind": "GAP",
+          "context": "Véspera de uma apresentação",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: triste · inquiet · nerveux · peur\nIl a ____ de prendre l'avion.",
+          "reference": "Il a peur de prendre l'avion.",
+          "accepted": [
+            "peur"
+          ],
+          "explanation": "Avoir peur de = ter medo de; nerveux, inquiet e triste são adjetivos e pedem être. Estados: être + adjetivo (nerveux/nerveuse, content(e), inquiet/inquiète); avoir peur de + infinitivo. O adjetivo concorda com quem sente.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l4-04",
+          "kind": "TEXT",
+          "context": "Véspera de uma apresentação",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDemain, je présente mon projet devant toute l'équipe. Je suis un peu nerveuse, j'ai peur d'oublier mes notes.\nComo a pessoa se sente? Copie o adjetivo com as palavras antes dele.",
+          "reference": "un peu nerveuse",
+          "accepted": [
+            "un peu nerveuse"
+          ],
+          "explanation": "Je suis un peu nerveuse = estou um pouco nervosa. Estados: être + adjetivo (nerveux/nerveuse, content(e), inquiet/inquiète); avoir peur de + infinitivo. O adjetivo concorda com quem sente.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-l4-05",
+          "kind": "SPEAK",
+          "context": "Véspera de uma apresentação",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe suis content de te voir.",
+          "reference": "Je suis content de te voir.",
+          "speakText": "Je suis content de te voir.",
+          "accepted": [
+            "Je suis content de te voir."
+          ],
+          "explanation": "Être content de + infinitivo = estar contente de. Estados: être + adjetivo (nerveux/nerveuse, content(e), inquiet/inquiète); avoir peur de + infinitivo. O adjetivo concorda com quem sente.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u07:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u07:fr-a2-u07:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u07:fr-a2-u07:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Se sentir + adjetivo; en ce moment = neste momento. Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer.",
+            "examples": [
+              [
+                "Je me sens un peu stressé en ce moment.",
+                "Colegas conversam sobre cansaço"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Colegas conversam sobre cansaço\nJ'ai mal à la tête ____ ce matin.",
+              "options": [
+                "depuis",
+                "dans",
+                "il y a",
+                "pendant"
+              ],
+              "answer": "depuis",
+              "feedback": "J'ai mal à la tête depuis ce matin.\nAlgo que começou e continua: depuis + ponto de partida, com verbo no presente. Depuis + presente indica algo que começou no passado e continua: je dors mal depuis une semaine. Avoir l'air = parecer."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A2:fr-a2-u07:fr-a2-u07:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Prendre rendez-vous = marcar consulta. Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico.",
+            "examples": [
+              [
+                "Je voudrais prendre rendez-vous pour jeudi, s'il vous plaît.",
+                "Telefonema para o consultório"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Telefonema para o consultório\nJe voudrais ____ rendez-vous pour lundi.",
+              "options": [
+                "prendre",
+                "prends",
+                "pris",
+                "prenons"
+              ],
+              "answer": "prendre",
+              "feedback": "Je voudrais prendre rendez-vous pour lundi.\nDepois de je voudrais vem o infinitivo: prendre rendez-vous. Prendre rendez-vous = marcar horário; recevoir = atender; o motivo vem com j'ai + sintoma + depuis. É um exemplo de comunicação, não de diagnóstico."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9ba24ab4bd0c6ac4aa0d06a0f120272fb8a0fc0e026082baec4b96dc1e825062"
+      },
+      "items": [
+        {
+          "id": "fr-a2-u07-cp-01",
+          "kind": "CHOICE",
+          "context": "Ficha de uma academia de bairro",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nJe fais du yoga depuis deux ans. Avant, j'avais souvent mal au dos ; maintenant, je me sens mieux. J'essaie de venir trois fois par semaine.\nO que mudou para a pessoa?",
+          "reference": "Antes tinha dor nas costas; agora se sente melhor",
+          "accepted": [
+            "Antes tinha dor nas costas; agora se sente melhor"
+          ],
+          "options": [
+            "Vai à academia todos os dias",
+            "Antes tinha dor nas costas; agora se sente melhor",
+            "Agora tem dor nas costas",
+            "Começou o ioga ontem"
+          ],
+          "correctIndex": 1,
+          "explanation": "Avant, j'avais souvent mal au dos ; maintenant, je me sens mieux. Retomada: depuis + presente, imparfait para o antes, se sentir mieux e frequência com par semaine.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-cp-02",
+          "kind": "LISTEN",
+          "context": "Ficha de uma academia de bairro",
+          "locale": "fr-FR",
+          "prompt": "Situação: Ficha de uma academia de bairro. Ouça. Desde quando a pessoa nada?",
+          "reference": "Je nage depuis l'âge de dix ans.",
+          "speakText": "Je nage depuis l'âge de dix ans.",
+          "accepted": [
+            "Desde os dez anos."
+          ],
+          "options": [
+            "Por dez dias.",
+            "Há dez anos, mas parou.",
+            "Desde os dez anos.",
+            "Desde dez dias atrás."
+          ],
+          "correctIndex": 2,
+          "explanation": "Depuis l'âge de dix ans = desde os dez anos, e continua. Retomada: depuis + presente, imparfait para o antes, se sentir mieux e frequência com par semaine.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-cp-03",
+          "kind": "GAP",
+          "context": "Ficha de uma academia de bairro",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: par · pour · de · sur\nElle essaie de courir trois fois ____ semaine.",
+          "reference": "Elle essaie de courir trois fois par semaine.",
+          "accepted": [
+            "par"
+          ],
+          "explanation": "Frequência: trois fois par semaine = três vezes por semana. Retomada: depuis + presente, imparfait para o antes, se sentir mieux e frequência com par semaine.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-cp-04",
+          "kind": "TEXT",
+          "context": "Ficha de uma academia de bairro",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJe fais du yoga depuis deux ans. Avant, j'avais souvent mal au dos ; maintenant, je me sens mieux. J'essaie de venir trois fois par semaine.\nHá quanto tempo a pessoa faz ioga? Copie em francês.",
+          "reference": "depuis deux ans",
+          "accepted": [
+            "depuis deux ans",
+            "deux ans"
+          ],
+          "explanation": "Je fais du yoga depuis deux ans = faço ioga há dois anos. Retomada: depuis + presente, imparfait para o antes, se sentir mieux e frequência com par semaine.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a2-u07-cp-05",
+          "kind": "SPEAK",
+          "context": "Ficha de uma academia de bairro",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nDepuis que je fais du yoga, je me sens mieux.",
+          "reference": "Depuis que je fais du yoga, je me sens mieux.",
+          "speakText": "Depuis que je fais du yoga, je me sens mieux.",
+          "accepted": [
+            "Depuis que je fais du yoga, je me sens mieux.",
+            "Depuis que je fais du yoga je me sens mieux."
+          ],
+          "explanation": "Depuis que + verbo = desde que; je me sens mieux = sinto-me melhor. Retomada: depuis + presente, imparfait para o antes, se sentir mieux e frequência com par semaine.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Bem-estar no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

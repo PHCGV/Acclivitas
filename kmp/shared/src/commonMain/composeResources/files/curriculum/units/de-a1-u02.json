@@ -1,0 +1,962 @@
+{
+  "id": "de-a1-u02",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "A1",
+  "title": "Origem, profissão e dados de contato",
+  "objective": "Dizer e perguntar origem, cidade onde mora, profissão, idiomas, telefone e e-mail em situações de cadastro.",
+  "description": "Dizer e perguntar origem, cidade onde mora, profissão, idiomas, telefone e e-mail em situações de cadastro.\nIch komme aus + país/cidade indica a origem; ich wohne in + cidade, a moradia atual. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Ich bin Krankenpfleger. Muitas profissões têm forma feminina em -in: Lehrer, Lehrerin. Em perguntas com palavra interrogativa o verbo vem em segundo lugar: Woher kommen Sie?\nAplicação aberta (reflexão, sem correção automática): Anote em alemão, só para você, de onde você vem, onde mora e o que faz.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-a1-u02"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-a1-u02:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e dados de contato",
+        "summary": "Dizer e perguntar origem, cidade onde mora, profissão, idiomas, telefone e e-mail em situações de cadastro.",
+        "notes": [
+          "O modelo junta origem (aus) e moradia (in) em uma só frase. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…"
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u02:de-a1-u02:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u02:de-a1-u02:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo junta origem (aus) e moradia (in) em uma só frase. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…",
+            "examples": [
+              [
+                "Ich komme aus Brasilien und wohne in Hamburg.",
+                "Grupo de boas-vindas de uma universidade em Hamburgo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Grupo de boas-vindas de uma universidade em Hamburgo\nJetzt ____ Beatriz in Hamburg.",
+              "options": [
+                "wohnt",
+                "kommt",
+                "wohnen",
+                "wohne"
+              ],
+              "answer": "wohnt",
+              "feedback": "Jetzt wohnt Beatriz in Hamburg.\nWohnt indica onde Beatriz mora agora; com Beatriz, usa-se a terceira pessoa do singular: wohnt. Kommt aus indicaria origem. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…"
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "fc0a68fb7722b71c8be404ec467a049ced9d4c6a582283e8b03c259cfd387af1"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nIch heiße Beatriz und komme aus Brasilien, aus Recife. Jetzt wohne ich in Hamburg und studiere Biologie.\nOnde Beatriz mora agora?",
+          "reference": "Em Hamburgo",
+          "accepted": [
+            "Em Hamburgo"
+          ],
+          "options": [
+            "Em outra cidade do Brasil",
+            "Em Recife",
+            "Em Hamburgo",
+            "O texto não diz"
+          ],
+          "correctIndex": 2,
+          "explanation": "Jetzt wohne ich in Hamburg: agora ela mora em Hamburgo; Recife é a cidade de origem. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…",
+          "context": "Grupo de boas-vindas de uma universidade em Hamburgo",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u02:0",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Grupo de boas-vindas de uma universidade em Hamburgo. Ouça. Onde a pessoa mora?",
+          "reference": "Ich komme aus Polen, aber ich wohne in Köln.",
+          "accepted": [
+            "Em Colônia"
+          ],
+          "options": [
+            "Em Hamburgo",
+            "Em Berlim",
+            "Em Colônia",
+            "Na Polônia"
+          ],
+          "correctIndex": 2,
+          "speakText": "Ich komme aus Polen, aber ich wohne in Köln.",
+          "explanation": "Aus Polen é a origem; ich wohne in Köln indica a moradia. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…",
+          "context": "Grupo de boas-vindas de uma universidade em Hamburgo",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a1-u02:1",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: kommt · wohnen · wohne · wohnt\nJetzt ____ Beatriz in Hamburg.",
+          "reference": "Jetzt wohnt Beatriz in Hamburg.",
+          "accepted": [
+            "wohnt"
+          ],
+          "explanation": "Wohnt indica onde Beatriz mora agora; com Beatriz, usa-se a terceira pessoa do singular: wohnt. Kommt aus indicaria origem. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…",
+          "context": "Grupo de boas-vindas de uma universidade em Hamburgo",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u02:2",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nIch heiße Beatriz und komme aus Brasilien, aus Recife. Jetzt wohne ich in Hamburg und studiere Biologie.\nQue curso Beatriz faz? Copie a palavra.",
+          "reference": "Biologie",
+          "accepted": [
+            "Biologie"
+          ],
+          "explanation": "Studiere Biologie: a palavra vem logo depois do verbo. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…",
+          "context": "Grupo de boas-vindas de uma universidade em Hamburgo",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u02:3",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch komme aus Brasilien und wohne in Hamburg.",
+          "reference": "Ich komme aus Brasilien und wohne in Hamburg.",
+          "accepted": [
+            "Ich komme aus Brasilien und wohne in Hamburg."
+          ],
+          "speakText": "Ich komme aus Brasilien und wohne in Hamburg.",
+          "explanation": "O modelo junta origem (aus) e moradia (in) em uma só frase. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…",
+          "context": "Grupo de boas-vindas de uma universidade em Hamburgo",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u02:4",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u02:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e dados de contato",
+        "summary": "Dizer e perguntar origem, cidade onde mora, profissão, idiomas, telefone e e-mail em situações de cadastro.",
+        "notes": [
+          "Ist + profissão sem artigo é a forma comum de dizer o trabalho. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u02:de-a1-u02:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u02:de-a1-u02:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ist + profissão sem artigo é a forma comum de dizer o trabalho. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin.",
+            "examples": [
+              [
+                "Meine Schwester ist Köchin in einem Restaurant.",
+                "Fila da cantina de uma empresa em Stuttgart"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Fila da cantina de uma empresa em Stuttgart\nMeine Schwester Elif ist ____ in einem Restaurant.",
+              "options": [
+                "Köchin",
+                "Köchinnen",
+                "Köche",
+                "Koch"
+              ],
+              "answer": "Köchin",
+              "feedback": "Meine Schwester Elif ist Köchin in einem Restaurant.\nElif é uma mulher e a frase está no singular, por isso a forma é Köchin. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c403862ee0d535be95fd392c7c05c0d8c115df6f2f8939d80ba7c78d7e990995"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nMurat ist Krankenpfleger und arbeitet in einem Krankenhaus. Seine Schwester Elif ist Köchin in einem Restaurant am Marktplatz.\nOnde Elif trabalha?",
+          "reference": "Em um restaurante na praça do mercado",
+          "accepted": [
+            "Em um restaurante na praça do mercado"
+          ],
+          "options": [
+            "Em um hospital",
+            "Em um restaurante na praça do mercado",
+            "Em uma escola de culinária",
+            "Na cantina da empresa"
+          ],
+          "correctIndex": 1,
+          "explanation": "Elif ist Köchin in einem Restaurant am Marktplatz; o hospital é o local de Murat. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin.",
+          "context": "Fila da cantina de uma empresa em Stuttgart",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u02:5",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Fila da cantina de uma empresa em Stuttgart. Ouça. Onde o irmão trabalha?",
+          "reference": "Mein Bruder ist Verkäufer in einer Buchhandlung.",
+          "accepted": [
+            "Em uma livraria"
+          ],
+          "options": [
+            "Em uma padaria",
+            "Em uma farmácia",
+            "Em uma biblioteca",
+            "Em uma livraria"
+          ],
+          "correctIndex": 3,
+          "speakText": "Mein Bruder ist Verkäufer in einer Buchhandlung.",
+          "explanation": "Buchhandlung é livraria; Verkäufer é vendedor. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin.",
+          "context": "Fila da cantina de uma empresa em Stuttgart",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a1-u02:6",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Köchin · Köchinnen · Köche · Koch\nMeine Schwester Elif ist ____ in einem Restaurant.",
+          "reference": "Meine Schwester Elif ist Köchin in einem Restaurant.",
+          "accepted": [
+            "Köchin"
+          ],
+          "explanation": "Elif é uma mulher e a frase está no singular, por isso a forma é Köchin. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin.",
+          "context": "Fila da cantina de uma empresa em Stuttgart",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u02:7",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMurat ist Krankenpfleger und arbeitet in einem Krankenhaus. Seine Schwester Elif ist Köchin in einem Restaurant am Marktplatz.\nQual é a profissão de Murat? Copie a palavra.",
+          "reference": "Krankenpfleger",
+          "accepted": [
+            "Krankenpfleger"
+          ],
+          "explanation": "Murat ist Krankenpfleger: a profissão vem sem artigo depois de ist. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin.",
+          "context": "Fila da cantina de uma empresa em Stuttgart",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u02:8",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nMeine Schwester ist Köchin in einem Restaurant.",
+          "reference": "Meine Schwester ist Köchin in einem Restaurant.",
+          "accepted": [
+            "Meine Schwester ist Köchin in einem Restaurant."
+          ],
+          "speakText": "Meine Schwester ist Köchin in einem Restaurant.",
+          "explanation": "Ist + profissão sem artigo é a forma comum de dizer o trabalho. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin.",
+          "context": "Fila da cantina de uma empresa em Stuttgart",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u02:9",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u02:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e dados de contato",
+        "summary": "Dizer e perguntar origem, cidade onde mora, profissão, idiomas, telefone e e-mail em situações de cadastro.",
+        "notes": [
+          "Schreibt man mit… é a forma usual de confirmar uma letra ao soletrar. O símbolo @ se lê at; o ponto, Punkt. Números de telefone costumam ser ditados em pequenos blocos."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u02:de-a1-u02:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u02:de-a1-u02:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Schreibt man mit… é a forma usual de confirmar uma letra ao soletrar. O símbolo @ se lê at; o ponto, Punkt. Números de telefone costumam ser ditados em pequenos blocos.",
+            "examples": [
+              [
+                "Krause schreibt man mit K am Anfang.",
+                "Balcão de inscrição de uma academia em Dresden"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de inscrição de uma academia em Dresden\nWie ____ man Ihren Namen?",
+              "options": [
+                "schreibt",
+                "heißt",
+                "schreiben",
+                "schreibe"
+              ],
+              "answer": "schreibt",
+              "feedback": "Wie schreibt man Ihren Namen?\nCom man o verbo fica na 3ª pessoa do singular: schreibt. O símbolo @ se lê at; o ponto, Punkt. Números de telefone costumam ser ditados em pequenos blocos."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0d4711c10142c131979ad69832c63748c7f13987b6c3cc57346001acc80f5589"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nMeine Telefonnummer ist 0176 382 54 19 und meine E-Mail-Adresse ist t.krause@postfach.de. Krause schreibt man mit K am Anfang.\nComo começa o sobrenome da pessoa?",
+          "reference": "Com K",
+          "accepted": [
+            "Com K"
+          ],
+          "options": [
+            "Com G",
+            "Com C",
+            "Com K",
+            "Com T"
+          ],
+          "correctIndex": 2,
+          "explanation": "O texto diz Krause schreibt man mit K am Anfang. O símbolo @ se lê at; o ponto, Punkt. Números de telefone costumam ser ditados em pequenos blocos.",
+          "context": "Balcão de inscrição de uma academia em Dresden",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u02:10",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Balcão de inscrição de uma academia em Dresden. Ouça. Quais algarismos a pessoa dita?",
+          "reference": "Die Vorwahl ist null eins sieben sechs.",
+          "accepted": [
+            "0176"
+          ],
+          "options": [
+            "0176",
+            "0167",
+            "1076",
+            "0716"
+          ],
+          "correctIndex": 0,
+          "speakText": "Die Vorwahl ist null eins sieben sechs.",
+          "explanation": "Null, eins, sieben, sechs correspondem a 0, 1, 7 e 6, nessa ordem. O símbolo @ se lê at; o ponto, Punkt. Números de telefone costumam ser ditados em pequenos blocos.",
+          "context": "Balcão de inscrição de uma academia em Dresden",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a1-u02:11",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: heißt · schreibt · schreiben · schreibe\nWie ____ man Ihren Namen?",
+          "reference": "Wie schreibt man Ihren Namen?",
+          "accepted": [
+            "schreibt"
+          ],
+          "explanation": "Com man o verbo fica na 3ª pessoa do singular: schreibt. O símbolo @ se lê at; o ponto, Punkt. Números de telefone costumam ser ditados em pequenos blocos.",
+          "context": "Balcão de inscrição de uma academia em Dresden",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u02:12",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nMeine Telefonnummer ist 0176 382 54 19 und meine E-Mail-Adresse ist t.krause@postfach.de. Krause schreibt man mit K am Anfang.\nCopie a parte do e-mail que vem depois de @.",
+          "reference": "postfach.de",
+          "accepted": [
+            "postfach.de"
+          ],
+          "explanation": "O endereço termina em @postfach.de; copie só o que vem depois do símbolo. O símbolo @ se lê at; o ponto, Punkt. Números de telefone costumam ser ditados em pequenos blocos.",
+          "context": "Balcão de inscrição de uma academia em Dresden",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u02:13",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nKrause schreibt man mit K am Anfang.",
+          "reference": "Krause schreibt man mit K am Anfang.",
+          "accepted": [
+            "Krause schreibt man mit K am Anfang."
+          ],
+          "speakText": "Krause schreibt man mit K am Anfang.",
+          "explanation": "Schreibt man mit… é a forma usual de confirmar uma letra ao soletrar. O símbolo @ se lê at; o ponto, Punkt. Números de telefone costumam ser ditados em pequenos blocos.",
+          "context": "Balcão de inscrição de uma academia em Dresden",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u02:14",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u02:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e dados de contato",
+        "summary": "Dizer e perguntar origem, cidade onde mora, profissão, idiomas, telefone e e-mail em situações de cadastro.",
+        "notes": [
+          "Ihre com maiúscula é o possessivo do tratamento formal. Com Sie o possessivo é Ihr/Ihre, com maiúscula; Ihre acompanha substantivos femininos como Nummer e Adresse."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u02:de-a1-u02:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u02:de-a1-u02:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ihre com maiúscula é o possessivo do tratamento formal. Com Sie o possessivo é Ihr/Ihre, com maiúscula; Ihre acompanha substantivos femininos como Nummer e Adresse.",
+            "examples": [
+              [
+                "Wie ist Ihre Telefonnummer, bitte?",
+                "Recepção de um hotel em Nuremberg"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Recepção de um hotel em Nuremberg\nWie ist ____ Telefonnummer, Frau Klein?",
+              "options": [
+                "Ihre",
+                "dein",
+                "Ihr",
+                "deine"
+              ],
+              "answer": "Ihre",
+              "feedback": "Wie ist Ihre Telefonnummer, Frau Klein?\nFrau Klein pede tratamento formal, e Telefonnummer é feminino: Ihre. Com Sie o possessivo é Ihr/Ihre, com maiúscula; Ihre acompanha substantivos femininos como Nummer e Adresse."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b50258de9e2ce5cfd80a2393775a701cbc17af022adfb17882ea57549214ea33"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nGuten Tag! Wie ist Ihr Name, bitte? Woher kommen Sie? Und wie ist Ihre Telefonnummer?\nQue tratamento a recepcionista usa?",
+          "reference": "Formal, com Sie",
+          "accepted": [
+            "Formal, com Sie"
+          ],
+          "options": [
+            "Informal, com du",
+            "Formal, com Sie",
+            "Nenhum: só cumprimenta",
+            "Plural informal, com ihr"
+          ],
+          "correctIndex": 1,
+          "explanation": "Woher kommen Sie? e Ihr Name mostram o tratamento formal. Com Sie o possessivo é Ihr/Ihre, com maiúscula; Ihre acompanha substantivos femininos como Nummer e Adresse.",
+          "context": "Recepção de um hotel em Nuremberg",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u02:15",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Recepção de um hotel em Nuremberg. Ouça. O que se pergunta a Lea?",
+          "reference": "Woher kommst du, Lea?",
+          "accepted": [
+            "De onde ela vem"
+          ],
+          "options": [
+            "De onde ela vem",
+            "Como ela se chama",
+            "Qual é o telefone dela",
+            "Onde ela trabalha"
+          ],
+          "correctIndex": 0,
+          "speakText": "Woher kommst du, Lea?",
+          "explanation": "Woher kommst du? pergunta a origem, com tratamento informal. Com Sie o possessivo é Ihr/Ihre, com maiúscula; Ihre acompanha substantivos femininos como Nummer e Adresse.",
+          "context": "Recepção de um hotel em Nuremberg",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a1-u02:16",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: dein · Ihre · Ihr · deine\nWie ist ____ Telefonnummer, Frau Klein?",
+          "reference": "Wie ist Ihre Telefonnummer, Frau Klein?",
+          "accepted": [
+            "Ihre"
+          ],
+          "explanation": "Frau Klein pede tratamento formal, e Telefonnummer é feminino: Ihre. Com Sie o possessivo é Ihr/Ihre, com maiúscula; Ihre acompanha substantivos femininos como Nummer e Adresse.",
+          "context": "Recepção de um hotel em Nuremberg",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u02:17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nGuten Tag! Wie ist Ihr Name, bitte? Woher kommen Sie? Und wie ist Ihre Telefonnummer?\nCopie a pergunta usada para saber a origem do hóspede.",
+          "reference": "Woher kommen Sie?",
+          "accepted": [
+            "Woher kommen Sie?",
+            "Woher kommen Sie"
+          ],
+          "explanation": "Woher kommen Sie? é a pergunta formal sobre a origem. Com Sie o possessivo é Ihr/Ihre, com maiúscula; Ihre acompanha substantivos femininos como Nummer e Adresse.",
+          "context": "Recepção de um hotel em Nuremberg",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u02:18",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWie ist Ihre Telefonnummer, bitte?",
+          "reference": "Wie ist Ihre Telefonnummer, bitte?",
+          "accepted": [
+            "Wie ist Ihre Telefonnummer, bitte?",
+            "Wie ist Ihre Telefonnummer bitte?"
+          ],
+          "speakText": "Wie ist Ihre Telefonnummer, bitte?",
+          "explanation": "Ihre com maiúscula é o possessivo do tratamento formal. Com Sie o possessivo é Ihr/Ihre, com maiúscula; Ihre acompanha substantivos femininos como Nummer e Adresse.",
+          "context": "Recepção de um hotel em Nuremberg",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u02:19",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u02:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:A1:de-a1-u02:de-a1-u02:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u02:de-a1-u02:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo junta origem (aus) e moradia (in) em uma só frase. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…",
+            "examples": [
+              [
+                "Ich komme aus Brasilien und wohne in Hamburg.",
+                "Grupo de boas-vindas de uma universidade em Hamburgo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Grupo de boas-vindas de uma universidade em Hamburgo\nJetzt ____ Beatriz in Hamburg.",
+              "options": [
+                "wohnt",
+                "kommt",
+                "wohnen",
+                "wohne"
+              ],
+              "answer": "wohnt",
+              "feedback": "Jetzt wohnt Beatriz in Hamburg.\nWohnt indica onde Beatriz mora agora; com Beatriz, usa-se a terceira pessoa do singular: wohnt. Kommt aus indicaria origem. Komme aus indica a origem e wohne in, o lugar onde se mora. Quando a frase começa com jetzt, o verbo continua na segunda posição e o sujeito vem depois: Jetzt wohne ich…"
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:A1:de-a1-u02:de-a1-u02:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Ist + profissão sem artigo é a forma comum de dizer o trabalho. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin.",
+            "examples": [
+              [
+                "Meine Schwester ist Köchin in einem Restaurant.",
+                "Fila da cantina de uma empresa em Stuttgart"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Fila da cantina de uma empresa em Stuttgart\nMeine Schwester Elif ist ____ in einem Restaurant.",
+              "options": [
+                "Köchin",
+                "Köchinnen",
+                "Köche",
+                "Koch"
+              ],
+              "answer": "Köchin",
+              "feedback": "Meine Schwester Elif ist Köchin in einem Restaurant.\nElif é uma mulher e a frase está no singular, por isso a forma é Köchin. Na apresentação simples da profissão com sein, costuma-se omitir o artigo: Murat ist Krankenpfleger; a forma feminina costuma terminar em -in: Köchin."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6a1fca38ac64ce2da863f3fb967343d1e83cfcbe2ba3648b5bd92a06a607a5ae"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nHallo zusammen! Ich bin Kwame, ich komme aus Ghana, aber ich wohne seit zwei Jahren in Bonn. Ich bin Programmierer und spreche Englisch, Twi und ein bisschen Deutsch.\nO que se pode afirmar sobre Kwame?",
+          "reference": "Mora em Bonn há dois anos e fala um pouco de alemão",
+          "accepted": [
+            "Mora em Bonn há dois anos e fala um pouco de alemão"
+          ],
+          "options": [
+            "Mora em Bonn há dois anos e fala um pouco de alemão",
+            "Mudou-se para Bonn neste mês",
+            "Fala alemão fluentemente",
+            "É de Bonn e trabalha em Gana"
+          ],
+          "correctIndex": 0,
+          "explanation": "Seit zwei Jahren in Bonn indica dois anos de moradia; ein bisschen Deutsch, pouco alemão. Seit + tempo com o presente indica algo que começou no passado e continua; sprechen muda a vogal: ich spreche, du sprichst.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Bonn",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-a1-u02:20",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Grupo de conversa on-line de uma biblioteca de Bonn. Ouça. Que idioma a pessoa fala pouco?",
+          "reference": "Ich spreche Spanisch und ein bisschen Deutsch.",
+          "accepted": [
+            "Alemão"
+          ],
+          "options": [
+            "Espanhol",
+            "Alemão",
+            "Português",
+            "Inglês"
+          ],
+          "correctIndex": 1,
+          "speakText": "Ich spreche Spanisch und ein bisschen Deutsch.",
+          "explanation": "Ein bisschen quantifica apenas Deutsch; a frase não informa o grau de domínio do espanhol. Seit + tempo com o presente indica algo que começou no passado e continua; sprechen muda a vogal: ich spreche, du sprichst.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Bonn",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-a1-u02:21",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sprechen · sprichst · spricht · spreche\nKwame ____ Englisch, Twi und ein bisschen Deutsch.",
+          "reference": "Kwame spricht Englisch, Twi und ein bisschen Deutsch.",
+          "accepted": [
+            "spricht"
+          ],
+          "explanation": "Com ele (Kwame) sprechen muda a vogal e termina em -t: spricht. Seit + tempo com o presente indica algo que começou no passado e continua; sprechen muda a vogal: ich spreche, du sprichst.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Bonn",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-a1-u02:22",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nHallo zusammen! Ich bin Kwame, ich komme aus Ghana, aber ich wohne seit zwei Jahren in Bonn. Ich bin Programmierer und spreche Englisch, Twi und ein bisschen Deutsch.\nHá quanto tempo Kwame mora em Bonn? Copie a expressão com seit.",
+          "reference": "seit zwei Jahren",
+          "accepted": [
+            "seit zwei Jahren"
+          ],
+          "explanation": "Seit zwei Jahren indica o tempo que ele já mora lá. Seit + tempo com o presente indica algo que começou no passado e continua; sprechen muda a vogal: ich spreche, du sprichst.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Bonn",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-a1-u02:23",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch wohne seit zwei Jahren in Bonn.",
+          "reference": "Ich wohne seit zwei Jahren in Bonn.",
+          "accepted": [
+            "Ich wohne seit zwei Jahren in Bonn."
+          ],
+          "speakText": "Ich wohne seit zwei Jahren in Bonn.",
+          "explanation": "Seit + dativo plural (Jahren) acompanha o presente para algo que continua. Seit + tempo com o presente indica algo que começou no passado e continua; sprechen muda a vogal: ich spreche, du sprichst.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Bonn",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-a1-u02:24",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -165,7 +165,7 @@ test('exported data: 10 units, 50 steps, 250 activities; FR/IT pilots are tracea
   }
 
   for (const [lang, file] of [['en', 'english_a1_b2.json'], ['es', 'spanish_a1_b2.json']]) {
-    const source = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../../android/app/src/main/assets/course', file), 'utf8'));
+    const source = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../../legacy/android/app/src/main/assets/course', file), 'utf8'));
     for (const level of ['A1', 'A2', 'B1', 'B2']) {
       const unit = source.units.find(u => u.level === level);
       assert.equal(UNITS[lang][level].id, unit.id);

@@ -1,0 +1,11 @@
+apply plugin: 'com.android.kotlin.multiplatform.library'
+
+kotlin {
+    android {
+        namespace = 'br.com.acclivitas.prototype.core'
+        compileSdk = 36
+        minSdk = 29
+
+        withHostTest {}
+    }
+}

@@ -1,0 +1,1087 @@
+{
+  "id": "de-b1-u03",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B1",
+  "title": "Ordenar eventos e antecedentes",
+  "objective": "Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.",
+  "description": "Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.\nDepois de nachdem, o Plusquamperfekt pode marcar uma ação anterior a outra passada: Nachdem sie angerufen hatte, ging sie… Ele combina hatte ou war com particípio. Bevor anuncia a ação posterior em relação à principal. Os conectores, e não suposições sobre hábitos, sustentam a ordem do relato.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b1-u03"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b1-u03:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Ordenar eventos e antecedentes",
+        "summary": "Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.",
+        "notes": [
+          "O modelo marca explicitamente a anterioridade. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u03:de-b1-u03:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo marca explicitamente a anterioridade. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento.",
+            "examples": [
+              [
+                "Nachdem ich das Fenster geschlossen hatte, ging ich hinaus.",
+                "Relato fictício de viagem de Liv"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Relato fictício de viagem de Liv\nNachdem Liv das Fenster geschlossen ____, verließ sie die Wohnung.",
+              "options": [
+                "hatte",
+                "hatten",
+                "hattest",
+                "hattet"
+              ],
+              "answer": "hatte",
+              "feedback": "Nachdem Liv das Fenster geschlossen hatte, verließ sie die Wohnung.\nLiv singular usa hatte no Plusquamperfekt de schließen. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo marca explicitamente a anterioridade. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento.",
+            "examples": [
+              [
+                "Nachdem ich das Fenster geschlossen hatte, ging ich hinaus.",
+                "Relato fictício de viagem de Liv"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6a6d133a5104de6516dc4f360a6ef21739ecc5589e758181f24c7544891d5393"
+      },
+      "items": [
+        {
+          "id": "de-b1-u03-l1-01",
+          "kind": "CHOICE",
+          "context": "Relato fictício de viagem de Liv",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nNachdem Liv das Fenster geschlossen hatte, verließ sie die Wohnung. Erst im Treppenhaus bemerkte sie, dass ihr Schal noch auf dem Sofa lag.\nO que Liv fez antes de sair?",
+          "reference": "Fechou a janela",
+          "accepted": [
+            "Fechou a janela"
+          ],
+          "options": [
+            "Fechou a janela",
+            "Sentou no sofá",
+            "Voltou do trabalho",
+            "Pegou o cachecol"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nachdem estabelece que fechar a janela precedeu a saída. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l1-02",
+          "kind": "LISTEN",
+          "context": "Relato fictício de viagem de Liv",
+          "locale": "de-DE",
+          "prompt": "Situação: Relato fictício de viagem de Liv. Ouça. Quando percebeu o esquecimento?",
+          "reference": "Liv bemerkte erst im Treppenhaus, dass sie ihren Schal vergessen hatte.",
+          "speakText": "Liv bemerkte erst im Treppenhaus, dass sie ihren Schal vergessen hatte.",
+          "accepted": [
+            "Já na escada"
+          ],
+          "options": [
+            "No ônibus",
+            "Ao chegar ao trabalho",
+            "Já na escada",
+            "Antes de fechar a janela"
+          ],
+          "correctIndex": 2,
+          "explanation": "Erst im Treppenhaus delimita a percepção. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l1-03",
+          "kind": "GAP",
+          "context": "Relato fictício de viagem de Liv",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: hatten · hattest · hattet · hatte\nNachdem Liv das Fenster geschlossen ____, verließ sie die Wohnung.",
+          "reference": "Nachdem Liv das Fenster geschlossen hatte, verließ sie die Wohnung.",
+          "accepted": [
+            "hatte"
+          ],
+          "explanation": "Liv singular usa hatte no Plusquamperfekt de schließen. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l1-04",
+          "kind": "TEXT",
+          "context": "Relato fictício de viagem de Liv",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nNachdem Liv das Fenster geschlossen hatte, verließ sie die Wohnung. Erst im Treppenhaus bemerkte sie, dass ihr Schal noch auf dem Sofa lag.\nCopie onde o cachecol estava.",
+          "reference": "auf dem Sofa",
+          "accepted": [
+            "auf dem Sofa"
+          ],
+          "explanation": "O trecho localiza o objeto esquecido. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l1-05",
+          "kind": "SPEAK",
+          "context": "Relato fictício de viagem de Liv",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nNachdem ich das Fenster geschlossen hatte, ging ich hinaus.",
+          "reference": "Nachdem ich das Fenster geschlossen hatte, ging ich hinaus.",
+          "speakText": "Nachdem ich das Fenster geschlossen hatte, ging ich hinaus.",
+          "accepted": [
+            "Nachdem ich das Fenster geschlossen hatte, ging ich hinaus.",
+            "Nachdem ich das Fenster geschlossen hatte ging ich hinaus."
+          ],
+          "explanation": "O modelo marca explicitamente a anterioridade. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u03:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Ordenar eventos e antecedentes",
+        "summary": "Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.",
+        "notes": [
+          "O modelo usa waren com o particípio angekommen. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u03:de-b1-u03:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa waren com o particípio angekommen. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa.",
+            "examples": [
+              [
+                "Die Gäste waren schon angekommen, als ich zu kochen begann.",
+                "Encontro fictício em uma casa de campo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Encontro fictício em uma casa de campo\nDie Gäste ____ schon angekommen, als Ben begann.",
+              "options": [
+                "waren",
+                "hatten",
+                "war",
+                "hatte"
+              ],
+              "answer": "waren",
+              "feedback": "Die Gäste waren schon angekommen, als Ben begann.\nAnkommen usa sein; die Gäste pede waren. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa waren com o particípio angekommen. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa.",
+            "examples": [
+              [
+                "Die Gäste waren schon angekommen, als ich zu kochen begann.",
+                "Encontro fictício em uma casa de campo"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f00c905bad10e8b168eebc753818727dd4e7d97d1b96224ee4a87170125d571b"
+      },
+      "items": [
+        {
+          "id": "de-b1-u03-l2-01",
+          "kind": "CHOICE",
+          "context": "Encontro fictício em uma casa de campo",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Gäste waren schon angekommen, als Ben zu kochen begann. Er hatte den Tisch schon vor ihrer Ankunft gedeckt, aber die Suppe kochte er erst nach ihrer Ankunft.\nO que já estava pronto antes da chegada?",
+          "reference": "A mesa posta",
+          "accepted": [
+            "A mesa posta"
+          ],
+          "options": [
+            "A despedida",
+            "A mesa posta",
+            "A sopa cozida",
+            "A refeição inteira servida"
+          ],
+          "correctIndex": 1,
+          "explanation": "Schon vor ihrer Ankunft estabelece que a mesa estava posta antes da chegada. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l2-02",
+          "kind": "LISTEN",
+          "context": "Encontro fictício em uma casa de campo",
+          "locale": "de-DE",
+          "prompt": "Situação: Encontro fictício em uma casa de campo. Ouça. O que ocorreu primeiro?",
+          "reference": "Die Gäste waren schon angekommen, als Ben zu kochen begann.",
+          "speakText": "Die Gäste waren schon angekommen, als Ben zu kochen begann.",
+          "accepted": [
+            "A chegada dos convidados"
+          ],
+          "options": [
+            "O fim da refeição",
+            "A saída de Ben",
+            "O início do preparo",
+            "A chegada dos convidados"
+          ],
+          "correctIndex": 3,
+          "explanation": "Schon angekommen antecede o início do preparo. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l2-03",
+          "kind": "GAP",
+          "context": "Encontro fictício em uma casa de campo",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: hatten · war · hatte · waren\nDie Gäste ____ schon angekommen, als Ben begann.",
+          "reference": "Die Gäste waren schon angekommen, als Ben begann.",
+          "accepted": [
+            "waren"
+          ],
+          "explanation": "Ankommen usa sein; die Gäste pede waren. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l2-04",
+          "kind": "TEXT",
+          "context": "Encontro fictício em uma casa de campo",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Gäste waren schon angekommen, als Ben zu kochen begann. Er hatte den Tisch schon vor ihrer Ankunft gedeckt, aber die Suppe kochte er erst nach ihrer Ankunft.\nCopie quando Ben cozinhou a sopa.",
+          "reference": "erst nach ihrer Ankunft",
+          "accepted": [
+            "erst nach ihrer Ankunft"
+          ],
+          "explanation": "O trecho temporal explicita a ordem correta. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l2-05",
+          "kind": "SPEAK",
+          "context": "Encontro fictício em uma casa de campo",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Gäste waren schon angekommen, als ich zu kochen begann.",
+          "reference": "Die Gäste waren schon angekommen, als ich zu kochen begann.",
+          "speakText": "Die Gäste waren schon angekommen, als ich zu kochen begann.",
+          "accepted": [
+            "Die Gäste waren schon angekommen, als ich zu kochen begann.",
+            "Die Gäste waren schon angekommen als ich zu kochen begann."
+          ],
+          "explanation": "O modelo usa waren com o particípio angekommen. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u03:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Ordenar eventos e antecedentes",
+        "summary": "Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.",
+        "notes": [
+          "O conector estabelece a ordem sem depender de uma pista posterior. Bevor relaciona a verificação anterior à montagem; o texto só descreve a sequência deste evento fictício."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u03:de-b1-u03:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O conector estabelece a ordem sem depender de uma pista posterior. Bevor relaciona a verificação anterior à montagem; o texto só descreve a sequência deste evento fictício.",
+            "examples": [
+              [
+                "Bevor wir die Bilder aufhängten, prüften wir die Haken.",
+                "Organização fictícia de uma exposição"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Organização fictícia de uma exposição\nBevor das Team die Bilder aufhängte, ____ es alle Haken.",
+              "options": [
+                "prüfte",
+                "prüftet",
+                "prüften",
+                "prüftest"
+              ],
+              "answer": "prüfte",
+              "feedback": "Bevor das Team die Bilder aufhängte, prüfte es alle Haken.\nEs retoma das Team e exige singular. Bevor relaciona a verificação anterior à montagem; o texto só descreve a sequência deste evento fictício."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O conector estabelece a ordem sem depender de uma pista posterior. Bevor relaciona a verificação anterior à montagem; o texto só descreve a sequência deste evento fictício.",
+            "examples": [
+              [
+                "Bevor wir die Bilder aufhängten, prüften wir die Haken.",
+                "Organização fictícia de uma exposição"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "faa865dc7a2ee3fa12f78af2f0af469a79258466f0ca301cf69e26c3fae4253e"
+      },
+      "items": [
+        {
+          "id": "de-b1-u03-l3-01",
+          "kind": "CHOICE",
+          "context": "Organização fictícia de uma exposição",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nBevor das Team die Bilder aufhängte, prüfte es alle Haken. Zwei lockere Haken wurden ersetzt. Danach konnten die schweren Rahmen sicher befestigt werden.\nO que aconteceu antes de pendurar as imagens?",
+          "reference": "Os ganchos foram conferidos",
+          "accepted": [
+            "Os ganchos foram conferidos"
+          ],
+          "options": [
+            "As molduras foram descartadas",
+            "Os ganchos foram conferidos",
+            "Os visitantes chegaram",
+            "Os quadros foram vendidos"
+          ],
+          "correctIndex": 1,
+          "explanation": "A principal ligada a bevor descreve a conferência anterior. Bevor relaciona a verificação anterior à montagem; o texto só descreve a sequência deste evento fictício.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l3-02",
+          "kind": "LISTEN",
+          "context": "Organização fictícia de uma exposição",
+          "locale": "de-DE",
+          "prompt": "Situação: Organização fictícia de uma exposição. Ouça. O que foi substituído?",
+          "reference": "Zwei lockere Haken wurden ersetzt.",
+          "speakText": "Zwei lockere Haken wurden ersetzt.",
+          "accepted": [
+            "Dois ganchos frouxos"
+          ],
+          "options": [
+            "Dois ganchos frouxos",
+            "Todas as paredes",
+            "Duas imagens",
+            "Todas as molduras"
+          ],
+          "correctIndex": 0,
+          "explanation": "Zwei lockere Haken delimita a substituição. Bevor relaciona a verificação anterior à montagem; o texto só descreve a sequência deste evento fictício.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l3-03",
+          "kind": "GAP",
+          "context": "Organização fictícia de uma exposição",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: prüftet · prüfte · prüften · prüftest\nBevor das Team die Bilder aufhängte, ____ es alle Haken.",
+          "reference": "Bevor das Team die Bilder aufhängte, prüfte es alle Haken.",
+          "accepted": [
+            "prüfte"
+          ],
+          "explanation": "Es retoma das Team e exige singular. Bevor relaciona a verificação anterior à montagem; o texto só descreve a sequência deste evento fictício.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l3-04",
+          "kind": "TEXT",
+          "context": "Organização fictícia de uma exposição",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBevor das Team die Bilder aufhängte, prüfte es alle Haken. Zwei lockere Haken wurden ersetzt. Danach konnten die schweren Rahmen sicher befestigt werden.\nCopie quais ganchos foram substituídos.",
+          "reference": "Zwei lockere Haken",
+          "accepted": [
+            "Zwei lockere Haken"
+          ],
+          "explanation": "O trecho inclui quantidade e condição dos ganchos. Bevor relaciona a verificação anterior à montagem; o texto só descreve a sequência deste evento fictício.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l3-05",
+          "kind": "SPEAK",
+          "context": "Organização fictícia de uma exposição",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nBevor wir die Bilder aufhängten, prüften wir die Haken.",
+          "reference": "Bevor wir die Bilder aufhängten, prüften wir die Haken.",
+          "speakText": "Bevor wir die Bilder aufhängten, prüften wir die Haken.",
+          "accepted": [
+            "Bevor wir die Bilder aufhängten, prüften wir die Haken.",
+            "Bevor wir die Bilder aufhängten prüften wir die Haken."
+          ],
+          "explanation": "O conector estabelece a ordem sem depender de uma pista posterior. Bevor relaciona a verificação anterior à montagem; o texto só descreve a sequência deste evento fictício.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u03:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Ordenar eventos e antecedentes",
+        "summary": "Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.",
+        "notes": [
+          "O modelo informa a sequência sem inventar uma causa. Nachdem informa ordem; wegen eines neuen Geräuschs informa o motivo declarado para a consulta."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u03:de-b1-u03:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo informa a sequência sem inventar uma causa. Nachdem informa ordem; wegen eines neuen Geräuschs informa o motivo declarado para a consulta.",
+            "examples": [
+              [
+                "Nachdem ich die Nachricht gelesen hatte, rief ich an.",
+                "Troca fictícia de mensagens de uma oficina"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Troca fictícia de mensagens de uma oficina\nNachdem Oskar die Nachricht gelesen ____, rief er an.",
+              "options": [
+                "hatte",
+                "hattet",
+                "hattest",
+                "hatten"
+              ],
+              "answer": "hatte",
+              "feedback": "Nachdem Oskar die Nachricht gelesen hatte, rief er an.\nLesen forma gelesen com hatte no sujeito singular. Nachdem informa ordem; wegen eines neuen Geräuschs informa o motivo declarado para a consulta."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo informa a sequência sem inventar uma causa. Nachdem informa ordem; wegen eines neuen Geräuschs informa o motivo declarado para a consulta.",
+            "examples": [
+              [
+                "Nachdem ich die Nachricht gelesen hatte, rief ich an.",
+                "Troca fictícia de mensagens de uma oficina"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Relacionar ações anteriores e posteriores com bevor, nachdem e Plusquamperfekt em narrativas delimitadas.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c013e3444d9c2f19e9d1024d043e2682695ef0ba803817f758a8f6ae5157b494"
+      },
+      "items": [
+        {
+          "id": "de-b1-u03-l4-01",
+          "kind": "CHOICE",
+          "context": "Troca fictícia de mensagens de uma oficina",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nNachdem Oskar die Nachricht gelesen hatte, rief er die Werkstatt an. Im Gespräch erklärte er, dass er wegen eines neuen Geräuschs einen Termin brauchte.\nQual motivo Oskar deu para o agendamento?",
+          "reference": "Um ruído novo",
+          "accepted": [
+            "Um ruído novo"
+          ],
+          "options": [
+            "Um ruído novo",
+            "Uma entrega atrasada",
+            "Um desconto anunciado",
+            "A leitura em si"
+          ],
+          "correctIndex": 0,
+          "explanation": "O motivo aparece explicitamente com wegen, não com nachdem. Nachdem informa ordem; wegen eines neuen Geräuschs informa o motivo declarado para a consulta.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l4-02",
+          "kind": "LISTEN",
+          "context": "Troca fictícia de mensagens de uma oficina",
+          "locale": "de-DE",
+          "prompt": "Situação: Troca fictícia de mensagens de uma oficina. Ouça. O que motivou o pedido?",
+          "reference": "Oskar brauchte wegen eines neuen Geräuschs einen Termin.",
+          "speakText": "Oskar brauchte wegen eines neuen Geräuschs einen Termin.",
+          "accepted": [
+            "Um novo ruído"
+          ],
+          "options": [
+            "Um preço menor",
+            "O horário do almoço",
+            "Um novo ruído",
+            "Uma mensagem apagada"
+          ],
+          "correctIndex": 2,
+          "explanation": "Wegen nomeia a razão apresentada. Nachdem informa ordem; wegen eines neuen Geräuschs informa o motivo declarado para a consulta.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l4-03",
+          "kind": "GAP",
+          "context": "Troca fictícia de mensagens de uma oficina",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: hatte · hattet · hattest · hatten\nNachdem Oskar die Nachricht gelesen ____, rief er an.",
+          "reference": "Nachdem Oskar die Nachricht gelesen hatte, rief er an.",
+          "accepted": [
+            "hatte"
+          ],
+          "explanation": "Lesen forma gelesen com hatte no sujeito singular. Nachdem informa ordem; wegen eines neuen Geräuschs informa o motivo declarado para a consulta.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l4-04",
+          "kind": "TEXT",
+          "context": "Troca fictícia de mensagens de uma oficina",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nNachdem Oskar die Nachricht gelesen hatte, rief er die Werkstatt an. Im Gespräch erklärte er, dass er wegen eines neuen Geräuschs einen Termin brauchte.\nCopie o motivo expresso no relato.",
+          "reference": "wegen eines neuen Geräuschs",
+          "accepted": [
+            "wegen eines neuen Geräuschs"
+          ],
+          "explanation": "O trecho contém a razão declarada do agendamento. Nachdem informa ordem; wegen eines neuen Geräuschs informa o motivo declarado para a consulta.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-l4-05",
+          "kind": "SPEAK",
+          "context": "Troca fictícia de mensagens de uma oficina",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nNachdem ich die Nachricht gelesen hatte, rief ich an.",
+          "reference": "Nachdem ich die Nachricht gelesen hatte, rief ich an.",
+          "speakText": "Nachdem ich die Nachricht gelesen hatte, rief ich an.",
+          "accepted": [
+            "Nachdem ich die Nachricht gelesen hatte, rief ich an.",
+            "Nachdem ich die Nachricht gelesen hatte rief ich an."
+          ],
+          "explanation": "O modelo informa a sequência sem inventar uma causa. Nachdem informa ordem; wegen eines neuen Geräuschs informa o motivo declarado para a consulta.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u03:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B1:de-b1-u03:de-b1-u03:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo marca explicitamente a anterioridade. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento.",
+            "examples": [
+              [
+                "Nachdem ich das Fenster geschlossen hatte, ging ich hinaus.",
+                "Relato fictício de viagem de Liv"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Relato fictício de viagem de Liv\nNachdem Liv das Fenster geschlossen ____, verließ sie die Wohnung.",
+              "options": [
+                "hatte",
+                "hatten",
+                "hattest",
+                "hattet"
+              ],
+              "answer": "hatte",
+              "feedback": "Nachdem Liv das Fenster geschlossen hatte, verließ sie die Wohnung.\nLiv singular usa hatte no Plusquamperfekt de schließen. Geschlossen hatte marca a ação anterior à saída; erst limita o momento em que percebeu o esquecimento."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u03:de-b1-u03:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo usa waren com o particípio angekommen. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa.",
+            "examples": [
+              [
+                "Die Gäste waren schon angekommen, als ich zu kochen begann.",
+                "Encontro fictício em uma casa de campo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Encontro fictício em uma casa de campo\nDie Gäste ____ schon angekommen, als Ben begann.",
+              "options": [
+                "waren",
+                "hatten",
+                "war",
+                "hatte"
+              ],
+              "answer": "waren",
+              "feedback": "Die Gäste waren schon angekommen, als Ben begann.\nAnkommen usa sein; die Gäste pede waren. Waren angekommen usa sein no mais-que-perfeito; vor ihrer Ankunft e erst nach diferenciam a mesa posta e o preparo da sopa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "92b7aca16370c668ebb92944d454c3de999b5a1ef41480317adea28333cfa76a"
+      },
+      "items": [
+        {
+          "id": "de-b1-u03-cp-01",
+          "kind": "CHOICE",
+          "context": "Arquivo fictício de um grupo de pesquisa escolar",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDas Team hatte zuerst die Namen aus den Notizen entfernt. Danach teilte es die Zusammenfassung mit der Klasse. Eine zweite Gruppe hat noch nicht anonymisiert und möchte denselben Ablauf nutzen.\nQual é o próximo passo da segunda equipe nesse mesmo fluxo?",
+          "reference": "Remover os nomes antes de compartilhar o resumo",
+          "accepted": [
+            "Remover os nomes antes de compartilhar o resumo"
+          ],
+          "options": [
+            "Declarar que os nomes já foram removidos",
+            "Compartilhar primeiro e apagar nomes depois",
+            "Remover os nomes antes de compartilhar o resumo",
+            "Substituir o resumo pelos nomes"
+          ],
+          "correctIndex": 2,
+          "explanation": "O fluxo original condiciona a ordem: anonimizar antes de compartilhar. Hatte entfernt marca etapa concluída antes do compartilhamento; a segunda equipe ainda precisa realizá-la.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-cp-02",
+          "kind": "LISTEN",
+          "context": "Arquivo fictício de um grupo de pesquisa escolar",
+          "locale": "de-DE",
+          "prompt": "Situação: Arquivo fictício de um grupo de pesquisa escolar. Ouça. Qual etapa veio antes do compartilhamento?",
+          "reference": "Das Team hatte die Namen vor dem Teilen entfernt.",
+          "speakText": "Das Team hatte die Namen vor dem Teilen entfernt.",
+          "accepted": [
+            "Remover nomes"
+          ],
+          "options": [
+            "Criar uma lista pública",
+            "Remover nomes",
+            "Enviar nomes à turma",
+            "Apagar o resumo inteiro"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vor dem Teilen estabelece a ordem explicitamente. Hatte entfernt marca etapa concluída antes do compartilhamento; a segunda equipe ainda precisa realizá-la.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-cp-03",
+          "kind": "GAP",
+          "context": "Arquivo fictício de um grupo de pesquisa escolar",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: entfernen · entferne · entfernst · entfernt\nDas Team hatte die Namen ____.",
+          "reference": "Das Team hatte die Namen entfernt.",
+          "accepted": [
+            "entfernt"
+          ],
+          "explanation": "Hatte exige o particípio entfernt nesta construção. Hatte entfernt marca etapa concluída antes do compartilhamento; a segunda equipe ainda precisa realizá-la.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-cp-04",
+          "kind": "TEXT",
+          "context": "Arquivo fictício de um grupo de pesquisa escolar",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDas Team hatte zuerst die Namen aus den Notizen entfernt. Danach teilte es die Zusammenfassung mit der Klasse. Eine zweite Gruppe hat noch nicht anonymisiert und möchte denselben Ablauf nutzen.\nCopie com quem a síntese foi compartilhada.",
+          "reference": "mit der Klasse",
+          "accepted": [
+            "mit der Klasse"
+          ],
+          "explanation": "O trecho delimita o público do compartilhamento. Hatte entfernt marca etapa concluída antes do compartilhamento; a segunda equipe ainda precisa realizá-la.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u03-cp-05",
+          "kind": "SPEAK",
+          "context": "Arquivo fictício de um grupo de pesquisa escolar",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nBevor wir den Text teilen, entfernen wir die Namen.",
+          "reference": "Bevor wir den Text teilen, entfernen wir die Namen.",
+          "speakText": "Bevor wir den Text teilen, entfernen wir die Namen.",
+          "accepted": [
+            "Bevor wir den Text teilen, entfernen wir die Namen.",
+            "Bevor wir den Text teilen entfernen wir die Namen."
+          ],
+          "explanation": "O modelo transfere a sequência para uma ação futura. Hatte entfernt marca etapa concluída antes do compartilhamento; a segunda equipe ainda precisa realizá-la.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ordenar eventos e antecedentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

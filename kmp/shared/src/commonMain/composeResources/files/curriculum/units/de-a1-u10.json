@@ -1,0 +1,1012 @@
+{
+  "id": "de-a1-u10",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "A1",
+  "title": "Transportes e passagens",
+  "objective": "Escolher um meio de transporte, comprar uma passagem simples e entender avisos de horário, plataforma e baldeação.",
+  "description": "Escolher um meio de transporte, comprar uma passagem simples e entender avisos de horário, plataforma e baldeação.\nMit + dativo indica o meio de transporte: mit dem Bus, mit der U-Bahn, mit dem Zug. Umsteigen é separável: Sie steigen in Köln um. Avisos usam Gleis (plataforma), Abfahrt (partida) e Verspätung (atraso). Einfach é só ida; hin und zurück, ida e volta.\nAplicação aberta (reflexão, sem correção automática): Escreva em alemão, só para você, como vai de casa ao trabalho ou à escola e quanto tempo leva.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-a1-u10"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-a1-u10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes e passagens",
+        "summary": "Escolher um meio de transporte, comprar uma passagem simples e entender avisos de horário, plataforma e baldeação.",
+        "notes": [
+          "Mit der U-Bahn indica o meio; zur Arbeit, o destino. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u10:de-a1-u10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u10:de-a1-u10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Mit der U-Bahn indica o meio; zur Arbeit, o destino. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt.",
+            "examples": [
+              [
+                "Ich fahre jeden Tag mit der U-Bahn zur Arbeit.",
+                "Conversa entre colegas de trabalho em Bochum"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa entre colegas de trabalho em Bochum\nMeine Kollegin fährt mit ____ Fahrrad.",
+              "options": [
+                "dem",
+                "das",
+                "den",
+                "der"
+              ],
+              "answer": "dem",
+              "feedback": "Meine Kollegin fährt mit dem Fahrrad.\nFahrrad é neutro e mit pede dativo: dem Fahrrad. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e2adf14e64b2c5e09691749f2cc57dea8332a26573cdee44058f035b314c4b14"
+      },
+      "items": [
+        {
+          "id": "de-a1-u10-l1-01",
+          "kind": "CHOICE",
+          "context": "Conversa entre colegas de trabalho em Bochum",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIch fahre jeden Tag mit der U-Bahn zur Arbeit. Das dauert zwanzig Minuten. Meine Kollegin fährt mit dem Fahrrad, und im Winter nimmt sie den Bus.\nComo a colega vai ao trabalho no inverno?",
+          "reference": "De ônibus",
+          "accepted": [
+            "De ônibus"
+          ],
+          "options": [
+            "A pé",
+            "De metrô",
+            "De bicicleta",
+            "De ônibus"
+          ],
+          "correctIndex": 3,
+          "explanation": "Im Winter nimmt sie den Bus. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l1-02",
+          "kind": "LISTEN",
+          "context": "Conversa entre colegas de trabalho em Bochum",
+          "locale": "de-DE",
+          "prompt": "Situação: Conversa entre colegas de trabalho em Bochum. Ouça. Como a pessoa vai?",
+          "reference": "Ich gehe zu Fuß, das dauert nur zehn Minuten.",
+          "speakText": "Ich gehe zu Fuß, das dauert nur zehn Minuten.",
+          "accepted": [
+            "A pé"
+          ],
+          "options": [
+            "De carro",
+            "De ônibus",
+            "A pé",
+            "De metrô"
+          ],
+          "correctIndex": 2,
+          "explanation": "Zu Fuß gehen é ir a pé. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l1-03",
+          "kind": "GAP",
+          "context": "Conversa entre colegas de trabalho em Bochum",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: dem · das · den · der\nMeine Kollegin fährt mit ____ Fahrrad.",
+          "reference": "Meine Kollegin fährt mit dem Fahrrad.",
+          "accepted": [
+            "dem"
+          ],
+          "explanation": "Fahrrad é neutro e mit pede dativo: dem Fahrrad. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l1-04",
+          "kind": "TEXT",
+          "context": "Conversa entre colegas de trabalho em Bochum",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIch fahre jeden Tag mit der U-Bahn zur Arbeit. Das dauert zwanzig Minuten. Meine Kollegin fährt mit dem Fahrrad, und im Winter nimmt sie den Bus.\nQuanto tempo dura a viagem de metrô? Copie a expressão.",
+          "reference": "zwanzig Minuten",
+          "accepted": [
+            "zwanzig Minuten"
+          ],
+          "explanation": "Das dauert zwanzig Minuten. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l1-05",
+          "kind": "SPEAK",
+          "context": "Conversa entre colegas de trabalho em Bochum",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch fahre jeden Tag mit der U-Bahn zur Arbeit.",
+          "reference": "Ich fahre jeden Tag mit der U-Bahn zur Arbeit.",
+          "speakText": "Ich fahre jeden Tag mit der U-Bahn zur Arbeit.",
+          "accepted": [
+            "Ich fahre jeden Tag mit der U-Bahn zur Arbeit."
+          ],
+          "explanation": "Mit der U-Bahn indica o meio; zur Arbeit, o destino. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes e passagens",
+        "summary": "Escolher um meio de transporte, comprar uma passagem simples e entender avisos de horário, plataforma e baldeação.",
+        "notes": [
+          "Nach + cidade indica o destino da viagem. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u10:de-a1-u10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u10:de-a1-u10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Nach + cidade indica o destino da viagem. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem.",
+            "examples": [
+              [
+                "Eine Fahrkarte nach Eisenach, hin und zurück, bitte.",
+                "Guichê de uma estação em Gotha"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Guichê de uma estação em Gotha\nEine Fahrkarte ____ Eisenach, bitte.",
+              "options": [
+                "nach",
+                "zu",
+                "in",
+                "bei"
+              ],
+              "answer": "nach",
+              "feedback": "Eine Fahrkarte nach Eisenach, bitte.\nCom nomes de cidades, a direção se indica com nach: nach Eisenach. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d98333185dc6515766c1f2d70d30c659ffc78a041893e7c63e315e24a8f13d34"
+      },
+      "items": [
+        {
+          "id": "de-a1-u10-l2-01",
+          "kind": "CHOICE",
+          "context": "Guichê de uma estação em Gotha",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nEine Fahrkarte nach Eisenach, bitte. – Einfach oder hin und zurück? – Hin und zurück, bitte. – Das kostet 18 Euro. Der Zug fährt um 9:12 Uhr von Gleis 3.\nDe onde sai o trem?",
+          "reference": "Da plataforma 3",
+          "accepted": [
+            "Da plataforma 3"
+          ],
+          "options": [
+            "Da plataforma 3",
+            "Da plataforma 9",
+            "Da plataforma 12",
+            "Da plataforma 18"
+          ],
+          "correctIndex": 0,
+          "explanation": "Der Zug fährt … von Gleis 3. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l2-02",
+          "kind": "LISTEN",
+          "context": "Guichê de uma estação em Gotha",
+          "locale": "de-DE",
+          "prompt": "Situação: Guichê de uma estação em Gotha. Ouça. Que passagem a pessoa compra?",
+          "reference": "Eine Fahrkarte nach Berlin, einfach, bitte.",
+          "speakText": "Eine Fahrkarte nach Berlin, einfach, bitte.",
+          "accepted": [
+            "Só ida para Berlim"
+          ],
+          "options": [
+            "Ida e volta para Berlim",
+            "Só volta de Berlim",
+            "Uma passagem mensal",
+            "Só ida para Berlim"
+          ],
+          "correctIndex": 3,
+          "explanation": "Einfach significa só ida. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l2-03",
+          "kind": "GAP",
+          "context": "Guichê de uma estação em Gotha",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: nach · zu · in · bei\nEine Fahrkarte ____ Eisenach, bitte.",
+          "reference": "Eine Fahrkarte nach Eisenach, bitte.",
+          "accepted": [
+            "nach"
+          ],
+          "explanation": "Com nomes de cidades, a direção se indica com nach: nach Eisenach. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l2-04",
+          "kind": "TEXT",
+          "context": "Guichê de uma estação em Gotha",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nEine Fahrkarte nach Eisenach, bitte. – Einfach oder hin und zurück? – Hin und zurück, bitte. – Das kostet 18 Euro. Der Zug fährt um 9:12 Uhr von Gleis 3.\nCopie o tipo de passagem que a pessoa escolhe.",
+          "reference": "Hin und zurück",
+          "accepted": [
+            "Hin und zurück",
+            "hin und zurück"
+          ],
+          "explanation": "Hin und zurück, bitte: ida e volta. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l2-05",
+          "kind": "SPEAK",
+          "context": "Guichê de uma estação em Gotha",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nEine Fahrkarte nach Eisenach, hin und zurück, bitte.",
+          "reference": "Eine Fahrkarte nach Eisenach, hin und zurück, bitte.",
+          "speakText": "Eine Fahrkarte nach Eisenach, hin und zurück, bitte.",
+          "accepted": [
+            "Eine Fahrkarte nach Eisenach, hin und zurück, bitte.",
+            "Eine Fahrkarte nach Eisenach hin und zurück bitte."
+          ],
+          "explanation": "Nach + cidade indica o destino da viagem. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes e passagens",
+        "summary": "Escolher um meio de transporte, comprar uma passagem simples e entender avisos de horário, plataforma e baldeação.",
+        "notes": [
+          "O prefixo um de umsteigen vai para o fim. Umsteigen é separável: Sie steigen … um. Abfahrt é partida e Ankunft, chegada."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u10:de-a1-u10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u10:de-a1-u10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O prefixo um de umsteigen vai para o fim. Umsteigen é separável: Sie steigen … um. Abfahrt é partida e Ankunft, chegada.",
+            "examples": [
+              [
+                "In Hamm steigen Sie um.",
+                "Aplicativo de viagem com um trajeto até Münster"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Aplicativo de viagem com um trajeto até Münster\nIn Hamm steigen Sie in den Regionalexpress ____.",
+              "options": [
+                "um",
+                "umgestiegen",
+                "umsteigen",
+                "umsteigt"
+              ],
+              "answer": "um",
+              "feedback": "In Hamm steigen Sie in den Regionalexpress um.\nNo verbo separável umsteigen, a forma conjugada steigen já aparece; a partícula um completa a frase. Infinitivo e particípio não substituem essa partícula. Umsteigen é separável: Sie steigen … um. Abfahrt é partida e Ankunft, chegada."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "94d8f1818b1a175e9b89b7d5ea7cc639e73d2c5cb255ec8a4606da792a795158"
+      },
+      "items": [
+        {
+          "id": "de-a1-u10-l3-01",
+          "kind": "CHOICE",
+          "context": "Aplicativo de viagem com um trajeto até Münster",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nAbfahrt Dortmund 14:05 Uhr, Gleis 8. In Hamm steigen Sie in den Regionalexpress um. Ankunft in Münster: 15:02 Uhr.\nOnde a pessoa troca de trem?",
+          "reference": "Em Hamm",
+          "accepted": [
+            "Em Hamm"
+          ],
+          "options": [
+            "Em Dortmund",
+            "Em Hamm",
+            "Não há troca",
+            "Em Münster"
+          ],
+          "correctIndex": 1,
+          "explanation": "In Hamm steigen Sie … um. Umsteigen é separável: Sie steigen … um. Abfahrt é partida e Ankunft, chegada.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l3-02",
+          "kind": "LISTEN",
+          "context": "Aplicativo de viagem com um trajeto até Münster",
+          "locale": "de-DE",
+          "prompt": "Situação: Aplicativo de viagem com um trajeto até Münster. Ouça. O que acontece em Kassel?",
+          "reference": "In Kassel müssen Sie umsteigen.",
+          "speakText": "In Kassel müssen Sie umsteigen.",
+          "accepted": [
+            "É preciso trocar de trem"
+          ],
+          "options": [
+            "O trem atrasa",
+            "A viagem termina",
+            "É preciso trocar de trem",
+            "É preciso comprar outra passagem"
+          ],
+          "correctIndex": 2,
+          "explanation": "Umsteigen é fazer baldeação, trocar de trem. Umsteigen é separável: Sie steigen … um. Abfahrt é partida e Ankunft, chegada.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l3-03",
+          "kind": "GAP",
+          "context": "Aplicativo de viagem com um trajeto até Münster",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: umgestiegen · umsteigen · um · umsteigt\nIn Hamm steigen Sie in den Regionalexpress ____.",
+          "reference": "In Hamm steigen Sie in den Regionalexpress um.",
+          "accepted": [
+            "um"
+          ],
+          "explanation": "No verbo separável umsteigen, a forma conjugada steigen já aparece; a partícula um completa a frase. Infinitivo e particípio não substituem essa partícula. Umsteigen é separável: Sie steigen … um. Abfahrt é partida e Ankunft, chegada.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l3-04",
+          "kind": "TEXT",
+          "context": "Aplicativo de viagem com um trajeto até Münster",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAbfahrt Dortmund 14:05 Uhr, Gleis 8. In Hamm steigen Sie in den Regionalexpress um. Ankunft in Münster: 15:02 Uhr.\nA que horas o trem chega a Münster? Copie com Uhr.",
+          "reference": "15:02 Uhr",
+          "accepted": [
+            "15:02 Uhr"
+          ],
+          "explanation": "Ankunft in Münster: 15:02 Uhr. Umsteigen é separável: Sie steigen … um. Abfahrt é partida e Ankunft, chegada.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l3-05",
+          "kind": "SPEAK",
+          "context": "Aplicativo de viagem com um trajeto até Münster",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIn Hamm steigen Sie um.",
+          "reference": "In Hamm steigen Sie um.",
+          "speakText": "In Hamm steigen Sie um.",
+          "accepted": [
+            "In Hamm steigen Sie um."
+          ],
+          "explanation": "O prefixo um de umsteigen vai para o fim. Umsteigen é separável: Sie steigen … um. Abfahrt é partida e Ankunft, chegada.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transportes e passagens",
+        "summary": "Escolher um meio de transporte, comprar uma passagem simples e entender avisos de horário, plataforma e baldeação.",
+        "notes": [
+          "Verspätung haben: estar atrasado. Verspätung haben é estar atrasado; abfahren é separável: fährt … ab. Etwa indica valor aproximado."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A1:de-a1-u10:de-a1-u10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u10:de-a1-u10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Verspätung haben: estar atrasado. Verspätung haben é estar atrasado; abfahren é separável: fährt … ab. Etwa indica valor aproximado.",
+            "examples": [
+              [
+                "Der Zug hat etwa fünfzehn Minuten Verspätung.",
+                "Aviso sonoro em uma estação de Magdeburgo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Aviso sonoro em uma estação de Magdeburgo\nDer Zug fährt heute von Gleis 5 ____.",
+              "options": [
+                "ab",
+                "abfahren",
+                "abfährt",
+                "abgefahren"
+              ],
+              "answer": "ab",
+              "feedback": "Der Zug fährt heute von Gleis 5 ab.\nNo verbo separável abfahren, a forma conjugada fährt já aparece; a partícula ab completa a frase de partida do trem. Verspätung haben é estar atrasado; abfahren é separável: fährt … ab. Etwa indica valor aproximado."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9a538c560e7938f6a4bc841268dcf23d36e2c13d039213f20df5c0730ed4b783"
+      },
+      "items": [
+        {
+          "id": "de-a1-u10-l4-01",
+          "kind": "CHOICE",
+          "context": "Aviso sonoro em uma estação de Magdeburgo",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nAchtung an Gleis 2: Der Zug nach Leipzig hat heute etwa 15 Minuten Verspätung. Er fährt heute von Gleis 5 ab.\nO que muda para os passageiros para Leipzig?",
+          "reference": "A plataforma e o horário",
+          "accepted": [
+            "A plataforma e o horário"
+          ],
+          "options": [
+            "Só o preço",
+            "Nada: o trem está no horário",
+            "A plataforma e o horário",
+            "Só o destino"
+          ],
+          "correctIndex": 2,
+          "explanation": "O trem atrasa cerca de 15 minutos e sai de Gleis 5, não do 2. Verspätung haben é estar atrasado; abfahren é separável: fährt … ab. Etwa indica valor aproximado.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l4-02",
+          "kind": "LISTEN",
+          "context": "Aviso sonoro em uma estação de Magdeburgo",
+          "locale": "de-DE",
+          "prompt": "Situação: Aviso sonoro em uma estação de Magdeburgo. Ouça. O que acontece com o ônibus?",
+          "reference": "Der Bus hat zehn Minuten Verspätung.",
+          "speakText": "Der Bus hat zehn Minuten Verspätung.",
+          "accepted": [
+            "Está dez minutos atrasado"
+          ],
+          "options": [
+            "Está dez minutos atrasado",
+            "Chega dez minutos antes",
+            "Foi cancelado",
+            "Sai de outra parada"
+          ],
+          "correctIndex": 0,
+          "explanation": "Verspätung é atraso. Verspätung haben é estar atrasado; abfahren é separável: fährt … ab. Etwa indica valor aproximado.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l4-03",
+          "kind": "GAP",
+          "context": "Aviso sonoro em uma estação de Magdeburgo",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: abfahren · ab · abfährt · abgefahren\nDer Zug fährt heute von Gleis 5 ____.",
+          "reference": "Der Zug fährt heute von Gleis 5 ab.",
+          "accepted": [
+            "ab"
+          ],
+          "explanation": "No verbo separável abfahren, a forma conjugada fährt já aparece; a partícula ab completa a frase de partida do trem. Verspätung haben é estar atrasado; abfahren é separável: fährt … ab. Etwa indica valor aproximado.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l4-04",
+          "kind": "TEXT",
+          "context": "Aviso sonoro em uma estação de Magdeburgo",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAchtung an Gleis 2: Der Zug nach Leipzig hat heute etwa 15 Minuten Verspätung. Er fährt heute von Gleis 5 ab.\nQuanto tempo de atraso o trem tem? Copie o trecho de etwa até Minuten.",
+          "reference": "etwa 15 Minuten",
+          "accepted": [
+            "etwa 15 Minuten"
+          ],
+          "explanation": "Etwa 15 Minuten Verspätung. Verspätung haben é estar atrasado; abfahren é separável: fährt … ab. Etwa indica valor aproximado.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-l4-05",
+          "kind": "SPEAK",
+          "context": "Aviso sonoro em uma estação de Magdeburgo",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDer Zug hat etwa fünfzehn Minuten Verspätung.",
+          "reference": "Der Zug hat etwa fünfzehn Minuten Verspätung.",
+          "speakText": "Der Zug hat etwa fünfzehn Minuten Verspätung.",
+          "accepted": [
+            "Der Zug hat etwa fünfzehn Minuten Verspätung."
+          ],
+          "explanation": "Verspätung haben: estar atrasado. Verspätung haben é estar atrasado; abfahren é separável: fährt … ab. Etwa indica valor aproximado.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a1-u10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:A1:de-a1-u10:de-a1-u10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:A1:de-a1-u10:de-a1-u10:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Mit der U-Bahn indica o meio; zur Arbeit, o destino. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt.",
+            "examples": [
+              [
+                "Ich fahre jeden Tag mit der U-Bahn zur Arbeit.",
+                "Conversa entre colegas de trabalho em Bochum"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa entre colegas de trabalho em Bochum\nMeine Kollegin fährt mit ____ Fahrrad.",
+              "options": [
+                "dem",
+                "das",
+                "den",
+                "der"
+              ],
+              "answer": "dem",
+              "feedback": "Meine Kollegin fährt mit dem Fahrrad.\nFahrrad é neutro e mit pede dativo: dem Fahrrad. Mit + dativo: mit der U-Bahn (feminino), mit dem Fahrrad (neutro). Fahren muda a vogal com er/sie: fährt."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:A1:de-a1-u10:de-a1-u10:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Nach + cidade indica o destino da viagem. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem.",
+            "examples": [
+              [
+                "Eine Fahrkarte nach Eisenach, hin und zurück, bitte.",
+                "Guichê de uma estação em Gotha"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Guichê de uma estação em Gotha\nEine Fahrkarte ____ Eisenach, bitte.",
+              "options": [
+                "nach",
+                "zu",
+                "in",
+                "bei"
+              ],
+              "answer": "nach",
+              "feedback": "Eine Fahrkarte nach Eisenach, bitte.\nCom nomes de cidades, a direção se indica com nach: nach Eisenach. Einfach é só ida; hin und zurück, ida e volta. Gleis é a plataforma de onde sai o trem."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b6e5af6303938898ef65c3f060893f724cb4a4257ced2cbb821e31cd9a6885e4"
+      },
+      "items": [
+        {
+          "id": "de-a1-u10-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem de Sofia para a irmã antes de uma visita a Weimar",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIch komme am Samstag mit dem Zug. Ich steige in Erfurt um und bin um 11:40 Uhr in Weimar. Kannst du mich am Bahnhof abholen? Mein Koffer ist sehr schwer.\nPor que Sofia pede para ser buscada?",
+          "reference": "Porque a mala está muito pesada",
+          "accepted": [
+            "Porque a mala está muito pesada"
+          ],
+          "options": [
+            "Porque o trem atrasa",
+            "Porque a mala está muito pesada",
+            "Porque chega de madrugada",
+            "Porque não sabe o caminho"
+          ],
+          "correctIndex": 1,
+          "explanation": "Mein Koffer ist sehr schwer é o motivo do pedido. Abholen e umsteigen são separáveis; com o modal können o verbo separável fica inteiro no fim: abholen.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem de Sofia para a irmã antes de uma visita a Weimar",
+          "locale": "de-DE",
+          "prompt": "Situação: Mensagem de Sofia para a irmã antes de uma visita a Weimar. Ouça. O que a pessoa pede?",
+          "reference": "Kannst du mich um elf am Bahnhof abholen?",
+          "speakText": "Kannst du mich um elf am Bahnhof abholen?",
+          "accepted": [
+            "Que a busquem na estação às onze"
+          ],
+          "options": [
+            "Que comprem uma passagem",
+            "Que a busquem na estação às onze",
+            "Que levem a mala",
+            "Que esperem até as sete"
+          ],
+          "correctIndex": 1,
+          "explanation": "Abholen é buscar; am Bahnhof, na estação. Abholen e umsteigen são separáveis; com o modal können o verbo separável fica inteiro no fim: abholen.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem de Sofia para a irmã antes de uma visita a Weimar",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: holst ab · abholst · hole ab · abholen\nKannst du mich am Bahnhof ____?",
+          "reference": "Kannst du mich am Bahnhof abholen?",
+          "accepted": [
+            "abholen"
+          ],
+          "explanation": "Com können o infinitivo vai inteiro para o fim: abholen. Abholen e umsteigen são separáveis; com o modal können o verbo separável fica inteiro no fim: abholen.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem de Sofia para a irmã antes de uma visita a Weimar",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIch komme am Samstag mit dem Zug. Ich steige in Erfurt um und bin um 11:40 Uhr in Weimar. Kannst du mich am Bahnhof abholen? Mein Koffer ist sehr schwer.\nCopie o horário de chegada a Weimar com Uhr.",
+          "reference": "11:40 Uhr",
+          "accepted": [
+            "11:40 Uhr"
+          ],
+          "explanation": "Bin um 11:40 Uhr in Weimar. Abholen e umsteigen são separáveis; com o modal können o verbo separável fica inteiro no fim: abholen.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a1-u10-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem de Sofia para a irmã antes de uma visita a Weimar",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch steige in Erfurt um.",
+          "reference": "Ich steige in Erfurt um.",
+          "speakText": "Ich steige in Erfurt um.",
+          "accepted": [
+            "Ich steige in Erfurt um."
+          ],
+          "explanation": "Umsteigen separado: steige … um. Abholen e umsteigen são separáveis; com o modal können o verbo separável fica inteiro no fim: abholen.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Transportes e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

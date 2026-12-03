@@ -1,0 +1,975 @@
+{
+  "id": "it-a1-u02",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A1",
+  "title": "Origem, profissão e dados de contato",
+  "objective": "Dizer e perguntar nacionalidade, cidade de origem, profissão, telefone e e-mail em situações simples de cadastro.",
+  "description": "Dizer e perguntar nacionalidade, cidade de origem, profissão, telefone e e-mail em situações simples de cadastro.\nEssere indica origem e profissão (sono brasiliana, è infermiere); sono di + cidade indica de onde a pessoa é. O adjetivo de nacionalidade concorda com o gênero: brasiliano, brasiliana; francese não muda. Com Lei (formal) o verbo vai para a 3ª pessoa: di dov'è?\nAplicação aberta (reflexão, sem correção automática): Escreva, só para você, três frases em italiano sobre sua origem, sua cidade atual e seu trabalho ou estudo.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a1-u02"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a1-u02:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e dados de contato",
+        "summary": "Dizer e perguntar nacionalidade, cidade de origem, profissão, telefone e e-mail em situações simples de cadastro.",
+        "notes": [
+          "A frase combina nacionalidade com essere e moradia atual com abitare a + cidade. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u02:it-a1-u02:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u02:it-a1-u02:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A frase combina nacionalidade com essere e moradia atual com abitare a + cidade. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana.",
+            "examples": [
+              [
+                "Sono brasiliana e abito a Bologna da due mesi.",
+                "Coquetel de boas-vindas de uma escola em Bolonha"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Coquetel de boas-vindas de uma escola em Bolonha\nLúcia è una ragazza ____ di Salvador.",
+              "options": [
+                "brasiliana",
+                "brasiliane",
+                "brasiliani",
+                "brasiliano"
+              ],
+              "answer": "brasiliana",
+              "feedback": "Lúcia è una ragazza brasiliana di Salvador.\nRagazza é feminino singular, então o adjetivo termina em -a. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e96f48bd5a08168e7f323fa5616f2878aab8e40eb5c7370f33884de345074536"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nMi chiamo Lúcia, sono brasiliana e sono di Salvador. Abito a Bologna da due mesi e studio architettura.\nDe que cidade Lúcia é?",
+          "reference": "Salvador",
+          "accepted": [
+            "Salvador"
+          ],
+          "options": [
+            "Milão",
+            "Salvador",
+            "Bolonha",
+            "Recife"
+          ],
+          "correctIndex": 1,
+          "explanation": "O texto diz sono di Salvador; Bologna é a cidade onde ela mora agora. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana.",
+          "context": "Coquetel de boas-vindas de uma escola em Bolonha",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a1-u02:0",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Coquetel de boas-vindas de uma escola em Bolonha. Ouça. Qual é a nacionalidade de quem fala?",
+          "reference": "Sono argentino, ma abito a Torino.",
+          "accepted": [
+            "argentina"
+          ],
+          "options": [
+            "espanhola",
+            "argentina",
+            "italiana",
+            "brasileira"
+          ],
+          "correctIndex": 1,
+          "speakText": "Sono argentino, ma abito a Torino.",
+          "explanation": "Argentino é o adjetivo de nacionalidade; Torino é só a cidade onde a pessoa mora. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana.",
+          "context": "Coquetel de boas-vindas de uma escola em Bolonha",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a1-u02:1",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: brasiliana · brasiliane · brasiliani · brasiliano\nLúcia è una ragazza ____ di Salvador.",
+          "reference": "Lúcia è una ragazza brasiliana di Salvador.",
+          "accepted": [
+            "brasiliana"
+          ],
+          "explanation": "Ragazza é feminino singular, então o adjetivo termina em -a. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana.",
+          "context": "Coquetel de boas-vindas de uma escola em Bolonha",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a1-u02:2",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMi chiamo Lúcia, sono brasiliana e sono di Salvador. Abito a Bologna da due mesi e studio architettura.\nQue curso Lúcia faz?",
+          "reference": "architettura",
+          "accepted": [
+            "architettura"
+          ],
+          "explanation": "A palavra architettura vem logo depois do verbo studio. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana.",
+          "context": "Coquetel de boas-vindas de uma escola em Bolonha",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a1-u02:3",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nSono brasiliana e abito a Bologna da due mesi.",
+          "reference": "Sono brasiliana e abito a Bologna da due mesi.",
+          "accepted": [
+            "Sono brasiliana e abito a Bologna da due mesi."
+          ],
+          "speakText": "Sono brasiliana e abito a Bologna da due mesi.",
+          "explanation": "A frase combina nacionalidade com essere e moradia atual com abitare a + cidade. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana.",
+          "context": "Coquetel de boas-vindas de uma escola em Bolonha",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-u02:4",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u02:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e dados de contato",
+        "summary": "Dizer e perguntar nacionalidade, cidade de origem, profissão, telefone e e-mail em situações simples de cadastro.",
+        "notes": [
+          "O modelo usa fare + artigo + profissão, forma muito frequente na fala. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u02:it-a1-u02:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u02:it-a1-u02:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo usa fare + artigo + profissão, forma muito frequente na fala. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho.",
+            "examples": [
+              [
+                "Mia sorella fa la cuoca in una trattoria.",
+                "Fila do refeitório de uma empresa em Parma"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Fila do refeitório de uma empresa em Parma\nGiulio ____ infermiere da cinque anni.",
+              "options": [
+                "è",
+                "va",
+                "fa",
+                "ha"
+              ],
+              "answer": "è",
+              "feedback": "Giulio è infermiere da cinque anni.\nSem artigo antes da profissão, o verbo é essere: è infermiere. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a8b9ad300d14acd102d647e13b9855af2df7916e147e307e8a4f261eb0faa405"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nGiulio fa l'infermiere in un ospedale vicino alla stazione. Sua sorella Marta è cuoca in una trattoria del centro.\nOnde Marta trabalha?",
+          "reference": "Em uma trattoria do centro",
+          "accepted": [
+            "Em uma trattoria do centro"
+          ],
+          "options": [
+            "Em um hospital perto da estação",
+            "Em uma trattoria do centro",
+            "Na própria estação de trem",
+            "Em uma escola de culinária"
+          ],
+          "correctIndex": 1,
+          "explanation": "O texto diz è cuoca in una trattoria del centro; o hospital é o local de Giulio. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho.",
+          "context": "Fila do refeitório de uma empresa em Parma",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a1-u02:5",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Fila do refeitório de uma empresa em Parma. Ouça. Onde a pessoa trabalha?",
+          "reference": "Faccio la commessa in una libreria.",
+          "accepted": [
+            "Em uma livraria"
+          ],
+          "options": [
+            "Em uma livraria",
+            "Em uma biblioteca",
+            "Em uma farmácia",
+            "Em uma padaria"
+          ],
+          "correctIndex": 0,
+          "speakText": "Faccio la commessa in una libreria.",
+          "explanation": "Libreria é livraria; biblioteca em italiano também se diz biblioteca. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho.",
+          "context": "Fila do refeitório de uma empresa em Parma",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a1-u02:6",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: va · è · fa · ha\nGiulio ____ infermiere da cinque anni.",
+          "reference": "Giulio è infermiere da cinque anni.",
+          "accepted": [
+            "è"
+          ],
+          "explanation": "Sem artigo antes da profissão, o verbo é essere: è infermiere. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho.",
+          "context": "Fila do refeitório de uma empresa em Parma",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a1-u02:7",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nGiulio fa l'infermiere in un ospedale vicino alla stazione. Sua sorella Marta è cuoca in una trattoria del centro.\nPerto de que lugar fica o hospital de Giulio?",
+          "reference": "stazione",
+          "accepted": [
+            "stazione"
+          ],
+          "explanation": "Stazione é o lugar de referência perto do qual fica o hospital. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho.",
+          "context": "Fila do refeitório de uma empresa em Parma",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a1-u02:8",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nMia sorella fa la cuoca in una trattoria.",
+          "reference": "Mia sorella fa la cuoca in una trattoria.",
+          "accepted": [
+            "Mia sorella fa la cuoca in una trattoria."
+          ],
+          "speakText": "Mia sorella fa la cuoca in una trattoria.",
+          "explanation": "O modelo usa fare + artigo + profissão, forma muito frequente na fala. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho.",
+          "context": "Fila do refeitório de uma empresa em Parma",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-u02:9",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u02:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e dados de contato",
+        "summary": "Dizer e perguntar nacionalidade, cidade de origem, profissão, telefone e e-mail em situações simples de cadastro.",
+        "notes": [
+          "Con due erre é a forma usual de confirmar uma letra dobrada ao soletrar. Em italiano o símbolo @ se chama chiocciola e o ponto se diz punto; números de celular costumam ser ditados em blocos de três ou quatro algarismos."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u02:it-a1-u02:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u02:it-a1-u02:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Con due erre é a forma usual de confirmar uma letra dobrada ao soletrar. Em italiano o símbolo @ se chama chiocciola e o ponto se diz punto; números de celular costumam ser ditados em blocos de três ou quatro algarismos.",
+            "examples": [
+              [
+                "Il mio cognome si scrive con due erre.",
+                "Balcão de inscrição de uma academia em Pisa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de inscrição de uma academia em Pisa\nNell'indirizzo email, il simbolo @ si chiama ____.",
+              "options": [
+                "chiocciola",
+                "barra",
+                "trattino",
+                "punto"
+              ],
+              "answer": "chiocciola",
+              "feedback": "Nell'indirizzo email, il simbolo @ si chiama chiocciola.\nO símbolo @ é chiocciola; punto é o ponto e trattino é o hífen. Em italiano o símbolo @ se chama chiocciola e o ponto se diz punto; números de celular costumam ser ditados em blocos de três ou quatro algarismos."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1f1b8ae50cd4950b51a9bd4747ff8898dfa56f3ebae71c584c97845b5e955aaa"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nIl mio numero è 347 210 5698 e la mia email è paolo.ferri@posta.it. Il cognome si scrive F-E-R-R-I, con due erre.\nComo se escreve o sobrenome de Paolo?",
+          "reference": "Ferri, com dois erres",
+          "accepted": [
+            "Ferri, com dois erres"
+          ],
+          "options": [
+            "Ferrini, com dois erres",
+            "Ferri, com dois erres",
+            "Feri, com um erre",
+            "Ferro, com dois erres"
+          ],
+          "correctIndex": 1,
+          "explanation": "O texto soletra F-E-R-R-I e confirma con due erre. Em italiano o símbolo @ se chama chiocciola e o ponto se diz punto; números de celular costumam ser ditados em blocos de três ou quatro algarismos.",
+          "context": "Balcão de inscrição de uma academia em Pisa",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a1-u02:10",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Balcão de inscrição de uma academia em Pisa. Ouça. Quais algarismos a pessoa dita?",
+          "reference": "Il prefisso è tre quattro sette.",
+          "accepted": [
+            "347"
+          ],
+          "options": [
+            "734",
+            "347",
+            "374",
+            "437"
+          ],
+          "correctIndex": 1,
+          "speakText": "Il prefisso è tre quattro sette.",
+          "explanation": "Tre, quattro, sette correspondem a 3, 4 e 7, nessa ordem. Em italiano o símbolo @ se chama chiocciola e o ponto se diz punto; números de celular costumam ser ditados em blocos de três ou quatro algarismos.",
+          "context": "Balcão de inscrição de uma academia em Pisa",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a1-u02:11",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: chiocciola · barra · trattino · punto\nNell'indirizzo email, il simbolo @ si chiama ____.",
+          "reference": "Nell'indirizzo email, il simbolo @ si chiama chiocciola.",
+          "accepted": [
+            "chiocciola"
+          ],
+          "explanation": "O símbolo @ é chiocciola; punto é o ponto e trattino é o hífen. Em italiano o símbolo @ se chama chiocciola e o ponto se diz punto; números de celular costumam ser ditados em blocos de três ou quatro algarismos.",
+          "context": "Balcão de inscrição de uma academia em Pisa",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a1-u02:12",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nIl mio numero è 347 210 5698 e la mia email è paolo.ferri@posta.it. Il cognome si scrive F-E-R-R-I, con due erre.\nQual é a parte do e-mail que vem depois de @?",
+          "reference": "posta.it",
+          "accepted": [
+            "posta.it"
+          ],
+          "explanation": "O endereço termina em @posta.it; copie só o que vem depois do símbolo. Em italiano o símbolo @ se chama chiocciola e o ponto se diz punto; números de celular costumam ser ditados em blocos de três ou quatro algarismos.",
+          "context": "Balcão de inscrição de uma academia em Pisa",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a1-u02:13",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nIl mio cognome si scrive con due erre.",
+          "reference": "Il mio cognome si scrive con due erre.",
+          "accepted": [
+            "Il mio cognome si scrive con due erre."
+          ],
+          "speakText": "Il mio cognome si scrive con due erre.",
+          "explanation": "Con due erre é a forma usual de confirmar uma letra dobrada ao soletrar. Em italiano o símbolo @ se chama chiocciola e o ponto se diz punto; números de celular costumam ser ditados em blocos de três ou quatro algarismos.",
+          "context": "Balcão de inscrição de uma academia em Pisa",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-u02:14",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u02:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Origem, profissão e dados de contato",
+        "summary": "Dizer e perguntar nacionalidade, cidade de origem, profissão, telefone e e-mail em situações simples de cadastro.",
+        "notes": [
+          "Mi può dare… per favore? é um pedido formal e cortês. Com Lei (formal) o verbo fica na 3ª pessoa: come si chiama?, di dov'è?; com tu seria come ti chiami?, di dove sei?"
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A1:it-a1-u02:it-a1-u02:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u02:it-a1-u02:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Mi può dare… per favore? é um pedido formal e cortês. Com Lei (formal) o verbo fica na 3ª pessoa: come si chiama?, di dov'è?; com tu seria come ti chiami?, di dove sei?",
+            "examples": [
+              [
+                "Mi può dare un indirizzo email, per favore?",
+                "Recepção de um hotel em Verona"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Recepção de um hotel em Verona\nSignora, di dove ____?",
+              "options": [
+                "è",
+                "sei",
+                "sono",
+                "siete"
+              ],
+              "answer": "è",
+              "feedback": "Signora, di dove è?\nSignora pede o tratamento formal Lei, com o verbo na 3ª pessoa: è. Com Lei (formal) o verbo fica na 3ª pessoa: come si chiama?, di dov'è?; com tu seria come ti chiami?, di dove sei?"
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c8a1d81437d2e0d9713beb751cf6e8aa4726b4960548bfd75accd1a906cbfe72"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nBuongiorno, signora. Come si chiama? Di dov'è? Mi può dare un numero di telefono, per favore?\nQue tratamento o recepcionista usa com a hóspede?",
+          "reference": "Formal, com Lei",
+          "accepted": [
+            "Formal, com Lei"
+          ],
+          "options": [
+            "Nenhum: só cumprimenta",
+            "Formal, com Lei",
+            "Informal, com tu",
+            "Plural, com voi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Signora e verbos na 3ª pessoa (si chiama, è, può) mostram o tratamento formal. Com Lei (formal) o verbo fica na 3ª pessoa: come si chiama?, di dov'è?; com tu seria come ti chiami?, di dove sei?",
+          "context": "Recepção de um hotel em Verona",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a1-u02:15",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Recepção de um hotel em Verona. Ouça. O que o recepcionista pede?",
+          "reference": "Scusi, come si scrive il suo cognome?",
+          "accepted": [
+            "Como se escreve o sobrenome"
+          ],
+          "options": [
+            "A que horas ela chega",
+            "Como se escreve o sobrenome",
+            "Onde a hóspede mora",
+            "Qual é o número do quarto"
+          ],
+          "correctIndex": 1,
+          "speakText": "Scusi, come si scrive il suo cognome?",
+          "explanation": "Come si scrive pergunta a grafia; cognome é sobrenome. Com Lei (formal) o verbo fica na 3ª pessoa: come si chiama?, di dov'è?; com tu seria come ti chiami?, di dove sei?",
+          "context": "Recepção de um hotel em Verona",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a1-u02:16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sei · è · sono · siete\nSignora, di dove ____?",
+          "reference": "Signora, di dove è?",
+          "accepted": [
+            "è"
+          ],
+          "explanation": "Signora pede o tratamento formal Lei, com o verbo na 3ª pessoa: è. Com Lei (formal) o verbo fica na 3ª pessoa: come si chiama?, di dov'è?; com tu seria come ti chiami?, di dove sei?",
+          "context": "Recepção de um hotel em Verona",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a1-u02:17",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBuongiorno, signora. Come si chiama? Di dov'è? Mi può dare un numero di telefono, per favore?\nCopie a pergunta usada para saber a origem da hóspede.",
+          "reference": "Di dov'è?",
+          "accepted": [
+            "Di dov'è?",
+            "Di dov'è"
+          ],
+          "explanation": "Di dov'è? é a pergunta formal sobre a origem. Com Lei (formal) o verbo fica na 3ª pessoa: come si chiama?, di dov'è?; com tu seria come ti chiami?, di dove sei?",
+          "context": "Recepção de um hotel em Verona",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a1-u02:18",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nMi può dare un indirizzo email, per favore?",
+          "reference": "Mi può dare un indirizzo email, per favore?",
+          "accepted": [
+            "Mi può dare un indirizzo email, per favore?",
+            "Mi può dare un indirizzo email per favore?"
+          ],
+          "speakText": "Mi può dare un indirizzo email, per favore?",
+          "explanation": "Mi può dare… per favore? é um pedido formal e cortês. Com Lei (formal) o verbo fica na 3ª pessoa: come si chiama?, di dov'è?; com tu seria come ti chiami?, di dove sei?",
+          "context": "Recepção de um hotel em Verona",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-u02:19",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a1-u02:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A1:it-a1-u02:it-a1-u02:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A1:it-a1-u02:it-a1-u02:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "A frase combina nacionalidade com essere e moradia atual com abitare a + cidade. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana.",
+            "examples": [
+              [
+                "Sono brasiliana e abito a Bologna da due mesi.",
+                "Coquetel de boas-vindas de uma escola em Bolonha"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Coquetel de boas-vindas de uma escola em Bolonha\nLúcia è una ragazza ____ di Salvador.",
+              "options": [
+                "brasiliana",
+                "brasiliane",
+                "brasiliani",
+                "brasiliano"
+              ],
+              "answer": "brasiliana",
+              "feedback": "Lúcia è una ragazza brasiliana di Salvador.\nRagazza é feminino singular, então o adjetivo termina em -a. Sono di + cidade indica a cidade de origem; sono + adjetivo indica a nacionalidade, que concorda com o gênero: brasiliano, brasiliana."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A1:it-a1-u02:it-a1-u02:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo usa fare + artigo + profissão, forma muito frequente na fala. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho.",
+            "examples": [
+              [
+                "Mia sorella fa la cuoca in una trattoria.",
+                "Fila do refeitório de uma empresa em Parma"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Fila do refeitório de uma empresa em Parma\nGiulio ____ infermiere da cinque anni.",
+              "options": [
+                "è",
+                "va",
+                "fa",
+                "ha"
+              ],
+              "answer": "è",
+              "feedback": "Giulio è infermiere da cinque anni.\nSem artigo antes da profissão, o verbo é essere: è infermiere. Fare + artigo + profissão (fa l'infermiere) e essere + profissão sem artigo (è cuoca) são duas formas comuns de dizer o trabalho."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8b61573d65252458c41504796cbb731797e0e48b7bef5cdc1c85c1547e45d15d"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nCiao a tutti! Sono Ahmed, sono egiziano ma vivo a Trieste. Lavoro come programmatore e il martedì sera vengo al gruppo di conversazione.\nO que se pode afirmar sobre Ahmed?",
+          "reference": "É egípcio e mora em Trieste",
+          "accepted": [
+            "É egípcio e mora em Trieste"
+          ],
+          "options": [
+            "É de Trieste e trabalha no Egito",
+            "Mora em Trieste e é professor",
+            "É italiano e mora no Egito",
+            "É egípcio e mora em Trieste"
+          ],
+          "correctIndex": 3,
+          "explanation": "Sono egiziano dá a nacionalidade e vivo a Trieste, a moradia; a profissão é programador. Lavorare come + profissão é outra forma de dizer o trabalho; vivere a e abitare a indicam onde a pessoa mora agora, diferente da origem.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Trieste",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a1-u02:20",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Grupo de conversa on-line de uma biblioteca de Trieste. Ouça. Onde a pessoa trabalha?",
+          "reference": "Sono di Napoli, ma lavoro a Genova come elettricista.",
+          "accepted": [
+            "Em Gênova"
+          ],
+          "options": [
+            "Em Bolonha",
+            "Em Trieste",
+            "Em Nápoles",
+            "Em Gênova"
+          ],
+          "correctIndex": 3,
+          "speakText": "Sono di Napoli, ma lavoro a Genova come elettricista.",
+          "explanation": "Sono di Napoli é a origem; lavoro a Genova indica o local de trabalho. Lavorare come + profissão é outra forma de dizer o trabalho; vivere a e abitare a indicam onde a pessoa mora agora, diferente da origem.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Trieste",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a1-u02:21",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: con · per · come · tra\nAhmed lavora ____ programmatore in un'azienda.",
+          "reference": "Ahmed lavora come programmatore in un'azienda.",
+          "accepted": [
+            "come"
+          ],
+          "explanation": "Lavorare come + profissão indica a função exercida. Lavorare come + profissão é outra forma de dizer o trabalho; vivere a e abitare a indicam onde a pessoa mora agora, diferente da origem.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Trieste",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a1-u02:22",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nCiao a tutti! Sono Ahmed, sono egiziano ma vivo a Trieste. Lavoro come programmatore e il martedì sera vengo al gruppo di conversazione.\nEm que dia e período Ahmed vai ao grupo?",
+          "reference": "il martedì sera",
+          "accepted": [
+            "il martedì sera",
+            "martedì sera"
+          ],
+          "explanation": "Il martedì sera indica toda terça-feira à noite. Lavorare come + profissão é outra forma de dizer o trabalho; vivere a e abitare a indicam onde a pessoa mora agora, diferente da origem.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Trieste",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a1-u02:23",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nSono egiziano, ma vivo a Trieste da un anno.",
+          "reference": "Sono egiziano, ma vivo a Trieste da un anno.",
+          "accepted": [
+            "Sono egiziano, ma vivo a Trieste da un anno.",
+            "Sono egiziano ma vivo a Trieste da un anno."
+          ],
+          "speakText": "Sono egiziano, ma vivo a Trieste da un anno.",
+          "explanation": "Da un anno com o presente indica algo que começou há um ano e continua. Lavorare come + profissão é outra forma de dizer o trabalho; vivere a e abitare a indicam onde a pessoa mora agora, diferente da origem.",
+          "context": "Grupo de conversa on-line de uma biblioteca de Trieste",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a1-u02:24",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Origem, profissão e dados de contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

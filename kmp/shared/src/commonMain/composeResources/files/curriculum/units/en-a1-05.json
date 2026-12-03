@@ -1,0 +1,946 @@
+{
+  "id": "en-a1-05",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A1",
+  "title": "Perguntar e dizer o que está disponível",
+  "objective": "Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+  "description": "Reconhecer disponibilidade e negação em perguntas cotidianas simples.\nThere is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Obtaining goods and services'; páginas impressas 77–78; descritor-alvo: faixa A1; primeiro descritor do bloco A1; associação editorial: Reconhecer disponibilidade e negação em perguntas cotidianas simples."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: VERBS / There is/are; NEGATION. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Escreva um aviso curto em inglês sobre um lugar. Diga duas coisas que há ali e uma que não há.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "There is a café in the library. There are chairs. There is no car park.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-US"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a1-05:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Perguntar e dizer o que está disponível",
+        "summary": "Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+        "notes": [
+          "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-05:en-a1-05:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-05:en-a1-05:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+            "examples": [
+              [
+                "We have tea, but no coffee.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'lift' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nThe office has a ____. The stairs are outside.",
+              "options": [
+                "lift",
+                "tea",
+                "pencils",
+                "map"
+              ],
+              "answer": "lift",
+              "feedback": "The office has a lift. The stairs are outside.\nThere is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2e6e73d4d334efca5136b2170b52bdf508e35bda238678f69a5686a569b8088c"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Qual bebida está disponível? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe have tea, but no coffee.\nQual bebida está disponível?",
+          "reference": "tea",
+          "accepted": [
+            "tea"
+          ],
+          "options": [
+            "map",
+            "tea",
+            "cold",
+            "telephone support"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-05:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que há sobre a mesa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. O que há sobre a mesa?",
+          "reference": "There are pencils on this desk, but no pens.",
+          "speakText": "There are pencils on this desk, but no pens.",
+          "accepted": [
+            "pencils"
+          ],
+          "options": [
+            "keys",
+            "pencils",
+            "two recent requests",
+            "larger"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-05:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Complete a lacuna com a expressão 'lift' do banco. Observe como ela funciona na frase. Banco: tea · pencils · lift · map · benches\nThe office has a ____. The stairs are outside.",
+          "reference": "The office has a lift. The stairs are outside.",
+          "accepted": [
+            "lift"
+          ],
+          "id": "course:en-a1-05:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que está disponível na estação? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThere is a map at the station.\nO que está disponível na estação?",
+          "reference": "map",
+          "accepted": [
+            "map"
+          ],
+          "id": "course:en-a1-05:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Repita a frase em inglês.\nWe have tea, but no coffee.",
+          "reference": "We have tea, but no coffee.",
+          "speakText": "We have tea, but no coffee.",
+          "accepted": [
+            "We have tea, but no coffee."
+          ],
+          "id": "course:en-a1-05:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-05:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Perguntar e dizer o que está disponível",
+        "summary": "Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+        "notes": [
+          "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-05:en-a1-05:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-05:en-a1-05:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+            "examples": [
+              [
+                "There are pencils on this desk, but no pens.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'map' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nThere is a ____ at the station.",
+              "options": [
+                "map",
+                "tea",
+                "pencils",
+                "lift"
+              ],
+              "answer": "map",
+              "feedback": "There is a map at the station.\nThere is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "fe947c4468d44b6a9dc420e28439f1777be2ef5798cf152c26b26bcf425f34f9"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que há sobre a mesa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThere are pencils on this desk, but no pens.\nO que há sobre a mesa?",
+          "reference": "pencils",
+          "accepted": [
+            "pencils"
+          ],
+          "options": [
+            "keys",
+            "pencils",
+            "two recent requests",
+            "larger"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-05:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que está dentro do escritório? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. O que está dentro do escritório?",
+          "reference": "The office has a lift. The stairs are outside.",
+          "speakText": "The office has a lift. The stairs are outside.",
+          "accepted": [
+            "lift"
+          ],
+          "options": [
+            "pencils",
+            "lift",
+            "benches",
+            "tea"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-05:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Complete a lacuna com a expressão 'map' do banco. Observe como ela funciona na frase. Banco: tea · pencils · lift · map · benches\nThere is a ____ at the station.",
+          "reference": "There is a map at the station.",
+          "accepted": [
+            "map"
+          ],
+          "id": "course:en-a1-05:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Qual bebida está disponível? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe have tea, but no coffee.\nQual bebida está disponível?",
+          "reference": "tea",
+          "accepted": [
+            "tea"
+          ],
+          "id": "course:en-a1-05:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Repita a frase em inglês.\nThere are pencils on this desk, but no pens.",
+          "reference": "There are pencils on this desk, but no pens.",
+          "speakText": "There are pencils on this desk, but no pens.",
+          "accepted": [
+            "There are pencils on this desk, but no pens."
+          ],
+          "id": "course:en-a1-05:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-05:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Perguntar e dizer o que está disponível",
+        "summary": "Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+        "notes": [
+          "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-05:en-a1-05:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-05:en-a1-05:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+            "examples": [
+              [
+                "The office has a lift. The stairs are outside.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'tea' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nWe have ____, but no coffee.",
+              "options": [
+                "tea",
+                "pencils",
+                "lift",
+                "map"
+              ],
+              "answer": "tea",
+              "feedback": "We have tea, but no coffee.\nThere is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b2fdf46c4e8546fdb33ece3a6e320e0901f2c9cea79311167e635385a6ff6422"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que está dentro do escritório? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe office has a lift. The stairs are outside.\nO que está dentro do escritório?",
+          "reference": "lift",
+          "accepted": [
+            "lift"
+          ],
+          "options": [
+            "pencils",
+            "benches",
+            "tea",
+            "lift"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a1-05:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que está disponível na estação? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. O que está disponível na estação?",
+          "reference": "There is a map at the station.",
+          "speakText": "There is a map at the station.",
+          "accepted": [
+            "map"
+          ],
+          "options": [
+            "tea",
+            "telephone support",
+            "map",
+            "a booked place"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-05:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Complete a lacuna com a expressão 'tea' do banco. Observe como ela funciona na frase. Banco: tea · pencils · lift · map · benches\nWe have ____, but no coffee.",
+          "reference": "We have tea, but no coffee.",
+          "accepted": [
+            "tea"
+          ],
+          "id": "course:en-a1-05:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que há sobre a mesa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThere are pencils on this desk, but no pens.\nO que há sobre a mesa?",
+          "reference": "pencils",
+          "accepted": [
+            "pencils"
+          ],
+          "id": "course:en-a1-05:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Repita a frase em inglês.\nThe office has a lift. The stairs are outside.",
+          "reference": "The office has a lift. The stairs are outside.",
+          "speakText": "The office has a lift. The stairs are outside.",
+          "accepted": [
+            "The office has a lift. The stairs are outside."
+          ],
+          "id": "course:en-a1-05:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-05:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Perguntar e dizer o que está disponível",
+        "summary": "Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+        "notes": [
+          "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-05:en-a1-05:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-05:en-a1-05:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+            "examples": [
+              [
+                "There is a map at the station.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'pencils' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nThere are ____ on this desk, but no pens.",
+              "options": [
+                "pencils",
+                "tea",
+                "lift",
+                "map"
+              ],
+              "answer": "pencils",
+              "feedback": "There are pencils on this desk, but no pens.\nThere is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ad87eb29b038232f311097ebc77e17bc506630a3812cbe3f12769ed569803c74"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que está disponível na estação? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThere is a map at the station.\nO que está disponível na estação?",
+          "reference": "map",
+          "accepted": [
+            "map"
+          ],
+          "options": [
+            "map",
+            "tea",
+            "telephone support",
+            "a booked place"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-05:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Qual bebida está disponível? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Qual bebida está disponível?",
+          "reference": "We have tea, but no coffee.",
+          "speakText": "We have tea, but no coffee.",
+          "accepted": [
+            "tea"
+          ],
+          "options": [
+            "map",
+            "tea",
+            "cold",
+            "telephone support"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-05:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Complete a lacuna com a expressão 'pencils' do banco. Observe como ela funciona na frase. Banco: tea · pencils · lift · map · benches\nThere are ____ on this desk, but no pens.",
+          "reference": "There are pencils on this desk, but no pens.",
+          "accepted": [
+            "pencils"
+          ],
+          "id": "course:en-a1-05:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que está dentro do escritório? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe office has a lift. The stairs are outside.\nO que está dentro do escritório?",
+          "reference": "lift",
+          "accepted": [
+            "lift"
+          ],
+          "id": "course:en-a1-05:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Repita a frase em inglês.\nThere is a map at the station.",
+          "reference": "There is a map at the station.",
+          "speakText": "There is a map at the station.",
+          "accepted": [
+            "There is a map at the station."
+          ],
+          "id": "course:en-a1-05:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-05:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A1:en-a1-05:en-a1-05:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "988284448d0301911284bbe669f8b68650e8dd7d49e11be667e64b54c9ad7823"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que o parque tem? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe park has benches, but no tables.\nO que o parque tem?",
+          "reference": "benches",
+          "accepted": [
+            "benches"
+          ],
+          "options": [
+            "lift",
+            "map",
+            "benches",
+            "tea"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-05:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que o parque tem? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. O que o parque tem?",
+          "reference": "The park has benches, but no tables.",
+          "speakText": "The park has benches, but no tables.",
+          "accepted": [
+            "benches"
+          ],
+          "options": [
+            "benches",
+            "lift",
+            "map",
+            "tea"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-05:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Complete a lacuna com a expressão 'benches' do banco. Observe como ela funciona na frase. Banco: tea · pencils · lift · map · benches\nThe park has ____, but no tables.",
+          "reference": "The park has benches, but no tables.",
+          "accepted": [
+            "benches"
+          ],
+          "id": "course:en-a1-05:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "O que o parque tem? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe park has benches, but no tables.\nO que o parque tem?",
+          "reference": "benches",
+          "accepted": [
+            "benches"
+          ],
+          "id": "course:en-a1-05:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.\nObjetivo: Reconhecer disponibilidade e negação em perguntas cotidianas simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. There is e there are indicam existência. No e not negam uma informação. A resposta deve preservar o que está disponível, sem inverter a negação.",
+          "prompt": "Repita a frase em inglês.\nThe park has benches, but no tables.",
+          "reference": "The park has benches, but no tables.",
+          "speakText": "The park has benches, but no tables.",
+          "accepted": [
+            "The park has benches, but no tables."
+          ],
+          "id": "course:en-a1-05:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Perguntar e dizer o que está disponível",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,918 @@
+{
+  "id": "es-a2-09",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Compreender informações para decidir",
+  "objective": "Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+  "description": "Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.\nUma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.1.1.3; Reading for information and argument; pp. 56–57; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 1. Dar y pedir información; informação factual"
+    }
+  ],
+  "application": {
+    "prompt": "Compare dois avisos breves e escolha uma atividade compatível com sua disponibilidade. Escreva qual escolheu e o dado que orientou a decisão.\nAvisos fictícios: «Visita al parque: sábado a las cuatro»; «Charla: domingo a las once». Você está livre no sábado à tarde e trabalha no domingo de manhã.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Elijo la visita del parque del sábado a las cuatro. Estoy libre esa tarde. La charla del domingo es a las once y a esa hora trabajo.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-09:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender informações para decidir",
+        "summary": "Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-09:es-a2-09:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-09:es-a2-09:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "La comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Trabalho e colaboração”?",
+              "options": [
+                "La reunión es a las diez, pero el documento llega el jueves.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "La reunión es a las diez, pero el documento llega el jueves.",
+              "feedback": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d0c47b4552307840e8b21eb11fb9efd147b79cf88a305c241124119374280600"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nLa comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.\nQual dia é citado para a preparação?",
+          "reference": "lunes",
+          "accepted": [
+            "lunes"
+          ],
+          "options": [
+            "lunes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-09:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El club de lectura abre el martes, pero la inscripción es el miércoles.",
+          "speakText": "El club de lectura abre el martes, pero la inscripción es el miércoles.",
+          "accepted": [
+            "Informar uma condição prática de participação."
+          ],
+          "options": [
+            "Dar conselhos de saúde.",
+            "Informar uma condição prática de participação.",
+            "Relatar uma lembrança infantil.",
+            "Pedir uma opinião pessoal."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-09:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: jueves. Banco: pero\nLa reunión es a las diez, ____ el documento llega el jueves.",
+          "reference": "La reunión es a las diez, pero el documento llega el jueves.",
+          "accepted": [
+            "pero"
+          ],
+          "id": "course:es-a2-09:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl paseo sale el sábado, pero los boletos se recogen el viernes.\nEm qual dia os bilhetes devem ser retirados?",
+          "reference": "viernes",
+          "accepted": [
+            "viernes"
+          ],
+          "id": "course:es-a2-09:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nLa comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.",
+          "reference": "La comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.",
+          "speakText": "La comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.",
+          "accepted": [
+            "La comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa."
+          ],
+          "id": "course:es-a2-09:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-09:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender informações para decidir",
+        "summary": "Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-09:es-a2-09:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-09:es-a2-09:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "El club de lectura abre el martes, pero la inscripción es el miércoles.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Viagem e serviços”?",
+              "options": [
+                "El paseo sale el sábado, pero los boletos se recogen el viernes.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "El paseo sale el sábado, pero los boletos se recogen el viernes.",
+              "feedback": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f7c5192ac92051a2d5bae11396b19eba9d824cda201701af7156c982299f1ad3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEl club de lectura abre el martes, pero la inscripción es el miércoles.\nEm qual dia ocorre a inscrição?",
+          "reference": "miércoles",
+          "accepted": [
+            "miércoles"
+          ],
+          "options": [
+            "lunes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-09:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La reunión es a las diez, pero el documento llega el jueves.",
+          "speakText": "La reunión es a las diez, pero el documento llega el jueves.",
+          "accepted": [
+            "Informar uma condição prática de participação."
+          ],
+          "options": [
+            "Dar conselhos de saúde.",
+            "Relatar uma lembrança infantil.",
+            "Informar uma condição prática de participação.",
+            "Pedir uma opinião pessoal."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-09:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: viernes. Banco: pero\nEl paseo sale el sábado, ____ los boletos se recogen el viernes.",
+          "reference": "El paseo sale el sábado, pero los boletos se recogen el viernes.",
+          "accepted": [
+            "pero"
+          ],
+          "id": "course:es-a2-09:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.\nQual dia é citado para a preparação?",
+          "reference": "lunes",
+          "accepted": [
+            "lunes"
+          ],
+          "id": "course:es-a2-09:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEl club de lectura abre el martes, pero la inscripción es el miércoles.",
+          "reference": "El club de lectura abre el martes, pero la inscripción es el miércoles.",
+          "speakText": "El club de lectura abre el martes, pero la inscripción es el miércoles.",
+          "accepted": [
+            "El club de lectura abre el martes, pero la inscripción es el miércoles."
+          ],
+          "id": "course:es-a2-09:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-09:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender informações para decidir",
+        "summary": "Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-09:es-a2-09:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-09:es-a2-09:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "La reunión es a las diez, pero el documento llega el jueves.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Conversa e convivência”?",
+              "options": [
+                "La comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "La comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.",
+              "feedback": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8706857dcd0990baf74b2c53834cb64878b3f14eff718fe1a4c90af4962534e6"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nLa reunión es a las diez, pero el documento llega el jueves.\nEm qual dia o documento chega?",
+          "reference": "jueves",
+          "accepted": [
+            "jueves"
+          ],
+          "options": [
+            "lunes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-09:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El paseo sale el sábado, pero los boletos se recogen el viernes.",
+          "speakText": "El paseo sale el sábado, pero los boletos se recogen el viernes.",
+          "accepted": [
+            "Informar uma condição prática de participação."
+          ],
+          "options": [
+            "Dar conselhos de saúde.",
+            "Relatar uma lembrança infantil.",
+            "Pedir uma opinião pessoal.",
+            "Informar uma condição prática de participação."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-09:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: lunes. Banco: pero\nLa comida empieza a las dos, ____ hay que llegar el lunes para preparar la mesa.",
+          "reference": "La comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.",
+          "accepted": [
+            "pero"
+          ],
+          "id": "course:es-a2-09:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl club de lectura abre el martes, pero la inscripción es el miércoles.\nEm qual dia ocorre a inscrição?",
+          "reference": "miércoles",
+          "accepted": [
+            "miércoles"
+          ],
+          "id": "course:es-a2-09:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nLa reunión es a las diez, pero el documento llega el jueves.",
+          "reference": "La reunión es a las diez, pero el documento llega el jueves.",
+          "speakText": "La reunión es a las diez, pero el documento llega el jueves.",
+          "accepted": [
+            "La reunión es a las diez, pero el documento llega el jueves."
+          ],
+          "id": "course:es-a2-09:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-09:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender informações para decidir",
+        "summary": "Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-09:es-a2-09:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-09:es-a2-09:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "El paseo sale el sábado, pero los boletos se recogen el viernes.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Estudo e cultura”?",
+              "options": [
+                "El club de lectura abre el martes, pero la inscripción es el miércoles.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "El club de lectura abre el martes, pero la inscripción es el miércoles.",
+              "feedback": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2c99cb95424d084ea72b56456305748c27f3dd5ae870be1b17a3016f1f5d2880"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEl paseo sale el sábado, pero los boletos se recogen el viernes.\nEm qual dia os bilhetes devem ser retirados?",
+          "reference": "viernes",
+          "accepted": [
+            "viernes"
+          ],
+          "options": [
+            "lunes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-09:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.",
+          "speakText": "La comida empieza a las dos, pero hay que llegar el lunes para preparar la mesa.",
+          "accepted": [
+            "Informar uma condição prática de participação."
+          ],
+          "options": [
+            "Informar uma condição prática de participação.",
+            "Dar conselhos de saúde.",
+            "Relatar uma lembrança infantil.",
+            "Pedir uma opinião pessoal."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-09:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: miércoles. Banco: pero\nEl club de lectura abre el martes, ____ la inscripción es el miércoles.",
+          "reference": "El club de lectura abre el martes, pero la inscripción es el miércoles.",
+          "accepted": [
+            "pero"
+          ],
+          "id": "course:es-a2-09:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa reunión es a las diez, pero el documento llega el jueves.\nEm qual dia o documento chega?",
+          "reference": "jueves",
+          "accepted": [
+            "jueves"
+          ],
+          "id": "course:es-a2-09:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEl paseo sale el sábado, pero los boletos se recogen el viernes.",
+          "reference": "El paseo sale el sábado, pero los boletos se recogen el viernes.",
+          "speakText": "El paseo sale el sábado, pero los boletos se recogen el viernes.",
+          "accepted": [
+            "El paseo sale el sábado, pero los boletos se recogen el viernes."
+          ],
+          "id": "course:es-a2-09:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-09:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-09:es-a2-09:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "63ab4b870f52c70b4a6329ee5193b4bd510d27833104d66c525b7a0744946bbd"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nEl taller empieza el domingo, pero se monta la sala el sábado.\nEm qual dia a sala será montada?",
+          "reference": "sábado",
+          "accepted": [
+            "sábado"
+          ],
+          "options": [
+            "sábado",
+            "lunes",
+            "miércoles",
+            "jueves"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-09:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El taller empieza el domingo, pero se monta la sala el sábado.",
+          "speakText": "El taller empieza el domingo, pero se monta la sala el sábado.",
+          "accepted": [
+            "Informar uma condição prática de participação."
+          ],
+          "options": [
+            "Dar conselhos de saúde.",
+            "Informar uma condição prática de participação.",
+            "Relatar uma lembrança infantil.",
+            "Pedir uma opinião pessoal."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-09:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: sábado. Banco: pero\nEl taller empieza el domingo, ____ se monta la sala el sábado.",
+          "reference": "El taller empieza el domingo, pero se monta la sala el sábado.",
+          "accepted": [
+            "pero"
+          ],
+          "id": "course:es-a2-09:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl taller empieza el domingo, pero se monta la sala el sábado.\nEm qual dia a sala será montada?",
+          "reference": "sábado",
+          "accepted": [
+            "sábado"
+          ],
+          "id": "course:es-a2-09:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Uma decisão pode depender de um dado explícito, como dia ou horário. Ler o texto inteiro evita confundir a data de inscrição com a data do evento.\nObjetivo: Compreender informações para decidir em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nEl taller empieza el domingo, pero se monta la sala el sábado.",
+          "reference": "El taller empieza el domingo, pero se monta la sala el sábado.",
+          "speakText": "El taller empieza el domingo, pero se monta la sala el sábado.",
+          "accepted": [
+            "El taller empieza el domingo, pero se monta la sala el sábado."
+          ],
+          "id": "course:es-a2-09:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender informações para decidir",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

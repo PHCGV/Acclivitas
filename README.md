@@ -1,11 +1,19 @@
+# Acclivitas
+
+Implementação ativa: **[Kotlin Multiplatform e Compose Multiplatform](kmp/README.md)**, na branch `refactor/kmp`. Os aplicativos anteriores em Kotlin Android e Swift foram preservados em **[legacy/](legacy/README.md)**. Documentos, protótipo HTML, design, bancada, ferramentas e demais pastas mantêm seus locais. O histórico abaixo descreve as entregas de cada frente; a separação não declara paridade nem validação Apple.
+
+Instaladores preservados nesta versão: [KMP 0.0.4-ui, código 5](artifacts/acclivitas-kmp-0.0.4-ui.apk) e [último release nativo disponível, 0.0.01, código 10](artifacts/acclivitas-nativo-0.0.01-code10-release.apk). [Identidades, hashes e limites](artifacts/README.md). Os demais APKs e ZIPs de distribuição do app foram retirados desta árvore; as versões anteriores continuam no histórico Git.
+
+## Documentação histórica do Android nativo
+
 # Acclivitas 0.8.0 — protótipo Android
 
 Aplicativo de aprendizagem de idiomas e uso consciente de redes sociais, com cursos de inglês e espanhol A1–B2 e baralhos Anki. Kotlin, Compose, Room e regras locais de saldo/foco. Android 10 ou superior. A busca no AnkiWeb precisa de internet; curso, revisões e baralhos importados funcionam offline.
 
 ## Entrega e atualização
 
-- [APK release assinado](artifacts/acclivitas-0.8.0-release.apk)
-- [Código-fonte compactado](artifacts/acclivitas-0.8.0-codigo-fonte.zip)
+- `acclivitas-0.8.0-release.apk` — instalador histórico disponível no histórico Git.
+- `acclivitas-0.8.0-codigo-fonte.zip` — pacote histórico disponível no histórico Git.
 - [Instruções de atualização e testes no celular](docs/atualizacao-0.8.0.md)
 - [Relatório de verificação](docs/verificacao-0.8.0.md)
 - [Baralho de demonstração](samples/pausa-ingles-demonstracao.apkg)
@@ -91,15 +99,15 @@ Cada modo pode ter um foco diário opcional, incluindo travessia de meia-noite. 
 
 ## Compilar e testar
 
-Abra a pasta `android/` no Android Studio. Ela contém o projeto Gradle e os módulos `app` e `core`. A pasta `ios/` está reservada para a futura versão.
+Abra a pasta `legacy/android/` no Android Studio. Ela contém o projeto Gradle e os módulos `app` e `core`. A pasta `legacy/ios/` está reservada para a futura versão.
 
-Requisitos: JDK 17, SDK Platform 36, Build Tools 36.0.0, Platform Tools e internet na primeira compilação. Wrapper Gradle 8.13 incluído. Configure `sdk.dir` em `android/local.properties`, que não acompanha a distribuição.
+Requisitos: JDK 17, SDK Platform 36, Build Tools 36.0.0, Platform Tools e internet na primeira compilação. Wrapper Gradle 8.13 incluído. Configure `sdk.dir` em `legacy/android/local.properties`, que não acompanha a distribuição.
 
 ```bash
-./android/gradlew -p android :core:test :app:testDebugUnitTest :app:lintRelease :app:assembleRelease :app:assembleDebugAndroidTest
+./legacy/android/gradlew -p legacy/android :core:test :app:testDebugUnitTest :app:lintRelease :app:assembleRelease :app:assembleDebugAndroidTest
 ```
 
-O APK sai em `android/app/build/outputs/apk/release/app-release.apk`. O projeto usa a configuração de assinatura `debug` também no build release para manter a chave local já existente; outra máquina com outra chave não produz um APK compatível com a instalação anterior. Preserve a chave original fora do ZIP. A opção `isDebuggable=false` é explícita no release.
+O APK sai em `legacy/android/app/build/outputs/apk/release/app-release.apk`. O projeto usa a configuração de assinatura `debug` também no build release para manter a chave local já existente; outra máquina com outra chave não produz um APK compatível com a instalação anterior. Preserve a chave original fora do ZIP. A opção `isDebuggable=false` é explícita no release.
 
 A dependência `zstd-jni 1.5.7-25` inclui correções recentes. O build extrai `classes.jar` e as bibliotecas JNI oficiais do AAR, sem modificar seus bytes: o AAR declara SDK de compilação 37, indisponível no repositório SDK deste ambiente, embora seu manifesto mínimo seja 21. Essa separação permite usar o runtime corrigido com a toolchain 36 existente. Consulte o [registro técnico](docs/decisions/001-estudo-local-e-anki.md).
 

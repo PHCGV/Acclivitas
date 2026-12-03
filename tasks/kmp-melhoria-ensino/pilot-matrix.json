@@ -1,0 +1,86 @@
+{
+  "version": "teaching-pilot-1",
+  "frozenAt": "2026-12-01",
+  "skills": [
+    {
+      "skillId": "en-greeting",
+      "language": "en",
+      "scope": "en-a1-01",
+      "prerequisite": "Recognize Hello",
+      "teaching": "Hello = olá; Hi = oi, mais informal.",
+      "transfer": "Escolher saudação em diálogo inédito.",
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+      "modality": "written",
+      "sets": [
+        "diagnostic",
+        "immediate",
+        "retention"
+      ],
+      "helpPolicy": "recorded_no_score_penalty"
+    },
+    {
+      "skillId": "en-meeting",
+      "language": "en",
+      "scope": "en-a1-11",
+      "prerequisite": "Days, invitations and locations",
+      "teaching": "Let's convida; on acompanha dia; at acompanha hora/local.",
+      "transfer": "Extrair dia/local e responder a outro convite.",
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+      "modality": "written",
+      "sets": [
+        "diagnostic",
+        "immediate",
+        "retention"
+      ],
+      "helpPolicy": "recorded_no_score_penalty"
+    },
+    {
+      "skillId": "it-farewell",
+      "language": "it",
+      "scope": "it-a1-p01",
+      "prerequisite": "Despedidas",
+      "teaching": "A domani = até amanhã; indica reencontro no dia seguinte.",
+      "transfer": "Distinguir reencontro amanhã de despedida sem data.",
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+      "modality": "written",
+      "sets": [
+        "diagnostic",
+        "immediate",
+        "retention"
+      ],
+      "helpPolicy": "recorded_no_score_penalty"
+    },
+    {
+      "skillId": "ja-long-vowel",
+      "language": "ja",
+      "scope": "foundation",
+      "prerequisite": "Katakana e vogais",
+      "teaching": "Em ケー, ー prolonga o e anterior; em コー, prolonga o o.",
+      "transfer": "Reconhecer a vogal prolongada em outra palavra conhecida.",
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+      "modality": "written",
+      "sets": [
+        "diagnostic",
+        "immediate",
+        "retention"
+      ],
+      "helpPolicy": "recorded_no_score_penalty"
+    },
+    {
+      "skillId": "ko-ieung",
+      "language": "ko",
+      "scope": "foundation",
+      "prerequisite": "Posições de jamo",
+      "teaching": "ㅇ é mudo no início de 오 e representa ng no final de 강.",
+      "transfer": "Comparar início/fim em blocos diferentes.",
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+      "modality": "written",
+      "sets": [
+        "diagnostic",
+        "immediate",
+        "retention"
+      ],
+      "helpPolicy": "recorded_no_score_penalty"
+    }
+  ]
+}

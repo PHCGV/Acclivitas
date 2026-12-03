@@ -1,0 +1,974 @@
+{
+  "id": "fr-a1-u02",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Profissões, nacionalidades e contato",
+  "objective": "Dizer profissão e nacionalidade, concordar adjetivos de nacionalidade e trocar telefone e e-mail.",
+  "description": "Dizer profissão e nacionalidade, concordar adjetivos de nacionalidade e trocar telefone e e-mail.\nProfissão vem depois de je suis sem artigo: je suis infirmière. Nacionalidades concordam com a pessoa: il est brésilien, elle est brésilienne. Il = ele, elle = ela. Quel acompanha palavras masculinas (quel numéro) e quelle, femininas (quelle adresse). Números e e-mails são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u02"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u02:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Profissões, nacionalidades e contato",
+        "summary": "Dizer profissão e nacionalidade, concordar adjetivos de nacionalidade e trocar telefone e e-mail.",
+        "notes": [
+          "Je suis + profissão (sem artigo) e je travaille à + cidade: duas informações ligadas por et."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u02:fr-a1-u02:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u02:fr-a1-u02:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Je suis + profissão (sem artigo) e je travaille à + cidade: duas informações ligadas por et.",
+            "examples": [
+              [
+                "Je suis graphiste et je travaille à Lille.",
+                "Apresentação no trabalho"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa na recepção\n— Vous êtes médecin ? — Non, je ____ infirmier.",
+              "options": [
+                "suis",
+                "est",
+                "es",
+                "sommes"
+              ],
+              "answer": "suis",
+              "feedback": "— Vous êtes médecin ? — Non, je suis infirmier.\nJe suis é a forma de être com je; tu es, il/elle est, nous sommes. Para dizer a profissão: je suis + profissão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9d38d853ca1373bfbec3619b750d9202d518bba8f5552a4c2e4a3914aa03d599"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nBonjour ! Je suis Karim. Je suis cuisinier dans un restaurant à Marseille.\nQual é a profissão de Karim?",
+          "reference": "Cozinheiro",
+          "accepted": [
+            "Cozinheiro"
+          ],
+          "options": [
+            "Cozinheiro",
+            "Professor",
+            "Motorista",
+            "Garçom"
+          ],
+          "correctIndex": 0,
+          "explanation": "Je suis cuisinier = sou cozinheiro. Em francês, a profissão vem depois de je suis sem artigo; dans un restaurant indica o local.",
+          "context": "Feira de profissões",
+          "locale": "fr-FR",
+          "helpPt": "Procure a palavra logo depois do segundo je suis.",
+          "id": "course:fr-a1-u02:0",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Reunião de pais. Ouça. O que se diz sobre Madame Roux?",
+          "reference": "Voici Madame Roux. Elle est professeure de mathématiques.",
+          "accepted": [
+            "Ela é professora de matemática."
+          ],
+          "options": [
+            "Ela é diretora da escola.",
+            "Ela é professora de matemática.",
+            "Ela é aluna de matemática.",
+            "Ela é mãe de um aluno."
+          ],
+          "correctIndex": 1,
+          "speakText": "Voici Madame Roux. Elle est professeure de mathématiques.",
+          "explanation": "Elle est professeure = ela é professora. Voici apresenta alguém: voici Madame Roux = esta é a senhora Roux.",
+          "context": "Reunião de pais",
+          "locale": "fr-FR",
+          "helpPt": "Ouça a palavra que vem depois de elle est.",
+          "id": "course:fr-a1-u02:1",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: est · es · suis · sommes\n— Vous êtes médecin ? — Non, je ____ infirmier.",
+          "reference": "— Vous êtes médecin ? — Non, je suis infirmier.",
+          "accepted": [
+            "suis"
+          ],
+          "explanation": "Je suis é a forma de être com je; tu es, il/elle est, nous sommes. Para dizer a profissão: je suis + profissão.",
+          "context": "Conversa na recepção",
+          "locale": "fr-FR",
+          "helpPt": "O sujeito é je. Qual forma de être combina com ele?",
+          "id": "course:fr-a1-u02:2",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nNom : Lucie Martin. Profession : architecte. Ville : Toulouse.\nQual é a profissão de Lucie?",
+          "reference": "architecte",
+          "accepted": [
+            "architecte"
+          ],
+          "explanation": "Profession indica a ocupação: architecte = arquiteta. A palavra é igual no masculino e no feminino.",
+          "context": "Crachá de evento",
+          "locale": "fr-FR",
+          "helpPt": "Copie a palavra do campo Profession.",
+          "id": "course:fr-a1-u02:3",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe suis graphiste et je travaille à Lille.",
+          "reference": "Je suis graphiste et je travaille à Lille.",
+          "accepted": [
+            "Je suis graphiste et je travaille à Lille."
+          ],
+          "speakText": "Je suis graphiste et je travaille à Lille.",
+          "explanation": "Je suis + profissão (sem artigo) e je travaille à + cidade: duas informações ligadas por et.",
+          "context": "Apresentação no trabalho",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-u02:4",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u02:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Profissões, nacionalidades e contato",
+        "summary": "Dizer profissão e nacionalidade, concordar adjetivos de nacionalidade e trocar telefone e e-mail.",
+        "notes": [
+          "Brésilienne concorda com quem fala (uma mulher); français descreve o amigo, no masculino."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u02:fr-a1-u02:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u02:fr-a1-u02:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Brésilienne concorda com quem fala (uma mulher); français descreve o amigo, no masculino.",
+            "examples": [
+              [
+                "Je suis brésilienne et mon ami est français.",
+                "Conversa no albergue"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ficha de um casal\nMarco est italien et sa femme Ana est ____.",
+              "options": [
+                "portugaise",
+                "Portugal",
+                "italien",
+                "portugais"
+              ],
+              "answer": "portugaise",
+              "feedback": "Marco est italien et sa femme Ana est portugaise.\nAna é mulher: o adjetivo de nacionalidade vai para o feminino, em geral com -e (portugais → portugaise). Portugal é o nome do país, não o adjetivo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a59df5416456894ffd51e826e79a4d5f19f7e938565fa37c5132bd9d47ab449b"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nPaulo est brésilien. Sa collègue Akemi est japonaise.\nQual é a nacionalidade de Akemi?",
+          "reference": "Japonesa",
+          "accepted": [
+            "Japonesa"
+          ],
+          "options": [
+            "Brasileira",
+            "Francesa",
+            "Japonesa",
+            "Chinesa"
+          ],
+          "correctIndex": 2,
+          "explanation": "Japonaise é o feminino de japonais. Brésilien se refere a Paulo; sa collègue = a colega dele.",
+          "context": "Grupo de intercâmbio",
+          "locale": "fr-FR",
+          "helpPt": "Duas pessoas aparecem; procure a frase sobre Akemi.",
+          "id": "course:fr-a1-u02:5",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Fila do museu. Ouça. Qual é a nacionalidade da pessoa?",
+          "reference": "Je suis canadienne, mais j'habite en Belgique.",
+          "accepted": [
+            "Canadense"
+          ],
+          "options": [
+            "Suíça",
+            "Francesa",
+            "Canadense",
+            "Belga"
+          ],
+          "correctIndex": 2,
+          "speakText": "Je suis canadienne, mais j'habite en Belgique.",
+          "explanation": "Je suis canadienne = sou canadense (feminino de canadien). J'habite en Belgique diz onde ela mora, não a nacionalidade.",
+          "context": "Fila do museu",
+          "locale": "fr-FR",
+          "helpPt": "Separe nacionalidade (je suis) de lugar onde mora (j'habite).",
+          "id": "course:fr-a1-u02:6",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Portugal · italien · portugais · portugaise\nMarco est italien et sa femme Ana est ____.",
+          "reference": "Marco est italien et sa femme Ana est portugaise.",
+          "accepted": [
+            "portugaise"
+          ],
+          "explanation": "Ana é mulher: o adjetivo de nacionalidade vai para o feminino, em geral com -e (portugais → portugaise). Portugal é o nome do país, não o adjetivo.",
+          "context": "Ficha de um casal",
+          "locale": "fr-FR",
+          "helpPt": "A palavra descreve Ana; observe o gênero.",
+          "id": "course:fr-a1-u02:7",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nPrénom : Sofia. Nationalité : mexicaine. Langues : espagnol, anglais.\nQual é a nacionalidade de Sofia, em francês?",
+          "reference": "mexicaine",
+          "accepted": [
+            "mexicaine"
+          ],
+          "explanation": "Nationalité = nacionalidade. Mexicaine é o feminino de mexicain, porque Sofia é mulher.",
+          "context": "Formulário on-line",
+          "locale": "fr-FR",
+          "helpPt": "Copie a palavra do campo Nationalité.",
+          "id": "course:fr-a1-u02:8",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe suis brésilienne et mon ami est français.",
+          "reference": "Je suis brésilienne et mon ami est français.",
+          "accepted": [
+            "Je suis brésilienne et mon ami est français."
+          ],
+          "speakText": "Je suis brésilienne et mon ami est français.",
+          "explanation": "Brésilienne concorda com quem fala (uma mulher); français descreve o amigo, no masculino.",
+          "context": "Conversa no albergue",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-u02:9",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u02:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Profissões, nacionalidades e contato",
+        "summary": "Dizer profissão e nacionalidade, concordar adjetivos de nacionalidade e trocar telefone e e-mail.",
+        "notes": [
+          "Vous pouvez répéter ? = pode repetir? É útil quando um número é dito rápido demais; s'il vous plaît mantém a cortesia."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u02:fr-a1-u02:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u02:fr-a1-u02:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Vous pouvez répéter ? = pode repetir? É útil quando um número é dito rápido demais; s'il vous plaît mantém a cortesia.",
+            "examples": [
+              [
+                "Vous pouvez répéter le numéro, s'il vous plaît ?",
+                "Ditado de telefone"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Troca de contatos\n— ____ est ton numéro ? — C'est le 07 22 31 15 08.",
+              "options": [
+                "Quel",
+                "Quelle",
+                "Qui",
+                "Où"
+              ],
+              "answer": "Quel",
+              "feedback": "— Quel est ton numéro ? — C'est le 07 22 31 15 08.\nQuel acompanha nomes masculinos (quel est ton numéro ?); quelle, femininos (quelle est ton adresse ?). Qui pergunta por pessoas e où, por lugares."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ebafb0c5eec4fa139a9454cb453b3977ef25d48b1ac8231ec0001656c209b918"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nMon numéro, c'est le 06 12 45 78 90. Mon e-mail, c'est lea.morel@exemple.fr.\nO que a pessoa informa?",
+          "reference": "Telefone e e-mail",
+          "accepted": [
+            "Telefone e e-mail"
+          ],
+          "options": [
+            "Cidade e país",
+            "Telefone e e-mail",
+            "Endereço e idade",
+            "Nome e profissão"
+          ],
+          "correctIndex": 1,
+          "explanation": "Numéro = número de telefone; e-mail = endereço eletrônico. C'est le… apresenta o dado. Os dados são fictícios.",
+          "context": "Cadastro na academia",
+          "locale": "fr-FR",
+          "helpPt": "Observe as palavras numéro e e-mail.",
+          "id": "course:fr-a1-u02:10",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Ligação para a escola. Ouça. O que a secretária pergunta?",
+          "reference": "Quel est votre numéro de téléphone, s'il vous plaît ?",
+          "accepted": [
+            "O número de telefone."
+          ],
+          "options": [
+            "O horário da aula.",
+            "O nome completo.",
+            "O endereço de e-mail.",
+            "O número de telefone."
+          ],
+          "correctIndex": 3,
+          "speakText": "Quel est votre numéro de téléphone, s'il vous plaît ?",
+          "explanation": "Quel est votre numéro de téléphone ? = qual é o seu número de telefone? Quel acompanha uma palavra masculina (numéro).",
+          "context": "Ligação para a escola",
+          "locale": "fr-FR",
+          "helpPt": "Ouça a palavra depois de votre.",
+          "id": "course:fr-a1-u02:11",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Quelle · Qui · Où · Quel\n— ____ est ton numéro ? — C'est le 07 22 31 15 08.",
+          "reference": "— Quel est ton numéro ? — C'est le 07 22 31 15 08.",
+          "accepted": [
+            "Quel"
+          ],
+          "explanation": "Quel acompanha nomes masculinos (quel est ton numéro ?); quelle, femininos (quelle est ton adresse ?). Qui pergunta por pessoas e où, por lugares.",
+          "context": "Troca de contatos",
+          "locale": "fr-FR",
+          "helpPt": "Numéro é uma palavra masculina.",
+          "id": "course:fr-a1-u02:12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nStudio Lumière — Hugo Blanc, photographe — tél. 05 61 22 30 41 — hugo@studio-lumiere.fr\nQual é o e-mail de Hugo?",
+          "reference": "hugo@studio-lumiere.fr",
+          "accepted": [
+            "hugo@studio-lumiere.fr"
+          ],
+          "explanation": "O e-mail tem arobase (@): lê-se hugo arobase studio tiret lumière point fr. Studio e dados são fictícios.",
+          "context": "Cartão de visita",
+          "locale": "fr-FR",
+          "helpPt": "Procure o endereço com @ e copie sem espaços.",
+          "id": "course:fr-a1-u02:13",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nVous pouvez répéter le numéro, s'il vous plaît ?",
+          "reference": "Vous pouvez répéter le numéro, s'il vous plaît ?",
+          "accepted": [
+            "Vous pouvez répéter le numéro, s'il vous plaît ?",
+            "Vous pouvez répéter le numéro, s'il vous plaît?",
+            "Vous pouvez répéter le numéro s'il vous plaît?"
+          ],
+          "speakText": "Vous pouvez répéter le numéro, s'il vous plaît ?",
+          "explanation": "Vous pouvez répéter ? = pode repetir? É útil quando um número é dito rápido demais; s'il vous plaît mantém a cortesia.",
+          "context": "Ditado de telefone",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-u02:14",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u02:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Profissões, nacionalidades e contato",
+        "summary": "Dizer profissão e nacionalidade, concordar adjetivos de nacionalidade e trocar telefone e e-mail.",
+        "notes": [
+          "Pergunta educada (vous) sobre a profissão. Entre amigos: qu'est-ce que tu fais dans la vie ?"
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u02:fr-a1-u02:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u02:fr-a1-u02:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Pergunta educada (vous) sobre a profissão. Entre amigos: qu'est-ce que tu fais dans la vie ?",
+            "examples": [
+              [
+                "Qu'est-ce que vous faites dans la vie ?",
+                "Conversa no ônibus"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Apresentando um colega\nVoici Théo. ____ est serveur dans un café.",
+              "options": [
+                "Il",
+                "Tu",
+                "Je",
+                "Elle"
+              ],
+              "answer": "Il",
+              "feedback": "Voici Théo. Il est serveur dans un café.\nThéo é homem: il est serveur = ele é garçom. Elle seria para uma mulher; je e tu não combinam com est."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9922d38081ab55d19e3f7dcda4008dd352bc0bd32687ec100c230bba96a2d8ed"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nLui, c'est Omar. Il est ingénieur. Elle, c'est Nadia. Elle est vendeuse.\nQuem é vendedora?",
+          "reference": "Nadia",
+          "accepted": [
+            "Nadia"
+          ],
+          "options": [
+            "Nadia",
+            "Omar",
+            "Ninguém da foto",
+            "Os dois"
+          ],
+          "correctIndex": 0,
+          "explanation": "Elle est vendeuse = ela é vendedora. Lui e elle destacam de quem se fala: lui, c'est Omar; elle, c'est Nadia.",
+          "context": "Foto da equipe",
+          "locale": "fr-FR",
+          "helpPt": "Procure vendeuse e veja quem vem antes.",
+          "id": "course:fr-a1-u02:15",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Festa de aniversário. Ouça. O que a segunda pessoa responde?",
+          "reference": "Qu'est-ce que tu fais dans la vie ? — Je suis étudiant en droit.",
+          "accepted": [
+            "Que estuda direito."
+          ],
+          "options": [
+            "Que estuda direito.",
+            "Que não trabalha.",
+            "Que é advogado.",
+            "Que trabalha numa loja."
+          ],
+          "correctIndex": 0,
+          "speakText": "Qu'est-ce que tu fais dans la vie ? — Je suis étudiant en droit.",
+          "explanation": "Qu'est-ce que tu fais dans la vie ? pergunta a ocupação. Étudiant en droit = estudante de direito.",
+          "context": "Festa de aniversário",
+          "locale": "fr-FR",
+          "helpPt": "A resposta começa com je suis.",
+          "id": "course:fr-a1-u02:16",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: Il · Tu · Je · Elle\nVoici Théo. ____ est serveur dans un café.",
+          "reference": "Voici Théo. Il est serveur dans un café.",
+          "accepted": [
+            "Il"
+          ],
+          "explanation": "Théo é homem: il est serveur = ele é garçom. Elle seria para uma mulher; je e tu não combinam com est.",
+          "context": "Apresentando um colega",
+          "locale": "fr-FR",
+          "helpPt": "Quem é Théo? Qual pronome o substitui?",
+          "id": "course:fr-a1-u02:17",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMa sœur s'appelle Inès. Elle est dentiste à Nice et elle adore son travail.\nQual é a profissão de Inès?",
+          "reference": "dentiste",
+          "accepted": [
+            "dentiste"
+          ],
+          "explanation": "Elle est dentiste = ela é dentista. À Nice diz onde ela trabalha; elle adore son travail = ela adora o trabalho.",
+          "context": "Mensagem de uma amiga",
+          "locale": "fr-FR",
+          "helpPt": "A profissão vem depois de elle est.",
+          "id": "course:fr-a1-u02:18",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nQu'est-ce que vous faites dans la vie ?",
+          "reference": "Qu'est-ce que vous faites dans la vie ?",
+          "accepted": [
+            "Qu'est-ce que vous faites dans la vie ?",
+            "Qu'est-ce que vous faites dans la vie?"
+          ],
+          "speakText": "Qu'est-ce que vous faites dans la vie ?",
+          "explanation": "Pergunta educada (vous) sobre a profissão. Entre amigos: qu'est-ce que tu fais dans la vie ?",
+          "context": "Conversa no ônibus",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-u02:19",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u02:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u02:fr-a1-u02:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u02:fr-a1-u02:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Je suis + profissão (sem artigo) e je travaille à + cidade: duas informações ligadas por et.",
+            "examples": [
+              [
+                "Je suis graphiste et je travaille à Lille.",
+                "Apresentação no trabalho"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa na recepção\n— Vous êtes médecin ? — Non, je ____ infirmier.",
+              "options": [
+                "suis",
+                "est",
+                "es",
+                "sommes"
+              ],
+              "answer": "suis",
+              "feedback": "— Vous êtes médecin ? — Non, je suis infirmier.\nJe suis é a forma de être com je; tu es, il/elle est, nous sommes. Para dizer a profissão: je suis + profissão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A1:fr-a1-u02:fr-a1-u02:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Vous pouvez répéter ? = pode repetir? É útil quando um número é dito rápido demais; s'il vous plaît mantém a cortesia.",
+            "examples": [
+              [
+                "Vous pouvez répéter le numéro, s'il vous plaît ?",
+                "Ditado de telefone"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Troca de contatos\n— ____ est ton numéro ? — C'est le 07 22 31 15 08.",
+              "options": [
+                "Quel",
+                "Quelle",
+                "Qui",
+                "Où"
+              ],
+              "answer": "Quel",
+              "feedback": "— Quel est ton numéro ? — C'est le 07 22 31 15 08.\nQuel acompanha nomes masculinos (quel est ton numéro ?); quelle, femininos (quelle est ton adresse ?). Qui pergunta por pessoas e où, por lugares."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "80744256a90f0b54a4a03f0bb99ab7c703ceceb0e0d624b3627735e7306d832a"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nBonjour, je suis Lukas. Je suis allemand, je suis musicien et mon numéro, c'est le 06 40 18 22 75.\nQual informação sobre Lukas está correta?",
+          "reference": "É alemão e músico.",
+          "accepted": [
+            "É alemão e músico."
+          ],
+          "options": [
+            "É alemão e músico.",
+            "É austríaco e músico.",
+            "É francês e músico.",
+            "É alemão e médico."
+          ],
+          "correctIndex": 0,
+          "explanation": "Je suis allemand = sou alemão; je suis musicien = sou músico, sem artigo antes da profissão.",
+          "context": "Novo vizinho",
+          "locale": "fr-FR",
+          "helpPt": "Verifique as duas informações dadas com je suis.",
+          "id": "course:fr-a1-u02:20",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Recepção do hotel. Ouça. O que o recepcionista pede?",
+          "reference": "Votre nom et votre adresse e-mail, s'il vous plaît.",
+          "accepted": [
+            "Nome e e-mail."
+          ],
+          "options": [
+            "Nome e telefone.",
+            "Endereço e idade.",
+            "Nome e e-mail.",
+            "Passaporte e e-mail."
+          ],
+          "correctIndex": 2,
+          "speakText": "Votre nom et votre adresse e-mail, s'il vous plaît.",
+          "explanation": "Votre nom = seu nome; votre adresse e-mail = seu e-mail. Votre é o possessivo usado com vous.",
+          "context": "Recepção do hotel",
+          "locale": "fr-FR",
+          "helpPt": "Ouça os dois itens ligados por et.",
+          "id": "course:fr-a1-u02:21",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: portugaise · française · Portugal · italien\n— Tu es française ? — Non, je suis ____, de Lisbonne.",
+          "reference": "— Tu es française ? — Non, je suis portugaise, de Lisbonne.",
+          "accepted": [
+            "portugaise"
+          ],
+          "explanation": "A resposta precisa de um adjetivo feminino: portugaise. Italien está no masculino; Portugal é o país; française contradiz a negativa à pergunta.",
+          "context": "Conversa no aeroporto",
+          "locale": "fr-FR",
+          "helpPt": "A pessoa nega e diz a cidade de origem.",
+          "id": "course:fr-a1-u02:22",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nJe m'appelle Awa Diallo. Je suis sénégalaise et je suis journaliste à Dakar.\nQual é a profissão de Awa?",
+          "reference": "journaliste",
+          "accepted": [
+            "journaliste"
+          ],
+          "explanation": "Je suis journaliste = sou jornalista. Sénégalaise é a nacionalidade, no feminino.",
+          "context": "Perfil profissional",
+          "locale": "fr-FR",
+          "helpPt": "Há dois je suis: um para a nacionalidade e outro para a profissão.",
+          "id": "course:fr-a1-u02:23",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe suis portugais et je suis traducteur.",
+          "reference": "Je suis portugais et je suis traducteur.",
+          "accepted": [
+            "Je suis portugais et je suis traducteur."
+          ],
+          "speakText": "Je suis portugais et je suis traducteur.",
+          "explanation": "Duas informações com je suis: nacionalidade (portugais) e profissão (traducteur), sem artigo.",
+          "context": "Apresentação em reunião",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a1-u02:24",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Profissões, nacionalidades e contato",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

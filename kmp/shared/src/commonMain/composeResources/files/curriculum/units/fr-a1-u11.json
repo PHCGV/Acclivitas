@@ -1,0 +1,1026 @@
+{
+  "id": "fr-a1-u11",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A1",
+  "title": "Lazer e convites",
+  "objective": "Falar de lazer, convidar, aceitar ou recusar com justificativa e falar de planos com aller + infinitivo.",
+  "description": "Falar de lazer, convidar, aceitar ou recusar com justificativa e falar de planos com aller + infinitivo.\nJouer à + esporte (au tennis), jouer de + instrumento (de la guitare), faire de + atividade (du vélo). Convite: tu veux… ?, ça te dit de… ? Resposta: avec plaisir, désolé(e), je ne peux pas. Futuro próximo: je vais + infinitivo. Pessoas e eventos são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a1-u11"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a1-u11:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Lazer e convites",
+        "summary": "Falar de lazer, convidar, aceitar ou recusar com justificativa e falar de planos com aller + infinitivo.",
+        "notes": [
+          "Jouer de + instrumento (du piano) e faire de + atividade (du yoga). Jouer à + esporte ou jogo (au tennis), jouer de + instrumento (de la guitare), faire de + atividade (de la natation)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u11:fr-a1-u11:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u11:fr-a1-u11:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Jouer de + instrumento (du piano) e faire de + atividade (du yoga). Jouer à + esporte ou jogo (au tennis), jouer de + instrumento (de la guitare), faire de + atividade (de la natation).",
+            "examples": [
+              [
+                "Je joue du piano et je fais du yoga.",
+                "Clube do bairro"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Clube do bairro\nMon père joue ____ échecs avec ses amis.",
+              "options": [
+                "aux",
+                "à la",
+                "du",
+                "de la"
+              ],
+              "answer": "aux",
+              "feedback": "Mon père joue aux échecs avec ses amis.\nJouer à + jogo; les échecs (xadrez) é plural: à + les = aux. Jouer à + esporte ou jogo (au tennis), jouer de + instrumento (de la guitare), faire de + atividade (de la natation)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "3a00d62aa5ee0fc373d1861e390a5e450dd434f3b5652a3bc25cd7e4444dd55c"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u11-l1-01",
+          "kind": "CHOICE",
+          "context": "Clube do bairro",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nLe mercredi, je fais de la natation. Mon frère joue au tennis et ma sœur joue de la guitare.\nQual atividade a irmã pratica?",
+          "reference": "Violão",
+          "accepted": [
+            "Violão"
+          ],
+          "options": [
+            "Natação",
+            "Tênis",
+            "Violão",
+            "Futebol"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ma sœur joue de la guitare = minha irmã toca violão; jouer de para instrumentos. Jouer à + esporte ou jogo (au tennis), jouer de + instrumento (de la guitare), faire de + atividade (de la natation).",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l1-02",
+          "kind": "LISTEN",
+          "context": "Clube do bairro",
+          "locale": "fr-FR",
+          "prompt": "Situação: Clube do bairro. Ouça. O que a pessoa faz no fim de semana?",
+          "reference": "Le week-end, je fais du vélo avec mes enfants.",
+          "speakText": "Le week-end, je fais du vélo avec mes enfants.",
+          "accepted": [
+            "Anda de bicicleta."
+          ],
+          "options": [
+            "Anda de bicicleta.",
+            "Joga futebol.",
+            "Nada.",
+            "Toca piano."
+          ],
+          "correctIndex": 0,
+          "explanation": "Faire du vélo = andar de bicicleta; avec mes enfants = com meus filhos. Jouer à + esporte ou jogo (au tennis), jouer de + instrumento (de la guitare), faire de + atividade (de la natation).",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l1-03",
+          "kind": "GAP",
+          "context": "Clube do bairro",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: à la · aux · du · de la\nMon père joue ____ échecs avec ses amis.",
+          "reference": "Mon père joue aux échecs avec ses amis.",
+          "accepted": [
+            "aux"
+          ],
+          "explanation": "Jouer à + jogo; les échecs (xadrez) é plural: à + les = aux. Jouer à + esporte ou jogo (au tennis), jouer de + instrumento (de la guitare), faire de + atividade (de la natation).",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l1-04",
+          "kind": "TEXT",
+          "context": "Clube do bairro",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nLe mercredi, je fais de la natation. Mon frère joue au tennis et ma sœur joue de la guitare.\nQue esporte o irmão pratica? Copie em francês.",
+          "reference": "au tennis",
+          "accepted": [
+            "au tennis",
+            "tennis"
+          ],
+          "explanation": "Mon frère joue au tennis: jouer à + esporte, à + le = au. Jouer à + esporte ou jogo (au tennis), jouer de + instrumento (de la guitare), faire de + atividade (de la natation).",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l1-05",
+          "kind": "SPEAK",
+          "context": "Clube do bairro",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe joue du piano et je fais du yoga.",
+          "reference": "Je joue du piano et je fais du yoga.",
+          "speakText": "Je joue du piano et je fais du yoga.",
+          "accepted": [
+            "Je joue du piano et je fais du yoga."
+          ],
+          "explanation": "Jouer de + instrumento (du piano) e faire de + atividade (du yoga). Jouer à + esporte ou jogo (au tennis), jouer de + instrumento (de la guitare), faire de + atividade (de la natation).",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u11:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Lazer e convites",
+        "summary": "Falar de lazer, convidar, aceitar ou recusar com justificativa e falar de planos com aller + infinitivo.",
+        "notes": [
+          "Tu veux + infinitivo é um convite informal. Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u11:fr-a1-u11:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u11:fr-a1-u11:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Tu veux + infinitivo é um convite informal. Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous.",
+            "examples": [
+              [
+                "Tu veux venir au concert avec moi ?",
+                "Mensagem de convite para o cinema"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem de convite para o cinema\nTu ____ venir dîner chez moi vendredi ?",
+              "options": [
+                "veux",
+                "vouloir",
+                "veut",
+                "voulez"
+              ],
+              "answer": "veux",
+              "feedback": "Tu veux venir dîner chez moi vendredi ?\nCom tu a forma de vouloir é tu veux; veut é de il/elle e voulez de vous. Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "04df45d6c42089fb2c893b499cc951c7cee43b28b3fbcabbcac141c4cbbb6863"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u11-l2-01",
+          "kind": "CHOICE",
+          "context": "Mensagem de convite para o cinema",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nSalut Marc ! Tu veux venir au cinéma avec nous samedi soir ? On va voir une comédie à 20 h.\nQue filme eles vão ver?",
+          "reference": "Uma comédia",
+          "accepted": [
+            "Uma comédia"
+          ],
+          "options": [
+            "Um drama",
+            "Uma comédia",
+            "Um documentário",
+            "Um filme de ação"
+          ],
+          "correctIndex": 1,
+          "explanation": "On va voir une comédie = vamos ver uma comédia. Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l2-02",
+          "kind": "LISTEN",
+          "context": "Mensagem de convite para o cinema",
+          "locale": "fr-FR",
+          "prompt": "Situação: Mensagem de convite para o cinema. Ouça. O que a pessoa propõe?",
+          "reference": "Ça te dit d'aller à la plage demain ?",
+          "speakText": "Ça te dit d'aller à la plage demain ?",
+          "accepted": [
+            "Ir à praia amanhã."
+          ],
+          "options": [
+            "Ficar em casa.",
+            "Ir à piscina hoje.",
+            "Ir à praia amanhã.",
+            "Ir à praia no domingo."
+          ],
+          "correctIndex": 2,
+          "explanation": "Ça te dit de… ? = você topa…? Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l2-03",
+          "kind": "GAP",
+          "context": "Mensagem de convite para o cinema",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: vouloir · veux · veut · voulez\nTu ____ venir dîner chez moi vendredi ?",
+          "reference": "Tu veux venir dîner chez moi vendredi ?",
+          "accepted": [
+            "veux"
+          ],
+          "explanation": "Com tu a forma de vouloir é tu veux; veut é de il/elle e voulez de vous. Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l2-04",
+          "kind": "TEXT",
+          "context": "Mensagem de convite para o cinema",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nSalut Marc ! Tu veux venir au cinéma avec nous samedi soir ? On va voir une comédie à 20 h.\nQuando é o cinema? Copie em francês.",
+          "reference": "samedi soir",
+          "accepted": [
+            "samedi soir"
+          ],
+          "explanation": "Samedi soir = sábado à noite. Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l2-05",
+          "kind": "SPEAK",
+          "context": "Mensagem de convite para o cinema",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nTu veux venir au concert avec moi ?",
+          "reference": "Tu veux venir au concert avec moi ?",
+          "speakText": "Tu veux venir au concert avec moi ?",
+          "accepted": [
+            "Tu veux venir au concert avec moi ?",
+            "Tu veux venir au concert avec moi?"
+          ],
+          "explanation": "Tu veux + infinitivo é um convite informal. Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u11:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Lazer e convites",
+        "summary": "Falar de lazer, convidar, aceitar ou recusar com justificativa e falar de planos com aller + infinitivo.",
+        "notes": [
+          "Recusa educada: désolé(e) + je ne peux pas + quando. Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u11:fr-a1-u11:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u11:fr-a1-u11:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Recusa educada: désolé(e) + je ne peux pas + quando. Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez.",
+            "examples": [
+              [
+                "Désolé, je ne peux pas ce soir.",
+                "Resposta ao convite de fim de semana"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Resposta ao convite de fim de semana\nDésolée, je ne ____ pas venir : j'ai un examen.",
+              "options": [
+                "peux",
+                "pouvez",
+                "veut",
+                "peut"
+              ],
+              "answer": "peux",
+              "feedback": "Désolée, je ne peux pas venir : j'ai un examen.\nCom je, pouvoir é je peux; j'ai un examen justifica a recusa. Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "58a128c6a82c4529a6768607a28ecc786fbd45efb9a8296686904435007ddf53"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u11-l3-01",
+          "kind": "CHOICE",
+          "context": "Resposta ao convite de fim de semana",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nMerci pour l'invitation ! Samedi, je ne peux pas, je travaille. Mais dimanche, je suis libre.\nPor que a pessoa não pode no sábado?",
+          "reference": "Vai trabalhar",
+          "accepted": [
+            "Vai trabalhar"
+          ],
+          "options": [
+            "Está doente",
+            "Vai trabalhar",
+            "Vai viajar",
+            "Não gosta de cinema"
+          ],
+          "correctIndex": 1,
+          "explanation": "Je ne peux pas, je travaille = não posso, vou trabalhar. Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l3-02",
+          "kind": "LISTEN",
+          "context": "Resposta ao convite de fim de semana",
+          "locale": "fr-FR",
+          "prompt": "Situação: Resposta ao convite de fim de semana. Ouça. Como a pessoa responde ao convite?",
+          "reference": "Avec plaisir ! À quelle heure ?",
+          "speakText": "Avec plaisir ! À quelle heure ?",
+          "accepted": [
+            "Aceita e pergunta o horário."
+          ],
+          "options": [
+            "Recusa com educação.",
+            "Aceita e pergunta o horário.",
+            "Pergunta o endereço.",
+            "Pede para mudar o dia."
+          ],
+          "correctIndex": 1,
+          "explanation": "Avec plaisir = com prazer (aceitação); à quelle heure ? = a que horas? Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l3-03",
+          "kind": "GAP",
+          "context": "Resposta ao convite de fim de semana",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: pouvez · veut · peux · peut\nDésolée, je ne ____ pas venir : j'ai un examen.",
+          "reference": "Désolée, je ne peux pas venir : j'ai un examen.",
+          "accepted": [
+            "peux"
+          ],
+          "explanation": "Com je, pouvoir é je peux; j'ai un examen justifica a recusa. Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l3-04",
+          "kind": "TEXT",
+          "context": "Resposta ao convite de fim de semana",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nMerci pour l'invitation ! Samedi, je ne peux pas, je travaille. Mais dimanche, je suis libre.\nEm que dia a pessoa está livre? Copie em francês.",
+          "reference": "dimanche",
+          "accepted": [
+            "dimanche"
+          ],
+          "explanation": "Mais dimanche, je suis libre = mas no domingo estou livre. Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l3-05",
+          "kind": "SPEAK",
+          "context": "Resposta ao convite de fim de semana",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nDésolé, je ne peux pas ce soir.",
+          "reference": "Désolé, je ne peux pas ce soir.",
+          "speakText": "Désolé, je ne peux pas ce soir.",
+          "accepted": [
+            "Désolé, je ne peux pas ce soir.",
+            "Désolé je ne peux pas ce soir."
+          ],
+          "explanation": "Recusa educada: désolé(e) + je ne peux pas + quando. Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u11:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Lazer e convites",
+        "summary": "Falar de lazer, convidar, aceitar ou recusar com justificativa e falar de planos com aller + infinitivo.",
+        "notes": [
+          "Aller (je vais) + infinitivo (faire): futuro próximo. Futuro próximo: aller no presente + infinitivo (je vais lire, ils vont partir). Serve para planos e intenções."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A1:fr-a1-u11:fr-a1-u11:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u11:fr-a1-u11:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Aller (je vais) + infinitivo (faire): futuro próximo. Futuro próximo: aller no presente + infinitivo (je vais lire, ils vont partir). Serve para planos e intenções.",
+            "examples": [
+              [
+                "Ce week-end, je vais faire du sport.",
+                "Planos para as férias de verão"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Planos para as férias de verão\nCe soir, ils ____ regarder le match à la télé.",
+              "options": [
+                "vont",
+                "va",
+                "allons",
+                "allez"
+              ],
+              "answer": "vont",
+              "feedback": "Ce soir, ils vont regarder le match à la télé.\nIls + aller = ils vont; aller + infinitivo indica um plano próximo. Futuro próximo: aller no presente + infinitivo (je vais lire, ils vont partir). Serve para planos e intenções."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d66040fc71ead3a72345be74819e8c36ef81f6505b9cbf9a2b77186177165017"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u11-l4-01",
+          "kind": "CHOICE",
+          "context": "Planos para as férias de verão",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nCet été, nous allons camper à la montagne. Mes enfants vont faire de la randonnée et moi, je vais lire.\nO que a pessoa que escreve vai fazer?",
+          "reference": "Ler",
+          "accepted": [
+            "Ler"
+          ],
+          "options": [
+            "Ler",
+            "Nadar",
+            "Cozinhar",
+            "Fazer trilha"
+          ],
+          "correctIndex": 0,
+          "explanation": "Et moi, je vais lire = e eu vou ler; a trilha é dos filhos. Futuro próximo: aller no presente + infinitivo (je vais lire, ils vont partir). Serve para planos e intenções.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l4-02",
+          "kind": "LISTEN",
+          "context": "Planos para as férias de verão",
+          "locale": "fr-FR",
+          "prompt": "Situação: Planos para as férias de verão. Ouça. O que a pessoa vai fazer amanhã?",
+          "reference": "Demain, je vais visiter le château avec ma mère.",
+          "speakText": "Demain, je vais visiter le château avec ma mère.",
+          "accepted": [
+            "Visitar o castelo."
+          ],
+          "options": [
+            "Visitar a mãe.",
+            "Visitar o castelo.",
+            "Trabalhar.",
+            "Ir à praia."
+          ],
+          "correctIndex": 1,
+          "explanation": "Je vais visiter = vou visitar (futuro próximo); avec ma mère = com minha mãe. Futuro próximo: aller no presente + infinitivo (je vais lire, ils vont partir). Serve para planos e intenções.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l4-03",
+          "kind": "GAP",
+          "context": "Planos para as férias de verão",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: vont · va · allons · allez\nCe soir, ils ____ regarder le match à la télé.",
+          "reference": "Ce soir, ils vont regarder le match à la télé.",
+          "accepted": [
+            "vont"
+          ],
+          "explanation": "Ils + aller = ils vont; aller + infinitivo indica um plano próximo. Futuro próximo: aller no presente + infinitivo (je vais lire, ils vont partir). Serve para planos e intenções.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l4-04",
+          "kind": "TEXT",
+          "context": "Planos para as férias de verão",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nCet été, nous allons camper à la montagne. Mes enfants vont faire de la randonnée et moi, je vais lire.\nOnde a família vai acampar? Copie em francês.",
+          "reference": "à la montagne",
+          "accepted": [
+            "à la montagne"
+          ],
+          "explanation": "Camper à la montagne = acampar na montanha. Futuro próximo: aller no presente + infinitivo (je vais lire, ils vont partir). Serve para planos e intenções.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-l4-05",
+          "kind": "SPEAK",
+          "context": "Planos para as férias de verão",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nCe week-end, je vais faire du sport.",
+          "reference": "Ce week-end, je vais faire du sport.",
+          "speakText": "Ce week-end, je vais faire du sport.",
+          "accepted": [
+            "Ce week-end, je vais faire du sport.",
+            "Ce week-end je vais faire du sport."
+          ],
+          "explanation": "Aller (je vais) + infinitivo (faire): futuro próximo. Futuro próximo: aller no presente + infinitivo (je vais lire, ils vont partir). Serve para planos e intenções.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a1-u11:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A1:fr-a1-u11:fr-a1-u11:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A1:fr-a1-u11:fr-a1-u11:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Tu veux + infinitivo é um convite informal. Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous.",
+            "examples": [
+              [
+                "Tu veux venir au concert avec moi ?",
+                "Mensagem de convite para o cinema"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem de convite para o cinema\nTu ____ venir dîner chez moi vendredi ?",
+              "options": [
+                "veux",
+                "vouloir",
+                "veut",
+                "voulez"
+              ],
+              "answer": "veux",
+              "feedback": "Tu veux venir dîner chez moi vendredi ?\nCom tu a forma de vouloir é tu veux; veut é de il/elle e voulez de vous. Convites informais: tu veux + infinitivo ?, ça te dit de… ?, on va… ? Na fala, on substitui muitas vezes nous."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A1:fr-a1-u11:fr-a1-u11:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Recusa educada: désolé(e) + je ne peux pas + quando. Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez.",
+            "examples": [
+              [
+                "Désolé, je ne peux pas ce soir.",
+                "Resposta ao convite de fim de semana"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Resposta ao convite de fim de semana\nDésolée, je ne ____ pas venir : j'ai un examen.",
+              "options": [
+                "peux",
+                "pouvez",
+                "veut",
+                "peut"
+              ],
+              "answer": "peux",
+              "feedback": "Désolée, je ne peux pas venir : j'ai un examen.\nCom je, pouvoir é je peux; j'ai un examen justifica a recusa. Aceitar: avec plaisir, d'accord, bonne idée. Recusar: désolé(e), je ne peux pas + motivo. Pouvoir: je peux, tu peux, il peut, vous pouvez."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1313b462cf3b9b2901f836fb49af3d3145bae8251cdf6c22803a81a248a3e0de"
+      },
+      "items": [
+        {
+          "id": "fr-a1-u11-cp-01",
+          "kind": "CHOICE",
+          "context": "Grupo de amigos no celular",
+          "locale": "fr-FR",
+          "prompt": "Leia a situação e escolha a resposta.\nQui veut jouer au foot dimanche matin ? On va au parc à 10 h. Julien ne peut pas, il va chez ses grands-parents.\nPor que Julien não vai?",
+          "reference": "Vai à casa dos avós",
+          "accepted": [
+            "Vai à casa dos avós"
+          ],
+          "options": [
+            "Vai à casa dos avós",
+            "Está cansado",
+            "Não gosta de futebol",
+            "Trabalha no domingo"
+          ],
+          "correctIndex": 0,
+          "explanation": "Il va chez ses grands-parents = vai à casa dos avós; chez = na casa de. Retomada: jouer à, convites com qui veut… ?, respostas com pouvoir e planos com aller + infinitivo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-cp-02",
+          "kind": "LISTEN",
+          "context": "Grupo de amigos no celular",
+          "locale": "fr-FR",
+          "prompt": "Situação: Grupo de amigos no celular. Ouça. Como a pessoa responde?",
+          "reference": "Bonne idée, je viens avec ma sœur !",
+          "speakText": "Bonne idée, je viens avec ma sœur !",
+          "accepted": [
+            "Aceita e leva a irmã."
+          ],
+          "options": [
+            "Recusa porque está com a irmã.",
+            "Pergunta onde é.",
+            "Diz que vai mais tarde.",
+            "Aceita e leva a irmã."
+          ],
+          "correctIndex": 3,
+          "explanation": "Bonne idée = boa ideia; je viens avec ma sœur = vou com minha irmã. Retomada: jouer à, convites com qui veut… ?, respostas com pouvoir e planos com aller + infinitivo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-cp-03",
+          "kind": "GAP",
+          "context": "Grupo de amigos no celular",
+          "locale": "fr-FR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: jouer · joue · jouons · jouent\nDimanche, nous allons ____ au foot dans le parc.",
+          "reference": "Dimanche, nous allons jouer au foot dans le parc.",
+          "accepted": [
+            "jouer"
+          ],
+          "explanation": "Depois de allons, usa-se o infinitivo: nous allons jouer. Jouer au foot = jogar futebol. Retomada: jouer à, convites com qui veut… ?, respostas com pouvoir e planos com aller + infinitivo.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-cp-04",
+          "kind": "TEXT",
+          "context": "Grupo de amigos no celular",
+          "locale": "fr-FR",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nQui veut jouer au foot dimanche matin ? On va au parc à 10 h. Julien ne peut pas, il va chez ses grands-parents.\nAonde eles vão para jogar? Copie em francês.",
+          "reference": "au parc",
+          "accepted": [
+            "au parc"
+          ],
+          "explanation": "On va au parc = vamos ao parque. Retomada: jouer à, convites com qui veut… ?, respostas com pouvoir e planos com aller + infinitivo.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "fr-a1-u11-cp-05",
+          "kind": "SPEAK",
+          "context": "Grupo de amigos no celular",
+          "locale": "fr-FR",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nDésolé, je ne peux pas, je vais chez mes grands-parents.",
+          "reference": "Désolé, je ne peux pas, je vais chez mes grands-parents.",
+          "speakText": "Désolé, je ne peux pas, je vais chez mes grands-parents.",
+          "accepted": [
+            "Désolé, je ne peux pas, je vais chez mes grands-parents.",
+            "Désolé je ne peux pas je vais chez mes grands-parents."
+          ],
+          "explanation": "Recusa com motivo: je ne peux pas + je vais chez… Retomada: jouer à, convites com qui veut… ?, respostas com pouvoir e planos com aller + infinitivo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-fr-a1-b2-2026-11-12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Lazer e convites",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

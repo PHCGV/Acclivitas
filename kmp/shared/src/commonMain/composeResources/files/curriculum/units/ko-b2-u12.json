@@ -1,0 +1,1077 @@
+{
+  "id": "ko-b2-u12",
+  "courseId": "korean-cefr-1",
+  "version": "korean-cefr-1:v1:bd4dd567e00dd126",
+  "language": "ko",
+  "level": "B2",
+  "title": "Interpretar dados sem exagerar a precisão",
+  "objective": "Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.",
+  "description": "Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.\nN 가운데 identifica o denominador. 평균 descreve a média; 분포, a distribuição; 가장 붐비는 시간, o período de maior movimento. 약 marca aproximação. -에 불과하다 pode salientar uma quantidade pequena, mas explicite em relação a que conjunto. -을 감안하면 indica um limite que entra na interpretação.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao TOPIK.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ko-a1-b2-2026-11-19",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 19/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o TOPIK.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 19/11/2026.",
+      "version": "acclivitas-ko-a1-b2-2026-11-19"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ko-b2-u12:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Interpretar dados sem exagerar a precisão",
+        "summary": "Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.",
+        "notes": [
+          "A avaliação usa a proporção, já ajustada à capacidade. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ko:B2:ko-b2-u12:ko-b2-u12:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A avaliação usa a proporção, já ajustada à capacidade. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo.",
+            "examples": [
+              [
+                "좌석이 찬 비율은 동쪽 노선이 더 높았습니다.",
+                "Quadro de horários de uma van comunitária fictícia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Quadro de horários de uma van comunitária fictícia\n좌석 스무 개 ____ 열여섯 개가 찼다. Complete com a expressão que introduz o total de vinte assentos.",
+              "options": [
+                "가운데",
+                "바깥",
+                "너머",
+                "옆"
+              ],
+              "answer": "가운데",
+              "feedback": "좌석 스무 개 가운데 열여섯 개가 찼다. Complete com a expressão que introduz o total de vinte assentos.\n스무 개 가운데 fornece a base de comparação. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "A avaliação usa a proporção, já ajustada à capacidade. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo.",
+            "examples": [
+              [
+                "좌석이 찬 비율은 동쪽 노선이 더 높았습니다.",
+                "Quadro de horários de uma van comunitária fictícia"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f5105905a48715e0a87683b91518efc4242be297efeb48e20596bd3ca2f83cdd"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u12-l1-01",
+          "kind": "CHOICE",
+          "context": "Quadro de horários de uma van comunitária fictícia",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n동쪽 노선은 좌석 스무 개 가운데 평균 열여섯 개가 찼고 서쪽 노선은 좌석 서른 개 가운데 평균 열여덟 개가 찼다. 서쪽에서 더 많은 사람이 탔지만 좌석이 찬 비율은 동쪽이 더 높았다. 따라서 두 수치를 같은 뜻으로 읽으면 노선별 여유를 잘못 판단할 수 있다.\nPor que a rota leste tem proporção maior?",
+          "reference": "Porque dezesseis de vinte representa proporção maior que dezoito de trinta",
+          "accepted": [
+            "Porque dezesseis de vinte representa proporção maior que dezoito de trinta"
+          ],
+          "options": [
+            "Porque o veículo do oeste tem menos assentos",
+            "Porque os dois veículos estavam igualmente cheios",
+            "Porque sempre transportou mais pessoas",
+            "Porque dezesseis de vinte representa proporção maior que dezoito de trinta"
+          ],
+          "correctIndex": 3,
+          "explanation": "A proporção precisa usar a capacidade respectiva de cada veículo. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l1-02",
+          "kind": "LISTEN",
+          "context": "Quadro de horários de uma van comunitária fictícia",
+          "locale": "ko-KR",
+          "prompt": "Situação: Quadro de horários de uma van comunitária fictícia. Ouça. Quantos assentos há no veículo do oeste?",
+          "reference": "서쪽 차량에는 좌석이 서른 개 있습니다.",
+          "speakText": "서쪽 차량에는 좌석이 서른 개 있습니다.",
+          "accepted": [
+            "Trinta"
+          ],
+          "options": [
+            "Dezesseis",
+            "Trinta",
+            "Vinte",
+            "Dezoito"
+          ],
+          "correctIndex": 1,
+          "explanation": "서른 개 é a quantidade de assentos disponível. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l1-03",
+          "kind": "GAP",
+          "context": "Quadro de horários de uma van comunitária fictícia",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 바깥 · 너머 · 옆 · 가운데\n좌석 스무 개 ____ 열여섯 개가 찼다. Complete com a expressão que introduz o total de vinte assentos.",
+          "reference": "좌석 스무 개 가운데 열여섯 개가 찼다. Complete com a expressão que introduz o total de vinte assentos.",
+          "accepted": [
+            "가운데"
+          ],
+          "explanation": "스무 개 가운데 fornece a base de comparação. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo.",
+          "helpPt": "Identifique a palavra que introduz uma parte do total.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l1-04",
+          "kind": "TEXT",
+          "context": "Quadro de horários de uma van comunitária fictícia",
+          "locale": "ko-KR",
+          "prompt": "Copie o valor médio da ocupação no leste.\n동쪽 노선은 좌석 스무 개 가운데 평균 열여섯 개가 찼고 서쪽 노선은 좌석 서른 개 가운데 평균 열여덟 개가 찼다. 서쪽에서 더 많은 사람이 탔지만 좌석이 찬 비율은 동쪽이 더 높았다. 따라서 두 수치를 같은 뜻으로 읽으면 노선별 여유를 잘못 판단할 수 있다.\nExtraia de 평균 até 개가.",
+          "reference": "평균 열여섯 개가",
+          "accepted": [
+            "평균 열여섯 개가"
+          ],
+          "explanation": "A primeira oração informa dezesseis assentos ocupados em média. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l1-05",
+          "kind": "SPEAK",
+          "context": "Quadro de horários de uma van comunitária fictícia",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n좌석이 찬 비율은 동쪽 노선이 더 높았습니다.",
+          "reference": "좌석이 찬 비율은 동쪽 노선이 더 높았습니다.",
+          "speakText": "좌석이 찬 비율은 동쪽 노선이 더 높았습니다.",
+          "accepted": [
+            "좌석이 찬 비율은 동쪽 노선이 더 높았습니다."
+          ],
+          "explanation": "A avaliação usa a proporção, já ajustada à capacidade. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ko-b2-u12:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Interpretar dados sem exagerar a precisão",
+        "summary": "Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.",
+        "notes": [
+          "-만으로는 indica a insuficiência do valor agregado. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ko:B2:ko-b2-u12:ko-b2-u12:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "-만으로는 indica a insuficiência do valor agregado. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário.",
+            "examples": [
+              [
+                "하루 평균만으로는 저녁의 혼잡을 판단하기 어렵습니다.",
+                "Levantamento semanal sobre tempo de espera"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Levantamento semanal sobre tempo de espera\n저녁에는 대기 시간이 이십 분을 ____. Use o verbo que significa ultrapassar.",
+              "options": [
+                "넘는다",
+                "덮는다",
+                "센다",
+                "접는다"
+              ],
+              "answer": "넘는다",
+              "feedback": "저녁에는 대기 시간이 이십 분을 넘는다. Use o verbo que significa ultrapassar.\n이십 분을 넘는다 significa que a espera passa de vinte minutos. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "-만으로는 indica a insuficiência do valor agregado. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário.",
+            "examples": [
+              [
+                "하루 평균만으로는 저녁의 혼잡을 판단하기 어렵습니다.",
+                "Levantamento semanal sobre tempo de espera"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e8eb912400e0ce88e533513e04f268cc5d5d54c34501107d8e3192130cb8d1ea"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u12-l2-01",
+          "kind": "CHOICE",
+          "context": "Levantamento semanal sobre tempo de espera",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n기록한 대기 시간은 하루 평균 열 분이었지만 오후 다섯 시 이후에는 대부분 이십 분을 넘었다. 오전에 짧게 기다린 사례가 많아서 하루 수치만 보면 저녁의 혼잡이 잘 드러나지 않는다. 퇴근 시간의 불편을 줄이려면 시간대별 기록을 따로 비교해야 한다.\nQue dado é prioritário para reduzir o desconforto no fim do dia?",
+          "reference": "Espera separada por faixa de horário, em especial após as cinco",
+          "accepted": [
+            "Espera separada por faixa de horário, em especial após as cinco"
+          ],
+          "options": [
+            "Média diária em um mês diferente",
+            "Espera separada por faixa de horário, em especial após as cinco",
+            "A menor espera observada pela manhã",
+            "Contagem total de assentos"
+          ],
+          "correctIndex": 1,
+          "explanation": "A média mistura a espera curta da manhã com a demora no fim do dia. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l2-02",
+          "kind": "LISTEN",
+          "context": "Levantamento semanal sobre tempo de espera",
+          "locale": "ko-KR",
+          "prompt": "Situação: Levantamento semanal sobre tempo de espera. Ouça. O que será contado separadamente?",
+          "reference": "오전 기록은 따로 집계해서 저녁 기록과 비교합니다.",
+          "speakText": "오전 기록은 따로 집계해서 저녁 기록과 비교합니다.",
+          "accepted": [
+            "Os dados da manhã"
+          ],
+          "options": [
+            "Os dados da manhã",
+            "A quantidade de veículos",
+            "O preço das passagens",
+            "Os feriados de toda a cidade"
+          ],
+          "correctIndex": 0,
+          "explanation": "오전 기록은 따로 집계합니다 identifica o recorte. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l2-03",
+          "kind": "GAP",
+          "context": "Levantamento semanal sobre tempo de espera",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 넘는다 · 덮는다 · 센다 · 접는다\n저녁에는 대기 시간이 이십 분을 ____. Use o verbo que significa ultrapassar.",
+          "reference": "저녁에는 대기 시간이 이십 분을 넘는다. Use o verbo que significa ultrapassar.",
+          "accepted": [
+            "넘는다"
+          ],
+          "explanation": "이십 분을 넘는다 significa que a espera passa de vinte minutos. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário.",
+          "helpPt": "Escolha o verbo de ultrapassar um limite numérico.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l2-04",
+          "kind": "TEXT",
+          "context": "Levantamento semanal sobre tempo de espera",
+          "locale": "ko-KR",
+          "prompt": "Copie a faixa crítica citada no começo.\n기록한 대기 시간은 하루 평균 열 분이었지만 오후 다섯 시 이후에는 대부분 이십 분을 넘었다. 오전에 짧게 기다린 사례가 많아서 하루 수치만 보면 저녁의 혼잡이 잘 드러나지 않는다. 퇴근 시간의 불편을 줄이려면 시간대별 기록을 따로 비교해야 한다.\nExtraia de 오후 até 이후에는.",
+          "reference": "오후 다섯 시 이후에는",
+          "accepted": [
+            "오후 다섯 시 이후에는"
+          ],
+          "explanation": "A primeira frase isola os horários após as cinco da tarde. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l2-05",
+          "kind": "SPEAK",
+          "context": "Levantamento semanal sobre tempo de espera",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n하루 평균만으로는 저녁의 혼잡을 판단하기 어렵습니다.",
+          "reference": "하루 평균만으로는 저녁의 혼잡을 판단하기 어렵습니다.",
+          "speakText": "하루 평균만으로는 저녁의 혼잡을 판단하기 어렵습니다.",
+          "accepted": [
+            "하루 평균만으로는 저녁의 혼잡을 판단하기 어렵습니다."
+          ],
+          "explanation": "-만으로는 indica a insuficiência do valor agregado. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ko-b2-u12:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Interpretar dados sem exagerar a precisão",
+        "summary": "Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.",
+        "notes": [
+          "A frase limita a interpretação de diferenças pequenas. 약 identifica o caráter aproximado do total. 가늠하다 significa estimar a ordem de grandeza."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ko:B2:ko-b2-u12:ko-b2-u12:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A frase limita a interpretação de diferenças pequenas. 약 identifica o caráter aproximado do total. 가늠하다 significa estimar a ordem de grandeza.",
+            "examples": [
+              [
+                "한두 건 차이만으로 순위를 정하지 않겠습니다.",
+                "Rodapé de um gráfico de circulação"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Rodapé de um gráfico de circulação\n접수표를 기준____ 약 이백 건으로 집계했다.",
+              "options": [
+                "으로",
+                "에게",
+                "부터",
+                "보다"
+              ],
+              "answer": "으로",
+              "feedback": "접수표를 기준으로 약 이백 건으로 집계했다.\n기준으로 indica o critério de contagem. 약 identifica o caráter aproximado do total. 가늠하다 significa estimar a ordem de grandeza."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "A frase limita a interpretação de diferenças pequenas. 약 identifica o caráter aproximado do total. 가늠하다 significa estimar a ordem de grandeza.",
+            "examples": [
+              [
+                "한두 건 차이만으로 순위를 정하지 않겠습니다.",
+                "Rodapé de um gráfico de circulação"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "687ec616bcfb98d8c31d02edd649f4a1790d5105e77f9fb1fc5710aca84d7057"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u12-l3-01",
+          "kind": "CHOICE",
+          "context": "Rodapé de um gráfico de circulação",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n이번 달 탑승 건수는 접수표를 기준으로 약 이백 건으로 집계했다. 이틀은 기기가 멈춰 기사에게 구두로 들은 숫자를 넣었다. 이 정도 자료로 전체 규모는 가늠할 수 있지만 한두 건 차이를 근거로 어느 요일이 가장 붐볐다고 말하기는 어렵다.\nQue uso do total o rodapé sustenta?",
+          "reference": "Estimar a escala mensal sem classificar dias por diferenças mínimas",
+          "accepted": [
+            "Estimar a escala mensal sem classificar dias por diferenças mínimas"
+          ],
+          "options": [
+            "Atribuir a procura à parada do equipamento",
+            "Descontar todos os dias de funcionamento normal",
+            "Estimar a escala mensal sem classificar dias por diferenças mínimas",
+            "Afirmar com precisão qual dia teve dois passageiros a mais"
+          ],
+          "correctIndex": 2,
+          "explanation": "O relato oral de dois dias permite estimar o total, com precisão insuficiente para pequenas diferenças. 약 identifica o caráter aproximado do total. 가늠하다 significa estimar a ordem de grandeza.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l3-02",
+          "kind": "LISTEN",
+          "context": "Rodapé de um gráfico de circulação",
+          "locale": "ko-KR",
+          "prompt": "Situação: Rodapé de um gráfico de circulação. Ouça. De onde vieram os dados dos dias em que o aparelho parou?",
+          "reference": "기기가 멈춘 날은 기사에게 들은 숫자를 넣었습니다.",
+          "speakText": "기기가 멈춘 날은 기사에게 들은 숫자를 넣었습니다.",
+          "accepted": [
+            "De números informados oralmente pelo motorista"
+          ],
+          "options": [
+            "Dos recibos do mês anterior",
+            "De números informados oralmente pelo motorista",
+            "De um sensor de rua",
+            "Da lista de inscrições antigas"
+          ],
+          "correctIndex": 1,
+          "explanation": "기사에게 들은 indica a fonte usada nesses dias. 약 identifica o caráter aproximado do total. 가늠하다 significa estimar a ordem de grandeza.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l3-03",
+          "kind": "GAP",
+          "context": "Rodapé de um gráfico de circulação",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 에게 · 으로 · 부터 · 보다\n접수표를 기준____ 약 이백 건으로 집계했다.",
+          "reference": "접수표를 기준으로 약 이백 건으로 집계했다.",
+          "accepted": [
+            "으로"
+          ],
+          "explanation": "기준으로 indica o critério de contagem. 약 identifica o caráter aproximado do total. 가늠하다 significa estimar a ordem de grandeza.",
+          "helpPt": "Marque o registro escolhido como base da contagem.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l3-04",
+          "kind": "TEXT",
+          "context": "Rodapé de um gráfico de circulação",
+          "locale": "ko-KR",
+          "prompt": "Copie a quantidade aproximada exatamente como aparece.\n이번 달 탑승 건수는 접수표를 기준으로 약 이백 건으로 집계했다. 이틀은 기기가 멈춰 기사에게 구두로 들은 숫자를 넣었다. 이 정도 자료로 전체 규모는 가늠할 수 있지만 한두 건 차이를 근거로 어느 요일이 가장 붐볐다고 말하기는 어렵다.\nExtraia de 약 até 건으로.",
+          "reference": "약 이백 건으로",
+          "accepted": [
+            "약 이백 건으로"
+          ],
+          "explanation": "약 sinaliza que o total informado é aproximado. 약 identifica o caráter aproximado do total. 가늠하다 significa estimar a ordem de grandeza.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l3-05",
+          "kind": "SPEAK",
+          "context": "Rodapé de um gráfico de circulação",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n한두 건 차이만으로 순위를 정하지 않겠습니다.",
+          "reference": "한두 건 차이만으로 순위를 정하지 않겠습니다.",
+          "speakText": "한두 건 차이만으로 순위를 정하지 않겠습니다.",
+          "accepted": [
+            "한두 건 차이만으로 순위를 정하지 않겠습니다."
+          ],
+          "explanation": "A frase limita a interpretação de diferenças pequenas. 약 identifica o caráter aproximado do total. 가늠하다 significa estimar a ordem de grandeza.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ko-b2-u12:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Interpretar dados sem exagerar a precisão",
+        "summary": "Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.",
+        "notes": [
+          "A limitação recai sobre a unidade de observação. 횟수 conta ocorrências. 서로 다른 이용자 수 conta pessoas distintas, mesmo que façam mais de uma viagem."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ko:B2:ko-b2-u12:ko-b2-u12:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A limitação recai sobre a unidade de observação. 횟수 conta ocorrências. 서로 다른 이용자 수 conta pessoas distintas, mesmo que façam mais de uma viagem.",
+            "examples": [
+              [
+                "두 표는 기록 단위가 달라 그대로 비교할 수 없습니다.",
+                "Correção pública de um gráfico de trajetos"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Correção pública de um gráfico de trajetos\n왕복을 하는 이용자는 탑승 기록에 두 ____ 잡힌다. Use o contador adequado ao número de ocorrências.",
+              "options": [
+                "번",
+                "명",
+                "곳",
+                "대"
+              ],
+              "answer": "번",
+              "feedback": "왕복을 하는 이용자는 탑승 기록에 두 번 잡힌다. Use o contador adequado ao número de ocorrências.\n두 번 conta ocorrências de embarque. 횟수 conta ocorrências. 서로 다른 이용자 수 conta pessoas distintas, mesmo que façam mais de uma viagem."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "A limitação recai sobre a unidade de observação. 횟수 conta ocorrências. 서로 다른 이용자 수 conta pessoas distintas, mesmo que façam mais de uma viagem.",
+            "examples": [
+              [
+                "두 표는 기록 단위가 달라 그대로 비교할 수 없습니다.",
+                "Correção pública de um gráfico de trajetos"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Ler dados fictícios sobre circulação, distinguir contagens, proporções, médias e picos e indicar com clareza o alcance dos números.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f5beb5f1856d5769a5b1071cb956c981e86ace12486e4a9ad67165daf8358734"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u12-l4-01",
+          "kind": "CHOICE",
+          "context": "Correção pública de um gráfico de trajetos",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n첫 표에는 탑승 횟수를 적었고 둘째 표에는 서로 다른 이용자 수를 적었다. 같은 사람이 왕복하면 첫 표에는 두 번 잡히지만 둘째 표에는 한 사람으로 잡힌다. 따라서 두 표의 수치를 그대로 이어 붙여 이용자가 갑자기 늘었다고 해석하면 기록 단위의 차이를 놓친다.\nComo aparece uma pessoa que faz ida e volta?",
+          "reference": "Duas vezes na contagem de embarques e uma na contagem de pessoas",
+          "accepted": [
+            "Duas vezes na contagem de embarques e uma na contagem de pessoas"
+          ],
+          "options": [
+            "Só na contagem de pessoas, sem registrar embarques",
+            "Duas vezes na contagem de embarques e uma na contagem de pessoas",
+            "Uma vez nas duas contagens",
+            "Duas vezes nas duas contagens"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ida e volta gera dois embarques de uma mesma pessoa. 횟수 conta ocorrências. 서로 다른 이용자 수 conta pessoas distintas, mesmo que façam mais de uma viagem.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l4-02",
+          "kind": "LISTEN",
+          "context": "Correção pública de um gráfico de trajetos",
+          "locale": "ko-KR",
+          "prompt": "Situação: Correção pública de um gráfico de trajetos. Ouça. Como foi exibida a ida e a volta?",
+          "reference": "왕복 탑승은 한 사람의 이용으로 묶어서 표시했습니다.",
+          "speakText": "왕복 탑승은 한 사람의 이용으로 묶어서 표시했습니다.",
+          "accepted": [
+            "Como uso de uma só pessoa"
+          ],
+          "options": [
+            "Como uso de uma só pessoa",
+            "Como dois usuários distintos",
+            "Como dois dias sem identificação",
+            "Como ausência de uso"
+          ],
+          "correctIndex": 0,
+          "explanation": "한 사람의 이용으로 묶다 indica agrupamento por pessoa. 횟수 conta ocorrências. 서로 다른 이용자 수 conta pessoas distintas, mesmo que façam mais de uma viagem.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l4-03",
+          "kind": "GAP",
+          "context": "Correção pública de um gráfico de trajetos",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 명 · 번 · 곳 · 대\n왕복을 하는 이용자는 탑승 기록에 두 ____ 잡힌다. Use o contador adequado ao número de ocorrências.",
+          "reference": "왕복을 하는 이용자는 탑승 기록에 두 번 잡힌다. Use o contador adequado ao número de ocorrências.",
+          "accepted": [
+            "번"
+          ],
+          "explanation": "두 번 conta ocorrências de embarque. 횟수 conta ocorrências. 서로 다른 이용자 수 conta pessoas distintas, mesmo que façam mais de uma viagem.",
+          "helpPt": "Selecione a unidade que conta quantas vezes algo ocorre.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l4-04",
+          "kind": "TEXT",
+          "context": "Correção pública de um gráfico de trajetos",
+          "locale": "ko-KR",
+          "prompt": "Copie o nome da medida do segundo quadro.\n첫 표에는 탑승 횟수를 적었고 둘째 표에는 서로 다른 이용자 수를 적었다. 같은 사람이 왕복하면 첫 표에는 두 번 잡히지만 둘째 표에는 한 사람으로 잡힌다. 따라서 두 표의 수치를 그대로 이어 붙여 이용자가 갑자기 늘었다고 해석하면 기록 단위의 차이를 놓친다.\nExtraia de 서로 até 수를.",
+          "reference": "서로 다른 이용자 수를",
+          "accepted": [
+            "서로 다른 이용자 수를"
+          ],
+          "explanation": "A separação por pessoa distingue a medida da contagem de embarques. 횟수 conta ocorrências. 서로 다른 이용자 수 conta pessoas distintas, mesmo que façam mais de uma viagem.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-l4-05",
+          "kind": "SPEAK",
+          "context": "Correção pública de um gráfico de trajetos",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n두 표는 기록 단위가 달라 그대로 비교할 수 없습니다.",
+          "reference": "두 표는 기록 단위가 달라 그대로 비교할 수 없습니다.",
+          "speakText": "두 표는 기록 단위가 달라 그대로 비교할 수 없습니다.",
+          "accepted": [
+            "두 표는 기록 단위가 달라 그대로 비교할 수 없습니다."
+          ],
+          "explanation": "A limitação recai sobre a unidade de observação. 횟수 conta ocorrências. 서로 다른 이용자 수 conta pessoas distintas, mesmo que façam mais de uma viagem.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ko-b2-u12:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ko:B2:ko-b2-u12:ko-b2-u12:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "A avaliação usa a proporção, já ajustada à capacidade. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo.",
+            "examples": [
+              [
+                "좌석이 찬 비율은 동쪽 노선이 더 높았습니다.",
+                "Quadro de horários de uma van comunitária fictícia"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Quadro de horários de uma van comunitária fictícia\n좌석 스무 개 ____ 열여섯 개가 찼다. Complete com a expressão que introduz o total de vinte assentos.",
+              "options": [
+                "가운데",
+                "바깥",
+                "너머",
+                "옆"
+              ],
+              "answer": "가운데",
+              "feedback": "좌석 스무 개 가운데 열여섯 개가 찼다. Complete com a expressão que introduz o total de vinte assentos.\n스무 개 가운데 fornece a base de comparação. 가운데 identifica o conjunto de assentos. 비율 relaciona a ocupação ao total disponível em cada veículo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u12:ko-b2-u12:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "-만으로는 indica a insuficiência do valor agregado. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário.",
+            "examples": [
+              [
+                "하루 평균만으로는 저녁의 혼잡을 판단하기 어렵습니다.",
+                "Levantamento semanal sobre tempo de espera"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Levantamento semanal sobre tempo de espera\n저녁에는 대기 시간이 이십 분을 ____. Use o verbo que significa ultrapassar.",
+              "options": [
+                "넘는다",
+                "덮는다",
+                "센다",
+                "접는다"
+              ],
+              "answer": "넘는다",
+              "feedback": "저녁에는 대기 시간이 이십 분을 넘는다. Use o verbo que significa ultrapassar.\n이십 분을 넘는다 significa que a espera passa de vinte minutos. -을 넘다 indica ultrapassar um valor. 시간대별로 organiza a análise por faixas de horário."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "07fa4f2ac2a9777d30167515fa05476825731d9f75044769b0c8cbbca5e9cfd8"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u12-cp-01",
+          "kind": "CHOICE",
+          "context": "Recomendação de uso dos dados pela equipe da van",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n운행을 늘릴지 결정하려면 총 이용량만이 아니라 특정 차가 만석이라 타지 못한 일이 얼마나 자주 있었는지 봐야 한다. 빈 좌석이 많은 시간과 자리가 모자라는 시간을 합친 평균은 두 상황을 가린다. 횟수를 셀 때는 이용자와 탑승 건수를 구분한다.\nUma biblioteca pode reforçar o balcão em uma faixa por dia. Quer localizar quando pessoas vão embora pela demora, e alguns leitores fazem várias visitas. Qual análise aplica o parecer da van?",
+          "reference": "Registrar por faixa as saídas antes do atendimento atribuídas à demora e separar visitas e pessoas distintas",
+          "accepted": [
+            "Registrar por faixa as saídas antes do atendimento atribuídas à demora e separar visitas e pessoas distintas"
+          ],
+          "options": [
+            "Comparar o total de pessoas atendidas por faixa, mantendo pessoas e visitas em contagens separadas",
+            "Calcular uma taxa de desistência para o dia inteiro, mantendo pessoas e visitas em contagens separadas",
+            "Registrar por faixa as saídas antes do atendimento atribuídas à demora e separar visitas e pessoas distintas",
+            "Comparar saídas antes do atendimento por faixa e tratar cada visita como uma pessoa diferente"
+          ],
+          "correctIndex": 2,
+          "explanation": "As saídas atribuídas à demora sinalizam demanda sem atendimento. A faixa orienta a alocação, e separar as unidades permite interpretar as visitas repetidas. 만석 designa lotação completa. 얼마나 자주 aciona uma medida de frequência, e 구분한다 exige unidades distintas.",
+          "helpPt": "Pense no episódio que indica falta de capacidade, em quando ocorre e no que muda quando alguém volta à biblioteca.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-cp-02",
+          "kind": "LISTEN",
+          "context": "Recomendação de uso dos dados pela equipe da van",
+          "locale": "ko-KR",
+          "prompt": "Situação: Recomendação de uso dos dados pela equipe da van. Ouça. Que dado terá um registro separado?",
+          "reference": "대기 줄을 떠난 횟수는 전체 방문 수와 따로 적습니다.",
+          "speakText": "대기 줄을 떠난 횟수는 전체 방문 수와 따로 적습니다.",
+          "accepted": [
+            "A quantidade de vezes em que alguém deixou a fila"
+          ],
+          "options": [
+            "A quantidade de vezes em que alguém deixou a fila",
+            "A quantidade de funcionários presentes",
+            "A quantidade total de mesas",
+            "A duração de cada empréstimo"
+          ],
+          "correctIndex": 0,
+          "explanation": "대기 줄을 떠난 횟수 identifica os episódios de saída da fila. 만석 designa lotação completa. 얼마나 자주 aciona uma medida de frequência, e 구분한다 exige unidades distintas.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-cp-03",
+          "kind": "GAP",
+          "context": "Recomendação de uso dos dados pela equipe da van",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 덮는다 · 비춘다 · 구분한다 · 가꾼다\n이용자와 탑승 건수를 따로 기록하며 두 단위를 ____. Complete com o verbo que significa distinguir.",
+          "reference": "이용자와 탑승 건수를 따로 기록하며 두 단위를 구분한다. Complete com o verbo que significa distinguir.",
+          "accepted": [
+            "구분한다"
+          ],
+          "explanation": "구분하다 indica manter as unidades de registro distintas. 만석 designa lotação completa. 얼마나 자주 aciona uma medida de frequência, e 구분한다 exige unidades distintas.",
+          "helpPt": "Escolha o verbo que preserva a diferença entre as unidades.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-cp-04",
+          "kind": "TEXT",
+          "context": "Recomendação de uso dos dados pela equipe da van",
+          "locale": "ko-KR",
+          "prompt": "Copie a descrição dos períodos de insuficiência.\n운행을 늘릴지 결정하려면 총 이용량만이 아니라 특정 차가 만석이라 타지 못한 일이 얼마나 자주 있었는지 봐야 한다. 빈 좌석이 많은 시간과 자리가 모자라는 시간을 합친 평균은 두 상황을 가린다. 횟수를 셀 때는 이용자와 탑승 건수를 구분한다.\nExtraia de 자리가 até 시간을.",
+          "reference": "자리가 모자라는 시간을",
+          "accepted": [
+            "자리가 모자라는 시간을"
+          ],
+          "explanation": "Esse trecho identifica os horários em que falta capacidade. 만석 designa lotação completa. 얼마나 자주 aciona uma medida de frequência, e 구분한다 exige unidades distintas.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u12-cp-05",
+          "kind": "SPEAK",
+          "context": "Recomendação de uso dos dados pela equipe da van",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n만석이라 타지 못한 일이 얼마나 자주 있었는지 확인합니다.",
+          "reference": "만석이라 타지 못한 일이 얼마나 자주 있었는지 확인합니다.",
+          "speakText": "만석이라 타지 못한 일이 얼마나 자주 있었는지 확인합니다.",
+          "accepted": [
+            "만석이라 타지 못한 일이 얼마나 자주 있었는지 확인합니다."
+          ],
+          "explanation": "A verificação mede frequência de demanda não atendida. 만석 designa lotação completa. 얼마나 자주 aciona uma medida de frequência, e 구분한다 exige unidades distintas.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Interpretar dados sem exagerar a precisão",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

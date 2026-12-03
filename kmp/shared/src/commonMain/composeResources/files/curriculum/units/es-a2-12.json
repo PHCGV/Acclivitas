@@ -1,0 +1,918 @@
+{
+  "id": "es-a2-12",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Combinar informações e organizar uma ação",
+  "objective": "Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+  "description": "Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.\nPrimero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.1; Goal-oriented co-operation; pp. 76–77; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 4. Influir en el interlocutor; propostas e organização"
+    }
+  ],
+  "application": {
+    "prompt": "Organize uma atividade com outra pessoa. Escreva três ações em ordem e uma informação de horário ou lugar.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Primero compramos los materiales. Después ponemos las mesas en la sala. Por último abrimos la puerta. Tenemos que terminar antes de las cuatro.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-12:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar informações e organizar uma ação",
+        "summary": "Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-12:es-a2-12:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-12:es-a2-12:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Primero compramos pan y después preparamos la cena.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Trabalho e colaboração”?",
+              "options": [
+                "Primero revisamos el informe y después lo enviamos.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Primero revisamos el informe y después lo enviamos.",
+              "feedback": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "09567762ea1b01af887756e3cd4a01b073f054bbf4c0a973453fb8204582bac2"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nPrimero compramos pan y después preparamos la cena.\nO que deve ser comprado antes da cena?",
+          "reference": "pan",
+          "accepted": [
+            "pan"
+          ],
+          "options": [
+            "pan",
+            "el poema",
+            "el informe",
+            "los boletos"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-12:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Primero leemos el poema y después comentamos las palabras.",
+          "speakText": "Primero leemos el poema y después comentamos las palabras.",
+          "accepted": [
+            "Organizar uma sequência de ações simples."
+          ],
+          "options": [
+            "Descrever uma característica permanente.",
+            "Organizar uma sequência de ações simples.",
+            "Relatar um acontecimento concluído.",
+            "Pedir desculpas por uma opinião."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-12:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el informe. Banco: Primero\n____ revisamos el informe y después lo enviamos.",
+          "reference": "Primero revisamos el informe y después lo enviamos.",
+          "accepted": [
+            "Primero"
+          ],
+          "id": "course:es-a2-12:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPrimero compramos los boletos y después vamos a la estación.\nO que deve ser comprado antes de ir à estação?",
+          "reference": "los boletos",
+          "accepted": [
+            "los boletos"
+          ],
+          "id": "course:es-a2-12:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nPrimero compramos pan y después preparamos la cena.",
+          "reference": "Primero compramos pan y después preparamos la cena.",
+          "speakText": "Primero compramos pan y después preparamos la cena.",
+          "accepted": [
+            "Primero compramos pan y después preparamos la cena."
+          ],
+          "id": "course:es-a2-12:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-12:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar informações e organizar uma ação",
+        "summary": "Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-12:es-a2-12:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-12:es-a2-12:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Primero leemos el poema y después comentamos las palabras.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Viagem e serviços”?",
+              "options": [
+                "Primero compramos los boletos y después vamos a la estación.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Primero compramos los boletos y después vamos a la estación.",
+              "feedback": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "654c5fdb5b4467fd1a26296de60a18fa4903836e74b1615b8c42a429004edd92"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nPrimero leemos el poema y después comentamos las palabras.\nO que o grupo lê antes de comentar?",
+          "reference": "el poema",
+          "accepted": [
+            "el poema"
+          ],
+          "options": [
+            "pan",
+            "el poema",
+            "el informe",
+            "los boletos"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-12:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Primero revisamos el informe y después lo enviamos.",
+          "speakText": "Primero revisamos el informe y después lo enviamos.",
+          "accepted": [
+            "Organizar uma sequência de ações simples."
+          ],
+          "options": [
+            "Descrever uma característica permanente.",
+            "Relatar um acontecimento concluído.",
+            "Organizar uma sequência de ações simples.",
+            "Pedir desculpas por uma opinião."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-12:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: los boletos. Banco: Primero\n____ compramos los boletos y después vamos a la estación.",
+          "reference": "Primero compramos los boletos y después vamos a la estación.",
+          "accepted": [
+            "Primero"
+          ],
+          "id": "course:es-a2-12:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPrimero compramos pan y después preparamos la cena.\nO que deve ser comprado antes da cena?",
+          "reference": "pan",
+          "accepted": [
+            "pan"
+          ],
+          "id": "course:es-a2-12:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nPrimero leemos el poema y después comentamos las palabras.",
+          "reference": "Primero leemos el poema y después comentamos las palabras.",
+          "speakText": "Primero leemos el poema y después comentamos las palabras.",
+          "accepted": [
+            "Primero leemos el poema y después comentamos las palabras."
+          ],
+          "id": "course:es-a2-12:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-12:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar informações e organizar uma ação",
+        "summary": "Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-12:es-a2-12:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-12:es-a2-12:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Primero revisamos el informe y después lo enviamos.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Conversa e convivência”?",
+              "options": [
+                "Primero compramos pan y después preparamos la cena.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Primero compramos pan y después preparamos la cena.",
+              "feedback": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "019bdefecbbfcdae073365951963ca60e5c1c4a3c3a56ac23ccd46ec39c7e2a1"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nPrimero revisamos el informe y después lo enviamos.\nO que precisa ser revisado antes do envio?",
+          "reference": "el informe",
+          "accepted": [
+            "el informe"
+          ],
+          "options": [
+            "pan",
+            "el poema",
+            "el informe",
+            "los boletos"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-12:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Primero compramos los boletos y después vamos a la estación.",
+          "speakText": "Primero compramos los boletos y después vamos a la estación.",
+          "accepted": [
+            "Organizar uma sequência de ações simples."
+          ],
+          "options": [
+            "Descrever uma característica permanente.",
+            "Relatar um acontecimento concluído.",
+            "Pedir desculpas por uma opinião.",
+            "Organizar uma sequência de ações simples."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-12:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: pan. Banco: Primero\n____ compramos pan y después preparamos la cena.",
+          "reference": "Primero compramos pan y después preparamos la cena.",
+          "accepted": [
+            "Primero"
+          ],
+          "id": "course:es-a2-12:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPrimero leemos el poema y después comentamos las palabras.\nO que o grupo lê antes de comentar?",
+          "reference": "el poema",
+          "accepted": [
+            "el poema"
+          ],
+          "id": "course:es-a2-12:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nPrimero revisamos el informe y después lo enviamos.",
+          "reference": "Primero revisamos el informe y después lo enviamos.",
+          "speakText": "Primero revisamos el informe y después lo enviamos.",
+          "accepted": [
+            "Primero revisamos el informe y después lo enviamos."
+          ],
+          "id": "course:es-a2-12:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-12:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar informações e organizar uma ação",
+        "summary": "Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-12:es-a2-12:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-12:es-a2-12:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "Primero compramos los boletos y después vamos a la estación.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Estudo e cultura”?",
+              "options": [
+                "Primero leemos el poema y después comentamos las palabras.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Primero leemos el poema y después comentamos las palabras.",
+              "feedback": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "57f92f59935ba7c173ae90fb4e4268c4634c84b2879f01d6d0c7af652b80d66c"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nPrimero compramos los boletos y después vamos a la estación.\nO que deve ser comprado antes de ir à estação?",
+          "reference": "los boletos",
+          "accepted": [
+            "los boletos"
+          ],
+          "options": [
+            "pan",
+            "el poema",
+            "el informe",
+            "los boletos"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-12:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Primero compramos pan y después preparamos la cena.",
+          "speakText": "Primero compramos pan y después preparamos la cena.",
+          "accepted": [
+            "Organizar uma sequência de ações simples."
+          ],
+          "options": [
+            "Organizar uma sequência de ações simples.",
+            "Descrever uma característica permanente.",
+            "Relatar um acontecimento concluído.",
+            "Pedir desculpas por uma opinião."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-12:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el poema. Banco: Primero\n____ leemos el poema y después comentamos las palabras.",
+          "reference": "Primero leemos el poema y después comentamos las palabras.",
+          "accepted": [
+            "Primero"
+          ],
+          "id": "course:es-a2-12:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPrimero revisamos el informe y después lo enviamos.\nO que precisa ser revisado antes do envio?",
+          "reference": "el informe",
+          "accepted": [
+            "el informe"
+          ],
+          "id": "course:es-a2-12:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nPrimero compramos los boletos y después vamos a la estación.",
+          "reference": "Primero compramos los boletos y después vamos a la estación.",
+          "speakText": "Primero compramos los boletos y después vamos a la estación.",
+          "accepted": [
+            "Primero compramos los boletos y después vamos a la estación."
+          ],
+          "id": "course:es-a2-12:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-12:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-12:es-a2-12:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "418d6df3ec1efcfd9944ab05ad72b38fc44b615eb8e39b5b35d6b75bf52c0904"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\nPrimero colocamos las sillas y después abrimos la sala.\nO que deve ser colocado antes de abrir a sala?",
+          "reference": "las sillas",
+          "accepted": [
+            "las sillas"
+          ],
+          "options": [
+            "las sillas",
+            "pan",
+            "el poema",
+            "el informe"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-12:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Primero colocamos las sillas y después abrimos la sala.",
+          "speakText": "Primero colocamos las sillas y después abrimos la sala.",
+          "accepted": [
+            "Organizar uma sequência de ações simples."
+          ],
+          "options": [
+            "Descrever uma característica permanente.",
+            "Organizar uma sequência de ações simples.",
+            "Relatar um acontecimento concluído.",
+            "Pedir desculpas por uma opinião."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-12:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: las sillas. Banco: Primero\n____ colocamos las sillas y después abrimos la sala.",
+          "reference": "Primero colocamos las sillas y después abrimos la sala.",
+          "accepted": [
+            "Primero"
+          ],
+          "id": "course:es-a2-12:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPrimero colocamos las sillas y después abrimos la sala.\nO que deve ser colocado antes de abrir a sala?",
+          "reference": "las sillas",
+          "accepted": [
+            "las sillas"
+          ],
+          "id": "course:es-a2-12:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Primero, después e al final indicam ordem. Para organizar uma atividade, deixe claro o que precisa acontecer antes de outra ação.\nObjetivo: Combinar informações e organizar uma ação em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\nPrimero colocamos las sillas y después abrimos la sala.",
+          "reference": "Primero colocamos las sillas y después abrimos la sala.",
+          "speakText": "Primero colocamos las sillas y después abrimos la sala.",
+          "accepted": [
+            "Primero colocamos las sillas y después abrimos la sala."
+          ],
+          "id": "course:es-a2-12:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Combinar informações e organizar uma ação",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

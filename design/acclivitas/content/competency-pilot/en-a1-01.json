@@ -1,0 +1,4823 @@
+{
+  "candidateSchemaVersion": 1,
+  "candidateId": "acclivitas-en-a1-01-public-candidate-v1",
+  "candidateVersion": "2026-12-02.en-v3-ux-addenda",
+  "status": "CANDIDATE_HTML_PREVIEW",
+  "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+  "language": "en",
+  "unitId": "en-a1-01",
+  "audience": {
+    "ageGroups": [
+      "13-17",
+      "ADULT"
+    ],
+    "instructionLanguage": "pt-BR",
+    "realPersonalDataRequired": false
+  },
+  "authoring": {
+    "kind": "NEW_LOCAL_CANDIDATE",
+    "basis": "Adaptation of public local unit and official candidate matrix",
+    "humanReview": false,
+    "newResearchAssessmentAuthored": false,
+    "existingAssessmentIdsChanged": false,
+    "sourceArtifactSha256": "d7d9f8261dafe7af59e0ffe4176e5872638bcca68b1117d90336bde44c1d91e1",
+    "coordinatorRevision": {
+      "sourceSha256": "4ff349bd2c28b84baaa76a7faa186086ae90e6bb4547ad3bb7bfb77ca099cba5",
+      "review": "repasses/ux/2026-12-02-revisao-percursos-en-es/REPASSE.md",
+      "findingsAddressed": [
+        "F01",
+        "F02",
+        "F04",
+        "F05",
+        "F07",
+        "F08"
+      ],
+      "humanReview": false,
+      "remainingAddenda": []
+    },
+    "uxAddendum": {
+      "sha256": "0ea54e5536c692d5809554476d4e7c125e74f02ed23812bf78002a4127f3738b",
+      "source": "repasses/ux/2026-12-02-adendos-percursos-en-es/ADENDOS.json",
+      "baseIntegratedSha256": "f012f9f0402a0e329248bd28e5fa679f986f9e929e306cb47ecf2e8a8f472f74",
+      "findings": [
+        "F03",
+        "F06"
+      ],
+      "humanReview": false
+    }
+  },
+  "sources": [
+    {
+      "id": "matrix",
+      "path": "tasks/kmp-competencias/matriz-piloto.md",
+      "anchor": "EN01–EN04",
+      "sha256": "30039fdbf9dea03ef49efd43753f18f44462c0965ea20161799de7d4d92bcde6"
+    },
+    {
+      "id": "unit",
+      "path": "design/acclivitas/previews/tres-direcoes/data.js",
+      "anchor": "COURSES.en.levels.A1[0] / en-a1-01",
+      "sha256": "ae94c0bff40f979a3e5b0a594fc4a08dcb2699c81e53b87233e4a8a304ffc549"
+    },
+    {
+      "id": "pedagogy",
+      "path": "design/acclivitas/PEDAGOGIA.md",
+      "anchor": "Critério editorial do ensino",
+      "sha256": "d15b6b3b76b30e026aefc504e5a2f82a37de467e1ab19f2deaea65ee9d495dd4"
+    },
+    {
+      "id": "plan",
+      "path": "tasks/kmp-competencias/plan.md",
+      "anchor": "P01/P04/P11/P12/P15/P24",
+      "sha256": "95707fae70448464c3c327bba4d7f1d7072849611ac3d8c9e3da7e0ea1253e5c"
+    },
+    {
+      "id": "ux",
+      "path": "tasks/kmp-competencias/ajustes-ux.md",
+      "anchor": "UX01/04/06/07/08/11/14/20",
+      "sha256": "d435750ff9f7ddcd1d11dddfac798e554667252c690b8cd2823a7c6df0654ff5"
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "pt-instructions",
+      "meaningPt": "Ler instruções em português e usar os nomes/dados fictícios fornecidos.",
+      "introducedIn": "ENTRY_CONDITION"
+    },
+    {
+      "id": "greet-neutral",
+      "meaningPt": "Hello = olá; cumprimento neutro para iniciar contato.",
+      "introducedIn": "EN01"
+    },
+    {
+      "id": "greet-informal",
+      "meaningPt": "Hi = oi; forma mais informal. Hello não é uma exigência universal de formalidade.",
+      "introducedIn": "EN01"
+    },
+    {
+      "id": "greet-morning",
+      "meaningPt": "Good morning = bom dia; cumprimento que menciona a manhã.",
+      "introducedIn": "EN01"
+    },
+    {
+      "id": "first-person",
+      "meaningPt": "I = eu; I am / I'm = eu sou/estou, com sentido de identidade neste recorte.",
+      "introducedIn": "EN02"
+    },
+    {
+      "id": "name-identity",
+      "meaningPt": "My name is ... = meu nome é ...; o nome após essa expressão é de quem fala.",
+      "introducedIn": "EN02"
+    },
+    {
+      "id": "name-question",
+      "meaningPt": "What is your name? = qual é o seu nome? Your aponta para a pessoa interpelada.",
+      "introducedIn": "EN02"
+    },
+    {
+      "id": "role-classmate",
+      "meaningPt": "Classmate = colega da mesma turma; não significa professor.",
+      "introducedIn": "EN03"
+    },
+    {
+      "id": "role-assistant",
+      "meaningPt": "Assistant = assistente; pessoa que ajuda na atividade, sem exigir emprego real.",
+      "introducedIn": "EN03"
+    },
+    {
+      "id": "role-guide",
+      "meaningPt": "Guide = guia; pessoa que orienta uma visita ou percurso.",
+      "introducedIn": "EN03"
+    },
+    {
+      "id": "role-neighbour",
+      "meaningPt": "Neighbour = vizinho/vizinha; neighbor é a grafia americana do mesmo termo.",
+      "introducedIn": "EN03"
+    },
+    {
+      "id": "role-your",
+      "meaningPt": "Your = seu/sua de quem recebe a mensagem; I am your guide informa a relação de quem fala com essa pessoa.",
+      "introducedIn": "EN03"
+    },
+    {
+      "id": "not-identity",
+      "meaningPt": "Not nega: I am not / I'm not = eu não sou. Afirmar e negar a mesma identidade ou papel muda o sentido.",
+      "introducedIn": "EN02"
+    },
+    {
+      "id": "article-role",
+      "meaningPt": "A classmate / a guide / a neighbour; an assistant. A/an introduzem um papel, sem substituir a pessoa que fala.",
+      "introducedIn": "EN03"
+    },
+    {
+      "id": "close-contact",
+      "meaningPt": "Goodbye = adeus/até logo; Bye = tchau, mais informal; See you soon = até breve, expectativa de reencontro próximo sem marcar um dia.",
+      "introducedIn": "EN04"
+    },
+    {
+      "id": "meeting-courtesy",
+      "meaningPt": "Nice to meet you = prazer em conhecer você. Pode acompanhar o encontro/fechamento, mas sozinha não satisfaz o pedido explícito de uma despedida neste recorte.",
+      "introducedIn": "EN04"
+    }
+  ],
+  "familyPolicy": {
+    "status": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+    "newFamilyIdIsNotProofOfNovelty": true,
+    "participantExposureGateRequired": true,
+    "legacyExposureUnknown": true,
+    "granularityPt": "Famílias agrupam a operação e a situação comunicativa, não cada nome ou índice. Exemplos resolvidos invalidam a mesma família para ineditismo. Conhecimento ensinado não equivale a caso específico resolvido.",
+    "teachingRulePt": "Significados gerais são registrados como ensino. Se ensino/modelo/feedback resolver a situação específica de aplicação, registrar essa família como exposta; não usar NONE para ocultar solução.",
+    "legacyAnaloguePt": "O conteúdo público anterior já contém apresentações e Good morning. Antes de qualquer NEW, reconciliar a exposição anterior; a ausência de log legado permanece UNKNOWN."
+  },
+  "families": [
+    {
+      "id": "EN01.knowledge",
+      "operationPt": "Significados e operações gerais, sem resolver uma situação de aplicação.",
+      "relationToEarlierPt": "Família de conteúdo de ensino; não é tarefa de transferência nem prova de domínio.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN02.knowledge",
+      "operationPt": "Significados e operações gerais, sem resolver uma situação de aplicação.",
+      "relationToEarlierPt": "Família de conteúdo de ensino; não é tarefa de transferência nem prova de domínio.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN03.knowledge",
+      "operationPt": "Significados e operações gerais, sem resolver uma situação de aplicação.",
+      "relationToEarlierPt": "Família de conteúdo de ensino; não é tarefa de transferência nem prova de domínio.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN04.knowledge",
+      "operationPt": "Significados e operações gerais, sem resolver uma situação de aplicação.",
+      "relationToEarlierPt": "Família de conteúdo de ensino; não é tarefa de transferência nem prova de domínio.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN01.neutral-model",
+      "operationPt": "Reconhecer a abertura neutra de um encontro.",
+      "relationToEarlierPt": "Modelo e guiada compartilham a função; não declarar a guiada inédita.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN01.informal-opening",
+      "operationPt": "Produzir abertura explicitamente informal.",
+      "relationToEarlierPt": "Recuperação da forma ensinada; mudar interlocutor não cria transferência.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN01.morning-service-opening",
+      "operationPt": "Escolher e produzir abertura que menciona a manhã em contato de serviço.",
+      "relationToEarlierPt": "Candidato de aplicação: novo requisito pragmático de horário em vez de reconhecer uma abertura neutra ou recuperar informalidade.",
+      "relatedFamilyIds": [
+        "EN01.neutral-model",
+        "EN01.informal-opening"
+      ],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN02.speaker-attribution",
+      "operationPt": "Localizar o nome do emissor, distinguindo-o do destinatário.",
+      "relationToEarlierPt": "Nome diferente na mesma estrutura permanece nesta família.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN02.self-introduction",
+      "operationPt": "Iniciar apresentação própria com identidade fictícia fornecida.",
+      "relationToEarlierPt": "Modelos e recuperação afirmativa compartilham esta família.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN02.respond-to-name-question",
+      "operationPt": "Responder na perspectiva da pessoa interpelada em troca de duas pessoas.",
+      "relationToEarlierPt": "Candidato: responder em vez de iniciar; resolver o papel de destinatário antes de produzir a apresentação. Troca de nome isolada não basta.",
+      "relatedFamilyIds": [
+        "EN02.self-introduction",
+        "EN02.speaker-attribution"
+      ],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN03.affiliations-model",
+      "operationPt": "Informar relação afirmativa entre emissor e destinatário.",
+      "relationToEarlierPt": "Modelos e recuperações afirmativas de papel são parentes; nenhum novo nome basta.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN03.role-reading",
+      "operationPt": "Localizar papel/relação explícita em uma fala.",
+      "relationToEarlierPt": "As quatro leituras de papel são amostras da mesma família, não quatro transferências independentes.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN03.negation-reading",
+      "operationPt": "Distinguir afirmação de negação explícita de papel.",
+      "relationToEarlierPt": "Compreensão de not; não resolve a correção de dois fatos da aplicação.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN03.correct-role-misattribution",
+      "operationPt": "Corrigir atribuição errada negando uma relação e afirmando outra a partir da ficha fictícia.",
+      "relationToEarlierPt": "Candidato: correção comunicativa com duas proposições, não apenas preencher outra profissão em apresentação afirmativa.",
+      "relatedFamilyIds": [
+        "EN03.affiliations-model",
+        "EN03.negation-reading"
+      ],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN04.departure-model",
+      "operationPt": "Iniciar uma despedida ao sair de um encontro.",
+      "relationToEarlierPt": "Modelo e recuperação unilateral pertencem a esta família.",
+      "relatedFamilyIds": [],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN04.reciprocal-closure",
+      "operationPt": "Distinguir abertura de fechamento em mensagens e retribuir uma despedida.",
+      "relationToEarlierPt": "Candidato: reconhecer a função da mensagem recebida e fechar o contato como resposta, sem reiniciar apresentação.",
+      "relatedFamilyIds": [
+        "EN04.departure-model"
+      ],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "UNIT.integrated-contact",
+      "operationPt": "Combinar abertura, identidade fictícia, papel e fechamento em uma mensagem.",
+      "relationToEarlierPt": "Síntese pública com rubrica descritiva e autoavaliação; não aprova automaticamente os quatro objetivos.",
+      "relatedFamilyIds": [
+        "EN01.morning-service-opening",
+        "EN02.self-introduction",
+        "EN03.affiliations-model",
+        "EN04.departure-model"
+      ],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    },
+    {
+      "id": "EN03.single-negative-role",
+      "operationPt": "Produzir uma única negação de papel; não reparar dois fatos nem resolver a ficha de EN03-A.",
+      "relationToEarlierPt": "Família candidata de operação; revisão humana pendente. Não declarar NEW pelo ID, pelos nomes, pelo formato ou pela posição. Exemplos resolvidos contam como exposição.",
+      "relatedFamilyIds": [
+        "EN03.negation-reading",
+        "EN03.correct-role-misattribution"
+      ],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "EN01",
+      "matrixId": "EN01",
+      "targetPt": "Iniciar contato e distinguir cumprimento neutro, informal e da manhã.",
+      "knowledge": {
+        "used": [
+          "pt-instructions"
+        ],
+        "introduced": [
+          "greet-neutral",
+          "greet-informal",
+          "greet-morning"
+        ],
+        "assessed": [
+          "greet-neutral",
+          "greet-informal",
+          "greet-morning"
+        ]
+      },
+      "context": {
+        "textPt": "Personagens fictícias iniciam contatos em atividade de estudo, conversa entre colegas e atendimento de uma biblioteca.",
+        "usesOnlyFictionalIdentity": true
+      },
+      "teaching": {
+        "id": "EN01.teaching",
+        "language": "pt-BR",
+        "paragraphsPt": [
+          "Hello significa olá e funciona como cumprimento neutro. Hi significa oi e costuma ser mais informal. Hello não significa necessariamente uma cerimônia formal.",
+          "Good morning significa bom dia e menciona a manhã. Quando uma tarefa pedir para mencionar a manhã, só Hello ou Hi não informa essa parte do pedido.",
+          "Cumprimentar inicia o contato. A situação e o pedido informam se é preciso uma forma neutra, explicitamente informal ou ligada à manhã; não adivinhe o horário."
+        ],
+        "introducesKnowledgeIds": [
+          "greet-neutral",
+          "greet-informal",
+          "greet-morning"
+        ],
+        "exposure": {
+          "intent": "TEACHING",
+          "effect": "FAMILY_SPECIFIC",
+          "level": 0,
+          "familyId": "EN01.neutral-model"
+        },
+        "exposureQualificationPt": "Conservar exposição à família do modelo porque o ensino inclui suas formas/operação. Conhecimento geral introduzido não resolve automaticamente toda situação de aplicação; se uma adaptação resolver a situação específica, registrar também essa família."
+      },
+      "example": {
+        "id": "EN01.example",
+        "textEn": "Hello, Leo.",
+        "explanationPt": "Uma pessoa começa o contato com Leo usando Hello. Leo é a pessoa chamada, não uma palavra que signifique cumprimento. A frase é um modelo de abertura neutra.",
+        "exposure": {
+          "intent": "EXAMPLE",
+          "effect": "SOLUTION",
+          "level": 0,
+          "familyId": "EN01.neutral-model"
+        }
+      },
+      "stageTaskIds": {
+        "GUIDED": [
+          "EN01-G"
+        ],
+        "RECOVERY": [
+          "EN01-R"
+        ],
+        "APPLICATION": [
+          "EN01-A"
+        ],
+        "REVIEW": [
+          "EN01-V"
+        ]
+      },
+      "provenance": {
+        "sourceIds": [
+          "matrix",
+          "unit",
+          "pedagogy"
+        ],
+        "kind": "NEW_CANDIDATE_ADAPTATION",
+        "sourceAnchor": "description; lessons[0..3] cumprimentos",
+        "publicSourceOnly": true,
+        "humanReviewed": false
+      }
+    },
+    {
+      "id": "EN02",
+      "matrixId": "EN02",
+      "targetPt": "Dizer e localizar o nome de quem fala, sem confundir destinatário e emissor.",
+      "knowledge": {
+        "used": [
+          "pt-instructions",
+          "greet-neutral",
+          "greet-informal"
+        ],
+        "introduced": [
+          "first-person",
+          "name-identity",
+          "name-question",
+          "not-identity"
+        ],
+        "assessed": [
+          "first-person",
+          "name-identity",
+          "name-question"
+        ]
+      },
+      "context": {
+        "textPt": "Fichas e diálogos de uma oficina usam nomes fictícios. A pessoa responde pela personagem indicada, nunca com seu nome real.",
+        "usesOnlyFictionalIdentity": true
+      },
+      "teaching": {
+        "id": "EN02.teaching",
+        "language": "pt-BR",
+        "paragraphsPt": [
+          "My name is Maya significa meu nome é Maya. I am Maya e I'm Maya também podem apresentar o nome. I'm é a contração de I am; ambas mantêm a primeira pessoa.",
+          "I aponta para quem fala. Your aponta para quem recebe a fala. Em Hello, Leo, Leo é chamado; isso não significa que esse seja o nome de quem falou.",
+          "What is your name? pergunta qual é o nome da pessoa interpelada. Para responder, use a identidade fictícia dessa pessoa, não copie o nome de quem perguntou.",
+          "Not significa não: I am not / I'm not significa eu não sou. Acrescentar not à identidade muda a afirmação para uma negação. Para dizer que a personagem se chama Sam, não negue que ela seja Sam."
+        ],
+        "introducesKnowledgeIds": [
+          "first-person",
+          "name-identity",
+          "name-question",
+          "not-identity"
+        ],
+        "exposure": {
+          "intent": "TEACHING",
+          "effect": "FAMILY_SPECIFIC",
+          "level": 0,
+          "familyId": "EN02.self-introduction"
+        },
+        "exposureQualificationPt": "Conservar exposição à família do modelo porque o ensino inclui suas formas/operação. Conhecimento geral introduzido não resolve automaticamente toda situação de aplicação; se uma adaptação resolver a situação específica, registrar também essa família."
+      },
+      "example": {
+        "id": "EN02.example",
+        "textEn": "Hello. My name is Maya.",
+        "explanationPt": "Maya se apresenta: My name is aponta para o nome de quem produz a mensagem. O modelo não é uma resposta a um diálogo com duas pessoas.",
+        "exposure": {
+          "intent": "EXAMPLE",
+          "effect": "SOLUTION",
+          "level": 0,
+          "familyId": "EN02.self-introduction"
+        }
+      },
+      "stageTaskIds": {
+        "GUIDED": [
+          "EN02-G"
+        ],
+        "RECOVERY": [
+          "EN02-R"
+        ],
+        "APPLICATION": [
+          "EN02-A-read",
+          "EN02-A-write"
+        ],
+        "REVIEW": [
+          "EN02-V"
+        ]
+      },
+      "provenance": {
+        "sourceIds": [
+          "matrix",
+          "unit",
+          "pedagogy"
+        ],
+        "kind": "NEW_CANDIDATE_ADAPTATION",
+        "sourceAnchor": "lessons[0][0]; lessons[0][3]; lessons[1][3]",
+        "publicSourceOnly": true,
+        "humanReviewed": false
+      }
+    },
+    {
+      "id": "EN03",
+      "matrixId": "EN03",
+      "targetPt": "Reconhecer e informar colega, assistente, guia e vizinho, preservando relação e negação.",
+      "knowledge": {
+        "used": [
+          "pt-instructions",
+          "first-person",
+          "name-identity",
+          "not-identity"
+        ],
+        "introduced": [
+          "role-classmate",
+          "role-assistant",
+          "role-guide",
+          "role-neighbour",
+          "role-your",
+          "article-role"
+        ],
+        "assessed": [
+          "role-classmate",
+          "role-assistant",
+          "role-guide",
+          "role-neighbour",
+          "role-your",
+          "not-identity"
+        ]
+      },
+      "context": {
+        "textPt": "Os papéis são de personagens em turma, atividade e visita fictícias; ninguém precisa ter emprego ou informar uma profissão real.",
+        "usesOnlyFictionalIdentity": true
+      },
+      "teaching": {
+        "id": "EN03.teaching",
+        "language": "pt-BR",
+        "paragraphsPt": [
+          "Classmate é colega da mesma turma; assistant é assistente, quem ajuda uma atividade; guide é guia, quem orienta uma visita; neighbour é vizinho/vizinha, alguém que mora perto. Neighbor é a grafia americana de neighbour.",
+          "I am your guide significa eu sou seu/sua guia: I é quem fala, your liga esse papel a quem recebe a mensagem. You are é você é; trocar I por you muda quem exerce o papel.",
+          "I am not / I'm not significa eu não sou. Not nega somente a proposição em que aparece. Leia separadamente cada frase: negar ser vizinho não é negar ser guia.",
+          "Para informar um papel sem indicar uma relação com o destinatário, use a classmate, a guide, a neighbour ou an assistant. Não é necessário desenvolver uma profissão; use apenas o papel fictício fornecido."
+        ],
+        "introducesKnowledgeIds": [
+          "role-classmate",
+          "role-assistant",
+          "role-guide",
+          "role-neighbour",
+          "role-your",
+          "article-role"
+        ],
+        "exposure": {
+          "intent": "TEACHING",
+          "effect": "FAMILY_SPECIFIC",
+          "level": 0,
+          "familyId": "EN03.affiliations-model"
+        },
+        "exposureQualificationPt": "Conservar exposição à família do modelo porque o ensino inclui suas formas/operação. Conhecimento geral introduzido não resolve automaticamente toda situação de aplicação; se uma adaptação resolver a situação específica, registrar também essa família."
+      },
+      "example": {
+        "id": "EN03.example",
+        "textEn": "Hi. I am your classmate.",
+        "explanationPt": "Quem fala afirma estudar na mesma turma de quem recebe a mensagem. Não informa ser professor, guia ou vizinho. O exemplo é afirmativo; não resolve uma correção de dois papéis.",
+        "exposure": {
+          "intent": "EXAMPLE",
+          "effect": "SOLUTION",
+          "level": 0,
+          "familyId": "EN03.affiliations-model"
+        }
+      },
+      "stageTaskIds": {
+        "GUIDED": [
+          "EN03-G-classmate",
+          "EN03-G-assistant",
+          "EN03-G-guide",
+          "EN03-G-neighbour",
+          "EN03-G-not"
+        ],
+        "RECOVERY": [
+          "EN03-R",
+          "EN03-R-classmate",
+          "EN03-R-negative"
+        ],
+        "APPLICATION": [
+          "EN03-A"
+        ],
+        "REVIEW": [
+          "EN03-V",
+          "EN03-V-write",
+          "EN03-V-assistant"
+        ]
+      },
+      "provenance": {
+        "sourceIds": [
+          "matrix",
+          "unit",
+          "pedagogy"
+        ],
+        "kind": "NEW_CANDIDATE_ADAPTATION",
+        "sourceAnchor": "lessons[0][1..2]; lessons[1][2]; lessons[4][0..3]",
+        "publicSourceOnly": true,
+        "humanReviewed": false
+      }
+    },
+    {
+      "id": "EN04",
+      "matrixId": "EN04",
+      "targetPt": "Encerrar e retribuir um encerramento de contato sem inventar compromisso.",
+      "knowledge": {
+        "used": [
+          "pt-instructions",
+          "greet-neutral",
+          "greet-informal"
+        ],
+        "introduced": [
+          "close-contact",
+          "meeting-courtesy"
+        ],
+        "assessed": [
+          "close-contact"
+        ]
+      },
+      "context": {
+        "textPt": "Um encontro ou conversa fictícia chega ao fim. A pessoa precisa distinguir uma despedida de um novo início.",
+        "usesOnlyFictionalIdentity": true
+      },
+      "teaching": {
+        "id": "EN04.teaching",
+        "language": "pt-BR",
+        "paragraphsPt": [
+          "Goodbye é uma despedida; Bye significa tchau e é mais informal. See you soon significa até breve, quando se espera um reencontro próximo; não marca um dia específico.",
+          "Hello e Hi iniciam contato. Para responder a uma pessoa que está se despedindo, use uma despedida em vez de começar outra apresentação.",
+          "Nice to meet you significa prazer em conhecer você. Pode acompanhar um encontro ou seu fechamento; aqui, sozinha não atende ao pedido de escrever uma expressão de despedida.",
+          "Se não há dia combinado, não invente um encontro amanhã. As tarefas informam se existe expectativa de reencontro; outras despedidas válidas fora do recorte não recebem erro automático."
+        ],
+        "introducesKnowledgeIds": [
+          "close-contact",
+          "meeting-courtesy"
+        ],
+        "exposure": {
+          "intent": "TEACHING",
+          "effect": "FAMILY_SPECIFIC",
+          "level": 0,
+          "familyId": "EN04.departure-model"
+        },
+        "exposureQualificationPt": "Conservar exposição à família do modelo porque o ensino inclui suas formas/operação. Conhecimento geral introduzido não resolve automaticamente toda situação de aplicação; se uma adaptação resolver a situação específica, registrar também essa família."
+      },
+      "example": {
+        "id": "EN04.example",
+        "textEn": "Bye, Maya.",
+        "explanationPt": "Uma pessoa termina o contato ao sair e se despede de Maya. Bye fecha a conversa; Maya é a destinatária. Isso não confirma nenhum compromisso de dia ou hora.",
+        "exposure": {
+          "intent": "EXAMPLE",
+          "effect": "SOLUTION",
+          "level": 0,
+          "familyId": "EN04.departure-model"
+        }
+      },
+      "stageTaskIds": {
+        "GUIDED": [
+          "EN04-G"
+        ],
+        "RECOVERY": [
+          "EN04-R"
+        ],
+        "APPLICATION": [
+          "EN04-A-read",
+          "EN04-A-write"
+        ],
+        "REVIEW": [
+          "EN04-V"
+        ]
+      },
+      "provenance": {
+        "sourceIds": [
+          "matrix",
+          "unit",
+          "pedagogy"
+        ],
+        "kind": "NEW_CANDIDATE_ADAPTATION",
+        "sourceAnchor": "application.prompt; application.example",
+        "publicSourceOnly": true,
+        "humanReviewed": false
+      }
+    }
+  ],
+  "supportContents": [
+    {
+      "id": "EN01.hint",
+      "textPt": "Você precisa iniciar o contato. O pedido menciona manhã ou pede uma forma informal?",
+      "role": "PISTA"
+    },
+    {
+      "id": "EN01.procedure",
+      "textPt": "1. Identifique se é abertura. 2. Confira a condição escrita no pedido: neutra, informal ou manhã. 3. Escolha a expressão ensinada que satisfaz essa condição, sem acrescentar informação nova.",
+      "role": "PROCEDIMENTO"
+    },
+    {
+      "id": "EN02.hint",
+      "textPt": "Quem deve falar agora? Confira a identidade fictícia de quem responde, e não apenas o primeiro nome que aparece.",
+      "role": "PISTA"
+    },
+    {
+      "id": "EN02.procedure",
+      "textPt": "1. Separe quem envia a pergunta de quem a recebe. 2. Leia qual personagem você representa. 3. Apresente o nome dessa personagem com uma forma ensinada, na primeira pessoa.",
+      "role": "PROCEDIMENTO"
+    },
+    {
+      "id": "EN03.hint",
+      "textPt": "Qual relação a ficha afirma? Existe uma relação que você precisa negar? Mantenha separado quem fala de quem recebe.",
+      "role": "PISTA"
+    },
+    {
+      "id": "EN03.procedure",
+      "textPt": "1. Identifique a personagem que fala. 2. Separe fato afirmado e fato negado. 3. Use a expressão do papel correspondente e coloque not somente na afirmação que precisa negar.",
+      "role": "PROCEDIMENTO"
+    },
+    {
+      "id": "EN04.hint",
+      "textPt": "A outra pessoa está começando ou encerrando o contato? Seu pedido é despedir-se ou iniciar outra apresentação?",
+      "role": "PISTA"
+    },
+    {
+      "id": "EN04.procedure",
+      "textPt": "1. Localize o sinal de fechamento na situação ou mensagem. 2. Responda com uma despedida ensinada adequada ao pedido. 3. Não acrescente nome, papel ou compromisso que a tarefa não pediu.",
+      "role": "PROCEDIMENTO"
+    },
+    {
+      "id": "EN03-R-classmate.support.hint",
+      "textPt": "Qual relação existe entre quem escreve e quem recebe? A tarefa pede falar de si.",
+      "role": "PISTA"
+    },
+    {
+      "id": "EN03-R-classmate.support.procedure",
+      "textPt": "1. Mantenha a primeira pessoa. 2. Use o papel de colega de turma. 3. Expresse a relação com quem recebe, sem negá-la.",
+      "role": "PROCEDIMENTO"
+    },
+    {
+      "id": "EN03-R-classmate.support.example",
+      "textEn": "I am your guide.",
+      "explanationPt": "Neste exemplo, quem fala é guia da pessoa que recebe. A estrutura expressa a relação; sua tarefa usa outro papel. O exemplo é apoio da mesma família afirmativa, não novidade.",
+      "role": "EXEMPLO",
+      "exposure": {
+        "intent": "EXAMPLE",
+        "effect": "SOLUTION",
+        "level": 0,
+        "familyId": "EN03.affiliations-model"
+      }
+    },
+    {
+      "id": "EN03-V-assistant.support.hint",
+      "textPt": "Qual papel a ficha atribui a quem deve falar? Você precisa afirmá-lo ou negá-lo?",
+      "role": "PISTA"
+    },
+    {
+      "id": "EN03-V-assistant.support.procedure",
+      "textPt": "1. Escreva pela personagem. 2. Afirme o papel de assistente na primeira pessoa. 3. Confira o artigo ensinado para assistant.",
+      "role": "PROCEDIMENTO"
+    },
+    {
+      "id": "EN03-V-assistant.support.example",
+      "textEn": "I'm a guide.",
+      "explanationPt": "No exemplo, a personagem apresenta o papel de guia. Sua tarefa pede o papel de assistente, cuja forma com artigo foi ensinada. A mesma operação afirmativa continua vista.",
+      "role": "EXEMPLO",
+      "exposure": {
+        "intent": "EXAMPLE",
+        "effect": "SOLUTION",
+        "level": 0,
+        "familyId": "EN03.affiliations-model"
+      }
+    },
+    {
+      "id": "EN03-R-negative.support.hint",
+      "textPt": "O fato da ficha é negativo. Como negar só esse papel na primeira pessoa?",
+      "role": "PISTA"
+    },
+    {
+      "id": "EN03-R-negative.support.procedure",
+      "textPt": "1. Use I am ou sua contração. 2. Negue apenas o papel de assistente com not. 3. Termine a frase, sem acrescentar um papel afirmado.",
+      "role": "PROCEDIMENTO"
+    },
+    {
+      "id": "EN03-R-negative.support.example",
+      "textEn": "I'm not a guide.",
+      "explanationPt": "Neste exemplo, quem fala nega ser guia e não afirma outro papel. Sua prática usa assistente. Não é a solução de EN03-A.",
+      "role": "EXEMPLO",
+      "exposure": {
+        "intent": "EXAMPLE",
+        "effect": "SOLUTION",
+        "level": 0,
+        "familyId": "EN03.single-negative-role"
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "EN01-G",
+      "objectiveIds": [
+        "EN01"
+      ],
+      "stage": "GUIDED",
+      "familyId": "EN01.neutral-model",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "greet-neutral"
+      ],
+      "assessedKnowledgeIds": [
+        "greet-neutral"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "GUIDED",
+      "scenarioPt": "Uma personagem começa o contato sem horário ou intimidade informados.",
+      "promptPt": "Qual função a expressão do texto realiza?",
+      "stimulus": {
+        "textEn": "Hello.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Iniciar contato com cumprimento neutro"
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.neutral-model"
+          ],
+          "textPt": "Leia a expressão do texto. Ela inicia contato, apresenta uma pessoa ou encerra a conversa?",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.neutral-model"
+          ],
+          "textPt": "1. Leia a expressão. 2. Relacione-a ao significado ensinado. 3. Escolha a função que ela realiza, sem escrever outro cumprimento.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN01.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.neutral-model"
+          ],
+          "additionalExposure": {
+            "familyId": "EN01.neutral-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Iniciar contato com cumprimento neutro",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN01.neutral-model"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN01.neutral-model"
+        },
+        "solutionText": "Iniciar contato com cumprimento neutro",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "Iniciar contato com cumprimento neutro",
+          "Informar nome e papel",
+          "Encerrar contato"
+        ],
+        "correctIndex": 0,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN01-G:opt:66540e6d33a2",
+          "EN01-G:opt:76eae0e2deff",
+          "EN01-G:opt:bc04f2e5dbaa"
+        ]
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN01-R",
+      "objectiveIds": [
+        "EN01"
+      ],
+      "stage": "RECOVERY",
+      "familyId": "EN01.informal-opening",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "greet-informal"
+      ],
+      "assessedKnowledgeIds": [
+        "greet-informal"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "Uma personagem envia a primeira mensagem a uma colega conhecida em conversa informal.",
+      "promptPt": "Escreva a forma ensinada que significa oi e é explicitamente mais informal.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Hi.",
+          "Hi"
+        ],
+        "negativeCases": [
+          {
+            "response": "Bye.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "intent",
+            "reasonPt": "É despedida, não abertura.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "Hello.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "register",
+            "reasonPt": "É uma abertura neutra válida, mas não a forma explicitamente informal pedida neste exercício.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "Hey.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN01.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.informal-opening"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN01.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.informal-opening"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN01.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.informal-opening"
+          ],
+          "additionalExposure": {
+            "familyId": "EN01.neutral-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Hi.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN01.informal-opening"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN01.informal-opening"
+        },
+        "solutionText": "Hi.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN01-A",
+      "objectiveIds": [
+        "EN01"
+      ],
+      "stage": "APPLICATION",
+      "familyId": "EN01.morning-service-opening",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "greet-morning"
+      ],
+      "assessedKnowledgeIds": [
+        "greet-morning"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "APPLICATION",
+      "scenarioPt": "São 9h; a personagem abre uma conversa escrita com a biblioteca para pedir uma informação depois.",
+      "promptPt": "Escreva apenas um cumprimento em inglês que mencione a manhã. Não escreva o pedido de informação.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Nenhum nome ou pronome é exigido; não inventar destinatário.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Mencionar a manhã é requisito explícito; não alegar que todo atendimento proíbe Hi."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Good morning.",
+          "Good morning!",
+          "Good morning"
+        ],
+        "negativeCases": [
+          {
+            "response": "Bye.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "intent",
+            "reasonPt": "Despede-se em vez de iniciar.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "Hello.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "time",
+            "reasonPt": "Abre contato, mas não menciona a manhã exigida.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "Good evening.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "time",
+            "reasonPt": "Refere-se à noite, em desacordo com as 9h dadas.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "Morning!",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN01.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.morning-service-opening"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN01.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.morning-service-opening"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN01.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.morning-service-opening"
+          ],
+          "additionalExposure": {
+            "familyId": "EN01.neutral-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Good morning.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN01.morning-service-opening"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN01.morning-service-opening"
+        },
+        "solutionText": "Good morning.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": true,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "transferCandidate": {
+        "basisPt": "Passa de reconhecer uma abertura neutra/recuperar informalidade a selecionar uma abertura pela condição temporal em contato de serviço; não muda apenas um nome.",
+        "notBasedOnlyOnNameOrOrder": true,
+        "humanFamilyReview": "PENDING"
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN01-V",
+      "objectiveIds": [
+        "EN01"
+      ],
+      "stage": "REVIEW",
+      "familyId": "EN01.morning-service-opening",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "greet-morning"
+      ],
+      "assessedKnowledgeIds": [
+        "greet-morning"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "Outro contato escrito começa de manhã, às 10h; não há modelo junto ao campo.",
+      "promptPt": "Escreva em inglês um cumprimento que mencione a manhã.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Good morning.",
+          "Good morning"
+        ],
+        "negativeCases": [
+          {
+            "response": "Good evening.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "time",
+            "reasonPt": "O horário informado é de manhã.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "Morning!",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN01.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.morning-service-opening"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN01.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.morning-service-opening"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN01.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN01.morning-service-opening"
+          ],
+          "additionalExposure": {
+            "familyId": "EN01.neutral-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Good morning.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN01.morning-service-opening"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN01.morning-service-opening"
+        },
+        "solutionText": "Good morning.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "review": {
+        "kind": "PUBLIC_PEDAGOGICAL_REVIEW",
+        "requestedDelayDays": 7,
+        "newResearchForm": false,
+        "sameSemanticFamilyIsIntentional": true,
+        "observedIntervalRequired": true,
+        "intermediateExposureMustBeReported": true,
+        "changesExistingScheduler": false
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN02-G",
+      "objectiveIds": [
+        "EN02"
+      ],
+      "stage": "GUIDED",
+      "familyId": "EN02.speaker-attribution",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "name-identity",
+        "first-person"
+      ],
+      "assessedKnowledgeIds": [
+        "name-identity",
+        "first-person"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "GUIDED",
+      "scenarioPt": "Leia a mensagem entre duas personagens fictícias.",
+      "promptPt": "Qual é o nome de quem escreveu a mensagem?",
+      "stimulus": {
+        "textEn": "Hello, Leo. My name is Maya.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Identificar a emissora Maya; Leo é destinatário. Informação do texto permanece disponível.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Maya"
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.speaker-attribution"
+          ],
+          "textPt": "Localize a expressão que apresenta quem escreveu a mensagem.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.speaker-attribution"
+          ],
+          "textPt": "1. Encontre My name is. 2. Leia o nome depois dessa expressão. 3. Escolha essa pessoa, sem escrever outra apresentação.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.speaker-attribution"
+          ],
+          "textPt": "Em Hello, Sam. My name is Leo., Leo apresenta o próprio nome; Sam é a pessoa chamada no começo. Escolher quem escreveu pede localizar o nome após My name is.",
+          "additionalExposure": {
+            "familyId": "EN02.speaker-attribution",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Maya",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN02.speaker-attribution"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN02.speaker-attribution"
+        },
+        "solutionText": "Maya",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "Leo",
+          "Maya"
+        ],
+        "correctIndex": 1,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN02-G:opt:02bf34414f0f",
+          "EN02-G:opt:4ba83b606ffc"
+        ]
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN02-R",
+      "objectiveIds": [
+        "EN02"
+      ],
+      "stage": "RECOVERY",
+      "familyId": "EN02.self-introduction",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "name-identity",
+        "first-person",
+        "not-identity"
+      ],
+      "assessedKnowledgeIds": [
+        "name-identity",
+        "first-person"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "Ficha fictícia: a personagem se chama Sam e vai iniciar uma apresentação.",
+      "promptPt": "Escreva uma frase em inglês dizendo que o nome de quem fala é Sam. Use a personagem, não seus dados reais.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "My name is Sam.",
+          "I am Sam.",
+          "I'm Sam."
+        ],
+        "negativeCases": [
+          {
+            "response": "Your name is Sam.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "person",
+            "reasonPt": "Fala do nome do destinatário, não de quem fala.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "My name is Maya.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "identity",
+            "reasonPt": "Troca o nome fornecido.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "Sam here.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN02.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.self-introduction"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN02.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.self-introduction"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN02.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.self-introduction"
+          ],
+          "additionalExposure": {
+            "familyId": "EN02.self-introduction",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: My name is Sam.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN02.self-introduction"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN02.self-introduction"
+        },
+        "solutionText": "My name is Sam.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN02-A-read",
+      "objectiveIds": [
+        "EN02"
+      ],
+      "stage": "APPLICATION",
+      "familyId": "EN02.respond-to-name-question",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "greet-neutral",
+        "name-question"
+      ],
+      "assessedKnowledgeIds": [
+        "name-question"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "APPLICATION",
+      "scenarioPt": "Duas personagens trocam uma mensagem escrita.",
+      "promptPt": "Quem deve responder à pergunta sobre o próprio nome?",
+      "stimulus": {
+        "textEn": "Ravi: Hello, Nora. What is your name?",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Identificar a pessoa chamada que recebe a pergunta sobre o próprio nome; não produzir uma apresentação.",
+        "negationPt": "Não há produção nem transformação de afirmação ou negação nesta leitura.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Nora"
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "textPt": "Localize a pessoa chamada e a pergunta dirigida a ela.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "textPt": "1. Leia o nome usado para chamar alguém. 2. Encontre What is your name?. 3. Escolha quem recebe essa pergunta, sem escrever uma apresentação.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "textPt": "Maya escreve: Hello, Leo. What is your name? Leo é a pessoa chamada e recebe a pergunta sobre o próprio nome. A pessoa chamada recebe a pergunta; Maya a enviou.",
+          "additionalExposure": {
+            "familyId": "EN02.respond-to-name-question",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Nora",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN02.respond-to-name-question"
+        },
+        "solutionText": "Nora",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": true,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "Nora",
+          "Ravi"
+        ],
+        "correctIndex": 0,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN02-A-read:opt:74e7689f7b38",
+          "EN02-A-read:opt:df4620440951"
+        ]
+      },
+      "transferCandidate": {
+        "basisPt": "Exige identificar quem é interpelado e responder no turno dessa pessoa; a pergunta recebida muda a operação em relação à apresentação iniciada pelo emissor.",
+        "notBasedOnlyOnNameOrOrder": true,
+        "humanFamilyReview": "PENDING"
+      },
+      "alternativeRouteGroup": "EN02-application-route",
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN02-A-write",
+      "objectiveIds": [
+        "EN02"
+      ],
+      "stage": "APPLICATION",
+      "familyId": "EN02.respond-to-name-question",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "name-identity",
+        "first-person",
+        "greet-neutral",
+        "name-question",
+        "not-identity"
+      ],
+      "assessedKnowledgeIds": [
+        "name-identity",
+        "first-person"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "APPLICATION",
+      "scenarioPt": "Você escreve pela personagem fictícia Nora, que recebeu a mensagem de Ravi.",
+      "promptPt": "Responda em inglês à pergunta usando o nome de quem responde. Não use seu nome real.",
+      "stimulus": {
+        "textEn": "Ravi: Hello, Nora. What is your name?",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Ravi pergunta; Nora recebe e deve responder como eu. Não responder por Ravi.",
+        "negationPt": "A resposta afirma o nome da personagem, sem negá-lo.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "My name is Nora.",
+          "I'm Nora.",
+          "I am Nora."
+        ],
+        "negativeCases": [
+          {
+            "response": "My name is Ravi.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "person",
+            "reasonPt": "Usa o nome de quem fez a pergunta.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "Your name is Nora.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "person",
+            "reasonPt": "Fala do destinatário em vez de assumir o turno de Nora.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "I'm not Nora.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "negation",
+            "reasonPt": "Nega a identidade em vez de afirmá-la.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "You can call me Nora.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN02.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN02.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN02.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "additionalExposure": {
+            "familyId": "EN02.self-introduction",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: My name is Nora.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN02.respond-to-name-question"
+        },
+        "solutionText": "My name is Nora.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": true,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "transferCandidate": {
+        "basisPt": "Exige identificar quem é interpelado e responder no turno dessa pessoa; a pergunta recebida muda a operação em relação à apresentação iniciada pelo emissor.",
+        "notBasedOnlyOnNameOrOrder": true,
+        "humanFamilyReview": "PENDING"
+      },
+      "alternativeRouteGroup": "EN02-application-route",
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN02-V",
+      "objectiveIds": [
+        "EN02"
+      ],
+      "stage": "REVIEW",
+      "familyId": "EN02.respond-to-name-question",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "name-identity",
+        "first-person",
+        "greet-neutral",
+        "name-question",
+        "not-identity"
+      ],
+      "assessedKnowledgeIds": [
+        "name-identity",
+        "first-person"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "Você representa a personagem fictícia Leo, que recebe uma pergunta; não há modelo de apresentação.",
+      "promptPt": "Como Leo, responda em inglês com uma frase apresentando seu nome.",
+      "stimulus": {
+        "textEn": "Maya: Hi, Leo. What is your name?",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "My name is Leo.",
+          "I am Leo.",
+          "I'm Leo."
+        ],
+        "negativeCases": [
+          {
+            "response": "My name is Maya.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "person",
+            "reasonPt": "Copia a identidade da pessoa que perguntou.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "Leo here.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN02.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN02.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN02.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "additionalExposure": {
+            "familyId": "EN02.self-introduction",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: My name is Leo.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN02.respond-to-name-question"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN02.respond-to-name-question"
+        },
+        "solutionText": "My name is Leo.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "review": {
+        "kind": "PUBLIC_PEDAGOGICAL_REVIEW",
+        "requestedDelayDays": 7,
+        "newResearchForm": false,
+        "sameSemanticFamilyIsIntentional": true,
+        "observedIntervalRequired": true,
+        "intermediateExposureMustBeReported": true,
+        "changesExistingScheduler": false
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-G-classmate",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "GUIDED",
+      "familyId": "EN03.role-reading",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-classmate",
+        "role-assistant",
+        "role-guide",
+        "role-neighbour",
+        "role-your"
+      ],
+      "assessedKnowledgeIds": [
+        "role-classmate"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "GUIDED",
+      "scenarioPt": "Uma personagem está na mesma turma do destinatário.",
+      "promptPt": "Qual papel ou relação a pessoa informa no texto?",
+      "stimulus": {
+        "textEn": "I am your classmate.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "colega da mesma turma"
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "Qual papel a expressão informa? Localize o termo que descreve a relação de quem fala.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "1. Leia a expressão do papel. 2. Distinga quem fala de quem recebe. 3. Escolha o significado do papel informado no texto, sem escrever outra frase.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: colega da mesma turma",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.role-reading"
+        },
+        "solutionText": "colega da mesma turma",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "vizinho",
+          "guia",
+          "assistente",
+          "colega da mesma turma"
+        ],
+        "correctIndex": 3,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN03-G-classmate:opt:c86f9fc1ac47",
+          "EN03-G-classmate:opt:506715976b33",
+          "EN03-G-classmate:opt:d3085f2fa9a2",
+          "EN03-G-classmate:opt:102e1bc52756"
+        ]
+      },
+      "roleCoverage": [
+        "classmate"
+      ],
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-G-assistant",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "GUIDED",
+      "familyId": "EN03.role-reading",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-assistant",
+        "role-classmate",
+        "role-guide",
+        "role-neighbour",
+        "role-your"
+      ],
+      "assessedKnowledgeIds": [
+        "role-assistant"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "GUIDED",
+      "scenarioPt": "Uma personagem ajuda a organizar uma atividade fictícia.",
+      "promptPt": "Qual papel ou relação a pessoa informa no texto?",
+      "stimulus": {
+        "textEn": "I am an assistant.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "assistente"
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "Qual papel a expressão informa? Localize o termo que descreve a relação de quem fala.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "1. Leia a expressão do papel. 2. Distinga quem fala de quem recebe. 3. Escolha o significado do papel informado no texto, sem escrever outra frase.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: assistente",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.role-reading"
+        },
+        "solutionText": "assistente",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "assistente",
+          "guia",
+          "vizinho",
+          "colega da mesma turma"
+        ],
+        "correctIndex": 0,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN03-G-assistant:opt:75c563cb2686",
+          "EN03-G-assistant:opt:e10ca4f09e0d",
+          "EN03-G-assistant:opt:484f69b5b1dc",
+          "EN03-G-assistant:opt:539e9f41cd3c"
+        ]
+      },
+      "roleCoverage": [
+        "assistant"
+      ],
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-G-guide",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "GUIDED",
+      "familyId": "EN03.role-reading",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-guide",
+        "role-classmate",
+        "role-assistant",
+        "role-neighbour",
+        "role-your"
+      ],
+      "assessedKnowledgeIds": [
+        "role-guide"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "GUIDED",
+      "scenarioPt": "Uma personagem orienta uma visita fictícia.",
+      "promptPt": "Qual papel ou relação a pessoa informa no texto?",
+      "stimulus": {
+        "textEn": "I am your guide.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "guia"
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "Qual papel a expressão informa? Localize o termo que descreve a relação de quem fala.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "1. Leia a expressão do papel. 2. Distinga quem fala de quem recebe. 3. Escolha o significado do papel informado no texto, sem escrever outra frase.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: guia",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.role-reading"
+        },
+        "solutionText": "guia",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "vizinho",
+          "guia",
+          "colega da mesma turma",
+          "assistente"
+        ],
+        "correctIndex": 1,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN03-G-guide:opt:87024f51f261",
+          "EN03-G-guide:opt:93b1467bb6aa",
+          "EN03-G-guide:opt:085b47b4aaf2",
+          "EN03-G-guide:opt:1507ce7ec5c3"
+        ]
+      },
+      "roleCoverage": [
+        "guide"
+      ],
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-G-neighbour",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "GUIDED",
+      "familyId": "EN03.role-reading",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-neighbour",
+        "role-classmate",
+        "role-assistant",
+        "role-guide",
+        "role-your"
+      ],
+      "assessedKnowledgeIds": [
+        "role-neighbour"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "GUIDED",
+      "scenarioPt": "Uma personagem mora perto do destinatário na história.",
+      "promptPt": "Qual papel ou relação a pessoa informa no texto?",
+      "stimulus": {
+        "textEn": "I am your neighbour.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "vizinho"
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "Qual papel a expressão informa? Localize o termo que descreve a relação de quem fala.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "1. Leia a expressão do papel. 2. Distinga quem fala de quem recebe. 3. Escolha o significado do papel informado no texto, sem escrever outra frase.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: vizinho",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.role-reading"
+        },
+        "solutionText": "vizinho",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "assistente",
+          "guia",
+          "vizinho",
+          "colega da mesma turma"
+        ],
+        "correctIndex": 2,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN03-G-neighbour:opt:d5227fdf4ff0",
+          "EN03-G-neighbour:opt:11b9cba9bbdc",
+          "EN03-G-neighbour:opt:c6471ba2d617",
+          "EN03-G-neighbour:opt:7a197558abe9"
+        ]
+      },
+      "roleCoverage": [
+        "neighbour"
+      ],
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-G-not",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "GUIDED",
+      "familyId": "EN03.negation-reading",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-guide",
+        "not-identity"
+      ],
+      "assessedKnowledgeIds": [
+        "role-guide",
+        "not-identity"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "GUIDED",
+      "scenarioPt": "Leia somente o que a personagem afirma ou nega; não é preciso deduzir sua profissão.",
+      "promptPt": "A personagem afirma ser guia?",
+      "stimulus": {
+        "textEn": "I am not your guide.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Not nega o papel de guia; não aceitar pela mera presença de guide.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Não; ela nega ser guia."
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.negation-reading"
+          ],
+          "textPt": "Observe not antes do papel. A personagem afirma ou nega esse papel?",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.negation-reading"
+          ],
+          "textPt": "1. Localize o papel na frase. 2. Verifique se not o nega. 3. Escolha a interpretação dessa frase, sem deduzir outro papel.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.negation-reading"
+          ],
+          "textPt": "I am not an assistant. significa Eu não sou assistente. Not nega o papel citado; não informa qual outro papel a pessoa tem.",
+          "additionalExposure": {
+            "familyId": "EN03.negation-reading",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Não; ela nega ser guia.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.negation-reading"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.negation-reading"
+        },
+        "solutionText": "Não; ela nega ser guia.",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "Sim; ela afirma ser guia.",
+          "Não; ela nega ser guia."
+        ],
+        "correctIndex": 1,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN03-G-not:opt:157d7a539594",
+          "EN03-G-not:opt:d4c9eac3968e"
+        ]
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-R",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "RECOVERY",
+      "familyId": "EN03.affiliations-model",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-assistant",
+        "article-role"
+      ],
+      "assessedKnowledgeIds": [
+        "role-assistant"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "A personagem fictícia Priya ajuda uma oficina como assistente.",
+      "promptPt": "Escreva, como Priya, que você é assistente. Não é necessário dizer o nome.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "I am an assistant.",
+          "I'm an assistant."
+        ],
+        "negativeCases": [
+          {
+            "response": "You are an assistant.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "person",
+            "reasonPt": "Atribui o papel ao destinatário.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "I am a guide.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "role",
+            "reasonPt": "Troca o papel fornecido.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "I am not an assistant.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "negation",
+            "reasonPt": "Nega o papel que deveria afirmar.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "I help with the workshop.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN03.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN03.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: I am an assistant.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.affiliations-model"
+        },
+        "solutionText": "I am an assistant.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "roleCoverage": [
+        "assistant"
+      ],
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-A",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "APPLICATION",
+      "familyId": "EN03.correct-role-misattribution",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-neighbour",
+        "role-guide",
+        "not-identity",
+        "role-your"
+      ],
+      "assessedKnowledgeIds": [
+        "role-neighbour",
+        "role-guide",
+        "not-identity",
+        "role-your"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "APPLICATION",
+      "scenarioPt": "Ficha fictícia de Sam: orienta a visita como guia do visitante; não é vizinho desse visitante. A legenda da visita chamou Sam de vizinho por engano.",
+      "promptPt": "Corrija a legenda em duas frases, como Sam: negue ser vizinho da pessoa e afirme ser seu guia. Não use dados reais.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Corrigir atribuição equivocada com duas proposições, não repetir uma lista de papéis.",
+        "personPt": "Sam fala em primeira pessoa; a relação é com quem recebe.",
+        "negationPt": "Negar somente vizinho; afirmar guia. Cada proposição precisa preservar seu sentido.",
+        "registerPt": "Frases claras e neutras; I am e I'm autorizados, sem impor profissão adulta."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "I am not your neighbour. I am your guide.",
+          "I'm not your neighbour. I'm your guide.",
+          "I am not your neighbor. I am your guide.",
+          "I'm not your neighbor. I'm your guide."
+        ],
+        "negativeCases": [
+          {
+            "response": "I am your neighbour. I am your guide.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "negation",
+            "reasonPt": "Afirma a relação que a ficha manda negar.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "I am not your neighbour. You are my guide.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "person",
+            "reasonPt": "A segunda frase troca quem é guia.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "I am not your guide. I am your neighbour.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "role-and-negation",
+            "reasonPt": "Inverte os dois fatos.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "I'm your guide, not your neighbour.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Pode preservar os dois fatos, mas muda a organização de duas frases pedida. UNASSESSED neste conjunto; revisão pode ampliar a rubrica, sem erro automático."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN03.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.correct-role-misattribution"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN03.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.correct-role-misattribution"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.correct-role-misattribution"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: I am not your neighbour. I am your guide.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.correct-role-misattribution"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.correct-role-misattribution"
+        },
+        "solutionText": "I am not your neighbour. I am your guide.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": true,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "transferCandidate": {
+        "basisPt": "Combina negação e afirmação para reparar uma informação equivocada; os modelos anteriores só apresentaram papéis afirmativos ou reconheceram uma negação isolada.",
+        "notBasedOnlyOnNameOrOrder": true,
+        "humanFamilyReview": "PENDING"
+      },
+      "roleCoverage": [
+        "neighbour",
+        "guide"
+      ],
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-V",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "REVIEW",
+      "familyId": "EN03.role-reading",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-classmate",
+        "role-assistant",
+        "role-guide",
+        "role-neighbour",
+        "role-your"
+      ],
+      "assessedKnowledgeIds": [
+        "role-classmate"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "REVIEW",
+      "scenarioPt": "Leia uma mensagem de uma personagem para outra pessoa.",
+      "promptPt": "Qual relação aparece na mensagem?",
+      "stimulus": {
+        "textEn": "Hi. I am your classmate.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Colega da mesma turma"
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "Qual papel a expressão informa? Localize o termo que descreve a relação de quem fala.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "textPt": "1. Leia a expressão do papel. 2. Distinga quem fala de quem recebe. 3. Escolha o significado do papel informado no texto, sem escrever outra frase.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Colega da mesma turma",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.role-reading"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.role-reading"
+        },
+        "solutionText": "Colega da mesma turma",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "Colega da mesma turma",
+          "Vizinho",
+          "Guia",
+          "Assistente"
+        ],
+        "correctIndex": 0,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN03-V:opt:9fc419e0eb58",
+          "EN03-V:opt:4f709fed96c9",
+          "EN03-V:opt:8f3fd7666ad8",
+          "EN03-V:opt:5f23d8ad469a"
+        ]
+      },
+      "roleCoverage": [
+        "classmate"
+      ],
+      "review": {
+        "kind": "PUBLIC_PEDAGOGICAL_REVIEW",
+        "requestedDelayDays": 7,
+        "newResearchForm": false,
+        "sameSemanticFamilyIsIntentional": true,
+        "observedIntervalRequired": true,
+        "intermediateExposureMustBeReported": true,
+        "changesExistingScheduler": false
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-V-write",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "REVIEW",
+      "familyId": "EN03.correct-role-misattribution",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-guide",
+        "role-neighbour",
+        "not-identity",
+        "role-your"
+      ],
+      "assessedKnowledgeIds": [
+        "role-guide",
+        "role-neighbour",
+        "not-identity",
+        "role-your"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "Ficha fictícia: Leo é vizinho do destinatário e não é guia. Uma legenda trocou os papéis.",
+      "promptPt": "Como Leo, escreva duas frases: negue ser guia e afirme ser vizinho do destinatário.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "I am not your guide. I am your neighbour.",
+          "I'm not your guide. I'm your neighbour.",
+          "I am not your guide. I am your neighbor."
+        ],
+        "negativeCases": [
+          {
+            "response": "I am your guide. I am not your neighbour.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "negation",
+            "reasonPt": "Inverte os fatos da ficha.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "I'm your neighbour, not your guide.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN03.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.correct-role-misattribution"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN03.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.correct-role-misattribution"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.correct-role-misattribution"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: I am not your guide. I am your neighbour.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.correct-role-misattribution"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.correct-role-misattribution"
+        },
+        "solutionText": "I am not your guide. I am your neighbour.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "roleCoverage": [
+        "guide",
+        "neighbour"
+      ],
+      "review": {
+        "kind": "PUBLIC_PEDAGOGICAL_REVIEW",
+        "requestedDelayDays": 7,
+        "newResearchForm": false,
+        "sameSemanticFamilyIsIntentional": true,
+        "observedIntervalRequired": true,
+        "intermediateExposureMustBeReported": true,
+        "changesExistingScheduler": false
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN04-G",
+      "objectiveIds": [
+        "EN04"
+      ],
+      "stage": "GUIDED",
+      "familyId": "EN04.departure-model",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "close-contact",
+        "greet-neutral",
+        "greet-informal",
+        "meeting-courtesy"
+      ],
+      "assessedKnowledgeIds": [
+        "close-contact"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "GUIDED",
+      "scenarioPt": "Uma personagem vai embora depois de uma atividade e quer encerrar o contato.",
+      "promptPt": "Qual opção contém a despedida ensinada?",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Distinguir despedida de abertura e de apresentação; não transformar toda frase de cortesia em erro linguístico.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Bye."
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.departure-model"
+          ],
+          "textPt": "Qual alternativa é usada para encerrar o contato? Compare as funções das expressões ensinadas.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.departure-model"
+          ],
+          "textPt": "1. Leia as alternativas. 2. Distinga cumprimento, apresentação e despedida. 3. Selecione a despedida, sem escrever outra mensagem.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN04.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.departure-model"
+          ],
+          "additionalExposure": {
+            "familyId": "EN04.departure-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Bye.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN04.departure-model"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN04.departure-model"
+        },
+        "solutionText": "Bye.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "Bye.",
+          "Hello.",
+          "My name is Maya."
+        ],
+        "correctIndex": 0,
+        "outputLanguage": "en",
+        "optionIds": [
+          "EN04-G:opt:1e92343f7fc6",
+          "EN04-G:opt:a76a0d167cbf",
+          "EN04-G:opt:6a03d972ce32"
+        ]
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN04-R",
+      "objectiveIds": [
+        "EN04"
+      ],
+      "stage": "RECOVERY",
+      "familyId": "EN04.departure-model",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "close-contact",
+        "greet-neutral",
+        "greet-informal",
+        "meeting-courtesy"
+      ],
+      "assessedKnowledgeIds": [
+        "close-contact"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "Uma personagem termina uma conversa informal e não marca outro encontro.",
+      "promptPt": "Escreva uma despedida curta ensinada, sem marcar dia ou hora.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Bye.",
+          "Goodbye.",
+          "Bye",
+          "Goodbye"
+        ],
+        "negativeCases": [
+          {
+            "response": "Hello.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "intent",
+            "reasonPt": "É abertura, não a despedida pedida.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "See you tomorrow.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "commitment",
+            "reasonPt": "Acrescenta um reencontro amanhã que não foi combinado.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "Take care.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN04.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.departure-model"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN04.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.departure-model"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN04.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.departure-model"
+          ],
+          "additionalExposure": {
+            "familyId": "EN04.departure-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Bye.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN04.departure-model"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN04.departure-model"
+        },
+        "solutionText": "Bye.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN04-A-read",
+      "objectiveIds": [
+        "EN04"
+      ],
+      "stage": "APPLICATION",
+      "familyId": "EN04.reciprocal-closure",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "close-contact",
+        "greet-neutral",
+        "greet-informal",
+        "meeting-courtesy"
+      ],
+      "assessedKnowledgeIds": [
+        "close-contact"
+      ],
+      "format": "CHOICE",
+      "plannedModality": "READING",
+      "effectiveModality": "READING",
+      "mode": "APPLICATION",
+      "scenarioPt": "Duas personagens escreveram a Sam; uma inicia e outra encerra o contato.",
+      "promptPt": "Quem está encerrando o contato com Sam?",
+      "stimulus": {
+        "textEn": "Maya: Hello, Sam.\nRavi: Goodbye, Sam.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Selecionar quem encerra o contato; não produzir uma resposta à despedida.",
+        "personPt": "Identifica a pessoa que usa a despedida, sem confundir destinatário e emissor.",
+        "negationPt": "Não negar o fechamento nem abrir novo pedido.",
+        "registerPt": "Fechamento neutro ou informal permitido; nenhum dia ou hora deve ser inventado."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Ravi"
+        ],
+        "negativeCases": [],
+        "unassessedExamples": [],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "textPt": "Compare a expressão usada por cada pessoa e procure quem se despede.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 2,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "textPt": "1. Leia cada mensagem. 2. Distinga cumprimento de despedida. 3. Escolha o nome de quem usa a despedida, sem escrever outra mensagem.",
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 3,
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "textPt": "Leo escreve Hi, Sam. e Ana escreve Bye, Sam. Ana se despede; Leo inicia contato. Para selecionar quem se despede, relacione a expressão ao nome de quem a escreveu.",
+          "additionalExposure": {
+            "familyId": "EN04.reciprocal-closure",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "SELECT"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Ravi",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "responseAction": "SELECT"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN04.reciprocal-closure"
+        },
+        "solutionText": "Ravi",
+        "solutionLanguage": "pt-BR"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": true,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "options": [
+          "Ravi",
+          "Maya"
+        ],
+        "correctIndex": 0,
+        "outputLanguage": "pt-BR",
+        "optionIds": [
+          "EN04-A-read:opt:82b8d268fbde",
+          "EN04-A-read:opt:e3cb5b73c44a"
+        ]
+      },
+      "transferCandidate": {
+        "basisPt": "Agora há duas mensagens com funções diferentes: localizar quem encerra o contato e responder ao encerramento, em vez de apenas escolher uma despedida ao sair.",
+        "notBasedOnlyOnNameOrOrder": true,
+        "humanFamilyReview": "PENDING"
+      },
+      "alternativeRouteGroup": "EN04-application-route",
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN04-A-write",
+      "objectiveIds": [
+        "EN04"
+      ],
+      "stage": "APPLICATION",
+      "familyId": "EN04.reciprocal-closure",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "close-contact",
+        "greet-neutral",
+        "greet-informal",
+        "meeting-courtesy"
+      ],
+      "assessedKnowledgeIds": [
+        "close-contact"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "APPLICATION",
+      "scenarioPt": "Você representa Sam e vai responder a Ravi, que está encerrando o contato; não há reencontro combinado.",
+      "promptPt": "Responda a Ravi em inglês, apenas retribuindo a despedida. Não escreva outra apresentação nem marque encontro.",
+      "stimulus": {
+        "textEn": "Maya: Hello, Sam.\nRavi: Goodbye, Sam.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Sam é a personagem que responde a Ravi; não é preciso repetir nomes.",
+        "negationPt": "Não negar o fechamento nem abrir novo pedido.",
+        "registerPt": "Fechamento neutro ou informal permitido; nenhum dia ou hora deve ser inventado."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Goodbye.",
+          "Bye.",
+          "Goodbye",
+          "Bye"
+        ],
+        "negativeCases": [
+          {
+            "response": "Hello.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "intent",
+            "reasonPt": "Reinicia o contato.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "My name is Sam.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "intent",
+            "reasonPt": "Apresenta nome, sem a despedida exigida.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "See you tomorrow.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "commitment",
+            "reasonPt": "Inventa compromisso não combinado.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "Have a nice day.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN04.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN04.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN04.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "additionalExposure": {
+            "familyId": "EN04.departure-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Goodbye.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN04.reciprocal-closure"
+        },
+        "solutionText": "Goodbye.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": true,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "transferCandidate": {
+        "basisPt": "Agora há duas mensagens com funções diferentes: localizar quem encerra o contato e responder ao encerramento, em vez de apenas escolher uma despedida ao sair.",
+        "notBasedOnlyOnNameOrOrder": true,
+        "humanFamilyReview": "PENDING"
+      },
+      "alternativeRouteGroup": "EN04-application-route",
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN04-V",
+      "objectiveIds": [
+        "EN04"
+      ],
+      "stage": "REVIEW",
+      "familyId": "EN04.reciprocal-closure",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "close-contact",
+        "greet-neutral",
+        "greet-informal",
+        "meeting-courtesy"
+      ],
+      "assessedKnowledgeIds": [
+        "close-contact"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "Sam recebe outra mensagem de encerramento; as personagens são fictícias.",
+      "promptPt": "Retribua a despedida em inglês, sem acrescentar compromisso.",
+      "stimulus": {
+        "textEn": "Maya: Goodbye, Sam.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
+      "rubric": {
+        "intentPt": "Realizar somente a ação pedida; uma frase inglesa válida pode não cumprir este pedido.",
+        "personPt": "Preservar a personagem que fala e quem recebe; não trocar I e you.",
+        "negationPt": "Não inverter uma afirmação ou negação exigida; não julgar por palavras isoladas.",
+        "registerPt": "Exigir registro/horário somente quando o enunciado o tornou explícito."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "Goodbye.",
+          "Bye.",
+          "Goodbye",
+          "Bye"
+        ],
+        "negativeCases": [
+          {
+            "response": "Hi.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "intent",
+            "reasonPt": "Abre contato em vez de retribuir o encerramento.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "Take care.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Forma potencialmente válida fora do conjunto delimitado; requer revisão, não rejeição automática."
+          }
+        ],
+        "scopePt": "Casos enumerados são candidatos editoriais. Resposta fora das formas/casos revisados é UNASSESSED, nunca erro por ausência de palavra ou forma na lista."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN04.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 2,
+          "contentRef": "EN04.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 3,
+          "contentRef": "EN04.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "additionalExposure": {
+            "familyId": "EN04.departure-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          },
+          "responseAction": "WRITE"
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: Goodbye.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN04.reciprocal-closure"
+          ],
+          "responseAction": "WRITE"
+        }
+      ],
+      "feedback": {
+        "textPt": "Confira a intenção, a personagem e os requisitos visíveis. Depois da primeira resposta, a consulta não muda o resultado inicial.",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN04.reciprocal-closure"
+        },
+        "solutionText": "Goodbye.",
+        "solutionLanguage": "en"
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Somente se família revisada estiver não exposta ao participante e não houver ajuda específica antes da resposta. ID/índice novo ou outro nome não basta.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "review": {
+        "kind": "PUBLIC_PEDAGOGICAL_REVIEW",
+        "requestedDelayDays": 7,
+        "newResearchForm": false,
+        "sameSemanticFamilyIsIntentional": true,
+        "observedIntervalRequired": true,
+        "intermediateExposureMustBeReported": true,
+        "changesExistingScheduler": false
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    },
+    {
+      "id": "EN03-R-classmate",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "RECOVERY",
+      "familyId": "EN03.affiliations-model",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-classmate",
+        "role-your",
+        "not-identity"
+      ],
+      "assessedKnowledgeIds": [
+        "role-classmate",
+        "role-your"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "Uma personagem fictícia estuda na mesma turma da pessoa que vai receber sua mensagem.",
+      "promptPt": "Em inglês, diga em uma frase na primeira pessoa que você é colega de turma dessa pessoa. Não é necessário dizer um nome.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Produção escrita da relação de colega de turma com o destinatário; não prova produção de assistente/guia/vizinho nem fala ou escuta.",
+        "personPt": "Preservar a perspectiva e os destinatários explicitados; não inferir dados reais ou gênero pelo nome.",
+        "negationPt": "A afirmação ou negação deve conservar exatamente o fato pedido; não julgar por palavra isolada.",
+        "registerPt": "Somente requisitos explícitos; compreender uma variante não exige adotá-la em produção."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "I am your classmate.",
+          "I'm your classmate."
+        ],
+        "negativeCases": [
+          {
+            "response": "I am your guide.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "role",
+            "reasonPt": "Informa guia em vez de colega de turma.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "I am not your classmate.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "negation",
+            "reasonPt": "Nega a relação que a ficha afirma.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "I am in your class.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Formulação fora dos casos revisados; exige revisão e não recebe erro automático por não constar da lista."
+          }
+        ],
+        "scopePt": "Casos candidatos limitados, sem corretor novo e sem aprovação humana. Fora dos casos revisados: UNASSESSED. Em CHOICE, o conjunto de opções é fechado; paráfrases externas não criam opção nem erro automático.",
+        "responseEvidencePolicyPt": "Produção escrita da relação de colega de turma com o destinatário; não prova produção de assistente/guia/vizinho nem fala ou escuta."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN03-R-classmate.support.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ]
+        },
+        {
+          "level": 2,
+          "contentRef": "EN03-R-classmate.support.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ]
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03-R-classmate.support.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          }
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: I am your classmate.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ]
+        }
+      ],
+      "feedback": {
+        "textPt": "Classmate indica colega da mesma turma; I aponta para quem escreve e your liga a relação à pessoa que recebe. A consulta não altera a primeira resposta.",
+        "solutionText": "I am your classmate.",
+        "solutionLanguage": "en",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.affiliations-model"
+        }
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Esta proposta não autoriza NEW. Repetições permanecem prática/revisão; uma aplicação contextual também depende de família revisada e histórico conhecido antes de qualquer alegação futura.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true,
+      "roleCoverage": [
+        "classmate"
+      ]
+    },
+    {
+      "id": "EN03-V-assistant",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "REVIEW",
+      "familyId": "EN03.affiliations-model",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "role-assistant",
+        "article-role",
+        "not-identity"
+      ],
+      "assessedKnowledgeIds": [
+        "role-assistant"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "A personagem fictícia Sam ajuda uma oficina como assistente. Você escreve pela personagem.",
+      "promptPt": "Escreva em inglês uma frase na primeira pessoa dizendo que é assistente. Não é necessário informar nome ou outra relação.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Recuperação posterior do papel de assistente por escrito. Não afirma domínio de todos os papéis, artigos ou modalidades.",
+        "personPt": "Preservar a perspectiva e os destinatários explicitados; não inferir dados reais ou gênero pelo nome.",
+        "negationPt": "A afirmação ou negação deve conservar exatamente o fato pedido; não julgar por palavra isolada.",
+        "registerPt": "Somente requisitos explícitos; compreender uma variante não exige adotá-la em produção."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "I am an assistant.",
+          "I'm an assistant."
+        ],
+        "negativeCases": [
+          {
+            "response": "You are an assistant.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "person",
+            "reasonPt": "Atribui o papel à pessoa que recebe, não a quem escreve.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "I am not an assistant.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "negation",
+            "reasonPt": "Nega o papel que a ficha afirma.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "I am a guide.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "role",
+            "reasonPt": "Substitui assistente por guia.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "My role is assistant.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Formulação fora dos casos revisados; exige revisão e não recebe erro automático por não constar da lista."
+          }
+        ],
+        "scopePt": "Casos candidatos limitados, sem corretor novo e sem aprovação humana. Fora dos casos revisados: UNASSESSED. Em CHOICE, o conjunto de opções é fechado; paráfrases externas não criam opção nem erro automático.",
+        "responseEvidencePolicyPt": "Recuperação posterior do papel de assistente por escrito. Não afirma domínio de todos os papéis, artigos ou modalidades."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN03-V-assistant.support.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ]
+        },
+        {
+          "level": 2,
+          "contentRef": "EN03-V-assistant.support.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ]
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03-V-assistant.support.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.affiliations-model",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          }
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: I am an assistant.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.affiliations-model"
+          ]
+        }
+      ],
+      "feedback": {
+        "textPt": "Assistant é o papel de assistente; a frase apresenta o papel de quem fala, sem atribuí-lo ao destinatário. A consulta não altera a primeira resposta.",
+        "solutionText": "I am an assistant.",
+        "solutionLanguage": "en",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.affiliations-model"
+        }
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Esta proposta não autoriza NEW. Repetições permanecem prática/revisão; uma aplicação contextual também depende de família revisada e histórico conhecido antes de qualquer alegação futura.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true,
+      "review": {
+        "kind": "PUBLIC_PEDAGOGICAL_REVIEW",
+        "requestedDelayDays": 7,
+        "newResearchForm": false,
+        "sameSemanticFamilyIsIntentional": true,
+        "observedIntervalRequired": true,
+        "intermediateExposureMustBeReported": true,
+        "changesExistingScheduler": false
+      },
+      "roleCoverage": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "EN03-R-negative",
+      "objectiveIds": [
+        "EN03"
+      ],
+      "stage": "RECOVERY",
+      "familyId": "EN03.single-negative-role",
+      "partition": "PUBLIC_CANDIDATE_PRACTICE",
+      "fictionalDataOnly": true,
+      "knowledgeUsedIds": [
+        "pt-instructions",
+        "first-person",
+        "not-identity",
+        "role-assistant",
+        "article-role"
+      ],
+      "assessedKnowledgeIds": [
+        "not-identity",
+        "role-assistant"
+      ],
+      "format": "SHORT",
+      "plannedModality": "WRITING",
+      "effectiveModality": "WRITING",
+      "mode": "REVIEW",
+      "scenarioPt": "Na ficha fictícia desta prática, a personagem não é assistente. Nenhum outro papel é solicitado.",
+      "promptPt": "Escreva em inglês uma frase na primeira pessoa negando ser assistente. Não afirme outro papel.",
+      "stimulus": null,
+      "rubric": {
+        "intentPt": "Prática opcional do requisito de negar um papel. Não demonstra reparação de dois fatos nem acrescenta conclusão/nota à EN03-A.",
+        "personPt": "Preservar a perspectiva e os destinatários explicitados; não inferir dados reais ou gênero pelo nome.",
+        "negationPt": "A afirmação ou negação deve conservar exatamente o fato pedido; não julgar por palavra isolada.",
+        "registerPt": "Somente requisitos explícitos; compreender uma variante não exige adotá-la em produção."
+      },
+      "authorOnly": {
+        "authorizedForms": [
+          "I am not an assistant.",
+          "I'm not an assistant."
+        ],
+        "negativeCases": [
+          {
+            "response": "I am an assistant.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "negation",
+            "reasonPt": "Afirma o papel que a ficha nega.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "You are not an assistant.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "person",
+            "reasonPt": "Troca quem fala pela pessoa que recebe.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          },
+          {
+            "response": "I am not a guide.",
+            "candidateDecision": "INCORRECT",
+            "violatedDimension": "role",
+            "reasonPt": "Nega guia em vez do papel de assistente pedido.",
+            "qualification": "LIMITED_TO_THIS_EXPLICIT_TASK"
+          }
+        ],
+        "unassessedExamples": [
+          {
+            "response": "I do not work as an assistant.",
+            "decision": "UNASSESSED",
+            "reasonPt": "Formulação fora dos casos revisados; exige revisão e não recebe erro automático por não constar da lista."
+          }
+        ],
+        "scopePt": "Casos candidatos limitados, sem corretor novo e sem aprovação humana. Fora dos casos revisados: UNASSESSED. Em CHOICE, o conjunto de opções é fechado; paráfrases externas não criam opção nem erro automático.",
+        "responseEvidencePolicyPt": "Prática opcional do requisito de negar um papel. Não demonstra reparação de dois fatos nem acrescenta conclusão/nota à EN03-A."
+      },
+      "supportLevels": [
+        {
+          "level": 1,
+          "contentRef": "EN03-R-negative.support.hint",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.single-negative-role"
+          ]
+        },
+        {
+          "level": 2,
+          "contentRef": "EN03-R-negative.support.procedure",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.single-negative-role"
+          ]
+        },
+        {
+          "level": 3,
+          "contentRef": "EN03-R-negative.support.example",
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "affectedFamilyIds": [
+            "EN03.single-negative-role"
+          ],
+          "additionalExposure": {
+            "familyId": "EN03.single-negative-role",
+            "effect": "SOLUTION",
+            "intent": "EXAMPLE"
+          }
+        },
+        {
+          "level": 4,
+          "textPt": "Uma resposta possível: I am not an assistant.",
+          "intent": "SOLUTION",
+          "effect": "SOLUTION",
+          "affectedFamilyIds": [
+            "EN03.single-negative-role"
+          ]
+        }
+      ],
+      "feedback": {
+        "textPt": "Not nega o papel de assistente nesta única frase. Esta prática não resolve os dois fatos da questão que você deixou em andamento. A consulta não altera a primeira resposta.",
+        "solutionText": "I am not an assistant.",
+        "solutionLanguage": "en",
+        "exposure": {
+          "intent": "FEEDBACK",
+          "effect": "SOLUTION",
+          "familyId": "EN03.single-negative-role"
+        }
+      },
+      "evidence": {
+        "countsForNote": false,
+        "grantsMinutes": false,
+        "verifiesSpeechOrListening": false,
+        "mayClaimNewIndependent": false,
+        "noveltyGatePt": "Esta proposta não autoriza NEW. Repetições permanecem prática/revisão; uma aplicação contextual também depende de família revisada e histórico conhecido antes de qualquer alegação futura.",
+        "repeatedFamilyAllowedForPractice": true
+      },
+      "response": {
+        "maxCharacters": 240,
+        "realPersonalDataRequired": false,
+        "outputLanguage": "en"
+      },
+      "initiallyVisibleFields": [
+        "scenarioPt",
+        "promptPt",
+        "stimulus",
+        "response"
+      ],
+      "authorOnlyInitiallyHidden": true
+    }
+  ],
+  "synthesis": {
+    "id": "UNIT-S",
+    "stage": "PUBLIC_SYNTHESIS_PRACTICE",
+    "objectiveIds": [
+      "EN01",
+      "EN02",
+      "EN03",
+      "EN04"
+    ],
+    "familyId": "UNIT.integrated-contact",
+    "format": "OPEN",
+    "plannedModality": "WRITING",
+    "effectiveModality": "WRITING",
+    "scenarioPt": "Ficha fictícia: Leo ajuda como assistente em uma oficina pela manhã; enviará uma mensagem a uma pessoa nova e encerrará o contato.",
+    "promptPt": "Como Leo, escreva uma mensagem em inglês: cumprimente mencionando a manhã, apresente o nome fictício, informe que é assistente e termine com uma despedida. Não informe dados reais.",
+    "rubricByObjective": [
+      {
+        "objectiveId": "EN01",
+        "criterionPt": "Cumprimento que menciona a manhã."
+      },
+      {
+        "objectiveId": "EN02",
+        "criterionPt": "Leo fala de si, sem trocar o nome ou negá-lo."
+      },
+      {
+        "objectiveId": "EN03",
+        "criterionPt": "Informa o papel de assistente, sem atribuí-lo ao destinatário."
+      },
+      {
+        "objectiveId": "EN04",
+        "criterionPt": "Despedida explícita, sem inventar compromisso."
+      }
+    ],
+    "evaluation": {
+      "origin": "SELF_OR_UNASSESSED",
+      "automaticVerifiedDecision": false,
+      "unlistedResponse": "UNASSESSED",
+      "humanRubricReview": "PENDING",
+      "grantsMinutes": false,
+      "countsForNote": false
+    },
+    "modelAfterReflection": {
+      "textEn": "Good morning. I'm Leo. I'm an assistant. Goodbye.",
+      "explanationPt": "Esta é uma possibilidade. A mensagem une os quatro atos; autoavaliação não comprova acerto verificado de cada objetivo.",
+      "exposure": {
+        "intent": "FEEDBACK",
+        "effect": "SOLUTION",
+        "familyId": "UNIT.integrated-contact"
+      },
+      "additionalExposureFamilyIds": [
+        "EN01.morning-service-opening",
+        "EN02.self-introduction",
+        "EN03.affiliations-model",
+        "EN04.departure-model"
+      ]
+    },
+    "supportPolicyPt": "Pedir apoio continua permitido; registrar cada conteúdo e solução específicos. Não classificar a síntese autoavaliada como aplicação independente verificada."
+  },
+  "delivery": {
+    "defaultImmediateSequenceIds": [
+      "EN01.teaching",
+      "EN01.example",
+      "EN01-G",
+      "EN01-R",
+      "EN01-A",
+      "EN02.teaching",
+      "EN02.example",
+      "EN02-G",
+      "EN02-R",
+      "EN02-A-write",
+      "EN03.teaching",
+      "EN03.example",
+      "EN03-G-classmate",
+      "EN03-G-assistant",
+      "EN03-G-guide",
+      "EN03-G-neighbour",
+      "EN03-G-not",
+      "EN03-R",
+      "EN03-R-classmate",
+      "EN03-A",
+      "EN04.teaching",
+      "EN04.example",
+      "EN04-G",
+      "EN04-R",
+      "EN04-A-write"
+    ],
+    "delayedReviewTaskIds": [
+      "EN01-V",
+      "EN02-V",
+      "EN03-V",
+      "EN03-V-assistant",
+      "EN03-V-write",
+      "EN04-V"
+    ],
+    "alternativeRouteGroups": [
+      {
+        "id": "EN02-application-route",
+        "taskIds": [
+          "EN02-A-read",
+          "EN02-A-write"
+        ],
+        "defaultTaskId": "EN02-A-write",
+        "rulePt": "Escolher UMA rota na primeira exposição. Fazer a leitura e depois a escrita da mesma situação torna a segunda SEEN; não somar duas aplicações inéditas."
+      },
+      {
+        "id": "EN04-application-route",
+        "taskIds": [
+          "EN04-A-read",
+          "EN04-A-write"
+        ],
+        "defaultTaskId": "EN04-A-write",
+        "rulePt": "Escolher UMA rota na primeira exposição. Fazer a leitura e depois a escrita da mesma situação torna a segunda SEEN; não somar duas aplicações inéditas."
+      }
+    ],
+    "prerequisitesPt": "Antes de abrir objetivo isolado, oferecer ensino ou diagnóstico dos conhecimentos usados. A sequência completa apresenta EN01 antes de EN02 e EN02 antes de EN03; metadado ausente não bloqueia o legado.",
+    "schedulePt": "Revisões públicas candidatas após sete dias são oportunidades pedagógicas, não provas reservadas nem mudança de agendador. Informar intervalo real e estudo intermediário.",
+    "synthesisEntry": {
+      "synthesisId": "UNIT-S",
+      "afterTaskId": "EN04-A-write",
+      "labelPt": "Praticar a mensagem completa",
+      "explicitActionRequired": true,
+      "autoSubmit": false,
+      "modelRevealActionPt": "Ver uma possibilidade",
+      "modelOnlyAfterReflection": true,
+      "doesNotCompleteObjectives": true
+    },
+    "optionalSupportRoutes": [
+      {
+        "id": "en.f06.explicit-negative-route",
+        "language": "en",
+        "originTaskId": "EN03-A",
+        "helperTaskId": "EN03-R-negative",
+        "proposedEntryPt": "Preciso de ajuda → Praticar uma negação",
+        "activation": "EXPLICIT_ACTION_ONLY",
+        "automaticTriggerFromIdleTime": false,
+        "defaultSequenceInsertion": false,
+        "prerequisiteTeachingIds": [
+          "EN02.teaching",
+          "EN03.teaching"
+        ],
+        "beforeRevealOriginExposure": {
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "level": 2,
+          "familyId": "EN03.correct-role-misattribution"
+        },
+        "helperModelOrSolutionOriginExposure": {
+          "intent": "SUPPORT",
+          "effect": "FAMILY_SPECIFIC",
+          "level": 3,
+          "familyId": "EN03.correct-role-misattribution"
+        },
+        "exposureQualificationPt": "Autorizar e registrar também no contexto da oportunidade de origem antes de mostrar a prática. Modelo/solução do requisito eleva o apoio da origem a 3 (exemplo de componente), sem afirmar que a solução inteira da origem foi mostrada. Na oportunidade auxiliar, sua própria solução continua nível 4/SOLUTION. Retentativas desse comando são idempotentes. Timing da origem deriva de sua primeira resposta, não do início da prática auxiliar.",
+        "originInitialAndGradeUnchanged": true,
+        "helperCountsAsNewApplication": false,
+        "returnActionPt": "Voltar à questão em andamento",
+        "restoreOriginFields": [
+          "typedText",
+          "choice",
+          "selectionStart",
+          "selectionEnd",
+          "selectionDirection",
+          "editorScroll",
+          "screenScroll",
+          "focusOrigin"
+        ],
+        "presentationPolicyPt": "Proposta de contrato de navegação, ainda sem handler integrado. Não deixar a origem em estado independente depois da consulta. Auxiliar/resgate não sobrescreve primeira resposta, não confirma a origem e não cria bônus. Falha técnica ou ausência do auxiliar mantém o rascunho e permite voltar.",
+        "labelPt": "Praticar uma negação",
+        "integrationStatus": "HTML_CANDIDATE_ROUTE_CONNECTED_REVIEW_PENDING"
+      }
+    ]
+  },
+  "presentationPolicy": {
+    "taskStartsOnSeparateScreen": true,
+    "authorOnlyFieldsNeverShownAsStimulus": true,
+    "supportRequiresExplicitAction": true,
+    "exposureBeforeReveal": true,
+    "confirmationAfterPresentation": true,
+    "immediateRecoveryMode": "REVIEW",
+    "recoveryModeReasonPt": "Recuperação imediata usa o modo de evidência REVIEW e estágio RECOVERY, para não produzir um contador automático de aplicação nova. Não implica vencimento nem sete dias já passados.",
+    "researchAssessmentPartitionIncluded": false,
+    "choiceOrderPolicy": "AUTHORED_STABLE_BY_CONTENT_VERSION",
+    "choiceSelectionIdentity": "OPTION_ID_NOT_POSITION"
+  },
+  "evaluationPolicy": {
+    "runtimeEvaluatorIncluded": false,
+    "casebooksAreEditorialCandidates": true,
+    "humanApprovalPending": true,
+    "unlistedResponse": "UNASSESSED",
+    "technicalFailure": "TECHNICAL_UNAVAILABLE",
+    "positiveDecisionRequiresAllVisibleConditions": true,
+    "forbiddenShortcuts": [
+      "word-presence-regex",
+      "name-specific-global-rule",
+      "accept-if-keyword-present",
+      "treat-unlisted-as-incorrect"
+    ],
+    "normalizationPt": "Reusar contrato autorizado na integração. Pontuação, caixa ou contração não justificam mudança semântica. Nenhum novo normalizador ou corretor é entregue neste JSON.",
+    "disclosurePt": "Rubricas, soluções e casos negativos são dados de autoria; só revelar solução/feedback quando a fase e política autorizarem, com exposição antes da revelação."
+  },
+  "invariants": {
+    "noteAndMinutesUnchanged": true,
+    "gradedSessionStillFiveActivities": true,
+    "pedagogyNeverGrantsBonus": true,
+    "initialAnswerImmutable": true,
+    "rescueSeparate": true,
+    "helpOptional": true,
+    "reasonOptional": true,
+    "reasonInferredFromIdleTime": false,
+    "localOnly": true,
+    "voluntaryExportOnly": true,
+    "claimsCertification": false,
+    "writtenEvidenceDoesNotVerifyListeningOrSpeaking": true
+  },
+  "limitations": [
+    "Dados propostos, sem importação automática, schema oficial novo ou UI integrada.",
+    "Famílias de aplicação representam hipóteses de transferência próxima; revisão editorial e histórico do participante decidem a elegibilidade.",
+    "Revisões deste arquivo são públicas; não são formas de pesquisa nem medição humana de retenção.",
+    "A síntese integrada é pública e autoavaliada/não aferida, sem conceder aprovação automática aos quatro objetivos.",
+    "Revisão estática UX aplicada; F03/F06 incorporados como autoria candidata, com rota auxiliar HTML candidata ligada, ainda sem revisão independente desta integração. Fontes ligadas à prévia HTML candidata; revisão linguística humana e porte nativo pendentes."
+  ],
+  "integrationStatus": "HTML_CANDIDATE_PREVIEW_CONNECTED_NATIVE_PENDING",
+  "componentScopes": [
+    {
+      "id": "EN03.classmate.WRITING",
+      "finding": "F03",
+      "knowledgeIds": [
+        "role-classmate",
+        "role-your"
+      ],
+      "modality": "WRITING",
+      "newTaskIds": [
+        "EN03-R-classmate"
+      ],
+      "existingTaskIds": [
+        "EN03-G-classmate",
+        "EN03-V"
+      ],
+      "scopePt": "Acrescenta produção da relação com o destinatário. A revisão existente lê classmate; produção posterior de classmate e aplicação independente própria continuam não demonstradas."
+    },
+    {
+      "id": "EN03.assistant.WRITING",
+      "finding": "F03",
+      "knowledgeIds": [
+        "role-assistant"
+      ],
+      "modality": "WRITING",
+      "newTaskIds": [
+        "EN03-V-assistant"
+      ],
+      "existingTaskIds": [
+        "EN03-G-assistant",
+        "EN03-R"
+      ],
+      "scopePt": "Acrescenta revisão escrita posterior de assistente, mesma família afirmativa já exposta; sem aplicação inédita."
+    },
+    {
+      "id": "EN03.negative-prerequisite.WRITING",
+      "finding": "F06",
+      "knowledgeIds": [
+        "not-identity",
+        "role-assistant"
+      ],
+      "modality": "WRITING",
+      "newTaskIds": [
+        "EN03-R-negative"
+      ],
+      "existingTaskIds": [
+        "EN03-A"
+      ],
+      "scopePt": "Apoio auxiliar opcional e explícito; não entra na sequência padrão nem resolve a combinação guia/vizinho."
+    }
+  ],
+  "taskScopes": [
+    {
+      "taskId": "EN03-R-classmate",
+      "language": "en",
+      "component": "EN03.classmate.WRITING",
+      "finding": "F03",
+      "assessedKnowledgeIds": [
+        "role-classmate",
+        "role-your"
+      ],
+      "modality": "WRITING",
+      "stage": "RECOVERY",
+      "familyId": "EN03.affiliations-model",
+      "mayClaimNewIndependent": false,
+      "scopePt": "Produção escrita da relação de colega de turma com o destinatário; não prova produção de assistente/guia/vizinho nem fala ou escuta."
+    },
+    {
+      "taskId": "EN03-V-assistant",
+      "language": "en",
+      "component": "EN03.assistant.WRITING",
+      "finding": "F03",
+      "assessedKnowledgeIds": [
+        "role-assistant"
+      ],
+      "modality": "WRITING",
+      "stage": "REVIEW",
+      "familyId": "EN03.affiliations-model",
+      "mayClaimNewIndependent": false,
+      "scopePt": "Recuperação posterior do papel de assistente por escrito. Não afirma domínio de todos os papéis, artigos ou modalidades."
+    },
+    {
+      "taskId": "EN03-R-negative",
+      "language": "en",
+      "component": "EN03.negative-prerequisite.WRITING",
+      "finding": "F06",
+      "assessedKnowledgeIds": [
+        "not-identity",
+        "role-assistant"
+      ],
+      "modality": "WRITING",
+      "stage": "RECOVERY",
+      "familyId": "EN03.single-negative-role",
+      "mayClaimNewIndependent": false,
+      "scopePt": "Prática opcional do requisito de negar um papel. Não demonstra reparação de dois fatos nem acrescenta conclusão/nota à EN03-A."
+    }
+  ]
+}

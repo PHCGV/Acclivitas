@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "authoredFor": "Acclivitas",
+  "author": "Acclivitas · UX (OpenBot), autoria procedural nesta pasta",
+  "date": "2026-12-02",
+  "license": "LicenseRef-Acclivitas-Project-Use",
+  "licenseFile": "LICENSE.txt",
+  "sourceScript": "gerar.py",
+  "thirdPartyAssets": false,
+  "networkResources": false,
+  "fonts": false,
+  "expressions": false,
+  "compatibility": {
+    "target": "compottie-lite 2.2.4",
+    "basis": "schema Lottie 1.0 e subconjunto el/rc/sh/st/fl/tr/gr documentado; sem execucao no player",
+    "runtimeVerified": false,
+    "deviceVerified": false
+  },
+  "palette": {
+    "lightAccent": "#17649F",
+    "darkAccent": "#82BEFF",
+    "monochromeTintAllowed": true
+  },
+  "motionPolicy": {
+    "clockIterations": 1,
+    "cardIterations": 1,
+    "requiresForegroundVisibleAndNonReducedMotion": true,
+    "clockStaticFallback": "reward-clock-still.svg",
+    "cardStaticFallback": "No overlay; native Compose surface/text remain."
+  },
+  "assets": [
+    {
+      "file": "reward-clock.json",
+      "type": "lottie",
+      "sha256": "b02b377051d425ef564dfbccdb9c4d2550d7da85f5f8b8b5835fa9db037d3c38",
+      "bytes": 3187,
+      "durationMs": 1000,
+      "canvas": [
+        96,
+        96
+      ],
+      "loop": false
+    },
+    {
+      "file": "card-turn.json",
+      "type": "lottie",
+      "sha256": "6258cd92c012cb528dcdc94380accc597f451fd8a58aea4ca588dec97ac9d083",
+      "bytes": 3200,
+      "durationMs": 500,
+      "canvas": [
+        340,
+        260
+      ],
+      "loop": false
+    },
+    {
+      "file": "reward-clock-still.svg",
+      "type": "static-svg",
+      "sha256": "d847c90c44410397931f83ca3964c82ee910c51d4fa769821a19749d46e1e360",
+      "bytes": 388,
+      "durationMs": null,
+      "canvas": [
+        96,
+        96
+      ],
+      "loop": null
+    },
+    {
+      "file": "reward-clock-still-dark.svg",
+      "type": "static-svg",
+      "sha256": "429dc022b300a155a08c8bd9c1b783270a9a81a345539dfa5f6935c8d30a5a12",
+      "bytes": 388,
+      "durationMs": null,
+      "canvas": [
+        96,
+        96
+      ],
+      "loop": null
+    },
+    {
+      "file": "reward-clock-still.png",
+      "type": "static-png",
+      "sha256": "ef4ecff952e9da5d5be78f0c9dc7ce99a1a91217950fd5c53969aaa5613dd9a8",
+      "bytes": 13197,
+      "durationMs": null,
+      "canvas": [
+        192,
+        192
+      ],
+      "loop": null
+    },
+    {
+      "file": "reward-clock-still-dark.png",
+      "type": "static-png",
+      "sha256": "9f98a1c3f2767a38d904609f6b3bc163fed22256cc032fc0c08681a06caa32ac",
+      "bytes": 12993,
+      "durationMs": null,
+      "canvas": [
+        192,
+        192
+      ],
+      "loop": null
+    },
+    {
+      "file": "sentidos-en-primeira-licao.json",
+      "type": "editorial-candidate",
+      "sha256": "d292e6ed66efc9616a976afb18c4fa1463114659622967bd4ae3e762f13a53cf",
+      "bytes": 7366,
+      "durationMs": null,
+      "canvas": null,
+      "loop": null
+    }
+  ],
+  "editorial": {
+    "entries": 24,
+    "wordsAndContraction": 19,
+    "properNames": 5,
+    "humanReviewed": false,
+    "scope": "Entire first lesson including visible question fields; occurrence binding required."
+  },
+  "documentation": [
+    "CONTRATO.md",
+    "SENTIDOS.md",
+    "REPASSE.md",
+    "VERIFICACAO.json"
+  ]
+}

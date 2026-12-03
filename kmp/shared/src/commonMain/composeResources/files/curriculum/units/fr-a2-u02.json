@@ -1,0 +1,977 @@
+{
+  "id": "fr-a2-u02",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Antes e agora",
+  "objective": "Descrever hábitos, pessoas e lugares do passado com o imparfait e contrastá-los com o presente.",
+  "description": "Descrever hábitos, pessoas e lugares do passado com o imparfait e contrastá-los com o presente.\nImparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous parlons → je parlais). Être → j'étais; il y a → il y avait. Avant, quand j'étais petit(e), à cette époque, d'habitude + imparfait; maintenant, aujourd'hui + presente. Lembranças fictícias.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u02"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u02:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Antes e agora",
+        "summary": "Descrever hábitos, pessoas e lugares do passado com o imparfait e contrastá-los com o presente.",
+        "notes": [
+          "J'étais (être) e je lisais (lire): dois imparfaits de descrição e hábito. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u02:fr-a2-u02:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u02:fr-a2-u02:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "J'étais (être) e je lisais (lire): dois imparfaits de descrição e hábito. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais.",
+            "examples": [
+              [
+                "Quand j'étais enfant, je lisais beaucoup.",
+                "Lembranças de infância no campo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Lembranças de infância no campo\nQuand il était jeune, mon père ____ au foot tous les samedis.",
+              "options": [
+                "jouait",
+                "joue",
+                "jouera",
+                "jouer"
+              ],
+              "answer": "jouait",
+              "feedback": "Quand il était jeune, mon père jouait au foot tous les samedis.\nTous les samedis num passado (quand il était jeune) pede imparfait: il jouait. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d27b869cfaf07f8ff8e02c753d14853bd3f92317e57959f999af589e0988bc90"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nQuand j'étais petite, j'habitais à la campagne. Tous les jours, je marchais vingt minutes pour aller à l'école.\nComo a pessoa ia à escola?",
+          "reference": "A pé",
+          "accepted": [
+            "A pé"
+          ],
+          "options": [
+            "De bicicleta",
+            "A pé",
+            "De ônibus",
+            "De carro"
+          ],
+          "correctIndex": 1,
+          "explanation": "Je marchais vingt minutes = eu caminhava vinte minutos; tous les jours indica hábito. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais.",
+          "context": "Lembranças de infância no campo",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u02:0",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Lembranças de infância no campo. Ouça. O que a família fazia aos domingos?",
+          "reference": "Le dimanche, nous allions chez mes grands-parents.",
+          "accepted": [
+            "Ia à casa dos avós."
+          ],
+          "options": [
+            "Ia à casa dos avós.",
+            "Recebia os avós.",
+            "Ia à igreja.",
+            "Ia à praia."
+          ],
+          "correctIndex": 0,
+          "speakText": "Le dimanche, nous allions chez mes grands-parents.",
+          "explanation": "Nous allions = nós íamos (imparfait de aller); le dimanche = aos domingos. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais.",
+          "context": "Lembranças de infância no campo",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u02:1",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: jouait · joue · jouera · jouer\nQuand il était jeune, mon père ____ au foot tous les samedis.",
+          "reference": "Quand il était jeune, mon père jouait au foot tous les samedis.",
+          "accepted": [
+            "jouait"
+          ],
+          "explanation": "Tous les samedis num passado (quand il était jeune) pede imparfait: il jouait. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais.",
+          "context": "Lembranças de infância no campo",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u02:2",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nQuand j'étais petite, j'habitais à la campagne. Tous les jours, je marchais vingt minutes pour aller à l'école.\nOnde a pessoa morava? Copie em francês.",
+          "reference": "à la campagne",
+          "accepted": [
+            "à la campagne"
+          ],
+          "explanation": "J'habitais à la campagne = eu morava no campo. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais.",
+          "context": "Lembranças de infância no campo",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u02:3",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nQuand j'étais enfant, je lisais beaucoup.",
+          "reference": "Quand j'étais enfant, je lisais beaucoup.",
+          "accepted": [
+            "Quand j'étais enfant, je lisais beaucoup.",
+            "Quand j'étais enfant je lisais beaucoup."
+          ],
+          "speakText": "Quand j'étais enfant, je lisais beaucoup.",
+          "explanation": "J'étais (être) e je lisais (lire): dois imparfaits de descrição e hábito. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais.",
+          "context": "Lembranças de infância no campo",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u02:4",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u02:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Antes e agora",
+        "summary": "Descrever hábitos, pessoas e lugares do passado com o imparfait e contrastá-los com o presente.",
+        "notes": [
+          "Avant + imparfait e maintenant + presente marcam a mudança. Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u02:fr-a2-u02:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u02:fr-a2-u02:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Avant + imparfait e maintenant + presente marcam a mudança. Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado.",
+            "examples": [
+              [
+                "Avant, j'habitais seul ; maintenant, j'habite avec ma copine.",
+                "Entrevista com um morador antigo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Entrevista com um morador antigo\nAvant, ce quartier ____ très calme.",
+              "options": [
+                "était",
+                "sera",
+                "est",
+                "été"
+              ],
+              "answer": "était",
+              "feedback": "Avant, ce quartier était très calme.\nAvant pede descrição no passado: était (imparfait de être). Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4f51ff5fa71da734263f03a6fe96afbf10cdcdc8b6ff8f62c2d681c9f8a802f4"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nAvant, il y avait une petite gare ici et les gens se connaissaient. Maintenant, il y a un centre commercial et beaucoup de voitures.\nO que existe agora no lugar?",
+          "reference": "Um shopping",
+          "accepted": [
+            "Um shopping"
+          ],
+          "options": [
+            "Uma pequena estação",
+            "Um shopping",
+            "Uma escola",
+            "Um parque"
+          ],
+          "correctIndex": 1,
+          "explanation": "Maintenant, il y a un centre commercial = agora há um shopping. Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado.",
+          "context": "Entrevista com um morador antigo",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u02:5",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Entrevista com um morador antigo. Ouça. O que mudou na vida da pessoa?",
+          "reference": "Avant, je fumais, mais maintenant je fais du sport.",
+          "accepted": [
+            "Parou de fumar e pratica esporte."
+          ],
+          "options": [
+            "Parou de praticar esporte.",
+            "Continua fumando.",
+            "Parou de fumar e pratica esporte.",
+            "Começou a fumar."
+          ],
+          "correctIndex": 2,
+          "speakText": "Avant, je fumais, mais maintenant je fais du sport.",
+          "explanation": "Avant, je fumais = antes eu fumava; maintenant je fais du sport = agora pratico esporte. Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado.",
+          "context": "Entrevista com um morador antigo",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u02:6",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sera · est · était · été\nAvant, ce quartier ____ très calme.",
+          "reference": "Avant, ce quartier était très calme.",
+          "accepted": [
+            "était"
+          ],
+          "explanation": "Avant pede descrição no passado: était (imparfait de être). Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado.",
+          "context": "Entrevista com um morador antigo",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u02:7",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAvant, il y avait une petite gare ici et les gens se connaissaient. Maintenant, il y a un centre commercial et beaucoup de voitures.\nO que havia antes no lugar? Copie com o artigo.",
+          "reference": "une petite gare",
+          "accepted": [
+            "une petite gare"
+          ],
+          "explanation": "Il y avait une petite gare = havia uma pequena estação. Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado.",
+          "context": "Entrevista com um morador antigo",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u02:8",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nAvant, j'habitais seul ; maintenant, j'habite avec ma copine.",
+          "reference": "Avant, j'habitais seul ; maintenant, j'habite avec ma copine.",
+          "accepted": [
+            "Avant, j'habitais seul ; maintenant, j'habite avec ma copine.",
+            "Avant, j'habitais seul; maintenant, j'habite avec ma copine.",
+            "Avant j'habitais seul; maintenant j'habite avec ma copine."
+          ],
+          "speakText": "Avant, j'habitais seul ; maintenant, j'habite avec ma copine.",
+          "explanation": "Avant + imparfait e maintenant + presente marcam a mudança. Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado.",
+          "context": "Entrevista com um morador antigo",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u02:9",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u02:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Antes e agora",
+        "summary": "Descrever hábitos, pessoas e lugares do passado com o imparfait e contrastá-los com o presente.",
+        "notes": [
+          "Descrição no passado: était e avait (imparfait). O imparfait descreve cenário e características no passado: il avait trente ans, il portait une moustache. À cette époque = naquela época."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u02:fr-a2-u02:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u02:fr-a2-u02:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Descrição no passado: était e avait (imparfait). O imparfait descreve cenário e características no passado: il avait trente ans, il portait une moustache. À cette époque = naquela época.",
+            "examples": [
+              [
+                "Mon grand-père était grand et il avait les yeux bleus.",
+                "Foto antiga do avô"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Foto antiga do avô\nÀ cette époque, nous n'____ pas de télévision.",
+              "options": [
+                "avions",
+                "avons",
+                "aurons",
+                "aviez"
+              ],
+              "answer": "avions",
+              "feedback": "À cette époque, nous n'avions pas de télévision.\nNaquela época pede imparfait; com nous: avions. Aviez é de vous. O imparfait descreve cenário e características no passado: il avait trente ans, il portait une moustache. À cette époque = naquela época."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5465e649a748b8a0dbdda30fc01a95f3945e3a88b84366e7f3279ca2ee0bee2b"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nSur cette photo, mon grand-père avait trente ans. Il portait une moustache et il travaillait dans une usine de chaussures.\nOnde o avô trabalhava?",
+          "reference": "Numa fábrica de sapatos",
+          "accepted": [
+            "Numa fábrica de sapatos"
+          ],
+          "options": [
+            "Numa escola",
+            "Numa fazenda",
+            "Numa fábrica de sapatos",
+            "Numa loja"
+          ],
+          "correctIndex": 2,
+          "explanation": "Il travaillait dans une usine de chaussures = trabalhava numa fábrica de sapatos. O imparfait descreve cenário e características no passado: il avait trente ans, il portait une moustache. À cette époque = naquela época.",
+          "context": "Foto antiga do avô",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u02:10",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Foto antiga do avô. Ouça. Como era a casa?",
+          "reference": "Notre maison était petite, mais le jardin était immense.",
+          "accepted": [
+            "Pequena, com um jardim enorme."
+          ],
+          "options": [
+            "Pequena e sem jardim.",
+            "Enorme, com um jardim pequeno.",
+            "Pequena, com um jardim enorme.",
+            "Grande, sem jardim."
+          ],
+          "correctIndex": 2,
+          "speakText": "Notre maison était petite, mais le jardin était immense.",
+          "explanation": "Était petite = era pequena; immense = enorme. O imparfait descreve cenário e características no passado: il avait trente ans, il portait une moustache. À cette époque = naquela época.",
+          "context": "Foto antiga do avô",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u02:11",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: avons · aurons · aviez · avions\nÀ cette époque, nous n'____ pas de télévision.",
+          "reference": "À cette époque, nous n'avions pas de télévision.",
+          "accepted": [
+            "avions"
+          ],
+          "explanation": "Naquela época pede imparfait; com nous: avions. Aviez é de vous. O imparfait descreve cenário e características no passado: il avait trente ans, il portait une moustache. À cette époque = naquela época.",
+          "context": "Foto antiga do avô",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u02:12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nSur cette photo, mon grand-père avait trente ans. Il portait une moustache et il travaillait dans une usine de chaussures.\nQue característica física do avô aparece? Copie o substantivo.",
+          "reference": "moustache",
+          "accepted": [
+            "moustache"
+          ],
+          "explanation": "Il portait une moustache = ele usava bigode. O imparfait descreve cenário e características no passado: il avait trente ans, il portait une moustache. À cette époque = naquela época.",
+          "context": "Foto antiga do avô",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u02:13",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nMon grand-père était grand et il avait les yeux bleus.",
+          "reference": "Mon grand-père était grand et il avait les yeux bleus.",
+          "accepted": [
+            "Mon grand-père était grand et il avait les yeux bleus."
+          ],
+          "speakText": "Mon grand-père était grand et il avait les yeux bleus.",
+          "explanation": "Descrição no passado: était e avait (imparfait). O imparfait descreve cenário e características no passado: il avait trente ans, il portait une moustache. À cette époque = naquela época.",
+          "context": "Foto antiga do avô",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u02:14",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u02:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Antes e agora",
+        "summary": "Descrever hábitos, pessoas e lugares do passado com o imparfait e contrastá-los com o presente.",
+        "notes": [
+          "D'habitude + imparfait = costumava: je prenais. D'habitude, souvent, tous les jours e le soir + imparfait descrevem rotina passada. Finir: nous finissons → je finissais."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u02:fr-a2-u02:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u02:fr-a2-u02:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "D'habitude + imparfait = costumava: je prenais. D'habitude, souvent, tous les jours e le soir + imparfait descrevem rotina passada. Finir: nous finissons → je finissais.",
+            "examples": [
+              [
+                "D'habitude, je prenais le bus à sept heures.",
+                "Conversa sobre o antigo emprego"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa sobre o antigo emprego\nDans mon ancien travail, je ____ toujours à cinq heures.",
+              "options": [
+                "finissais",
+                "finis",
+                "finirai",
+                "fini"
+              ],
+              "answer": "finissais",
+              "feedback": "Dans mon ancien travail, je finissais toujours à cinq heures.\nAncien travail situa a rotina no passado: imparfait je finissais. D'habitude, souvent, tous les jours e le soir + imparfait descrevem rotina passada. Finir: nous finissons → je finissais."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5a68e11e8121ea99a74267c655df7e83ab1b9d198c9e220777e0ace147c90e35"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nDans mon ancien travail, je commençais à huit heures. D'habitude, je déjeunais avec mes collègues et je finissais à dix-sept heures.\nCom quem a pessoa costumava almoçar?",
+          "reference": "Com os colegas",
+          "accepted": [
+            "Com os colegas"
+          ],
+          "options": [
+            "Com a família",
+            "Com os colegas",
+            "Sozinha",
+            "Com o chefe"
+          ],
+          "correctIndex": 1,
+          "explanation": "D'habitude, je déjeunais avec mes collègues = normalmente eu almoçava com os colegas. D'habitude, souvent, tous les jours e le soir + imparfait descrevem rotina passada. Finir: nous finissons → je finissais.",
+          "context": "Conversa sobre o antigo emprego",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u02:15",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Conversa sobre o antigo emprego. Ouça. O que eles faziam à noite?",
+          "reference": "Le soir, on regardait souvent des films ensemble.",
+          "accepted": [
+            "Viam filmes juntos com frequência."
+          ],
+          "options": [
+            "Liam livros.",
+            "Saíam para jantar.",
+            "Viam filmes juntos com frequência.",
+            "Iam ao cinema todo dia."
+          ],
+          "correctIndex": 2,
+          "speakText": "Le soir, on regardait souvent des films ensemble.",
+          "explanation": "On regardait souvent = víamos com frequência; ensemble = juntos. D'habitude, souvent, tous les jours e le soir + imparfait descrevem rotina passada. Finir: nous finissons → je finissais.",
+          "context": "Conversa sobre o antigo emprego",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u02:16",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: finissais · finis · finirai · fini\nDans mon ancien travail, je ____ toujours à cinq heures.",
+          "reference": "Dans mon ancien travail, je finissais toujours à cinq heures.",
+          "accepted": [
+            "finissais"
+          ],
+          "explanation": "Ancien travail situa a rotina no passado: imparfait je finissais. D'habitude, souvent, tous les jours e le soir + imparfait descrevem rotina passada. Finir: nous finissons → je finissais.",
+          "context": "Conversa sobre o antigo emprego",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u02:17",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDans mon ancien travail, je commençais à huit heures. D'habitude, je déjeunais avec mes collègues et je finissais à dix-sept heures.\nA que horas a pessoa terminava? Copie em francês.",
+          "reference": "dix-sept heures",
+          "accepted": [
+            "dix-sept heures"
+          ],
+          "explanation": "Je finissais à dix-sept heures = eu terminava às 17h. D'habitude, souvent, tous les jours e le soir + imparfait descrevem rotina passada. Finir: nous finissons → je finissais.",
+          "context": "Conversa sobre o antigo emprego",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u02:18",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nD'habitude, je prenais le bus à sept heures.",
+          "reference": "D'habitude, je prenais le bus à sept heures.",
+          "accepted": [
+            "D'habitude, je prenais le bus à sept heures.",
+            "D'habitude je prenais le bus à sept heures."
+          ],
+          "speakText": "D'habitude, je prenais le bus à sept heures.",
+          "explanation": "D'habitude + imparfait = costumava: je prenais. D'habitude, souvent, tous les jours e le soir + imparfait descrevem rotina passada. Finir: nous finissons → je finissais.",
+          "context": "Conversa sobre o antigo emprego",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u02:19",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u02:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u02:fr-a2-u02:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u02:fr-a2-u02:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "J'étais (être) e je lisais (lire): dois imparfaits de descrição e hábito. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais.",
+            "examples": [
+              [
+                "Quand j'étais enfant, je lisais beaucoup.",
+                "Lembranças de infância no campo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Lembranças de infância no campo\nQuand il était jeune, mon père ____ au foot tous les samedis.",
+              "options": [
+                "jouait",
+                "joue",
+                "jouera",
+                "jouer"
+              ],
+              "answer": "jouait",
+              "feedback": "Quand il était jeune, mon père jouait au foot tous les samedis.\nTous les samedis num passado (quand il était jeune) pede imparfait: il jouait. Imparfait: radical de nous no presente + -ais, -ais, -ait, -ions, -iez, -aient (nous marchons → je marchais). Être é irregular: j'étais."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A2:fr-a2-u02:fr-a2-u02:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Avant + imparfait e maintenant + presente marcam a mudança. Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado.",
+            "examples": [
+              [
+                "Avant, j'habitais seul ; maintenant, j'habite avec ma copine.",
+                "Entrevista com um morador antigo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Entrevista com um morador antigo\nAvant, ce quartier ____ très calme.",
+              "options": [
+                "était",
+                "sera",
+                "est",
+                "été"
+              ],
+              "answer": "était",
+              "feedback": "Avant, ce quartier était très calme.\nAvant pede descrição no passado: était (imparfait de être). Avant + imparfait descreve como era; maintenant + presente descreve como é. Il y a vira il y avait no passado."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a241e9cd7134aa0b22482e0dedbf31efda27fa797ccc6b10854fbaef4e304b18"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nQuand j'étais élève ici, la cantine était au sous-sol et nous jouions dans la cour. Aujourd'hui, je suis professeure dans cette école.\nQual é a profissão dela hoje?",
+          "reference": "Professora",
+          "accepted": [
+            "Professora"
+          ],
+          "options": [
+            "Cozinheira",
+            "Professora",
+            "Diretora",
+            "Aluna"
+          ],
+          "correctIndex": 1,
+          "explanation": "Aujourd'hui, je suis professeure = hoje sou professora; o presente marca o agora. Retomada: imparfait para hábitos e descrições do passado (j'étais, nous jouions) e presente para a situação atual.",
+          "context": "Carta de uma ex-aluna à escola",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u02:20",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Carta de uma ex-aluna à escola. Ouça. O que havia antes na rua?",
+          "reference": "Avant, il y avait un cinéma dans ma rue.",
+          "accepted": [
+            "Um cinema."
+          ],
+          "options": [
+            "Um cinema.",
+            "Uma estação.",
+            "Um mercado.",
+            "Uma escola."
+          ],
+          "correctIndex": 0,
+          "speakText": "Avant, il y avait un cinéma dans ma rue.",
+          "explanation": "Il y avait un cinéma = havia um cinema. Retomada: imparfait para hábitos e descrições do passado (j'étais, nous jouions) e presente para a situação atual.",
+          "context": "Carta de uma ex-aluna à escola",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u02:21",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: jouer · jouerons · jouons · jouions\nQuand nous étions petits, nous ____ dans la cour.",
+          "reference": "Quand nous étions petits, nous jouions dans la cour.",
+          "accepted": [
+            "jouions"
+          ],
+          "explanation": "Hábito na infância: imparfait com nous, jouions. Retomada: imparfait para hábitos e descrições do passado (j'étais, nous jouions) e presente para a situação atual.",
+          "context": "Carta de uma ex-aluna à escola",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u02:22",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nQuand j'étais élève ici, la cantine était au sous-sol et nous jouions dans la cour. Aujourd'hui, je suis professeure dans cette école.\nOnde ficava o refeitório? Copie em francês.",
+          "reference": "au sous-sol",
+          "accepted": [
+            "au sous-sol"
+          ],
+          "explanation": "La cantine était au sous-sol = o refeitório ficava no subsolo. Retomada: imparfait para hábitos e descrições do passado (j'étais, nous jouions) e presente para a situação atual.",
+          "context": "Carta de uma ex-aluna à escola",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u02:23",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nAvant, j'étais élève ; aujourd'hui, je suis professeure.",
+          "reference": "Avant, j'étais élève ; aujourd'hui, je suis professeure.",
+          "accepted": [
+            "Avant, j'étais élève ; aujourd'hui, je suis professeure.",
+            "Avant, j'étais élève; aujourd'hui, je suis professeure.",
+            "Avant j'étais élève; aujourd'hui je suis professeure."
+          ],
+          "speakText": "Avant, j'étais élève ; aujourd'hui, je suis professeure.",
+          "explanation": "Imparfait (j'étais) para antes e presente (je suis) para hoje. Retomada: imparfait para hábitos e descrições do passado (j'étais, nous jouions) e presente para a situação atual.",
+          "context": "Carta de uma ex-aluna à escola",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u02:24",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Antes e agora",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

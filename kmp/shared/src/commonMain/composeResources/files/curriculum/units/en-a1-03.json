@@ -1,0 +1,946 @@
+{
+  "id": "en-a1-03",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A1",
+  "title": "Localizar pessoas e objetos",
+  "objective": "Reconhecer objetos e informar onde estão em lugares familiares.",
+  "description": "Reconhecer objetos e informar onde estão em lugares familiares.\nOn indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Information exchange'; páginas impressas 78–79; descritor-alvo: faixa A1; primeiro descritor do bloco A1; associação editorial: Reconhecer objetos e informar onde estão em lugares familiares."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: PREPOSITIONS; VERBS / There is/are. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Escolha casa, sala de aula ou café. Informe em inglês onde estão três objetos, usando in, on ou next to.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "My bag is on the chair. The book is in my bag. My phone is next to the book.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "en-US"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a1-03:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Localizar pessoas e objetos",
+        "summary": "Reconhecer objetos e informar onde estão em lugares familiares.",
+        "notes": [
+          "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-03:en-a1-03:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-03:en-a1-03:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+            "examples": [
+              [
+                "Your keys are on the table.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'printer' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nThe ____ is next to the door.",
+              "options": [
+                "printer",
+                "keys",
+                "dictionary",
+                "ticket"
+              ],
+              "answer": "printer",
+              "feedback": "The printer is next to the door.\nOn indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0301949d1e35272c4b0e7ab35d712dec4873f08779485598fa3d48e5a93b9107"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está sobre a mesa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nYour keys are on the table.\nO que está sobre a mesa?",
+          "reference": "keys",
+          "accepted": [
+            "keys"
+          ],
+          "options": [
+            "keys",
+            "pencils",
+            "two recent requests",
+            "park"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-03:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está na bolsa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. O que está na bolsa?",
+          "reference": "There is a dictionary in my bag.",
+          "speakText": "There is a dictionary in my bag.",
+          "accepted": [
+            "dictionary"
+          ],
+          "options": [
+            "keys",
+            "dictionary",
+            "printer",
+            "ticket"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-03:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Complete a lacuna com a expressão 'printer' do banco. Observe como ela funciona na frase. Banco: keys · dictionary · printer · ticket · bicycle\nThe ____ is next to the door.",
+          "reference": "The printer is next to the door.",
+          "accepted": [
+            "printer"
+          ],
+          "id": "course:en-a1-03:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está no bolso? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nMy ticket is in my pocket.\nO que está no bolso?",
+          "reference": "ticket",
+          "accepted": [
+            "ticket"
+          ],
+          "id": "course:en-a1-03:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Repita a frase em inglês.\nYour keys are on the table.",
+          "reference": "Your keys are on the table.",
+          "speakText": "Your keys are on the table.",
+          "accepted": [
+            "Your keys are on the table."
+          ],
+          "id": "course:en-a1-03:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-03:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Localizar pessoas e objetos",
+        "summary": "Reconhecer objetos e informar onde estão em lugares familiares.",
+        "notes": [
+          "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-03:en-a1-03:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-03:en-a1-03:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+            "examples": [
+              [
+                "There is a dictionary in my bag.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'ticket' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nMy ____ is in my pocket.",
+              "options": [
+                "ticket",
+                "keys",
+                "dictionary",
+                "printer"
+              ],
+              "answer": "ticket",
+              "feedback": "My ticket is in my pocket.\nOn indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4cb5fab7942a677364e51309f496b51c81ff7ec91a95637c8420b6a4fcf60cda"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está na bolsa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThere is a dictionary in my bag.\nO que está na bolsa?",
+          "reference": "dictionary",
+          "accepted": [
+            "dictionary"
+          ],
+          "options": [
+            "dictionary",
+            "keys",
+            "printer",
+            "ticket"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-03:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está ao lado da porta? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. O que está ao lado da porta?",
+          "reference": "The printer is next to the door.",
+          "speakText": "The printer is next to the door.",
+          "accepted": [
+            "printer"
+          ],
+          "options": [
+            "examine available volunteers",
+            "ticket",
+            "printer",
+            "dictionary"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-03:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Complete a lacuna com a expressão 'ticket' do banco. Observe como ela funciona na frase. Banco: keys · dictionary · printer · ticket · bicycle\nMy ____ is in my pocket.",
+          "reference": "My ticket is in my pocket.",
+          "accepted": [
+            "ticket"
+          ],
+          "id": "course:en-a1-03:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está sobre a mesa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nYour keys are on the table.\nO que está sobre a mesa?",
+          "reference": "keys",
+          "accepted": [
+            "keys"
+          ],
+          "id": "course:en-a1-03:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Repita a frase em inglês.\nThere is a dictionary in my bag.",
+          "reference": "There is a dictionary in my bag.",
+          "speakText": "There is a dictionary in my bag.",
+          "accepted": [
+            "There is a dictionary in my bag."
+          ],
+          "id": "course:en-a1-03:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-03:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Localizar pessoas e objetos",
+        "summary": "Reconhecer objetos e informar onde estão em lugares familiares.",
+        "notes": [
+          "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-03:en-a1-03:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-03:en-a1-03:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+            "examples": [
+              [
+                "The printer is next to the door.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'keys' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nYour ____ are on the table.",
+              "options": [
+                "keys",
+                "dictionary",
+                "printer",
+                "ticket"
+              ],
+              "answer": "keys",
+              "feedback": "Your keys are on the table.\nOn indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "71fc9fc0737420e19e3e9208541a5d6a92b2de6a30b916ed827768da87dad777"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está ao lado da porta? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe printer is next to the door.\nO que está ao lado da porta?",
+          "reference": "printer",
+          "accepted": [
+            "printer"
+          ],
+          "options": [
+            "printer",
+            "examine available volunteers",
+            "ticket",
+            "dictionary"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-03:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está no bolso? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. O que está no bolso?",
+          "reference": "My ticket is in my pocket.",
+          "speakText": "My ticket is in my pocket.",
+          "accepted": [
+            "ticket"
+          ],
+          "options": [
+            "ticket",
+            "dictionary",
+            "printer",
+            "keys"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-03:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Complete a lacuna com a expressão 'keys' do banco. Observe como ela funciona na frase. Banco: keys · dictionary · printer · ticket · bicycle\nYour ____ are on the table.",
+          "reference": "Your keys are on the table.",
+          "accepted": [
+            "keys"
+          ],
+          "id": "course:en-a1-03:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está na bolsa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThere is a dictionary in my bag.\nO que está na bolsa?",
+          "reference": "dictionary",
+          "accepted": [
+            "dictionary"
+          ],
+          "id": "course:en-a1-03:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Repita a frase em inglês.\nThe printer is next to the door.",
+          "reference": "The printer is next to the door.",
+          "speakText": "The printer is next to the door.",
+          "accepted": [
+            "The printer is next to the door."
+          ],
+          "id": "course:en-a1-03:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-03:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Localizar pessoas e objetos",
+        "summary": "Reconhecer objetos e informar onde estão em lugares familiares.",
+        "notes": [
+          "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-03:en-a1-03:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-03:en-a1-03:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+            "examples": [
+              [
+                "My ticket is in my pocket.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'dictionary' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nThere is a ____ in my bag.",
+              "options": [
+                "dictionary",
+                "keys",
+                "printer",
+                "ticket"
+              ],
+              "answer": "dictionary",
+              "feedback": "There is a dictionary in my bag.\nOn indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e2a2c64f49b28834e75039ca610ac8bfc52874145302dcd6f214aa9108ba5eb3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está no bolso? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nMy ticket is in my pocket.\nO que está no bolso?",
+          "reference": "ticket",
+          "accepted": [
+            "ticket"
+          ],
+          "options": [
+            "ticket",
+            "dictionary",
+            "printer",
+            "keys"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-03:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está sobre a mesa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. O que está sobre a mesa?",
+          "reference": "Your keys are on the table.",
+          "speakText": "Your keys are on the table.",
+          "accepted": [
+            "keys"
+          ],
+          "options": [
+            "pencils",
+            "two recent requests",
+            "keys",
+            "park"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-03:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Complete a lacuna com a expressão 'dictionary' do banco. Observe como ela funciona na frase. Banco: keys · dictionary · printer · ticket · bicycle\nThere is a ____ in my bag.",
+          "reference": "There is a dictionary in my bag.",
+          "accepted": [
+            "dictionary"
+          ],
+          "id": "course:en-a1-03:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está ao lado da porta? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe printer is next to the door.\nO que está ao lado da porta?",
+          "reference": "printer",
+          "accepted": [
+            "printer"
+          ],
+          "id": "course:en-a1-03:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Repita a frase em inglês.\nMy ticket is in my pocket.",
+          "reference": "My ticket is in my pocket.",
+          "speakText": "My ticket is in my pocket.",
+          "accepted": [
+            "My ticket is in my pocket."
+          ],
+          "id": "course:en-a1-03:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-03:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A1:en-a1-03:en-a1-03:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "e6db1e3e0d62c5806df1155a9c83f47d555a256e4401d020b55049d22a432f60"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está fora do café? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nA bicycle is outside the café.\nO que está fora do café?",
+          "reference": "bicycle",
+          "accepted": [
+            "bicycle"
+          ],
+          "options": [
+            "the photograph",
+            "friendlier",
+            "bicycle",
+            "printer"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-03:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está fora do café? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. O que está fora do café?",
+          "reference": "A bicycle is outside the café.",
+          "speakText": "A bicycle is outside the café.",
+          "accepted": [
+            "bicycle"
+          ],
+          "options": [
+            "bicycle",
+            "the photograph",
+            "friendlier",
+            "printer"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-03:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Complete a lacuna com a expressão 'bicycle' do banco. Observe como ela funciona na frase. Banco: keys · dictionary · printer · ticket · bicycle\nA ____ is outside the café.",
+          "reference": "A bicycle is outside the café.",
+          "accepted": [
+            "bicycle"
+          ],
+          "id": "course:en-a1-03:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "O que está fora do café? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nA bicycle is outside the café.\nO que está fora do café?",
+          "reference": "bicycle",
+          "accepted": [
+            "bicycle"
+          ],
+          "id": "course:en-a1-03:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.\nObjetivo: Reconhecer objetos e informar onde estão em lugares familiares.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. On indica superfície; in indica interior; next to indica proximidade. There is apresenta um objeto. Identifique o objeto antes de localizar.",
+          "prompt": "Repita a frase em inglês.\nA bicycle is outside the café.",
+          "reference": "A bicycle is outside the café.",
+          "speakText": "A bicycle is outside the café.",
+          "accepted": [
+            "A bicycle is outside the café."
+          ],
+          "id": "course:en-a1-03:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Localizar pessoas e objetos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

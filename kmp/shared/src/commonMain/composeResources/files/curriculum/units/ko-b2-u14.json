@@ -1,0 +1,1077 @@
+{
+  "id": "ko-b2-u14",
+  "courseId": "korean-cefr-1",
+  "version": "korean-cefr-1:v1:bd4dd567e00dd126",
+  "language": "ko",
+  "level": "B2",
+  "title": "Sintetizar fontes sem apagar divergências",
+  "objective": "Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.",
+  "description": "Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.\nEm síntese, -에 따르면 atribui um dado, -에서는 aponta uma fonte ou perspectiva que pode diferir da anterior. 공통으로 marca o ponto convergente, ao passo que -는 데에는 의견이 갈렸다 localiza a divergência. -을 종합하면 combina fontes. Diga de quem é a avaliação e o que cada registro consegue observar.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao TOPIK.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ko-a1-b2-2026-11-19",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 19/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o TOPIK.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 19/11/2026.",
+      "version": "acclivitas-ko-a1-b2-2026-11-19"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ko-b2-u14:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Sintetizar fontes sem apagar divergências",
+        "summary": "Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.",
+        "notes": [
+          "A síntese preserva o conjunto temporal de cada fonte. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ko:B2:ko-b2-u14:ko-b2-u14:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A síntese preserva o conjunto temporal de cada fonte. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença.",
+            "examples": [
+              [
+                "두 자료가 다루는 시간이 서로 다릅니다.",
+                "Resumo preliminar sobre uma fonte de água pública"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Resumo preliminar sobre uma fonte de água pública\n이용자 메모____ 따르면 저녁마다 줄이 생겼다.",
+              "options": [
+                "에",
+                "로",
+                "과",
+                "도"
+              ],
+              "answer": "에",
+              "feedback": "이용자 메모에 따르면 저녁마다 줄이 생겼다.\n메모에 따르면 atribui a informação à anotação de quem usou o local. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "A síntese preserva o conjunto temporal de cada fonte. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença.",
+            "examples": [
+              [
+                "두 자료가 다루는 시간이 서로 다릅니다.",
+                "Resumo preliminar sobre uma fonte de água pública"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "836320b3d95d9144d8149feaebe3865f9830e2af3d9f62c6fd76736de60c7226"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u14-l1-01",
+          "kind": "CHOICE",
+          "context": "Resumo preliminar sobre uma fonte de água pública",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n이용자 메모에 따르면 물을 받으려면 저녁마다 기다려야 했다. 그러나 관리 기록에서는 오후에 두 차례만 줄이 확인되었다. 기록을 작성한 직원은 여섯 시에 퇴근했고 메모를 쓴 사람은 방문할 때마다 저녁 일곱 시에 왔다. 두 자료가 다루는 시간대가 달라서 두 기록이 반드시 모순되는 것은 아니다.\nPor que os registros não se refutam diretamente?",
+          "reference": "O funcionário e o público registraram períodos diferentes",
+          "accepted": [
+            "O funcionário e o público registraram períodos diferentes"
+          ],
+          "options": [
+            "O funcionário confirmou a fila às sete todas as noites",
+            "O funcionário e o público registraram períodos diferentes",
+            "Os dois documentos foram escritos pelo mesmo grupo",
+            "O comentário do público não se refere à água"
+          ],
+          "correctIndex": 1,
+          "explanation": "O primeiro registro cobre o trabalho antes das seis, enquanto a visita ocorreu às sete. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l1-02",
+          "kind": "LISTEN",
+          "context": "Resumo preliminar sobre uma fonte de água pública",
+          "locale": "ko-KR",
+          "prompt": "Situação: Resumo preliminar sobre uma fonte de água pública. Ouça. Qual período falta no registro da manutenção?",
+          "reference": "직원이 퇴근한 뒤의 상황은 관리 기록에 없습니다.",
+          "speakText": "직원이 퇴근한 뒤의 상황은 관리 기록에 없습니다.",
+          "accepted": [
+            "O posterior à saída do funcionário"
+          ],
+          "options": [
+            "O anterior ao início do expediente",
+            "O horário de almoço",
+            "O dia da instalação",
+            "O posterior à saída do funcionário"
+          ],
+          "correctIndex": 3,
+          "explanation": "퇴근한 뒤의 상황 indica o período após sair do trabalho. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l1-03",
+          "kind": "GAP",
+          "context": "Resumo preliminar sobre uma fonte de água pública",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 에 · 로 · 과 · 도\n이용자 메모____ 따르면 저녁마다 줄이 생겼다.",
+          "reference": "이용자 메모에 따르면 저녁마다 줄이 생겼다.",
+          "accepted": [
+            "에"
+          ],
+          "explanation": "메모에 따르면 atribui a informação à anotação de quem usou o local. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença.",
+          "helpPt": "Introduza a fonte da observação antes de 따르면.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l1-04",
+          "kind": "TEXT",
+          "context": "Resumo preliminar sobre uma fonte de água pública",
+          "locale": "ko-KR",
+          "prompt": "Copie o horário em que chegou quem escreveu a nota.\n이용자 메모에 따르면 물을 받으려면 저녁마다 기다려야 했다. 그러나 관리 기록에서는 오후에 두 차례만 줄이 확인되었다. 기록을 작성한 직원은 여섯 시에 퇴근했고 메모를 쓴 사람은 방문할 때마다 저녁 일곱 시에 왔다. 두 자료가 다루는 시간대가 달라서 두 기록이 반드시 모순되는 것은 아니다.\nExtraia de 저녁 até 시에.",
+          "reference": "저녁 일곱 시에",
+          "accepted": [
+            "저녁 일곱 시에"
+          ],
+          "explanation": "O horário permite entender por que o relato não está no registro anterior. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l1-05",
+          "kind": "SPEAK",
+          "context": "Resumo preliminar sobre uma fonte de água pública",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n두 자료가 다루는 시간이 서로 다릅니다.",
+          "reference": "두 자료가 다루는 시간이 서로 다릅니다.",
+          "speakText": "두 자료가 다루는 시간이 서로 다릅니다.",
+          "accepted": [
+            "두 자료가 다루는 시간이 서로 다릅니다."
+          ],
+          "explanation": "A síntese preserva o conjunto temporal de cada fonte. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ko-b2-u14:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Sintetizar fontes sem apagar divergências",
+        "summary": "Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.",
+        "notes": [
+          "A frase mantém em separado o consenso e a divergência. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ko:B2:ko-b2-u14:ko-b2-u14:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A frase mantém em separado o consenso e a divergência. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas.",
+            "examples": [
+              [
+                "문제에는 동의했지만 첫 조치에는 의견이 갈렸습니다.",
+                "Quadro de respostas da manutenção e dos usuários"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Quadro de respostas da manutenção e dos usuários\n해결책을 고르는 데에는 의견이 ____. Complete a expressão que indica que as opiniões se dividiram.",
+              "options": [
+                "갈렸다",
+                "묶였다",
+                "닳았다",
+                "접혔다"
+              ],
+              "answer": "갈렸다",
+              "feedback": "해결책을 고르는 데에는 의견이 갈렸다. Complete a expressão que indica que as opiniões se dividiram.\n의견이 갈렸다 indica que as partes preferem soluções diferentes. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "A frase mantém em separado o consenso e a divergência. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas.",
+            "examples": [
+              [
+                "문제에는 동의했지만 첫 조치에는 의견이 갈렸습니다.",
+                "Quadro de respostas da manutenção e dos usuários"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b3d2340925d6f174aea971fb4aa8cfb23201af206b59d6fbac98194edaa1c414"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u14-l2-01",
+          "kind": "CHOICE",
+          "context": "Quadro de respostas da manutenção e dos usuários",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n이용자와 관리팀은 물을 받는 데 시간이 오래 걸린다는 점을 공통으로 지적했다. 해결책을 고르는 데에는 의견이 갈렸다. 이용자는 수도꼭지를 더 달자고 했고 관리팀은 먼저 수압을 확인하자고 했다. 두 쪽 모두 문제를 인정했지만 어떤 조치를 먼저 할지는 합의하지 않았다.\nEm que os dois grupos concordam?",
+          "reference": "Em que demora encher o recipiente",
+          "accepted": [
+            "Em que demora encher o recipiente"
+          ],
+          "options": [
+            "Em verificar primeiro a pressão",
+            "Em que demora encher o recipiente",
+            "Em instalar outra torneira primeiro",
+            "Em aumentar o horário da manutenção"
+          ],
+          "correctIndex": 1,
+          "explanation": "O acordo diz respeito à demora, e cada grupo propõe um primeiro passo diferente. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l2-02",
+          "kind": "LISTEN",
+          "context": "Quadro de respostas da manutenção e dos usuários",
+          "locale": "ko-KR",
+          "prompt": "Situação: Quadro de respostas da manutenção e dos usuários. Ouça. O que a manutenção propôs fazer primeiro?",
+          "reference": "관리팀은 수도꼭지를 늘리기 전에 수압부터 확인하자고 했습니다.",
+          "speakText": "관리팀은 수도꼭지를 늘리기 전에 수압부터 확인하자고 했습니다.",
+          "accepted": [
+            "Conferir a pressão da água"
+          ],
+          "options": [
+            "Conferir a pressão da água",
+            "Reduzir o uso noturno",
+            "Substituir as anotações por fotos",
+            "Adicionar outra torneira"
+          ],
+          "correctIndex": 0,
+          "explanation": "수압부터 identifica a prioridade inicial da equipe. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l2-03",
+          "kind": "GAP",
+          "context": "Quadro de respostas da manutenção e dos usuários",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 갈렸다 · 묶였다 · 닳았다 · 접혔다\n해결책을 고르는 데에는 의견이 ____. Complete a expressão que indica que as opiniões se dividiram.",
+          "reference": "해결책을 고르는 데에는 의견이 갈렸다. Complete a expressão que indica que as opiniões se dividiram.",
+          "accepted": [
+            "갈렸다"
+          ],
+          "explanation": "의견이 갈렸다 indica que as partes preferem soluções diferentes. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas.",
+          "helpPt": "Complete a expressão que descreve a divergência de opiniões.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l2-04",
+          "kind": "TEXT",
+          "context": "Quadro de respostas da manutenção e dos usuários",
+          "locale": "ko-KR",
+          "prompt": "Copie o ponto reconhecido em conjunto.\n이용자와 관리팀은 물을 받는 데 시간이 오래 걸린다는 점을 공통으로 지적했다. 해결책을 고르는 데에는 의견이 갈렸다. 이용자는 수도꼭지를 더 달자고 했고 관리팀은 먼저 수압을 확인하자고 했다. 두 쪽 모두 문제를 인정했지만 어떤 조치를 먼저 할지는 합의하지 않았다.\nExtraia de 물을 até 점을.",
+          "reference": "물을 받는 데 시간이 오래 걸린다는 점을",
+          "accepted": [
+            "물을 받는 데 시간이 오래 걸린다는 점을"
+          ],
+          "explanation": "Ambos os grupos apontaram a demora para obter água. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l2-05",
+          "kind": "SPEAK",
+          "context": "Quadro de respostas da manutenção e dos usuários",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n문제에는 동의했지만 첫 조치에는 의견이 갈렸습니다.",
+          "reference": "문제에는 동의했지만 첫 조치에는 의견이 갈렸습니다.",
+          "speakText": "문제에는 동의했지만 첫 조치에는 의견이 갈렸습니다.",
+          "accepted": [
+            "문제에는 동의했지만 첫 조치에는 의견이 갈렸습니다."
+          ],
+          "explanation": "A frase mantém em separado o consenso e a divergência. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ko-b2-u14:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Sintetizar fontes sem apagar divergências",
+        "summary": "Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.",
+        "notes": [
+          "O cruzamento orienta a próxima coleta sem confundir as duas fontes. -만 보면 mostra a limitação de cada fonte em isolamento. 종합하다 significa integrar informações de fontes distintas."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ko:B2:ko-b2-u14:ko-b2-u14:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O cruzamento orienta a próxima coleta sem confundir as duas fontes. -만 보면 mostra a limitação de cada fonte em isolamento. 종합하다 significa integrar informações de fontes distintas.",
+            "examples": [
+              [
+                "계수표와 설문을 함께 보면 다음 질문을 정할 수 있습니다.",
+                "Notas de uma reunião sobre a fila"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Notas de uma reunião sobre a fila\n두 자료를 ____ 조사 시간과 질문을 좁힐 수 있다. Use a forma que significa ao sintetizar as informações.",
+              "options": [
+                "종합하면",
+                "접으면",
+                "재우면",
+                "오르면"
+              ],
+              "answer": "종합하면",
+              "feedback": "두 자료를 종합하면 조사 시간과 질문을 좁힐 수 있다. Use a forma que significa ao sintetizar as informações.\n종합하면 introduz o que emerge ao integrar os registros. -만 보면 mostra a limitação de cada fonte em isolamento. 종합하다 significa integrar informações de fontes distintas."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O cruzamento orienta a próxima coleta sem confundir as duas fontes. -만 보면 mostra a limitação de cada fonte em isolamento. 종합하다 significa integrar informações de fontes distintas.",
+            "examples": [
+              [
+                "계수표와 설문을 함께 보면 다음 질문을 정할 수 있습니다.",
+                "Notas de uma reunião sobre a fila"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d0a0a2093f23b1f354b15bf9cea08409145a04eb7151999599ea628aadfb13e4"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u14-l3-01",
+          "kind": "CHOICE",
+          "context": "Notas de uma reunião sobre a fila",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n설문에는 물을 받으러 오는 이유가 적혀 있고 계수표에는 기다린 사람 수만 남아 있다. 설문만 보면 얼마나 자주 줄이 생기는지 알 수 없고 계수표만 보면 왜 그 시간에 오는지 알 수 없다. 두 자료를 종합하면 조사해야 할 시간과 질문을 좁힐 수 있다.\nQual informação é registrada apenas na enquete?",
+          "reference": "O motivo de ir buscar água",
+          "accepted": [
+            "O motivo de ir buscar água"
+          ],
+          "options": [
+            "A quantidade de máquinas",
+            "O motivo de ir buscar água",
+            "O número de pessoas em espera",
+            "A frequência das filas"
+          ],
+          "correctIndex": 1,
+          "explanation": "A enquete registra razões, enquanto a planilha conta pessoas. -만 보면 mostra a limitação de cada fonte em isolamento. 종합하다 significa integrar informações de fontes distintas.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l3-02",
+          "kind": "LISTEN",
+          "context": "Notas de uma reunião sobre a fila",
+          "locale": "ko-KR",
+          "prompt": "Situação: Notas de uma reunião sobre a fila. Ouça. O que a planilha conta?",
+          "reference": "계수표는 방문 이유를 묻지 않고 인원만 셉니다.",
+          "speakText": "계수표는 방문 이유를 묻지 않고 인원만 셉니다.",
+          "accepted": [
+            "Somente a quantidade de pessoas"
+          ],
+          "options": [
+            "Somente a quantidade de pessoas",
+            "As datas de troca do equipamento",
+            "As razões de cada visita",
+            "O tamanho dos recipientes"
+          ],
+          "correctIndex": 0,
+          "explanation": "인원만 셉니다 delimita a medida. -만 보면 mostra a limitação de cada fonte em isolamento. 종합하다 significa integrar informações de fontes distintas.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l3-03",
+          "kind": "GAP",
+          "context": "Notas de uma reunião sobre a fila",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 접으면 · 재우면 · 오르면 · 종합하면\n두 자료를 ____ 조사 시간과 질문을 좁힐 수 있다. Use a forma que significa ao sintetizar as informações.",
+          "reference": "두 자료를 종합하면 조사 시간과 질문을 좁힐 수 있다. Use a forma que significa ao sintetizar as informações.",
+          "accepted": [
+            "종합하면"
+          ],
+          "explanation": "종합하면 introduz o que emerge ao integrar os registros. -만 보면 mostra a limitação de cada fonte em isolamento. 종합하다 significa integrar informações de fontes distintas.",
+          "helpPt": "Escolha o verbo que reúne informações de fontes diferentes.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l3-04",
+          "kind": "TEXT",
+          "context": "Notas de uma reunião sobre a fila",
+          "locale": "ko-KR",
+          "prompt": "Copie o que consta na enquete, sem a partícula 가.\n설문에는 물을 받으러 오는 이유가 적혀 있고 계수표에는 기다린 사람 수만 남아 있다. 설문만 보면 얼마나 자주 줄이 생기는지 알 수 없고 계수표만 보면 왜 그 시간에 오는지 알 수 없다. 두 자료를 종합하면 조사해야 할 시간과 질문을 좁힐 수 있다.\nExtraia de 물을 até 이유.",
+          "reference": "물을 받으러 오는 이유",
+          "accepted": [
+            "물을 받으러 오는 이유"
+          ],
+          "explanation": "A enquete registra por que as pessoas vão buscar água. -만 보면 mostra a limitação de cada fonte em isolamento. 종합하다 significa integrar informações de fontes distintas.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l3-05",
+          "kind": "SPEAK",
+          "context": "Notas de uma reunião sobre a fila",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n계수표와 설문을 함께 보면 다음 질문을 정할 수 있습니다.",
+          "reference": "계수표와 설문을 함께 보면 다음 질문을 정할 수 있습니다.",
+          "speakText": "계수표와 설문을 함께 보면 다음 질문을 정할 수 있습니다.",
+          "accepted": [
+            "계수표와 설문을 함께 보면 다음 질문을 정할 수 있습니다."
+          ],
+          "explanation": "O cruzamento orienta a próxima coleta sem confundir as duas fontes. -만 보면 mostra a limitação de cada fonte em isolamento. 종합하다 significa integrar informações de fontes distintas.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ko-b2-u14:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Sintetizar fontes sem apagar divergências",
+        "summary": "Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.",
+        "notes": [
+          "A previsão mostra que a recomendação muda conforme a causa. -는 것이라면 explicita a hipótese que muda a escolha. 동시에 permite testar se o problema se mantém sob uso paralelo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ko:B2:ko-b2-u14:ko-b2-u14:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A previsão mostra que a recomendação muda conforme a causa. -는 것이라면 explicita a hipótese que muda a escolha. 동시에 permite testar se o problema se mantém sob uso paralelo.",
+            "examples": [
+              [
+                "수압이 원인이라면 수도꼭지를 늘려도 효과가 없을 수 있다.",
+                "Proposta após leitura das fontes sobre abastecimento"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Proposta após leitura das fontes sobre abastecimento\n한 곳과 두 곳을 쓸 때 걸리는 시간을 ____. Complete com o verbo que significa comparar.",
+              "options": [
+                "비교한다",
+                "닫는다",
+                "버린다",
+                "접는다"
+              ],
+              "answer": "비교한다",
+              "feedback": "한 곳과 두 곳을 쓸 때 걸리는 시간을 비교한다. Complete com o verbo que significa comparar.\n비교하다 indica confrontar as duas medidas para avaliar a hipótese. -는 것이라면 explicita a hipótese que muda a escolha. 동시에 permite testar se o problema se mantém sob uso paralelo."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "A previsão mostra que a recomendação muda conforme a causa. -는 것이라면 explicita a hipótese que muda a escolha. 동시에 permite testar se o problema se mantém sob uso paralelo.",
+            "examples": [
+              [
+                "수압이 원인이라면 수도꼭지를 늘려도 효과가 없을 수 있다.",
+                "Proposta após leitura das fontes sobre abastecimento"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Combinar notas de usuários, registros de atendimento e testemunhos da manutenção, atribuindo afirmações e preservando diferenças.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1fb3fc0e1bd95016b47274729c6268e3098ed30d90d11b88f7ce5c7a5d8b413f"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u14-l4-01",
+          "kind": "CHOICE",
+          "context": "Proposta após leitura das fontes sobre abastecimento",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n수도꼭지를 하나 더 달면 대기 줄이 두 곳으로 나뉠 수 있다. 하지만 수압이 낮아서 한 병을 채우는 데 오래 걸리는 것이라면 동시에 두 곳을 써도 해결되지 않을 수 있다. 같은 시간대에 한 곳만 쓰는 경우와 두 곳을 동시에 쓰는 경우를 나누어 병을 채우는 시간부터 비교하기로 했다.\nQue comparação é proposta?",
+          "reference": "A duração para encher uma garrafa com uma torneira ativa e com duas ativas na mesma faixa de horário",
+          "accepted": [
+            "A duração para encher uma garrafa com uma torneira ativa e com duas ativas na mesma faixa de horário"
+          ],
+          "options": [
+            "A cor de duas torneiras em ruas diferentes",
+            "A duração para encher uma garrafa com uma torneira ativa e com duas ativas na mesma faixa de horário",
+            "A opinião da manutenção antes e depois de ler o formulário",
+            "O número de pessoas à noite e o preço da água de manhã"
+          ],
+          "correctIndex": 1,
+          "explanation": "A comparação verifica se duas saídas em uso simultâneo alteram o tempo por garrafa. -는 것이라면 explicita a hipótese que muda a escolha. 동시에 permite testar se o problema se mantém sob uso paralelo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l4-02",
+          "kind": "LISTEN",
+          "context": "Proposta após leitura das fontes sobre abastecimento",
+          "locale": "ko-KR",
+          "prompt": "Situação: Proposta após leitura das fontes sobre abastecimento. Ouça. Qual medida será coletada nos dois casos?",
+          "reference": "한 병을 채우는 데 걸리는 시간을 두 경우 모두 재겠습니다.",
+          "speakText": "한 병을 채우는 데 걸리는 시간을 두 경우 모두 재겠습니다.",
+          "accepted": [
+            "O tempo para encher uma garrafa"
+          ],
+          "options": [
+            "A pressão anunciada na embalagem",
+            "O tempo para encher uma garrafa",
+            "A quantidade de pessoas na rua",
+            "A duração da instalação"
+          ],
+          "correctIndex": 1,
+          "explanation": "한 병을 채우는 데 걸리는 시간 é a medida a cronometrar. -는 것이라면 explicita a hipótese que muda a escolha. 동시에 permite testar se o problema se mantém sob uso paralelo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l4-03",
+          "kind": "GAP",
+          "context": "Proposta após leitura das fontes sobre abastecimento",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 닫는다 · 버린다 · 접는다 · 비교한다\n한 곳과 두 곳을 쓸 때 걸리는 시간을 ____. Complete com o verbo que significa comparar.",
+          "reference": "한 곳과 두 곳을 쓸 때 걸리는 시간을 비교한다. Complete com o verbo que significa comparar.",
+          "accepted": [
+            "비교한다"
+          ],
+          "explanation": "비교하다 indica confrontar as duas medidas para avaliar a hipótese. -는 것이라면 explicita a hipótese que muda a escolha. 동시에 permite testar se o problema se mantém sob uso paralelo.",
+          "helpPt": "Escolha o verbo que põe os resultados das duas condições em relação.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l4-04",
+          "kind": "TEXT",
+          "context": "Proposta após leitura das fontes sobre abastecimento",
+          "locale": "ko-KR",
+          "prompt": "Copie a hipótese sobre o motivo da demora.\n수도꼭지를 하나 더 달면 대기 줄이 두 곳으로 나뉠 수 있다. 하지만 수압이 낮아서 한 병을 채우는 데 오래 걸리는 것이라면 동시에 두 곳을 써도 해결되지 않을 수 있다. 같은 시간대에 한 곳만 쓰는 경우와 두 곳을 동시에 쓰는 경우를 나누어 병을 채우는 시간부터 비교하기로 했다.\nExtraia de 수압이 até 것이라면.",
+          "reference": "수압이 낮아서 한 병을 채우는 데 오래 걸리는 것이라면",
+          "accepted": [
+            "수압이 낮아서 한 병을 채우는 데 오래 걸리는 것이라면"
+          ],
+          "explanation": "A condição imagina pressão baixa como causa do tempo de enchimento. -는 것이라면 explicita a hipótese que muda a escolha. 동시에 permite testar se o problema se mantém sob uso paralelo.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-l4-05",
+          "kind": "SPEAK",
+          "context": "Proposta após leitura das fontes sobre abastecimento",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n수압이 원인이라면 수도꼭지를 늘려도 효과가 없을 수 있다.",
+          "reference": "수압이 원인이라면 수도꼭지를 늘려도 효과가 없을 수 있다.",
+          "speakText": "수압이 원인이라면 수도꼭지를 늘려도 효과가 없을 수 있다.",
+          "accepted": [
+            "수압이 원인이라면 수도꼭지를 늘려도 효과가 없을 수 있다."
+          ],
+          "explanation": "A previsão mostra que a recomendação muda conforme a causa. -는 것이라면 explicita a hipótese que muda a escolha. 동시에 permite testar se o problema se mantém sob uso paralelo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ko-b2-u14:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ko:B2:ko-b2-u14:ko-b2-u14:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "A síntese preserva o conjunto temporal de cada fonte. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença.",
+            "examples": [
+              [
+                "두 자료가 다루는 시간이 서로 다릅니다.",
+                "Resumo preliminar sobre uma fonte de água pública"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Resumo preliminar sobre uma fonte de água pública\n이용자 메모____ 따르면 저녁마다 줄이 생겼다.",
+              "options": [
+                "에",
+                "로",
+                "과",
+                "도"
+              ],
+              "answer": "에",
+              "feedback": "이용자 메모에 따르면 저녁마다 줄이 생겼다.\n메모에 따르면 atribui a informação à anotação de quem usou o local. -에 따르면 e -에서는 mantêm explícita a origem das afirmações. O recorte temporal explica a diferença."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ko:B2:ko-b2-u14:ko-b2-u14:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "A frase mantém em separado o consenso e a divergência. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas.",
+            "examples": [
+              [
+                "문제에는 동의했지만 첫 조치에는 의견이 갈렸습니다.",
+                "Quadro de respostas da manutenção e dos usuários"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Quadro de respostas da manutenção e dos usuários\n해결책을 고르는 데에는 의견이 ____. Complete a expressão que indica que as opiniões se dividiram.",
+              "options": [
+                "갈렸다",
+                "묶였다",
+                "닳았다",
+                "접혔다"
+              ],
+              "answer": "갈렸다",
+              "feedback": "해결책을 고르는 데에는 의견이 갈렸다. Complete a expressão que indica que as opiniões se dividiram.\n의견이 갈렸다 indica que as partes preferem soluções diferentes. 공통으로 explicita convergência. 의견이 갈렸다 identifica o ponto de divergência entre propostas."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a19b175242ffc46d47bd659395ab30e9ea7b738e79b2676196a8aefbcce1111c"
+      },
+      "items": [
+        {
+          "id": "ko-b2-u14-cp-01",
+          "kind": "CHOICE",
+          "context": "Orientação para a versão final de uma ata",
+          "locale": "ko-KR",
+          "prompt": "Leia a situação e escolha a resposta.\n자료가 엇갈릴 때는 먼저 누가 언제 무엇을 보았는지 확인한다. 같은 문제가 드러나더라도 해결책까지 같다고 적어서는 안 된다. 관찰 대상이 다르면 비교할 수 있게 조건을 맞추고 어떤 조치가 효과적인지 판단하기 전에 가능한 원인을 각각 검토한다.\nDurante o dia, a equipe de uma sala de estudos registra pouco ruído. À noite, usuários relatam eco e sugerem trocar o piso. Como investigar se o piso contribui para o eco antes de recomendar a troca?",
+          "reference": "Registrar separadamente os dois períodos e testar à noite a reverberação com e sem uma cobertura provisória, mantendo semelhantes a fonte do som e a ocupação",
+          "accepted": [
+            "Registrar separadamente os dois períodos e testar à noite a reverberação com e sem uma cobertura provisória, mantendo semelhantes a fonte do som e a ocupação"
+          ],
+          "options": [
+            "Registrar separadamente os dois períodos e testar à noite a reverberação com e sem uma cobertura provisória, mantendo semelhantes a fonte do som e a ocupação",
+            "Organizar os relatos por turno, adotar a troca sugerida por quem usa à noite e contar as reclamações após a mudança",
+            "Reunir o registro diurno e as reclamações noturnas em um indicador diário e priorizar a troca se ele passar da meta",
+            "Repetir o registro à noite, comparar o volume ambiente com o do dia e atribuir o eco ao piso se a média subir"
+          ],
+          "correctIndex": 0,
+          "explanation": "Os relatos se referem a horários e medidas diferentes. Alterar apenas o revestimento provisório sob condições semelhantes ajuda a testar a hipótese específica sobre o piso. -더라도 preserva a distinção entre problema e solução. -게 marca a finalidade de alinhar os recortes para compará-los.",
+          "helpPt": "Compare o que cada fonte observou e pense em como testar o piso sem confundi-lo com a mudança de uso entre os turnos.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-cp-02",
+          "kind": "LISTEN",
+          "context": "Orientação para a versão final de uma ata",
+          "locale": "ko-KR",
+          "prompt": "Situação: Orientação para a versão final de uma ata. Ouça. Que julgamento a pessoa evita?",
+          "reference": "낮 기록만으로 저녁 이용자의 말을 판단하지 않겠습니다.",
+          "speakText": "낮 기록만으로 저녁 이용자의 말을 판단하지 않겠습니다.",
+          "accepted": [
+            "Usar só os dados diurnos para julgar o relato de quem usa à noite"
+          ],
+          "options": [
+            "Registrar as duas situações em horários diferentes",
+            "Usar só os dados diurnos para julgar o relato de quem usa à noite",
+            "Procurar causas após reunir os relatos",
+            "Comparar alterações em cada turno"
+          ],
+          "correctIndex": 1,
+          "explanation": "낮 기록만으로 limita a base que a pessoa considera inadequada. -더라도 preserva a distinção entre problema e solução. -게 marca a finalidade de alinhar os recortes para compará-los.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-cp-03",
+          "kind": "GAP",
+          "context": "Orientação para a versão final de uma ata",
+          "locale": "ko-KR",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 게 · 더니 · 느라 · 지만\n비교할 수 있____ 조건을 맞춘다. Use a terminação que indica o propósito de ajustar as condições.",
+          "reference": "비교할 수 있게 조건을 맞춘다. Use a terminação que indica o propósito de ajustar as condições.",
+          "accepted": [
+            "게"
+          ],
+          "explanation": "-게 vincula a adequação das condições à possibilidade de comparar. -더라도 preserva a distinção entre problema e solução. -게 marca a finalidade de alinhar os recortes para compará-los.",
+          "helpPt": "Marque o propósito de ajustar as condições.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-cp-04",
+          "kind": "TEXT",
+          "context": "Orientação para a versão final de uma ata",
+          "locale": "ko-KR",
+          "prompt": "Copie o que o texto manda verificar antes de escolher a intervenção.\n자료가 엇갈릴 때는 먼저 누가 언제 무엇을 보았는지 확인한다. 같은 문제가 드러나더라도 해결책까지 같다고 적어서는 안 된다. 관찰 대상이 다르면 비교할 수 있게 조건을 맞추고 어떤 조치가 효과적인지 판단하기 전에 가능한 원인을 각각 검토한다.\nExtraia de 가능한 até 검토한다.",
+          "reference": "가능한 원인을 각각 검토한다",
+          "accepted": [
+            "가능한 원인을 각각 검토한다"
+          ],
+          "explanation": "A ata preserva a análise de cada explicação plausível. -더라도 preserva a distinção entre problema e solução. -게 marca a finalidade de alinhar os recortes para compará-los.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ko-b2-u14-cp-05",
+          "kind": "SPEAK",
+          "context": "Orientação para a versão final de uma ata",
+          "locale": "ko-KR",
+          "prompt": "Repita a frase em Coreano. Confira a transcrição antes de confirmar.\n누가 언제 무엇을 보았는지 먼저 확인합니다.",
+          "reference": "누가 언제 무엇을 보았는지 먼저 확인합니다.",
+          "speakText": "누가 언제 무엇을 보았는지 먼저 확인합니다.",
+          "accepted": [
+            "누가 언제 무엇을 보았는지 먼저 확인합니다."
+          ],
+          "explanation": "A atribuição reúne observador, recorte temporal e conteúdo. -더라도 preserva a distinção entre problema e solução. -게 marca a finalidade de alinhar os recortes para compará-los.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ko-a1-b2-2026-11-19",
+          "language": "ko",
+          "courseId": "korean-cefr-1",
+          "curriculumVersion": "korean-cefr-1:v1:bd4dd567e00dd126",
+          "sourceRefs": [
+            "acclivitas-ko-a1-b2-2026-11-19"
+          ],
+          "topic": "Sintetizar fontes sem apagar divergências",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

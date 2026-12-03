@@ -1,0 +1,918 @@
+{
+  "id": "es-a1-12",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A1",
+  "title": "Repassar horário e local",
+  "objective": "Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+  "description": "Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.\nAo repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.4.1.1; Relaying specific information; pp. 93–95; faixa A1; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A1; 5. Funciones; 1. Dar y pedir información; transmitir dados previsíveis"
+    }
+  ],
+  "application": {
+    "prompt": "Leia um aviso curto e escreva para outra pessoa apenas o local e o horário necessários. Pode usar um encontro fictício.\nAviso fictício: «El encuentro es el viernes a las cinco, en la sala Azul».\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "El encuentro es el viernes a las cinco, en la sala Azul.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a1-12:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Repassar horário e local",
+        "summary": "Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-12:es-a1-12:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-12:es-a1-12:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "El mensaje dice: la comida es a las dos, en casa de Rosa.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Trabalho e colaboração”?",
+              "options": [
+                "La nota dice: la reunión es a las diez, con Paula.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "La nota dice: la reunión es a las diez, con Paula.",
+              "feedback": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8cd132093be896049aba8099a65d441d517573546bca0b1c3245ba4a9b4589ae"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEl mensaje dice: la comida es a las dos, en casa de Rosa.\nNa casa de quem será a comida?",
+          "reference": "Rosa",
+          "accepted": [
+            "Rosa"
+          ],
+          "options": [
+            "Rosa",
+            "B",
+            "Paula",
+            "cinco"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-12:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El aviso dice: la clase es a las nueve, en la sala B.",
+          "speakText": "El aviso dice: la clase es a las nueve, en la sala B.",
+          "accepted": [
+            "Transmitir uma informação prática a outra pessoa."
+          ],
+          "options": [
+            "Avaliar as vantagens de uma proposta.",
+            "Transmitir uma informação prática a outra pessoa.",
+            "Explicar uma relação de causa.",
+            "Recusar uma autorização."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-12:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: Paula. Banco: a\nLa nota dice: la reunión es ____ las diez, con Paula.",
+          "reference": "La nota dice: la reunión es a las diez, con Paula.",
+          "accepted": [
+            "a"
+          ],
+          "id": "course:es-a1-12:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl billete dice: salida a las seis, por la puerta cinco.\nQual é o número da porta de saída?",
+          "reference": "cinco",
+          "accepted": [
+            "cinco"
+          ],
+          "id": "course:es-a1-12:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEl mensaje dice: la comida es a las dos, en casa de Rosa.",
+          "reference": "El mensaje dice: la comida es a las dos, en casa de Rosa.",
+          "speakText": "El mensaje dice: la comida es a las dos, en casa de Rosa.",
+          "accepted": [
+            "El mensaje dice: la comida es a las dos, en casa de Rosa."
+          ],
+          "id": "course:es-a1-12:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-12:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Repassar horário e local",
+        "summary": "Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-12:es-a1-12:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-12:es-a1-12:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "El aviso dice: la clase es a las nueve, en la sala B.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Viagem e serviços”?",
+              "options": [
+                "El billete dice: salida a las seis, por la puerta cinco.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "El billete dice: salida a las seis, por la puerta cinco.",
+              "feedback": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "bc5e40b87272d0b31f80880aaa5adeb9e9d3f833b2ebc36a323f4dfe5695e361"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEl aviso dice: la clase es a las nueve, en la sala B.\nQual é a sala da aula?",
+          "reference": "B",
+          "accepted": [
+            "B"
+          ],
+          "options": [
+            "Rosa",
+            "B",
+            "Paula",
+            "cinco"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-12:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "La nota dice: la reunión es a las diez, con Paula.",
+          "speakText": "La nota dice: la reunión es a las diez, con Paula.",
+          "accepted": [
+            "Transmitir uma informação prática a outra pessoa."
+          ],
+          "options": [
+            "Avaliar as vantagens de uma proposta.",
+            "Explicar uma relação de causa.",
+            "Transmitir uma informação prática a outra pessoa.",
+            "Recusar uma autorização."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-12:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: cinco. Banco: a\nEl billete dice: salida ____ las seis, por la puerta cinco.",
+          "reference": "El billete dice: salida a las seis, por la puerta cinco.",
+          "accepted": [
+            "a"
+          ],
+          "id": "course:es-a1-12:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl mensaje dice: la comida es a las dos, en casa de Rosa.\nNa casa de quem será a comida?",
+          "reference": "Rosa",
+          "accepted": [
+            "Rosa"
+          ],
+          "id": "course:es-a1-12:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEl aviso dice: la clase es a las nueve, en la sala B.",
+          "reference": "El aviso dice: la clase es a las nueve, en la sala B.",
+          "speakText": "El aviso dice: la clase es a las nueve, en la sala B.",
+          "accepted": [
+            "El aviso dice: la clase es a las nueve, en la sala B."
+          ],
+          "id": "course:es-a1-12:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-12:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Repassar horário e local",
+        "summary": "Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-12:es-a1-12:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-12:es-a1-12:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "La nota dice: la reunión es a las diez, con Paula.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Conversa e convivência”?",
+              "options": [
+                "El mensaje dice: la comida es a las dos, en casa de Rosa.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "El mensaje dice: la comida es a las dos, en casa de Rosa.",
+              "feedback": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "aa3b1d167ad26f2a71680e52ea1f10d2e0722f65a433e3ade0e6d00a4926a8b0"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nLa nota dice: la reunión es a las diez, con Paula.\nCom quem será a reunião?",
+          "reference": "Paula",
+          "accepted": [
+            "Paula"
+          ],
+          "options": [
+            "Rosa",
+            "B",
+            "Paula",
+            "cinco"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-12:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El billete dice: salida a las seis, por la puerta cinco.",
+          "speakText": "El billete dice: salida a las seis, por la puerta cinco.",
+          "accepted": [
+            "Transmitir uma informação prática a outra pessoa."
+          ],
+          "options": [
+            "Avaliar as vantagens de uma proposta.",
+            "Explicar uma relação de causa.",
+            "Recusar uma autorização.",
+            "Transmitir uma informação prática a outra pessoa."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-12:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: Rosa. Banco: a\nEl mensaje dice: la comida es ____ las dos, en casa de Rosa.",
+          "reference": "El mensaje dice: la comida es a las dos, en casa de Rosa.",
+          "accepted": [
+            "a"
+          ],
+          "id": "course:es-a1-12:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl aviso dice: la clase es a las nueve, en la sala B.\nQual é a sala da aula?",
+          "reference": "B",
+          "accepted": [
+            "B"
+          ],
+          "id": "course:es-a1-12:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nLa nota dice: la reunión es a las diez, con Paula.",
+          "reference": "La nota dice: la reunión es a las diez, con Paula.",
+          "speakText": "La nota dice: la reunión es a las diez, con Paula.",
+          "accepted": [
+            "La nota dice: la reunión es a las diez, con Paula."
+          ],
+          "id": "course:es-a1-12:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-12:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Repassar horário e local",
+        "summary": "Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-12:es-a1-12:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-12:es-a1-12:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "El billete dice: salida a las seis, por la puerta cinco.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Estudo e cultura”?",
+              "options": [
+                "El aviso dice: la clase es a las nueve, en la sala B.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "El aviso dice: la clase es a las nueve, en la sala B.",
+              "feedback": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "132b12ebf90c4ec79239d5c3b18cdc4476f44b7e54f8d72a92adc9fe2427c903"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEl billete dice: salida a las seis, por la puerta cinco.\nQual é o número da porta de saída?",
+          "reference": "cinco",
+          "accepted": [
+            "cinco"
+          ],
+          "options": [
+            "Rosa",
+            "B",
+            "Paula",
+            "cinco"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-12:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El mensaje dice: la comida es a las dos, en casa de Rosa.",
+          "speakText": "El mensaje dice: la comida es a las dos, en casa de Rosa.",
+          "accepted": [
+            "Transmitir uma informação prática a outra pessoa."
+          ],
+          "options": [
+            "Transmitir uma informação prática a outra pessoa.",
+            "Avaliar as vantagens de uma proposta.",
+            "Explicar uma relação de causa.",
+            "Recusar uma autorização."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-12:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: B. Banco: a\nEl aviso dice: la clase es ____ las nueve, en la sala B.",
+          "reference": "El aviso dice: la clase es a las nueve, en la sala B.",
+          "accepted": [
+            "a"
+          ],
+          "id": "course:es-a1-12:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLa nota dice: la reunión es a las diez, con Paula.\nCom quem será a reunião?",
+          "reference": "Paula",
+          "accepted": [
+            "Paula"
+          ],
+          "id": "course:es-a1-12:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEl billete dice: salida a las seis, por la puerta cinco.",
+          "reference": "El billete dice: salida a las seis, por la puerta cinco.",
+          "speakText": "El billete dice: salida a las seis, por la puerta cinco.",
+          "accepted": [
+            "El billete dice: salida a las seis, por la puerta cinco."
+          ],
+          "id": "course:es-a1-12:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-12:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A1:es-a1-12:es-a1-12:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "b344388302819ac623ab5e7b7e324c69e2cfe39aa8e60cef07ee04d9990f2f88"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEl cartel dice: el taller es a las cuatro, en la sala C.\nQual é a sala do encontro?",
+          "reference": "C",
+          "accepted": [
+            "C"
+          ],
+          "options": [
+            "C",
+            "Rosa",
+            "B",
+            "Paula"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-12:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "El cartel dice: el taller es a las cuatro, en la sala C.",
+          "speakText": "El cartel dice: el taller es a las cuatro, en la sala C.",
+          "accepted": [
+            "Transmitir uma informação prática a outra pessoa."
+          ],
+          "options": [
+            "Avaliar as vantagens de uma proposta.",
+            "Transmitir uma informação prática a outra pessoa.",
+            "Explicar uma relação de causa.",
+            "Recusar uma autorização."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-12:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: C. Banco: a\nEl cartel dice: el taller es ____ las cuatro, en la sala C.",
+          "reference": "El cartel dice: el taller es a las cuatro, en la sala C.",
+          "accepted": [
+            "a"
+          ],
+          "id": "course:es-a1-12:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEl cartel dice: el taller es a las cuatro, en la sala C.\nQual é a sala do encontro?",
+          "reference": "C",
+          "accepted": [
+            "C"
+          ],
+          "id": "course:es-a1-12:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Ao repassar uma mensagem, preservar o horário e o local é mais importante que repetir toda a frase. Son las expressa a hora; a las informa o horário de um evento.\nObjetivo: Repassar horário e local com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEl cartel dice: el taller es a las cuatro, en la sala C.",
+          "reference": "El cartel dice: el taller es a las cuatro, en la sala C.",
+          "speakText": "El cartel dice: el taller es a las cuatro, en la sala C.",
+          "accepted": [
+            "El cartel dice: el taller es a las cuatro, en la sala C."
+          ],
+          "id": "course:es-a1-12:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Repassar horário e local",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

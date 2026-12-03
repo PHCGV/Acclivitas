@@ -1,0 +1,918 @@
+{
+  "id": "es-a2-08",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A2",
+  "title": "Pedir esclarecimento e repetição",
+  "objective": "Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+  "description": "Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.\n¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.2; Asking for clarification; p. 89; faixa A2; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A2; 5. Funciones; 1. Dar y pedir información; pedir confirmação"
+    }
+  ],
+  "application": {
+    "prompt": "Imagine que não entendeu um dado. Peça repetição e formule uma pergunta para confirmar o que ouviu.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Perdona, no entendí bien la hora. ¿Puedes repetirla más despacio? ¿Has dicho que empieza a las siete y media?",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a2-08:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir esclarecimento e repetição",
+        "summary": "Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-08:es-a2-08:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-08:es-a2-08:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "¿Puedes repetir la dirección? ¿Es calle Roble?",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Trabalho e colaboração”?",
+              "options": [
+                "¿Podés repetir el nombre? ¿Es Martina?",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "¿Podés repetir el nombre? ¿Es Martina?",
+              "feedback": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7116a9be7ede285165e86770d6d4fd4d3e1cea4b8c1f9f4a7ac1ca94e075650f"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Puedes repetir la dirección? ¿Es calle Roble?\nQual rua a pessoa deseja confirmar?",
+          "reference": "Roble",
+          "accepted": [
+            "Roble"
+          ],
+          "options": [
+            "Roble",
+            "treinta",
+            "Martina",
+            "doce"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-08:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Podéis repetir la página? ¿Es la treinta?",
+          "speakText": "¿Podéis repetir la página? ¿Es la treinta?",
+          "accepted": [
+            "Pedir repetição para conferir um dado."
+          ],
+          "options": [
+            "Criticar o comportamento de alguém.",
+            "Pedir repetição para conferir um dado.",
+            "Oferecer um presente.",
+            "Relatar um acontecimento passado."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-08:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: Martina. Banco: repetir\n¿Podés ____ el nombre? ¿Es Martina?",
+          "reference": "¿Podés repetir el nombre? ¿Es Martina?",
+          "accepted": [
+            "repetir"
+          ],
+          "id": "course:es-a2-08:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Puede repetir el número de la puerta? ¿Es la doce?\nQual é o número que a pessoa quer confirmar?",
+          "reference": "doce",
+          "accepted": [
+            "doce"
+          ],
+          "id": "course:es-a2-08:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Puedes repetir la dirección? ¿Es calle Roble?",
+          "reference": "¿Puedes repetir la dirección? ¿Es calle Roble?",
+          "speakText": "¿Puedes repetir la dirección? ¿Es calle Roble?",
+          "accepted": [
+            "¿Puedes repetir la dirección? ¿Es calle Roble?"
+          ],
+          "id": "course:es-a2-08:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-08:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir esclarecimento e repetição",
+        "summary": "Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-08:es-a2-08:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-08:es-a2-08:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "¿Podéis repetir la página? ¿Es la treinta?",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Viagem e serviços”?",
+              "options": [
+                "¿Puede repetir el número de la puerta? ¿Es la doce?",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "¿Puede repetir el número de la puerta? ¿Es la doce?",
+              "feedback": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6b053c88c49664fd5295041a8efe34c73a11d68886a8561c6524db63d73228dd"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Podéis repetir la página? ¿Es la treinta?\nQual página está sendo confirmada?",
+          "reference": "treinta",
+          "accepted": [
+            "treinta"
+          ],
+          "options": [
+            "Roble",
+            "treinta",
+            "Martina",
+            "doce"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-08:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Podés repetir el nombre? ¿Es Martina?",
+          "speakText": "¿Podés repetir el nombre? ¿Es Martina?",
+          "accepted": [
+            "Pedir repetição para conferir um dado."
+          ],
+          "options": [
+            "Criticar o comportamento de alguém.",
+            "Oferecer um presente.",
+            "Pedir repetição para conferir um dado.",
+            "Relatar um acontecimento passado."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-08:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: doce. Banco: repetir\n¿Puede ____ el número de la puerta? ¿Es la doce?",
+          "reference": "¿Puede repetir el número de la puerta? ¿Es la doce?",
+          "accepted": [
+            "repetir"
+          ],
+          "id": "course:es-a2-08:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Puedes repetir la dirección? ¿Es calle Roble?\nQual rua a pessoa deseja confirmar?",
+          "reference": "Roble",
+          "accepted": [
+            "Roble"
+          ],
+          "id": "course:es-a2-08:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Podéis repetir la página? ¿Es la treinta?",
+          "reference": "¿Podéis repetir la página? ¿Es la treinta?",
+          "speakText": "¿Podéis repetir la página? ¿Es la treinta?",
+          "accepted": [
+            "¿Podéis repetir la página? ¿Es la treinta?"
+          ],
+          "id": "course:es-a2-08:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-08:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir esclarecimento e repetição",
+        "summary": "Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-08:es-a2-08:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-08:es-a2-08:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "¿Podés repetir el nombre? ¿Es Martina?",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Conversa e convivência”?",
+              "options": [
+                "¿Puedes repetir la dirección? ¿Es calle Roble?",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "¿Puedes repetir la dirección? ¿Es calle Roble?",
+              "feedback": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "0e1a2314ef0cd0eb5a39fd1926f925330e82767f5502d2c25a4024524b13a59a"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Podés repetir el nombre? ¿Es Martina?\nQual nome a pessoa deseja confirmar?",
+          "reference": "Martina",
+          "accepted": [
+            "Martina"
+          ],
+          "options": [
+            "Roble",
+            "treinta",
+            "Martina",
+            "doce"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a2-08:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Puede repetir el número de la puerta? ¿Es la doce?",
+          "speakText": "¿Puede repetir el número de la puerta? ¿Es la doce?",
+          "accepted": [
+            "Pedir repetição para conferir um dado."
+          ],
+          "options": [
+            "Criticar o comportamento de alguém.",
+            "Oferecer um presente.",
+            "Relatar um acontecimento passado.",
+            "Pedir repetição para conferir um dado."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-08:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: Roble. Banco: repetir\n¿Puedes ____ la dirección? ¿Es calle Roble?",
+          "reference": "¿Puedes repetir la dirección? ¿Es calle Roble?",
+          "accepted": [
+            "repetir"
+          ],
+          "id": "course:es-a2-08:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Podéis repetir la página? ¿Es la treinta?\nQual página está sendo confirmada?",
+          "reference": "treinta",
+          "accepted": [
+            "treinta"
+          ],
+          "id": "course:es-a2-08:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Podés repetir el nombre? ¿Es Martina?",
+          "reference": "¿Podés repetir el nombre? ¿Es Martina?",
+          "speakText": "¿Podés repetir el nombre? ¿Es Martina?",
+          "accepted": [
+            "¿Podés repetir el nombre? ¿Es Martina?"
+          ],
+          "id": "course:es-a2-08:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-08:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Pedir esclarecimento e repetição",
+        "summary": "Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+        "notes": [
+          "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A2:es-a2-08:es-a2-08:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A2:es-a2-08:es-a2-08:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+            "examples": [
+              [
+                "¿Puede repetir el número de la puerta? ¿Es la doce?",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Estudo e cultura”?",
+              "options": [
+                "¿Podéis repetir la página? ¿Es la treinta?",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "¿Podéis repetir la página? ¿Es la treinta?",
+              "feedback": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "01d7a4a65741f43e3d145c4f2ebbec0063160cda2ede71223bfe53c0fa413824"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Puede repetir el número de la puerta? ¿Es la doce?\nQual é o número que a pessoa quer confirmar?",
+          "reference": "doce",
+          "accepted": [
+            "doce"
+          ],
+          "options": [
+            "Roble",
+            "treinta",
+            "Martina",
+            "doce"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a2-08:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Puedes repetir la dirección? ¿Es calle Roble?",
+          "speakText": "¿Puedes repetir la dirección? ¿Es calle Roble?",
+          "accepted": [
+            "Pedir repetição para conferir um dado."
+          ],
+          "options": [
+            "Pedir repetição para conferir um dado.",
+            "Criticar o comportamento de alguém.",
+            "Oferecer um presente.",
+            "Relatar um acontecimento passado."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-08:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: treinta. Banco: repetir\n¿Podéis ____ la página? ¿Es la treinta?",
+          "reference": "¿Podéis repetir la página? ¿Es la treinta?",
+          "accepted": [
+            "repetir"
+          ],
+          "id": "course:es-a2-08:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Podés repetir el nombre? ¿Es Martina?\nQual nome a pessoa deseja confirmar?",
+          "reference": "Martina",
+          "accepted": [
+            "Martina"
+          ],
+          "id": "course:es-a2-08:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Puede repetir el número de la puerta? ¿Es la doce?",
+          "reference": "¿Puede repetir el número de la puerta? ¿Es la doce?",
+          "speakText": "¿Puede repetir el número de la puerta? ¿Es la doce?",
+          "accepted": [
+            "¿Puede repetir el número de la puerta? ¿Es la doce?"
+          ],
+          "id": "course:es-a2-08:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a2-08:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A2:es-a2-08:es-a2-08:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "644f68bc857b4a226d01e1f1e7cc53e4c36d33612f6c121d9cd2f3a9605278c1"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Leia a situação em espanhol.\n¿Podéis repetir la fecha? ¿Es el quince de mayo?\nQual mês aparece na confirmação?",
+          "reference": "mayo",
+          "accepted": [
+            "mayo"
+          ],
+          "options": [
+            "mayo",
+            "Roble",
+            "treinta",
+            "Martina"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a2-08:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "¿Podéis repetir la fecha? ¿Es el quince de mayo?",
+          "speakText": "¿Podéis repetir la fecha? ¿Es el quince de mayo?",
+          "accepted": [
+            "Pedir repetição para conferir um dado."
+          ],
+          "options": [
+            "Criticar o comportamento de alguém.",
+            "Pedir repetição para conferir um dado.",
+            "Oferecer um presente.",
+            "Relatar um acontecimento passado."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a2-08:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: mayo. Banco: repetir\n¿Podéis ____ la fecha? ¿Es el quince de mayo?",
+          "reference": "¿Podéis repetir la fecha? ¿Es el quince de mayo?",
+          "accepted": [
+            "repetir"
+          ],
+          "id": "course:es-a2-08:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\n¿Podéis repetir la fecha? ¿Es el quince de mayo?\nQual mês aparece na confirmação?",
+          "reference": "mayo",
+          "accepted": [
+            "mayo"
+          ],
+          "id": "course:es-a2-08:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "¿Puedes repetir...? pede repetição; ¿Qué significa...? pede significado. Evite responder a uma pergunta diferente da que foi feita.\nObjetivo: Pedir esclarecimento e repetição em trocas cotidianas simples e situações previsíveis.",
+          "prompt": "Repita a frase em espanhol.\n¿Podéis repetir la fecha? ¿Es el quince de mayo?",
+          "reference": "¿Podéis repetir la fecha? ¿Es el quince de mayo?",
+          "speakText": "¿Podéis repetir la fecha? ¿Es el quince de mayo?",
+          "accepted": [
+            "¿Podéis repetir la fecha? ¿Es el quince de mayo?"
+          ],
+          "id": "course:es-a2-08:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Pedir esclarecimento e repetição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -121,7 +121,8 @@
     return [...D.foundations[lang], ...words.map(([word, reading], i) => {
       const meaning = D.meanings[i];
       const photo = D.images[i];
-      const note = 'Associe a palavra ao objeto. ' + photo.altPT;
+      const uses=['Use ao falar da fruta, por exemplo para pedir ou comprar uma maçã.','Use ao pedir água ou falar sobre o que vai beber.','Use ao falar de um livro que você lê, procura ou quer comprar.'];
+      const note = word + ' significa “' + meaning + '”. ' + uses[i];
       return {
         title: 'Uma palavra para ' + meaning, examples: [[word, meaning, reading]], note, photo,
         guided: D.question('Que objeto esta palavra nomeia?', meaning, D.meanings.filter(x => x !== meaning),
@@ -164,7 +165,7 @@
     const speak = step.items.find(item => item.kind === 'SPEAK');
     const gap = step.items.find(item => item.kind === 'GAP');
     if (!speak || !gap) return null;
-    const bank = gap.prompt.match(/Banco:\s*([^\n]+)/i)?.[1].split(' · ').map(word => word.trim()) || [];
+    const bank = gap.prompt.match(/(?:Banco|Bank):\s*([^\n]+)/i)?.[1].split(' · ').map(word => word.trim()) || [];
     return {
       speak, gap, bank,
       line: gap.prompt.split('\n').at(-1),
@@ -175,12 +176,14 @@
   function gapQuestion(model) {
     const { gap, bank, line } = model;
     const answer = gap.accepted[0];
-    const alts = [...new Set(bank.filter(word => word !== answer && !gap.accepted.includes(word)))].slice(0, 3);
+    const accepted=gap.accepted.map(word=>word.normalize('NFKC').toLowerCase());
+    const alts = [...new Set(bank.filter(word => !accepted.includes(word.normalize('NFKC').toLowerCase())))].slice(0, 3);
     if (alts.length === 0) {
       return D.question('Qual frase inteira corresponde à situação “' + gap.context + '”?', gap.reference,
         ['Uma informação sobre o lugar que não aparece na fala.', 'Uma pergunta diferente da apresentada.'], gap.explanation);
     }
-    return D.question('Qual expressão completa esta fala?\n' + line, answer, alts,
+    const instruction=gap.prompt.split('\n')[0].split(/\s+(?:Banco|Bank):/i)[0];
+    return D.question(instruction + '\n' + (gap.context ? 'Situação: ' + gap.context + '\n' : '') + line, answer, alts,
       gap.reference + '\n' + gap.explanation);
   }
 
@@ -216,11 +219,10 @@
       const { models, summary } = recallModels(step, unit.steps.slice(0, stepIndex));
       if (models.length) {
         entries.push({ type: 'guided', model: models[0], question: gapQuestion(models[0]), recall: true });
-        if (models.length > 1) entries.push({ type: 'transfer', question: gapQuestion(models[1]), recall: true });
+        if (models.length > 1) entries.push({ type: 'transfer', model: models[1], question: gapQuestion(models[1]), recall: true });
       }
-      // Quando as falas anteriores repetem respostas, retome um trecho seguro da etapa anterior.
-      if (!entries.length) entries.push({ type: 'guided', profile: true, question: profile.guided, recall: true, summary });
-      if (entries.length === 1) entries.push({ type: 'transfer', question: profile.transfer, recall: true });
+      // Sem um modelo seguro desta unidade, a avaliação começa diretamente.
+      // Um perfil genérico do nível pode ensinar outro assunto ou antecipar respostas.
     } else {
       const model = modelFrom(step);
       const choicePrompt = step.items.find(item => item.kind === 'CHOICE')?.prompt || '';
@@ -230,7 +232,7 @@
       entries.push({ type: 'guided', profile: true, question: profile.guided });
       entries.push({ type: 'transfer', question: profile.transfer });
     }
-    if (profile.production) entries.push({ type: 'production', profile: true, prompt: profile.production });
+    if (!checkpoint && profile.production) entries.push({ type: 'production', profile: true, prompt: profile.production });
     return { id: [lang, level, unit.id, step.id].join(':'), lang, level, kind: 'lesson', entries, profile, unit, step, checkpoint };
   }
 

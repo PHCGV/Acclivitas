@@ -1,0 +1,946 @@
+{
+  "id": "en-a2-10",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A2",
+  "title": "Escrever mensagens práticas",
+  "objective": "Compreender e produzir uma mensagem breve com uma providência clara.",
+  "description": "Compreender e produzir uma mensagem breve com uma providência clara.\nPlease e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.2; quadro 'Correspondence'; páginas impressas 82–83; descritor-alvo: bloco inferior da faixa A2, imediatamente acima da faixa A1; primeiro descritor desse bloco, excluindo a subfaixa A2+; associação editorial: Compreender e produzir uma mensagem breve com uma providência clara."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: CLAUSES / Imperatives; PRONOUNS / Object. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Escreva em inglês uma mensagem de quatro frases solicitando uma providência. Inclua prazo, uma informação útil e agradecimento.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "Hi Kim. Please bring two cups to the picnic on Sunday. We are meeting at eleven near the park gate. Thank you!",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-GB"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a2-10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever mensagens práticas",
+        "summary": "Compreender e produzir uma mensagem breve com uma providência clara.",
+        "notes": [
+          "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-10:en-a2-10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-10:en-a2-10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+            "examples": [
+              [
+                "Please feed the cat at six. The food is in the cupboard. Thanks!",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'check' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nPlease ____ the dates in the file before our meeting. Thanks, Ravi.",
+              "options": [
+                "check",
+                "feed",
+                "bring",
+                "collect"
+              ],
+              "answer": "check",
+              "feedback": "Please check the dates in the file before our meeting. Thanks, Ravi.\nPlease e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f459c168f65bf250b13edd081a159d5ac705458acbbd6f82d2ad799b465a0772"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que a pessoa deve fazer às seis? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nPlease feed the cat at six. The food is in the cupboard. Thanks!\nO que a pessoa deve fazer às seis?",
+          "reference": "feed",
+          "accepted": [
+            "feed"
+          ],
+          "options": [
+            "who I trusted",
+            "feed",
+            "check",
+            "bring"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-10:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Qual ação o professor pede? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual ação o professor pede?",
+          "reference": "Please bring your drawing to class tomorrow. We will share our ideas.",
+          "speakText": "Please bring your drawing to class tomorrow. We will share our ideas.",
+          "accepted": [
+            "bring"
+          ],
+          "options": [
+            "move",
+            "explain",
+            "send",
+            "bring"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-10:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Complete a lacuna com a expressão 'check' do banco. Observe como ela funciona na frase. Banco: feed · bring · check · collect · return\nPlease ____ the dates in the file before our meeting. Thanks, Ravi.",
+          "reference": "Please check the dates in the file before our meeting. Thanks, Ravi.",
+          "accepted": [
+            "check"
+          ],
+          "id": "course:en-a2-10:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que o passageiro deve fazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nPlease collect your tickets at the desk before departure.\nO que o passageiro deve fazer?",
+          "reference": "collect",
+          "accepted": [
+            "collect"
+          ],
+          "id": "course:en-a2-10:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Repita a frase em inglês.\nPlease feed the cat at six. The food is in the cupboard. Thanks!",
+          "reference": "Please feed the cat at six. The food is in the cupboard. Thanks!",
+          "speakText": "Please feed the cat at six. The food is in the cupboard. Thanks!",
+          "accepted": [
+            "Please feed the cat at six. The food is in the cupboard. Thanks!"
+          ],
+          "id": "course:en-a2-10:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever mensagens práticas",
+        "summary": "Compreender e produzir uma mensagem breve com uma providência clara.",
+        "notes": [
+          "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-10:en-a2-10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-10:en-a2-10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+            "examples": [
+              [
+                "Please bring your drawing to class tomorrow. We will share our ideas.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'collect' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nPlease ____ your tickets at the desk before departure.",
+              "options": [
+                "collect",
+                "feed",
+                "bring",
+                "check"
+              ],
+              "answer": "collect",
+              "feedback": "Please collect your tickets at the desk before departure.\nPlease e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a940da1f5ebe62d4489a612aa05c7f63c4cf4184b9b15429f7b8e1c2a3e6a837"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Qual ação o professor pede? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nPlease bring your drawing to class tomorrow. We will share our ideas.\nQual ação o professor pede?",
+          "reference": "bring",
+          "accepted": [
+            "bring"
+          ],
+          "options": [
+            "bring",
+            "move",
+            "explain",
+            "send"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-10:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que o colega deve fazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. O que o colega deve fazer?",
+          "reference": "Please check the dates in the file before our meeting. Thanks, Ravi.",
+          "speakText": "Please check the dates in the file before our meeting. Thanks, Ravi.",
+          "accepted": [
+            "check"
+          ],
+          "options": [
+            "a diagram",
+            "the corrected version",
+            "check",
+            "bring"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-10:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Complete a lacuna com a expressão 'collect' do banco. Observe como ela funciona na frase. Banco: feed · bring · check · collect · return\nPlease ____ your tickets at the desk before departure.",
+          "reference": "Please collect your tickets at the desk before departure.",
+          "accepted": [
+            "collect"
+          ],
+          "id": "course:en-a2-10:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que a pessoa deve fazer às seis? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nPlease feed the cat at six. The food is in the cupboard. Thanks!\nO que a pessoa deve fazer às seis?",
+          "reference": "feed",
+          "accepted": [
+            "feed"
+          ],
+          "id": "course:en-a2-10:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Repita a frase em inglês.\nPlease bring your drawing to class tomorrow. We will share our ideas.",
+          "reference": "Please bring your drawing to class tomorrow. We will share our ideas.",
+          "speakText": "Please bring your drawing to class tomorrow. We will share our ideas.",
+          "accepted": [
+            "Please bring your drawing to class tomorrow. We will share our ideas."
+          ],
+          "id": "course:en-a2-10:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever mensagens práticas",
+        "summary": "Compreender e produzir uma mensagem breve com uma providência clara.",
+        "notes": [
+          "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-10:en-a2-10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-10:en-a2-10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+            "examples": [
+              [
+                "Please check the dates in the file before our meeting. Thanks, Ravi.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'feed' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nPlease ____ the cat at six. The food is in the cupboard. Thanks!",
+              "options": [
+                "feed",
+                "bring",
+                "check",
+                "collect"
+              ],
+              "answer": "feed",
+              "feedback": "Please feed the cat at six. The food is in the cupboard. Thanks!\nPlease e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "11cfc80bc31340b9c2cff94bd554b804a858da5044fe30423e677aa12eddb8cf"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que o colega deve fazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nPlease check the dates in the file before our meeting. Thanks, Ravi.\nO que o colega deve fazer?",
+          "reference": "check",
+          "accepted": [
+            "check"
+          ],
+          "options": [
+            "a diagram",
+            "the corrected version",
+            "bring",
+            "check"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-10:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que o passageiro deve fazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. O que o passageiro deve fazer?",
+          "reference": "Please collect your tickets at the desk before departure.",
+          "speakText": "Please collect your tickets at the desk before departure.",
+          "accepted": [
+            "collect"
+          ],
+          "options": [
+            "collect",
+            "your ticket",
+            "buy",
+            "the airport bus"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-10:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Complete a lacuna com a expressão 'feed' do banco. Observe como ela funciona na frase. Banco: feed · bring · check · collect · return\nPlease ____ the cat at six. The food is in the cupboard. Thanks!",
+          "reference": "Please feed the cat at six. The food is in the cupboard. Thanks!",
+          "accepted": [
+            "feed"
+          ],
+          "id": "course:en-a2-10:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Qual ação o professor pede? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nPlease bring your drawing to class tomorrow. We will share our ideas.\nQual ação o professor pede?",
+          "reference": "bring",
+          "accepted": [
+            "bring"
+          ],
+          "id": "course:en-a2-10:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Repita a frase em inglês.\nPlease check the dates in the file before our meeting. Thanks, Ravi.",
+          "reference": "Please check the dates in the file before our meeting. Thanks, Ravi.",
+          "speakText": "Please check the dates in the file before our meeting. Thanks, Ravi.",
+          "accepted": [
+            "Please check the dates in the file before our meeting. Thanks, Ravi."
+          ],
+          "id": "course:en-a2-10:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever mensagens práticas",
+        "summary": "Compreender e produzir uma mensagem breve com uma providência clara.",
+        "notes": [
+          "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-10:en-a2-10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-10:en-a2-10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+            "examples": [
+              [
+                "Please collect your tickets at the desk before departure.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'bring' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nPlease ____ your drawing to class tomorrow. We will share our ideas.",
+              "options": [
+                "bring",
+                "feed",
+                "check",
+                "collect"
+              ],
+              "answer": "bring",
+              "feedback": "Please bring your drawing to class tomorrow. We will share our ideas.\nPlease e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "74fb2ce627adff9591c702f8a2c4af5355e26436ab883d75a22cf99feb46aa05"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que o passageiro deve fazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nPlease collect your tickets at the desk before departure.\nO que o passageiro deve fazer?",
+          "reference": "collect",
+          "accepted": [
+            "collect"
+          ],
+          "options": [
+            "your ticket",
+            "buy",
+            "collect",
+            "the airport bus"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-10:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que a pessoa deve fazer às seis? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. O que a pessoa deve fazer às seis?",
+          "reference": "Please feed the cat at six. The food is in the cupboard. Thanks!",
+          "speakText": "Please feed the cat at six. The food is in the cupboard. Thanks!",
+          "accepted": [
+            "feed"
+          ],
+          "options": [
+            "feed",
+            "who I trusted",
+            "check",
+            "bring"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-10:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Complete a lacuna com a expressão 'bring' do banco. Observe como ela funciona na frase. Banco: feed · bring · check · collect · return\nPlease ____ your drawing to class tomorrow. We will share our ideas.",
+          "reference": "Please bring your drawing to class tomorrow. We will share our ideas.",
+          "accepted": [
+            "bring"
+          ],
+          "id": "course:en-a2-10:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que o colega deve fazer? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nPlease check the dates in the file before our meeting. Thanks, Ravi.\nO que o colega deve fazer?",
+          "reference": "check",
+          "accepted": [
+            "check"
+          ],
+          "id": "course:en-a2-10:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Repita a frase em inglês.\nPlease collect your tickets at the desk before departure.",
+          "reference": "Please collect your tickets at the desk before departure.",
+          "speakText": "Please collect your tickets at the desk before departure.",
+          "accepted": [
+            "Please collect your tickets at the desk before departure."
+          ],
+          "id": "course:en-a2-10:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A2:en-a2-10:en-a2-10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "58e73ccf44241137475fe354c3fccc50266afe6553a0a457b37c985efb30d1b5"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que o jogador deve fazer depois? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nPlease return the ball to the club after the game. Thank you!\nO que o jogador deve fazer depois?",
+          "reference": "return",
+          "accepted": [
+            "return"
+          ],
+          "options": [
+            "bring",
+            "collect",
+            "feed",
+            "return"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-10:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que o jogador deve fazer depois? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. O que o jogador deve fazer depois?",
+          "reference": "Please return the ball to the club after the game. Thank you!",
+          "speakText": "Please return the ball to the club after the game. Thank you!",
+          "accepted": [
+            "return"
+          ],
+          "options": [
+            "bring",
+            "collect",
+            "feed",
+            "return"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-10:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Complete a lacuna com a expressão 'return' do banco. Observe como ela funciona na frase. Banco: feed · bring · check · collect · return\nPlease ____ the ball to the club after the game. Thank you!",
+          "reference": "Please return the ball to the club after the game. Thank you!",
+          "accepted": [
+            "return"
+          ],
+          "id": "course:en-a2-10:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "O que o jogador deve fazer depois? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nPlease return the ball to the club after the game. Thank you!\nO que o jogador deve fazer depois?",
+          "reference": "return",
+          "accepted": [
+            "return"
+          ],
+          "id": "course:en-a2-10:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.\nObjetivo: Compreender e produzir uma mensagem breve com uma providência clara.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Please e thank you ajudam no tom da mensagem. Uma mensagem prática precisa dizer o que a outra pessoa deve fazer, não só o assunto.",
+          "prompt": "Repita a frase em inglês.\nPlease return the ball to the club after the game. Thank you!",
+          "reference": "Please return the ball to the club after the game. Thank you!",
+          "speakText": "Please return the ball to the club after the game. Thank you!",
+          "accepted": [
+            "Please return the ball to the club after the game. Thank you!"
+          ],
+          "id": "course:en-a2-10:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Escrever mensagens práticas",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

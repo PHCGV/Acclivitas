@@ -1,0 +1,1012 @@
+{
+  "id": "de-a2-u03",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "A2",
+  "title": "Planos com prazo e alternativa",
+  "objective": "Anunciar planos próximos, intenções e alternativas usando presente com tempo futuro e infinitivos com modais.",
+  "description": "Anunciar planos próximos, intenções e alternativas usando presente com tempo futuro e infinitivos com modais.\nO presente pode expressar futuro quando o contexto o situa: Morgen besuche ich… Wollen exprime intenção, e möchten suaviza um desejo; nenhum deles garante o resultado. Depois do modal, o infinitivo fica no fim. Wenn introduz uma condição com o verbo conjugado no fim da oração subordinada.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-a2-u03"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-a2-u03:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Planos com prazo e alternativa",
+        "summary": "Anunciar planos próximos, intenções e alternativas usando presente com tempo futuro e infinitivos com modais.",
+        "notes": [
+          "A expressão temporal situa o presente no plano futuro. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u03:de-a2-u03:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u03:de-a2-u03:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "A expressão temporal situa o presente no plano futuro. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto.",
+            "examples": [
+              [
+                "Am Mittwoch bin ich wieder zu Hause.",
+                "Agenda de Alina"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agenda de Alina\nAm Dienstag ____ ich meinen Cousin.",
+              "options": [
+                "besuche",
+                "besuchst",
+                "besuchen",
+                "besucht"
+              ],
+              "answer": "besuche",
+              "feedback": "Am Dienstag besuche ich meinen Cousin.\nO sujeito ich pede besuche no presente. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d956ad352812ba92cf9ea6a5e33c28955f7f1cece878731e9b087a62741662e2"
+      },
+      "items": [
+        {
+          "id": "de-a2-u03-l1-01",
+          "kind": "CHOICE",
+          "context": "Agenda de Alina",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nAm Dienstag besuche ich meinen Cousin in Erfurt. Ich nehme morgens den Zug um neun. Am Mittwoch bin ich wieder zu Hause.\nQuando Alina volta para casa?",
+          "reference": "Na quarta",
+          "accepted": [
+            "Na quarta"
+          ],
+          "options": [
+            "Na segunda",
+            "Na quinta",
+            "Na quarta",
+            "Na terça"
+          ],
+          "correctIndex": 2,
+          "explanation": "Am Mittwoch situa a volta planejada. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l1-02",
+          "kind": "LISTEN",
+          "context": "Agenda de Alina",
+          "locale": "de-DE",
+          "prompt": "Situação: Agenda de Alina. Ouça. A que horas Alina pretende viajar?",
+          "reference": "Alina nimmt am Dienstagmorgen den Zug um neun.",
+          "speakText": "Alina nimmt am Dienstagmorgen den Zug um neun.",
+          "accepted": [
+            "Às nove da manhã"
+          ],
+          "options": [
+            "Às nove da manhã",
+            "Às oito",
+            "Às dez",
+            "Ao meio-dia"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dienstagmorgen e um neun situam a viagem às nove da manhã. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l1-03",
+          "kind": "GAP",
+          "context": "Agenda de Alina",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: besuchst · besuchen · besucht · besuche\nAm Dienstag ____ ich meinen Cousin.",
+          "reference": "Am Dienstag besuche ich meinen Cousin.",
+          "accepted": [
+            "besuche"
+          ],
+          "explanation": "O sujeito ich pede besuche no presente. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l1-04",
+          "kind": "TEXT",
+          "context": "Agenda de Alina",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAm Dienstag besuche ich meinen Cousin in Erfurt. Ich nehme morgens den Zug um neun. Am Mittwoch bin ich wieder zu Hause.\nCopie a expressão que identifica o trem pelo horário.",
+          "reference": "den Zug um neun",
+          "accepted": [
+            "den Zug um neun"
+          ],
+          "explanation": "O trecho inclui o objeto e seu horário. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l1-05",
+          "kind": "SPEAK",
+          "context": "Agenda de Alina",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nAm Mittwoch bin ich wieder zu Hause.",
+          "reference": "Am Mittwoch bin ich wieder zu Hause.",
+          "speakText": "Am Mittwoch bin ich wieder zu Hause.",
+          "accepted": [
+            "Am Mittwoch bin ich wieder zu Hause."
+          ],
+          "explanation": "A expressão temporal situa o presente no plano futuro. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u03:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Planos com prazo e alternativa",
+        "summary": "Anunciar planos próximos, intenções e alternativas usando presente com tempo futuro e infinitivos com modais.",
+        "notes": [
+          "Möchte combina com o infinitivo final machen. Will exprime intenção com ich; möchten formula o desejo de modo menos direto."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u03:de-a2-u03:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u03:de-a2-u03:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Möchte combina com o infinitivo final machen. Will exprime intenção com ich; möchten formula o desejo de modo menos direto.",
+            "examples": [
+              [
+                "Ich möchte einen Schwimmkurs machen.",
+                "Plano de férias de Deniz"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Plano de férias de Deniz\nIn den Ferien ____ ich einen Schwimmkurs machen.",
+              "options": [
+                "will",
+                "wollt",
+                "willst",
+                "wollen"
+              ],
+              "answer": "will",
+              "feedback": "In den Ferien will ich einen Schwimmkurs machen.\nIch concorda com will; machen permanece no infinitivo. Will exprime intenção com ich; möchten formula o desejo de modo menos direto."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d4582b811bf7b799ce6a403083619f836aa6ddab39d95bf26a98ac96cbe708b8"
+      },
+      "items": [
+        {
+          "id": "de-a2-u03-l2-01",
+          "kind": "CHOICE",
+          "context": "Plano de férias de Deniz",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIn den Ferien will ich einen Schwimmkurs machen. Der Kurs beginnt im Juli. Ich möchte zuerst im kleinen Becken üben.\nOnde Deniz quer praticar primeiro?",
+          "reference": "Na piscina pequena",
+          "accepted": [
+            "Na piscina pequena"
+          ],
+          "options": [
+            "Na piscina maior",
+            "No lago",
+            "No mar",
+            "Na piscina pequena"
+          ],
+          "correctIndex": 3,
+          "explanation": "Zuerst im kleinen Becken estabelece a primeira etapa. Will exprime intenção com ich; möchten formula o desejo de modo menos direto.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l2-02",
+          "kind": "LISTEN",
+          "context": "Plano de férias de Deniz",
+          "locale": "de-DE",
+          "prompt": "Situação: Plano de férias de Deniz. Ouça. Quando o curso começa?",
+          "reference": "Der Schwimmkurs beginnt im Juli.",
+          "speakText": "Der Schwimmkurs beginnt im Juli.",
+          "accepted": [
+            "Em julho"
+          ],
+          "options": [
+            "Em julho",
+            "Em junho",
+            "Em agosto",
+            "Em janeiro"
+          ],
+          "correctIndex": 0,
+          "explanation": "Im Juli é a indicação do mês. Will exprime intenção com ich; möchten formula o desejo de modo menos direto.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l2-03",
+          "kind": "GAP",
+          "context": "Plano de férias de Deniz",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: wollt · will · willst · wollen\nIn den Ferien ____ ich einen Schwimmkurs machen.",
+          "reference": "In den Ferien will ich einen Schwimmkurs machen.",
+          "accepted": [
+            "will"
+          ],
+          "explanation": "Ich concorda com will; machen permanece no infinitivo. Will exprime intenção com ich; möchten formula o desejo de modo menos direto.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l2-04",
+          "kind": "TEXT",
+          "context": "Plano de férias de Deniz",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIn den Ferien will ich einen Schwimmkurs machen. Der Kurs beginnt im Juli. Ich möchte zuerst im kleinen Becken üben.\nCopie onde Deniz deseja praticar primeiro, começando por im.",
+          "reference": "im kleinen Becken",
+          "accepted": [
+            "im kleinen Becken"
+          ],
+          "explanation": "O trecho localiza a prática inicial. Will exprime intenção com ich; möchten formula o desejo de modo menos direto.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l2-05",
+          "kind": "SPEAK",
+          "context": "Plano de férias de Deniz",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch möchte einen Schwimmkurs machen.",
+          "reference": "Ich möchte einen Schwimmkurs machen.",
+          "speakText": "Ich möchte einen Schwimmkurs machen.",
+          "accepted": [
+            "Ich möchte einen Schwimmkurs machen."
+          ],
+          "explanation": "Möchte combina com o infinitivo final machen. Will exprime intenção com ich; möchten formula o desejo de modo menos direto.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u03:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Planos com prazo e alternativa",
+        "summary": "Anunciar planos próximos, intenções e alternativas usando presente com tempo futuro e infinitivos com modais.",
+        "notes": [
+          "O modelo combina condição e plano alternativo. Em wenn es regnet, o verbo fecha a subordinada; a oração principal começa então com besuchen."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u03:de-a2-u03:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u03:de-a2-u03:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo combina condição e plano alternativo. Em wenn es regnet, o verbo fecha a subordinada; a oração principal começa então com besuchen.",
+            "examples": [
+              [
+                "Wenn es regnet, besuchen wir das Stadtmuseum.",
+                "Passeio planejado por Greta e Amir"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Passeio planejado por Greta e Amir\nWenn es regnet, ____ wir das Stadtmuseum.",
+              "options": [
+                "besuchen",
+                "besuche",
+                "besuchst",
+                "besucht"
+              ],
+              "answer": "besuchen",
+              "feedback": "Wenn es regnet, besuchen wir das Stadtmuseum.\nWir exige besuchen; o verbo vem antes do sujeito após a subordinada. Em wenn es regnet, o verbo fecha a subordinada; a oração principal começa então com besuchen."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "a7adfea28e516d50360383f9ab507b56dd7b68ebfebebc1512a4a5c2aaa9e7b4"
+      },
+      "items": [
+        {
+          "id": "de-a2-u03-l3-01",
+          "kind": "CHOICE",
+          "context": "Passeio planejado por Greta e Amir",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nAm Samstag wollen wir wandern. Wenn es regnet, besuchen wir das Stadtmuseum. Für das Museum brauchen wir keine Anmeldung.\nO que farão se chover?",
+          "reference": "Visitarão o museu",
+          "accepted": [
+            "Visitarão o museu"
+          ],
+          "options": [
+            "Visitarão o museu",
+            "Caminharão mesmo assim",
+            "Farão uma inscrição",
+            "Cancelarão todos os planos"
+          ],
+          "correctIndex": 0,
+          "explanation": "A visita ao museu é a alternativa condicionada à chuva. Em wenn es regnet, o verbo fecha a subordinada; a oração principal começa então com besuchen.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l3-02",
+          "kind": "LISTEN",
+          "context": "Passeio planejado por Greta e Amir",
+          "locale": "de-DE",
+          "prompt": "Situação: Passeio planejado por Greta e Amir. Ouça. Qual é a condição para a visita?",
+          "reference": "Wenn es regnet, besuchen wir das Stadtmuseum.",
+          "speakText": "Wenn es regnet, besuchen wir das Stadtmuseum.",
+          "accepted": [
+            "Chover"
+          ],
+          "options": [
+            "O museu fechar",
+            "Fazer sol",
+            "Chover",
+            "A inscrição chegar"
+          ],
+          "correctIndex": 2,
+          "explanation": "Wenn es regnet introduz a condição. Em wenn es regnet, o verbo fecha a subordinada; a oração principal começa então com besuchen.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l3-03",
+          "kind": "GAP",
+          "context": "Passeio planejado por Greta e Amir",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: besuche · besuchst · besuchen · besucht\nWenn es regnet, ____ wir das Stadtmuseum.",
+          "reference": "Wenn es regnet, besuchen wir das Stadtmuseum.",
+          "accepted": [
+            "besuchen"
+          ],
+          "explanation": "Wir exige besuchen; o verbo vem antes do sujeito após a subordinada. Em wenn es regnet, o verbo fecha a subordinada; a oração principal começa então com besuchen.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l3-04",
+          "kind": "TEXT",
+          "context": "Passeio planejado por Greta e Amir",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAm Samstag wollen wir wandern. Wenn es regnet, besuchen wir das Stadtmuseum. Für das Museum brauchen wir keine Anmeldung.\nCopie o destino alternativo, incluindo o artigo.",
+          "reference": "das Stadtmuseum",
+          "accepted": [
+            "das Stadtmuseum"
+          ],
+          "explanation": "O objeto de besuchen inclui o artigo das. Em wenn es regnet, o verbo fecha a subordinada; a oração principal começa então com besuchen.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l3-05",
+          "kind": "SPEAK",
+          "context": "Passeio planejado por Greta e Amir",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWenn es regnet, besuchen wir das Stadtmuseum.",
+          "reference": "Wenn es regnet, besuchen wir das Stadtmuseum.",
+          "speakText": "Wenn es regnet, besuchen wir das Stadtmuseum.",
+          "accepted": [
+            "Wenn es regnet, besuchen wir das Stadtmuseum.",
+            "Wenn es regnet besuchen wir das Stadtmuseum."
+          ],
+          "explanation": "O modelo combina condição e plano alternativo. Em wenn es regnet, o verbo fecha a subordinada; a oração principal começa então com besuchen.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u03:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Planos com prazo e alternativa",
+        "summary": "Anunciar planos próximos, intenções e alternativas usando presente com tempo futuro e infinitivos com modais.",
+        "notes": [
+          "O desejo não equivale à confirmação de todas as presenças. Möchten anuncia um desejo; noch e erst mostram que a participação ainda não está confirmada."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:A2:de-a2-u03:de-a2-u03:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u03:de-a2-u03:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O desejo não equivale à confirmação de todas as presenças. Möchten anuncia um desejo; noch e erst mostram que a participação ainda não está confirmada.",
+            "examples": [
+              [
+                "Wir möchten am Sonntag zusammen kochen.",
+                "Organização de um almoço coletivo"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Organização de um almoço coletivo\nWir ____ am Sonntag zusammen kochen.",
+              "options": [
+                "möchten",
+                "möchte",
+                "möchtest",
+                "möchtet"
+              ],
+              "answer": "möchten",
+              "feedback": "Wir möchten am Sonntag zusammen kochen.\nO sujeito wir exige möchten neste desejo coletivo. Möchten anuncia um desejo; noch e erst mostram que a participação ainda não está confirmada."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e9a92fec7ccbb0d90dabc4ac5d652cc125761581b6ca0ea7669ceb0454dbedd8"
+      },
+      "items": [
+        {
+          "id": "de-a2-u03-l4-01",
+          "kind": "CHOICE",
+          "context": "Organização de um almoço coletivo",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nWir möchten am Sonntag zusammen kochen. Fatima fragt noch die Nachbarn. Erst am Freitag wissen wir, wie viele Personen kommen.\nO que ainda falta saber?",
+          "reference": "Quantas pessoas virão",
+          "accepted": [
+            "Quantas pessoas virão"
+          ],
+          "options": [
+            "Em que dia é domingo",
+            "Quem é Fatima",
+            "Se há vizinhos",
+            "Quantas pessoas virão"
+          ],
+          "correctIndex": 3,
+          "explanation": "A quantidade só será conhecida na sexta-feira. Möchten anuncia um desejo; noch e erst mostram que a participação ainda não está confirmada.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l4-02",
+          "kind": "LISTEN",
+          "context": "Organização de um almoço coletivo",
+          "locale": "de-DE",
+          "prompt": "Situação: Organização de um almoço coletivo. Ouça. O que Fatima ainda está fazendo?",
+          "reference": "Fatima fragt noch die Nachbarn.",
+          "speakText": "Fatima fragt noch die Nachbarn.",
+          "accepted": [
+            "Consultando os vizinhos"
+          ],
+          "options": [
+            "Consultando os vizinhos",
+            "Arrumando a mesa",
+            "Cozinhando o almoço",
+            "Comprando ingredientes"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fragt noch indica a consulta em andamento. Möchten anuncia um desejo; noch e erst mostram que a participação ainda não está confirmada.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l4-03",
+          "kind": "GAP",
+          "context": "Organização de um almoço coletivo",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: möchten · möchte · möchtest · möchtet\nWir ____ am Sonntag zusammen kochen.",
+          "reference": "Wir möchten am Sonntag zusammen kochen.",
+          "accepted": [
+            "möchten"
+          ],
+          "explanation": "O sujeito wir exige möchten neste desejo coletivo. Möchten anuncia um desejo; noch e erst mostram que a participação ainda não está confirmada.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l4-04",
+          "kind": "TEXT",
+          "context": "Organização de um almoço coletivo",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nWir möchten am Sonntag zusammen kochen. Fatima fragt noch die Nachbarn. Erst am Freitag wissen wir, wie viele Personen kommen.\nCopie quando o grupo saberá a quantidade, começando por am.",
+          "reference": "am Freitag",
+          "accepted": [
+            "am Freitag"
+          ],
+          "explanation": "Am Freitag é a data prevista para essa informação. Möchten anuncia um desejo; noch e erst mostram que a participação ainda não está confirmada.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-l4-05",
+          "kind": "SPEAK",
+          "context": "Organização de um almoço coletivo",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWir möchten am Sonntag zusammen kochen.",
+          "reference": "Wir möchten am Sonntag zusammen kochen.",
+          "speakText": "Wir möchten am Sonntag zusammen kochen.",
+          "accepted": [
+            "Wir möchten am Sonntag zusammen kochen."
+          ],
+          "explanation": "O desejo não equivale à confirmação de todas as presenças. Möchten anuncia um desejo; noch e erst mostram que a participação ainda não está confirmada.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-a2-u03:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:A2:de-a2-u03:de-a2-u03:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:A2:de-a2-u03:de-a2-u03:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "A expressão temporal situa o presente no plano futuro. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto.",
+            "examples": [
+              [
+                "Am Mittwoch bin ich wieder zu Hause.",
+                "Agenda de Alina"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Agenda de Alina\nAm Dienstag ____ ich meinen Cousin.",
+              "options": [
+                "besuche",
+                "besuchst",
+                "besuchen",
+                "besucht"
+              ],
+              "answer": "besuche",
+              "feedback": "Am Dienstag besuche ich meinen Cousin.\nO sujeito ich pede besuche no presente. O presente com am Dienstag ou am Mittwoch descreve planos futuros neste contexto."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:A2:de-a2-u03:de-a2-u03:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Möchte combina com o infinitivo final machen. Will exprime intenção com ich; möchten formula o desejo de modo menos direto.",
+            "examples": [
+              [
+                "Ich möchte einen Schwimmkurs machen.",
+                "Plano de férias de Deniz"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Plano de férias de Deniz\nIn den Ferien ____ ich einen Schwimmkurs machen.",
+              "options": [
+                "will",
+                "wollt",
+                "willst",
+                "wollen"
+              ],
+              "answer": "will",
+              "feedback": "In den Ferien will ich einen Schwimmkurs machen.\nIch concorda com will; machen permanece no infinitivo. Will exprime intenção com ich; möchten formula o desejo de modo menos direto."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f6b1febed9ab72ece61eabfdf7640586fa0699795c3879b02b98460b4fd95e29"
+      },
+      "items": [
+        {
+          "id": "de-a2-u03-cp-01",
+          "kind": "CHOICE",
+          "context": "Feira fictícia de trocas na escola",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Tauschbörse beginnt am Samstag um zehn Uhr vormittags. Jana will um neun Uhr morgens die Tische aufstellen. Wenn der Bus ausfällt, fährt sie mit dem Rad. Bis halb zehn am Vormittag muss alles fertig sein.\nO ônibus é cancelado. Qual ação mantém o plano de Jana?",
+          "reference": "Ir de bicicleta para preparar as mesas antes de nove e meia",
+          "accepted": [
+            "Ir de bicicleta para preparar as mesas antes de nove e meia"
+          ],
+          "options": [
+            "Ir de bicicleta para preparar as mesas antes de nove e meia",
+            "Chegar às dez e começar a preparar",
+            "Esperar até a feira terminar",
+            "Cancelar a feira sem consultar ninguém"
+          ],
+          "correctIndex": 0,
+          "explanation": "A bicicleta é a alternativa prevista e o prazo é nove e meia. Ausfallen é separável na principal; na subordinada aparece ausfällt. Muss expressa o prazo necessário.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-cp-02",
+          "kind": "LISTEN",
+          "context": "Feira fictícia de trocas na escola",
+          "locale": "de-DE",
+          "prompt": "Situação: Feira fictícia de trocas na escola. Ouça. Até que horas tudo deve estar pronto?",
+          "reference": "Bis halb zehn am Vormittag muss alles fertig sein.",
+          "speakText": "Bis halb zehn am Vormittag muss alles fertig sein.",
+          "accepted": [
+            "Nove e meia da manhã"
+          ],
+          "options": [
+            "Dez horas",
+            "Nove e meia da manhã",
+            "Dez e meia",
+            "Nove horas"
+          ],
+          "correctIndex": 1,
+          "explanation": "Halb zehn corresponde a nove e meia; am Vormittag situa esse prazo na manhã. Ausfallen é separável na principal; na subordinada aparece ausfällt. Muss expressa o prazo necessário.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-cp-03",
+          "kind": "GAP",
+          "context": "Feira fictícia de trocas na escola",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: fährt · fährst · fahre · fahren\nWenn der Bus ausfällt, ____ Jana mit dem Rad.",
+          "reference": "Wenn der Bus ausfällt, fährt Jana mit dem Rad.",
+          "accepted": [
+            "fährt"
+          ],
+          "explanation": "Jana é terceira pessoa singular: fährt. Ausfallen é separável na principal; na subordinada aparece ausfällt. Muss expressa o prazo necessário.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-cp-04",
+          "kind": "TEXT",
+          "context": "Feira fictícia de trocas na escola",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Tauschbörse beginnt am Samstag um zehn Uhr vormittags. Jana will um neun Uhr morgens die Tische aufstellen. Wenn der Bus ausfällt, fährt sie mit dem Rad. Bis halb zehn am Vormittag muss alles fertig sein.\nCopie a tarefa planejada para as nove, de die até aufstellen.",
+          "reference": "die Tische aufstellen",
+          "accepted": [
+            "die Tische aufstellen"
+          ],
+          "explanation": "O trecho é o complemento de will na segunda frase. Ausfallen é separável na principal; na subordinada aparece ausfällt. Muss expressa o prazo necessário.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-a2-u03-cp-05",
+          "kind": "SPEAK",
+          "context": "Feira fictícia de trocas na escola",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWenn der Bus ausfällt, fahre ich mit dem Rad.",
+          "reference": "Wenn der Bus ausfällt, fahre ich mit dem Rad.",
+          "speakText": "Wenn der Bus ausfällt, fahre ich mit dem Rad.",
+          "accepted": [
+            "Wenn der Bus ausfällt, fahre ich mit dem Rad.",
+            "Wenn der Bus ausfällt fahre ich mit dem Rad."
+          ],
+          "explanation": "A condição oferece uma alternativa concreta ao plano. Ausfallen é separável na principal; na subordinada aparece ausfällt. Muss expressa o prazo necessário.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Planos com prazo e alternativa",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1013 @@
+{
+  "id": "ja-a1-u09",
+  "courseId": "japanese-cefr-1",
+  "version": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+  "language": "ja",
+  "level": "A1",
+  "title": "Transporte, plataformas e passagens",
+  "objective": "Dizer como vai a um lugar, perguntar plataforma, preço e baldeação, dar o destino ao táxi e entender onde descer.",
+  "description": "Dizer como vai a um lugar, perguntar plataforma, preço e baldeação, dar o destino ao táxi e entender onde descer.\nNovos kanji: 電車 (でんしゃ, trem), 行 (い em 行きます, ir; ゆき em きょうと行き, com destino a), 出 (で em 出ます, sair), 番 (ばん, número), 番線 (ばんせん, plataforma), 日 (ひ, dia, em あめの日). Meio de transporte + で: 電車で, バスで. Destino + に (ou へ) + 行きます. かかります = leva (tempo). Veículo + に + のります (embarcar); lugar + で + おります (descer) e + のりかえます (fazer baldeação). まで = até: さくらだいまでいくらですか. Ao taxista: lugar + までおねがいします. どのぐらい pergunta quanto tempo. Os nomes de estações nos exercícios são fictícios.\nAplicação aberta (reflexão, sem correção automática): Anote em japonês, só para você, como vai a um lugar que frequenta: meio de transporte e tempo de viagem.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR nem equivale ao JLPT.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-ja-a1-b2-2026-11-18",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios e não há equivalência com o JLPT.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 18/11/2026.",
+      "version": "acclivitas-ja-a1-b2-2026-11-18"
+    }
+  ],
+  "references": [],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "ja-a1-u09:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transporte, plataformas e passagens",
+        "summary": "Dizer como vai a um lugar, perguntar plataforma, preço e baldeação, dar o destino ao táxi e entender onde descer.",
+        "notes": [
+          "Meio + で + destino + に + 行きます descreve o trajeto. で marca o meio de transporte (電車で) e に o destino (かいしゃに). かかります = leva tempo; あめの日 = dia de chuva."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u09:ja-a1-u09:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u09:ja-a1-u09:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Meio + で + destino + に + 行きます descreve o trajeto. で marca o meio de transporte (電車で) e に o destino (かいしゃに). かかります = leva tempo; あめの日 = dia de chuva.",
+            "examples": [
+              [
+                "電車でかいしゃに行きます。",
+                "Conversa sobre o trajeto até o trabalho em Saitama"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa sobre o trajeto até o trabalho em Saitama\nまいにち電車____かいしゃに行きます。",
+              "options": [
+                "で",
+                "が",
+                "に",
+                "を"
+              ],
+              "answer": "で",
+              "feedback": "まいにち電車でかいしゃに行きます。\nO trem é o meio de transporte, marcado com で. で marca o meio de transporte (電車で) e に o destino (かいしゃに). かかります = leva tempo; あめの日 = dia de chuva."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2a02b2679db378fc4ed7c845e260dc6a516b666203dda1f3407b58f6cd9a5b13"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u09-l1-01",
+          "kind": "CHOICE",
+          "context": "Conversa sobre o trajeto até o trabalho em Saitama",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nわたしはまいにち電車でかいしゃに行きます。かいしゃまで40分ぐらいかかります。あめの日はバスで行きます。\nComo a pessoa vai ao trabalho em dias de chuva?",
+          "reference": "De ônibus",
+          "accepted": [
+            "De ônibus"
+          ],
+          "options": [
+            "A pé",
+            "De bicicleta",
+            "De ônibus",
+            "De trem"
+          ],
+          "correctIndex": 2,
+          "explanation": "あめの日はバスで行きます: em dias de chuva, de ônibus. で marca o meio de transporte (電車で) e に o destino (かいしゃに). かかります = leva tempo; あめの日 = dia de chuva.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l1-02",
+          "kind": "LISTEN",
+          "context": "Conversa sobre o trajeto até o trabalho em Saitama",
+          "locale": "ja-JP",
+          "prompt": "Situação: Conversa sobre o trajeto até o trabalho em Saitama. Ouça. Como a pessoa vai à escola?",
+          "reference": "じてんしゃでがっこうに行きます。",
+          "speakText": "じてんしゃでがっこうに行きます。",
+          "accepted": [
+            "De bicicleta"
+          ],
+          "options": [
+            "De ônibus",
+            "A pé",
+            "De carro",
+            "De bicicleta"
+          ],
+          "correctIndex": 3,
+          "explanation": "じてんしゃで: で marca o meio, a bicicleta. で marca o meio de transporte (電車で) e に o destino (かいしゃに). かかります = leva tempo; あめの日 = dia de chuva.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l1-03",
+          "kind": "GAP",
+          "context": "Conversa sobre o trajeto até o trabalho em Saitama",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: が · で · に · を\nまいにち電車____かいしゃに行きます。",
+          "reference": "まいにち電車でかいしゃに行きます。",
+          "accepted": [
+            "で"
+          ],
+          "explanation": "O trem é o meio de transporte, marcado com で. で marca o meio de transporte (電車で) e に o destino (かいしゃに). かかります = leva tempo; あめの日 = dia de chuva.",
+          "helpPt": "Escolha a partícula que marca o meio de transporte.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l1-04",
+          "kind": "TEXT",
+          "context": "Conversa sobre o trajeto até o trabalho em Saitama",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nわたしはまいにち電車でかいしゃに行きます。かいしゃまで40分ぐらいかかります。あめの日はバスで行きます。\nCopie o trecho entre かいしゃまで e かかります, sem incluir essas partes.",
+          "reference": "40分ぐらい",
+          "accepted": [
+            "40分ぐらい"
+          ],
+          "explanation": "かいしゃまで40分ぐらいかかります: cerca de 40 minutos. で marca o meio de transporte (電車で) e に o destino (かいしゃに). かかります = leva tempo; あめの日 = dia de chuva.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l1-05",
+          "kind": "SPEAK",
+          "context": "Conversa sobre o trajeto até o trabalho em Saitama",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\n電車でかいしゃに行きます。",
+          "reference": "電車でかいしゃに行きます。",
+          "speakText": "電車でかいしゃに行きます。",
+          "accepted": [
+            "電車でかいしゃに行きます。"
+          ],
+          "explanation": "Meio + で + destino + に + 行きます descreve o trajeto. で marca o meio de transporte (電車で) e に o destino (かいしゃに). かかります = leva tempo; あめの日 = dia de chuva.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u09:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transporte, plataformas e passagens",
+        "summary": "Dizer como vai a um lugar, perguntar plataforma, preço e baldeação, dar o destino ao táxi e entender onde descer.",
+        "notes": [
+          "Destino + 行き + は + 何番線ですか pergunta a plataforma. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u09:ja-a1-u09:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u09:ja-a1-u09:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Destino + 行き + は + 何番線ですか pergunta a plataforma. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo.",
+            "examples": [
+              [
+                "きょうと行きは何番線ですか。",
+                "Balcão de informações de uma estação em Osaka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de informações de uma estação em Osaka\nすみません、きょうと行きの電車は何____から出ますか。",
+              "options": [
+                "番線",
+                "人",
+                "円",
+                "語"
+              ],
+              "answer": "番線",
+              "feedback": "すみません、きょうと行きの電車は何番線から出ますか。\nPergunta-se de qual plataforma o trem parte: 何番線から. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo."
+            },
+            "readingAid": "ですか · desu ka",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1becd6956a299e5efc272672ce7c82841f696e605982e821d6508329006381bf"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u09-l2-01",
+          "kind": "CHOICE",
+          "context": "Balcão de informações de uma estação em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nきゃく：すみません、きょうと行きは何番線ですか。えきいん：3番線です。つぎの電車は10時12分です。\nDe qual plataforma sai o trem para Kyoto?",
+          "reference": "3",
+          "accepted": [
+            "3"
+          ],
+          "options": [
+            "3",
+            "1",
+            "12",
+            "10"
+          ],
+          "correctIndex": 0,
+          "explanation": "3番線です: plataforma 3; 10時12分 é o horário. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l2-02",
+          "kind": "LISTEN",
+          "context": "Balcão de informações de uma estação em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Situação: Balcão de informações de uma estação em Osaka. Ouça. De onde sai o próximo trem expresso?",
+          "reference": "つぎのとっきゅうは5番線から出ます。",
+          "speakText": "つぎのとっきゅうは5番線から出ます。",
+          "accepted": [
+            "Da plataforma 5"
+          ],
+          "options": [
+            "Da saída norte",
+            "Da plataforma 3",
+            "Da plataforma 5",
+            "Da plataforma 15"
+          ],
+          "correctIndex": 2,
+          "explanation": "5番線から出ます: sai da plataforma 5. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l2-03",
+          "kind": "GAP",
+          "context": "Balcão de informações de uma estação em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: 人 · 円 · 番線 · 語\nすみません、きょうと行きの電車は何____から出ますか。",
+          "reference": "すみません、きょうと行きの電車は何番線から出ますか。",
+          "accepted": [
+            "番線"
+          ],
+          "explanation": "Pergunta-se de qual plataforma o trem parte: 何番線から. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo.",
+          "helpPt": "Pergunta-se de onde o trem parte: a plataforma numerada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l2-04",
+          "kind": "TEXT",
+          "context": "Balcão de informações de uma estação em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nきゃく：すみません、きょうと行きは何番線ですか。えきいん：3番線です。つぎの電車は10時12分です。\nCopie o horário do próximo trem.",
+          "reference": "10時12分",
+          "accepted": [
+            "10時12分"
+          ],
+          "explanation": "つぎの電車は10時12分です. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l2-05",
+          "kind": "SPEAK",
+          "context": "Balcão de informações de uma estação em Osaka",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nきょうと行きは何番線ですか。",
+          "reference": "きょうと行きは何番線ですか。",
+          "speakText": "きょうと行きは何番線ですか。",
+          "accepted": [
+            "きょうと行きは何番線ですか。"
+          ],
+          "explanation": "Destino + 行き + は + 何番線ですか pergunta a plataforma. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u09:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transporte, plataformas e passagens",
+        "summary": "Dizer como vai a um lugar, perguntar plataforma, preço e baldeação, dar o destino ao táxi e entender onde descer.",
+        "notes": [
+          "Destino + までいくらですか pergunta o preço da passagem. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u09:ja-a1-u09:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u09:ja-a1-u09:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Destino + までいくらですか pergunta o preço da passagem. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho.",
+            "examples": [
+              [
+                "さくらだいまでいくらですか。",
+                "Máquina de bilhetes de uma estação fictícia, Aoba"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Máquina de bilhetes de uma estação fictícia, Aoba\nみなとえき____のりかえてください。",
+              "options": [
+                "で",
+                "と",
+                "へ",
+                "を"
+              ],
+              "answer": "で",
+              "feedback": "みなとえきでのりかえてください。\nO lugar onde se faz a baldeação recebe で. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho."
+            },
+            "readingAid": "ですか · desu ka",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "595adc5b250cd608df84806496ebf6cd944764718ddb955bf5c0f0ceb9680045"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u09-l3-01",
+          "kind": "CHOICE",
+          "context": "Máquina de bilhetes de uma estação fictícia, Aoba",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nA：さくらだいまでいくらですか。B：310円です。でも、とちゅうでのりかえがあります。A：どこでのりかえますか。B：みなとえきでのりかえてください。\nOnde A deve fazer baldeação?",
+          "reference": "Na estação Minato",
+          "accepted": [
+            "Na estação Minato"
+          ],
+          "options": [
+            "Em Sakuradai",
+            "Na estação Aoba",
+            "Não há baldeação",
+            "Na estação Minato"
+          ],
+          "correctIndex": 3,
+          "explanation": "みなとえきでのりかえてください. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l3-02",
+          "kind": "LISTEN",
+          "context": "Máquina de bilhetes de uma estação fictícia, Aoba",
+          "locale": "ja-JP",
+          "prompt": "Situação: Máquina de bilhetes de uma estação fictícia, Aoba. Ouça. O que a pessoa deve fazer?",
+          "reference": "つぎのえきでおりてください。",
+          "speakText": "つぎのえきでおりてください。",
+          "accepted": [
+            "Descer na próxima estação"
+          ],
+          "options": [
+            "Comprar um bilhete",
+            "Trocar de linha duas estações depois",
+            "Embarcar no próximo trem",
+            "Descer na próxima estação"
+          ],
+          "correctIndex": 3,
+          "explanation": "おりてください = desça; つぎのえきで marca onde. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l3-03",
+          "kind": "GAP",
+          "context": "Máquina de bilhetes de uma estação fictícia, Aoba",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: で · と · へ · を\nみなとえき____のりかえてください。",
+          "reference": "みなとえきでのりかえてください。",
+          "accepted": [
+            "で"
+          ],
+          "explanation": "O lugar onde se faz a baldeação recebe で. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho.",
+          "helpPt": "O lugar onde se faz a baldeação recebe a partícula de lugar da ação.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l3-04",
+          "kind": "TEXT",
+          "context": "Máquina de bilhetes de uma estação fictícia, Aoba",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nA：さくらだいまでいくらですか。B：310円です。でも、とちゅうでのりかえがあります。A：どこでのりかえますか。B：みなとえきでのりかえてください。\nCopie o preço da passagem.",
+          "reference": "310円",
+          "accepted": [
+            "310円"
+          ],
+          "explanation": "B responde 310円です. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l3-05",
+          "kind": "SPEAK",
+          "context": "Máquina de bilhetes de uma estação fictícia, Aoba",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nさくらだいまでいくらですか。",
+          "reference": "さくらだいまでいくらですか。",
+          "speakText": "さくらだいまでいくらですか。",
+          "accepted": [
+            "さくらだいまでいくらですか。"
+          ],
+          "explanation": "Destino + までいくらですか pergunta o preço da passagem. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u09:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Transporte, plataformas e passagens",
+        "summary": "Dizer como vai a um lugar, perguntar plataforma, preço e baldeação, dar o destino ao táxi e entender onde descer.",
+        "notes": [
+          "Destino + までおねがいします é a forma usual de pedir a corrida. Lugar + までおねがいします informa o destino ao taxista. どのぐらいかかりますか pergunta quanto tempo leva."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "ja:A1:ja-a1-u09:ja-a1-u09:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u09:ja-a1-u09:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Destino + までおねがいします é a forma usual de pedir a corrida. Lugar + までおねがいします informa o destino ao taxista. どのぐらいかかりますか pergunta quanto tempo leva.",
+            "examples": [
+              [
+                "ならこうえんまでおねがいします。",
+                "Táxi na frente de um hotel em Nara"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Táxi na frente de um hotel em Nara\nならこうえんまではタクシーで15分ぐらい____か。",
+              "options": [
+                "かかります",
+                "まがります",
+                "のります",
+                "おります"
+              ],
+              "answer": "かかります",
+              "feedback": "ならこうえんまではタクシーで15分ぐらいかかりますか。\nA frase pergunta se a viagem de táxi até o parque leva cerca de 15 minutos. Duração + かかります exprime o tempo necessário; o meio de transporte já está marcado com で. Lugar + までおねがいします informa o destino ao taxista. どのぐらいかかりますか pergunta quanto tempo leva."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ff20219eb241f16746ea045dd9ef6eb2e696a8908ab5e2084b475faee9af4e94"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u09-l4-01",
+          "kind": "CHOICE",
+          "context": "Táxi na frente de um hotel em Nara",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nきゃく：ならこうえんまでおねがいします。うんてんしゅ：はい。きゃく：どのぐらいかかりますか。うんてんしゅ：15分ぐらいですね。\nQuanto tempo deve levar a viagem?",
+          "reference": "Uns 15 minutos",
+          "accepted": [
+            "Uns 15 minutos"
+          ],
+          "options": [
+            "Uma hora",
+            "Uns 50 minutos",
+            "Uns 15 minutos",
+            "O motorista não sabe"
+          ],
+          "correctIndex": 2,
+          "explanation": "15分ぐらいですね: mais ou menos 15 minutos. Lugar + までおねがいします informa o destino ao taxista. どのぐらいかかりますか pergunta quanto tempo leva.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l4-02",
+          "kind": "LISTEN",
+          "context": "Táxi na frente de um hotel em Nara",
+          "locale": "ja-JP",
+          "prompt": "Situação: Táxi na frente de um hotel em Nara. Ouça. O que a pessoa diz ao motorista?",
+          "reference": "くうこうまでおねがいします。いそいでいます。",
+          "speakText": "くうこうまでおねがいします。いそいでいます。",
+          "accepted": [
+            "Que vai ao aeroporto e está com pressa"
+          ],
+          "options": [
+            "Que quer descer aqui",
+            "Que vai à estação e tem tempo",
+            "Que vai ao aeroporto e está com pressa",
+            "Que vai pagar com cartão"
+          ],
+          "correctIndex": 2,
+          "explanation": "くうこう = aeroporto; いそいでいます = estou com pressa. Lugar + までおねがいします informa o destino ao taxista. どのぐらいかかりますか pergunta quanto tempo leva.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l4-03",
+          "kind": "GAP",
+          "context": "Táxi na frente de um hotel em Nara",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: まがります · のります · おります · かかります\nならこうえんまではタクシーで15分ぐらい____か。",
+          "reference": "ならこうえんまではタクシーで15分ぐらいかかりますか。",
+          "accepted": [
+            "かかります"
+          ],
+          "explanation": "A frase pergunta se a viagem de táxi até o parque leva cerca de 15 minutos. Duração + かかります exprime o tempo necessário; o meio de transporte já está marcado com で. Lugar + までおねがいします informa o destino ao taxista. どのぐらいかかりますか pergunta quanto tempo leva.",
+          "helpPt": "O meio está marcado com で; complete o verbo que exprime o tempo necessário para a viagem.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l4-04",
+          "kind": "TEXT",
+          "context": "Táxi na frente de um hotel em Nara",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nきゃく：ならこうえんまでおねがいします。うんてんしゅ：はい。きゃく：どのぐらいかかりますか。うんてんしゅ：15分ぐらいですね。\nCopie o destino do cliente.",
+          "reference": "ならこうえん",
+          "accepted": [
+            "ならこうえん"
+          ],
+          "explanation": "ならこうえんまでおねがいします: o destino vem antes de まで. Lugar + までおねがいします informa o destino ao taxista. どのぐらいかかりますか pergunta quanto tempo leva.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-l4-05",
+          "kind": "SPEAK",
+          "context": "Táxi na frente de um hotel em Nara",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nならこうえんまでおねがいします。",
+          "reference": "ならこうえんまでおねがいします。",
+          "speakText": "ならこうえんまでおねがいします。",
+          "accepted": [
+            "ならこうえんまでおねがいします。"
+          ],
+          "explanation": "Destino + までおねがいします é a forma usual de pedir a corrida. Lugar + までおねがいします informa o destino ao taxista. どのぐらいかかりますか pergunta quanto tempo leva.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "ja-a1-u09:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "ja:A1:ja-a1-u09:ja-a1-u09:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "ja:A1:ja-a1-u09:ja-a1-u09:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Destino + 行き + は + 何番線ですか pergunta a plataforma. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo.",
+            "examples": [
+              [
+                "きょうと行きは何番線ですか。",
+                "Balcão de informações de uma estação em Osaka"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Balcão de informações de uma estação em Osaka\nすみません、きょうと行きの電車は何____から出ますか。",
+              "options": [
+                "番線",
+                "人",
+                "円",
+                "語"
+              ],
+              "answer": "番線",
+              "feedback": "すみません、きょうと行きの電車は何番線から出ますか。\nPergunta-se de qual plataforma o trem parte: 何番線から. Lugar + 行き indica o destino do trem: きょうと行き. 何番線 pergunta a plataforma; つぎの = o próximo."
+            },
+            "readingAid": "ですか · desu ka",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "ja:A1:ja-a1-u09:ja-a1-u09:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Destino + までいくらですか pergunta o preço da passagem. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho.",
+            "examples": [
+              [
+                "さくらだいまでいくらですか。",
+                "Máquina de bilhetes de uma estação fictícia, Aoba"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Máquina de bilhetes de uma estação fictícia, Aoba\nみなとえき____のりかえてください。",
+              "options": [
+                "で",
+                "と",
+                "へ",
+                "を"
+              ],
+              "answer": "で",
+              "feedback": "みなとえきでのりかえてください。\nO lugar onde se faz a baldeação recebe で. まで indica até onde vai a passagem. のりかえます = fazer baldeação, e o lugar onde se faz recebe で. とちゅうで = no meio do caminho."
+            },
+            "readingAid": "ですか · desu ka",
+            "readingAidCollapsed": false,
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e10dcbf3dbd0ec9d8470c53e1b9f0dd7d458cbf8a76b6f1478a3efb255e8e27f"
+      },
+      "items": [
+        {
+          "id": "ja-a1-u09-cp-01",
+          "kind": "CHOICE",
+          "context": "Mensagem com o trajeto até um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Leia a situação e escolha a resposta.\nあしたは10時にどうぶつえんのいりぐちでまっています。駅のまえで5番のバスにのってください。20分ぐらいかかります。どうぶつえんまえでおりてください。\nEm qual ponto a pessoa deve descer?",
+          "reference": "どうぶつえんまえ",
+          "accepted": [
+            "どうぶつえんまえ"
+          ],
+          "options": [
+            "どうぶつえんまえ",
+            "いりぐち",
+            "5番",
+            "駅のまえ"
+          ],
+          "correctIndex": 0,
+          "explanation": "どうぶつえんまえでおりてください: desça no ponto do zoológico. Veículo + に + のります = embarcar; lugar + で + おります = descer. まっています = estarei esperando.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-cp-02",
+          "kind": "LISTEN",
+          "context": "Mensagem com o trajeto até um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Situação: Mensagem com o trajeto até um encontro em Kyoto. Ouça. Em qual ponto a pessoa deve descer?",
+          "reference": "2番のバスにのって、しやくしょまえでおりてください。",
+          "speakText": "2番のバスにのって、しやくしょまえでおりてください。",
+          "accepted": [
+            "No ponto da prefeitura"
+          ],
+          "options": [
+            "No ponto da prefeitura",
+            "No zoológico",
+            "Na estação",
+            "No ponto 2"
+          ],
+          "correctIndex": 0,
+          "explanation": "しやくしょまえでおりてください: o ponto da prefeitura; 2番 é o número do ônibus. Veículo + に + のります = embarcar; lugar + で + おります = descer. まっています = estarei esperando.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-cp-03",
+          "kind": "GAP",
+          "context": "Mensagem com o trajeto até um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: まで · に · と · で\n駅のまえで5番のバス____のってください。",
+          "reference": "駅のまえで5番のバスにのってください。",
+          "accepted": [
+            "に"
+          ],
+          "explanation": "のります pede に para o veículo em que se embarca: バスにのる. Veículo + に + のります = embarcar; lugar + で + おります = descer. まっています = estarei esperando.",
+          "helpPt": "Embarcar em um veículo: のります pede a partícula de destino.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-cp-04",
+          "kind": "TEXT",
+          "context": "Mensagem com o trajeto até um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Copie do texto, exatamente como está escrito, só o trecho que a pergunta indica.\nあしたは10時にどうぶつえんのいりぐちでまっています。駅のまえで5番のバスにのってください。20分ぐらいかかります。どうぶつえんまえでおりてください。\nCopie o número do ônibus, com a palavra que o acompanha.",
+          "reference": "5番",
+          "accepted": [
+            "5番"
+          ],
+          "explanation": "5番のバスにのってください: o ônibus número 5. Veículo + に + のります = embarcar; lugar + で + おります = descer. まっています = estarei esperando.",
+          "helpPt": "Siga a instrução e reaproveite as palavras do texto; a resposta é curta e delimitada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "ja-a1-u09-cp-05",
+          "kind": "SPEAK",
+          "context": "Mensagem com o trajeto até um encontro em Kyoto",
+          "locale": "ja-JP",
+          "prompt": "Repita a frase em Japonês. Confira a transcrição antes de confirmar.\nどうぶつえんまえでおりてください。",
+          "reference": "どうぶつえんまえでおりてください。",
+          "speakText": "どうぶつえんまえでおりてください。",
+          "accepted": [
+            "どうぶつえんまえでおりてください。"
+          ],
+          "explanation": "Ponto + で + おりてください diz onde descer. Veículo + に + のります = embarcar; lugar + で + おります = descer. まっています = estarei esperando.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-ja-a1-b2-2026-11-18",
+          "language": "ja",
+          "courseId": "japanese-cefr-1",
+          "curriculumVersion": "japanese-cefr-1:v1:6b065fb5a6aea45c",
+          "sourceRefs": [
+            "acclivitas-ja-a1-b2-2026-11-18"
+          ],
+          "topic": "Transporte, plataformas e passagens",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

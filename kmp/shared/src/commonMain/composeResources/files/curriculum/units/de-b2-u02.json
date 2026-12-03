@@ -1,0 +1,1037 @@
+{
+  "id": "de-b2-u02",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B2",
+  "title": "Conceder e manter a posição",
+  "objective": "Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.",
+  "description": "Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.\nZwar … aber admite um ponto e o limita na mesma frase; wenngleich e obwohl introduzem concessão com verbo no fim; dennoch retoma a posição na principal. Es lässt sich nicht bestreiten, dass… e ich räume ein, dass… reconhecem um argumento contrário. Conceder não é mudar de posição: o texto precisa mostrar por que a tese continua válida.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b2-u02"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b2-u02:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Conceder e manter a posição",
+        "summary": "Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.",
+        "notes": [
+          "O modelo concede e mantém a posição. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u02:de-b2-u02:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo concede e mantém a posição. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista.",
+            "examples": [
+              [
+                "Zwar ist die Bahn teurer, aber sie befördert mehr Menschen.",
+                "Editorial fictício sobre uma linha de bonde"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Editorial fictício sobre uma linha de bonde\nDie Straßenbahn kostet ____ mehr, aber sie befördert mehr Menschen.",
+              "options": [
+                "zwar",
+                "obwohl",
+                "weil",
+                "denn"
+              ],
+              "answer": "zwar",
+              "feedback": "Die Straßenbahn kostet zwar mehr, aber sie befördert mehr Menschen.\nZwar fica no meio da oração principal e prepara o aber seguinte. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo concede e mantém a posição. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista.",
+            "examples": [
+              [
+                "Zwar ist die Bahn teurer, aber sie befördert mehr Menschen.",
+                "Editorial fictício sobre uma linha de bonde"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "4ad35ed17dc1bf5caff3615b4bd98e14d259cd17c73bf588a7c7131825b94d16"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nZwar kostet die geplante Straßenbahnlinie deutlich mehr als zusätzliche Busse, aber sie kann laut Planungsamt doppelt so viele Fahrgäste befördern und fährt auf eigener Trasse. Der Kommentator hält die Bahn deshalb langfristig für sinnvoller.\nQue ponto o comentarista concede?",
+          "reference": "O bonde custa bem mais que ônibus extras",
+          "accepted": [
+            "O bonde custa bem mais que ônibus extras"
+          ],
+          "options": [
+            "O ônibus transporta mais passageiros",
+            "O bonde custa bem mais que ônibus extras",
+            "O planejamento é inútil",
+            "O bonde não tem via própria"
+          ],
+          "correctIndex": 1,
+          "explanation": "A parte com zwar contém a concessão. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista.",
+          "context": "Editorial fictício sobre uma linha de bonde",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u02:0",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Editorial fictício sobre uma linha de bonde. Ouça. Qual vantagem é atribuída ao bonde?",
+          "reference": "Die Bahn kann doppelt so viele Fahrgäste befördern.",
+          "accepted": [
+            "Transportar o dobro de passageiros"
+          ],
+          "options": [
+            "Custar menos",
+            "Ser mais silencioso",
+            "Ficar pronto mais cedo",
+            "Transportar o dobro de passageiros"
+          ],
+          "correctIndex": 3,
+          "speakText": "Die Bahn kann doppelt so viele Fahrgäste befördern.",
+          "explanation": "Doppelt so viele indica o dobro. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista.",
+          "context": "Editorial fictício sobre uma linha de bonde",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u02:1",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: zwar · obwohl · weil · denn\nDie Straßenbahn kostet ____ mehr, aber sie befördert mehr Menschen.",
+          "reference": "Die Straßenbahn kostet zwar mehr, aber sie befördert mehr Menschen.",
+          "accepted": [
+            "zwar"
+          ],
+          "explanation": "Zwar fica no meio da oração principal e prepara o aber seguinte. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista.",
+          "context": "Editorial fictício sobre uma linha de bonde",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u02:2",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nZwar kostet die geplante Straßenbahnlinie deutlich mehr als zusätzliche Busse, aber sie kann laut Planungsamt doppelt so viele Fahrgäste befördern und fährt auf eigener Trasse. Der Kommentator hält die Bahn deshalb langfristig für sinnvoller.\nCopie a fonte da informação sobre os passageiros.",
+          "reference": "laut Planungsamt",
+          "accepted": [
+            "laut Planungsamt"
+          ],
+          "explanation": "O trecho atribui o dado ao órgão de planejamento. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista.",
+          "context": "Editorial fictício sobre uma linha de bonde",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u02:3",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nZwar ist die Bahn teurer, aber sie befördert mehr Menschen.",
+          "reference": "Zwar ist die Bahn teurer, aber sie befördert mehr Menschen.",
+          "accepted": [
+            "Zwar ist die Bahn teurer, aber sie befördert mehr Menschen.",
+            "Zwar ist die Bahn teurer aber sie befördert mehr Menschen."
+          ],
+          "speakText": "Zwar ist die Bahn teurer, aber sie befördert mehr Menschen.",
+          "explanation": "O modelo concede e mantém a posição. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista.",
+          "context": "Editorial fictício sobre uma linha de bonde",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u02:4",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u02:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Conceder e manter a posição",
+        "summary": "Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.",
+        "notes": [
+          "O modelo reconhece um argumento contrário. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u02:de-b2-u02:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo reconhece um argumento contrário. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos.",
+            "examples": [
+              [
+                "Es lässt sich nicht bestreiten, dass Hausaufgaben Zeit kosten.",
+                "Discussão fictícia sobre lição de casa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Discussão fictícia sobre lição de casa\nFrau Sommer hält kurze Aufgaben ____ für sinnvoll.",
+              "options": [
+                "dennoch",
+                "weil",
+                "obwohl",
+                "wenngleich"
+              ],
+              "answer": "dennoch",
+              "feedback": "Frau Sommer hält kurze Aufgaben dennoch für sinnvoll.\nDennoch é advérbio e cabe no meio da principal; os outros pediriam uma subordinada. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo reconhece um argumento contrário. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos.",
+            "examples": [
+              [
+                "Es lässt sich nicht bestreiten, dass Hausaufgaben Zeit kosten.",
+                "Discussão fictícia sobre lição de casa"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "22776bd8a655e56c1dd35d5b78175603f4260ecc9dc4ff68b57a35b87b5292e0"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nEs lässt sich nicht bestreiten, dass Hausaufgaben Zeit kosten, die Kinder auch für Sport oder Musik nutzen könnten. Die Lehrerin Frau Sommer hält kurze, gezielte Aufgaben dennoch für sinnvoll, weil sie Gelerntes festigen und Lücken sichtbar machen.\nQue tipo de lição Frau Sommer defende?",
+          "reference": "Tarefas curtas e direcionadas",
+          "accepted": [
+            "Tarefas curtas e direcionadas"
+          ],
+          "options": [
+            "Tarefas longas todos os dias",
+            "Nenhuma tarefa",
+            "Tarefas só nas férias",
+            "Tarefas curtas e direcionadas"
+          ],
+          "correctIndex": 3,
+          "explanation": "Kurze, gezielte Aufgaben é o tipo defendido. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos.",
+          "context": "Discussão fictícia sobre lição de casa",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u02:5",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Discussão fictícia sobre lição de casa. Ouça. Que argumento contrário é reconhecido?",
+          "reference": "Hausaufgaben kosten Zeit, die Kinder auch für Sport nutzen könnten.",
+          "accepted": [
+            "A lição ocupa tempo de outras atividades"
+          ],
+          "options": [
+            "Os pais não ajudam",
+            "A lição é difícil demais",
+            "A lição ocupa tempo de outras atividades",
+            "A escola não corrige"
+          ],
+          "correctIndex": 2,
+          "speakText": "Hausaufgaben kosten Zeit, die Kinder auch für Sport nutzen könnten.",
+          "explanation": "O custo de tempo é o ponto admitido. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos.",
+          "context": "Discussão fictícia sobre lição de casa",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u02:6",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: weil · dennoch · obwohl · wenngleich\nFrau Sommer hält kurze Aufgaben ____ für sinnvoll.",
+          "reference": "Frau Sommer hält kurze Aufgaben dennoch für sinnvoll.",
+          "accepted": [
+            "dennoch"
+          ],
+          "explanation": "Dennoch é advérbio e cabe no meio da principal; os outros pediriam uma subordinada. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos.",
+          "context": "Discussão fictícia sobre lição de casa",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u02:7",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nEs lässt sich nicht bestreiten, dass Hausaufgaben Zeit kosten, die Kinder auch für Sport oder Musik nutzen könnten. Die Lehrerin Frau Sommer hält kurze, gezielte Aufgaben dennoch für sinnvoll, weil sie Gelerntes festigen und Lücken sichtbar machen.\nCopie os dois efeitos atribuídos às tarefas, a partir de Gelerntes.",
+          "reference": "Gelerntes festigen und Lücken sichtbar machen",
+          "accepted": [
+            "Gelerntes festigen und Lücken sichtbar machen"
+          ],
+          "explanation": "O trecho contém os dois motivos da professora. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos.",
+          "context": "Discussão fictícia sobre lição de casa",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u02:8",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nEs lässt sich nicht bestreiten, dass Hausaufgaben Zeit kosten.",
+          "reference": "Es lässt sich nicht bestreiten, dass Hausaufgaben Zeit kosten.",
+          "accepted": [
+            "Es lässt sich nicht bestreiten, dass Hausaufgaben Zeit kosten.",
+            "Es lässt sich nicht bestreiten dass Hausaufgaben Zeit kosten."
+          ],
+          "speakText": "Es lässt sich nicht bestreiten, dass Hausaufgaben Zeit kosten.",
+          "explanation": "O modelo reconhece um argumento contrário. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos.",
+          "context": "Discussão fictícia sobre lição de casa",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u02:9",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u02:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Conceder e manter a posição",
+        "summary": "Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.",
+        "notes": [
+          "O modelo formula uma recomendação limitada. Wenngleich introduz a concessão; daher liga a limitação a uma recomendação mais restrita."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u02:de-b2-u02:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma recomendação limitada. Wenngleich introduz a concessão; daher liga a limitação a uma recomendação mais restrita.",
+            "examples": [
+              [
+                "Ich nutze die App als Ergänzung, nicht als Ersatz.",
+                "Resenha fictícia de um aplicativo de idiomas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Resenha fictícia de um aplicativo de idiomas\nWenngleich die App viele Übungen ____, bewertet sie die Aussprache nur grob.",
+              "options": [
+                "anbietet",
+                "angeboten",
+                "anbieten",
+                "bietet an"
+              ],
+              "answer": "anbietet",
+              "feedback": "Wenngleich die App viele Übungen anbietet, bewertet sie die Aussprache nur grob.\nNa oração com wenngleich, o verbo separável fica unido no fim. Wenngleich introduz a concessão; daher liga a limitação a uma recomendação mais restrita."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo formula uma recomendação limitada. Wenngleich introduz a concessão; daher liga a limitação a uma recomendação mais restrita.",
+            "examples": [
+              [
+                "Ich nutze die App als Ergänzung, nicht als Ersatz.",
+                "Resenha fictícia de um aplicativo de idiomas"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d79f2fff2167b13809c60fbb64ca202fc327f068fd826b6889c88f0d1da1d717"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nWenngleich die App viele Übungen zur Aussprache anbietet, bewertet sie diese nach Angaben des Herstellers nur grob. Die Rezensentin empfiehlt sie daher als Ergänzung zum Kurs, nicht als Ersatz für Gespräche mit anderen Menschen.\nQual é a recomendação da resenhista?",
+          "reference": "Usar o aplicativo como complemento, não como substituto",
+          "accepted": [
+            "Usar o aplicativo como complemento, não como substituto"
+          ],
+          "options": [
+            "Evitar o aplicativo totalmente",
+            "Usar só para gramática",
+            "Usar o aplicativo como complemento, não como substituto",
+            "Abandonar os cursos presenciais"
+          ],
+          "correctIndex": 2,
+          "explanation": "Als Ergänzung, nicht als Ersatz define a recomendação. Wenngleich introduz a concessão; daher liga a limitação a uma recomendação mais restrita.",
+          "context": "Resenha fictícia de um aplicativo de idiomas",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u02:10",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Resenha fictícia de um aplicativo de idiomas. Ouça. Qual limitação é citada?",
+          "reference": "Die App bewertet die Aussprache nur grob.",
+          "accepted": [
+            "Avalia a pronúncia de forma pouco precisa"
+          ],
+          "options": [
+            "Não tem exercícios de pronúncia",
+            "É cara demais",
+            "Não funciona sem internet",
+            "Avalia a pronúncia de forma pouco precisa"
+          ],
+          "correctIndex": 3,
+          "speakText": "Die App bewertet die Aussprache nur grob.",
+          "explanation": "Nur grob indica avaliação aproximada. Wenngleich introduz a concessão; daher liga a limitação a uma recomendação mais restrita.",
+          "context": "Resenha fictícia de um aplicativo de idiomas",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u02:11",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: angeboten · anbieten · bietet an · anbietet\nWenngleich die App viele Übungen ____, bewertet sie die Aussprache nur grob.",
+          "reference": "Wenngleich die App viele Übungen anbietet, bewertet sie die Aussprache nur grob.",
+          "accepted": [
+            "anbietet"
+          ],
+          "explanation": "Na oração com wenngleich, o verbo separável fica unido no fim. Wenngleich introduz a concessão; daher liga a limitação a uma recomendação mais restrita.",
+          "context": "Resenha fictícia de um aplicativo de idiomas",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u02:12",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nWenngleich die App viele Übungen zur Aussprache anbietet, bewertet sie diese nach Angaben des Herstellers nur grob. Die Rezensentin empfiehlt sie daher als Ergänzung zum Kurs, nicht als Ersatz für Gespräche mit anderen Menschen.\nCopie o que o aplicativo não substitui, segundo a resenha.",
+          "reference": "Gespräche mit anderen Menschen",
+          "accepted": [
+            "Gespräche mit anderen Menschen"
+          ],
+          "explanation": "O trecho delimita o limite da recomendação. Wenngleich introduz a concessão; daher liga a limitação a uma recomendação mais restrita.",
+          "context": "Resenha fictícia de um aplicativo de idiomas",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u02:13",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch nutze die App als Ergänzung, nicht als Ersatz.",
+          "reference": "Ich nutze die App als Ergänzung, nicht als Ersatz.",
+          "accepted": [
+            "Ich nutze die App als Ergänzung, nicht als Ersatz.",
+            "Ich nutze die App als Ergänzung nicht als Ersatz."
+          ],
+          "speakText": "Ich nutze die App als Ergänzung, nicht als Ersatz.",
+          "explanation": "O modelo formula uma recomendação limitada. Wenngleich introduz a concessão; daher liga a limitação a uma recomendação mais restrita.",
+          "context": "Resenha fictícia de um aplicativo de idiomas",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u02:14",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u02:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Conceder e manter a posição",
+        "summary": "Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.",
+        "notes": [
+          "O modelo concede antes de criticar. Ich räume ein, dass… concede benefícios; a segunda frase concentra a crítica na localização e no horário, não no festival em si."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u02:de-b2-u02:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo concede antes de criticar. Ich räume ein, dass… concede benefícios; a segunda frase concentra a crítica na localização e no horário, não no festival em si.",
+            "examples": [
+              [
+                "Ich räume ein, dass das Festival Vorteile hat.",
+                "Carta fictícia de uma moradora sobre um festival"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Carta fictícia de uma moradora sobre um festival\nIch räume ein, ____ das Festival Gäste in die Stadt bringt.",
+              "options": [
+                "dass",
+                "denn",
+                "sondern",
+                "trotzdem"
+              ],
+              "answer": "dass",
+              "feedback": "Ich räume ein, dass das Festival Gäste in die Stadt bringt.\nEinräumen introduz o conteúdo admitido com dass. Ich räume ein, dass… concede benefícios; a segunda frase concentra a crítica na localização e no horário, não no festival em si."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo concede antes de criticar. Ich räume ein, dass… concede benefícios; a segunda frase concentra a crítica na localização e no horário, não no festival em si.",
+            "examples": [
+              [
+                "Ich räume ein, dass das Festival Vorteile hat.",
+                "Carta fictícia de uma moradora sobre um festival"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Reconhecer argumentos contrários com zwar … aber, wenngleich, dennoch e einräumen, mantendo a própria posição de forma coerente.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2f9d3231d6520cbd748257ffc813dde5b7278d9765419b9ba1614441a7be98d1"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nIch räume ein, dass das Sommerfestival Gäste in die Stadt bringt und manchen Geschäften zusätzliche Einnahmen beschert, schreibt Frau Brandt. Dass die Bühne aber direkt vor dem Seniorenheim steht und bis Mitternacht beschallt wird, halte ich für unzumutbar.\nO que Frau Brandt critica especificamente?",
+          "reference": "O local do palco e o horário do som",
+          "accepted": [
+            "O local do palco e o horário do som"
+          ],
+          "options": [
+            "Os lucros das lojas",
+            "O local do palco e o horário do som",
+            "A existência do festival",
+            "A chegada de visitantes"
+          ],
+          "correctIndex": 1,
+          "explanation": "A crítica se dirige à posição do palco e ao horário. Ich räume ein, dass… concede benefícios; a segunda frase concentra a crítica na localização e no horário, não no festival em si.",
+          "context": "Carta fictícia de uma moradora sobre um festival",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u02:15",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Carta fictícia de uma moradora sobre um festival. Ouça. Onde fica o palco?",
+          "reference": "Die Bühne steht direkt vor dem Seniorenheim.",
+          "accepted": [
+            "Em frente ao lar de idosos"
+          ],
+          "options": [
+            "No parque central",
+            "Atrás da prefeitura",
+            "Na estação",
+            "Em frente ao lar de idosos"
+          ],
+          "correctIndex": 3,
+          "speakText": "Die Bühne steht direkt vor dem Seniorenheim.",
+          "explanation": "Vor dem Seniorenheim localiza o palco. Ich räume ein, dass… concede benefícios; a segunda frase concentra a crítica na localização e no horário, não no festival em si.",
+          "context": "Carta fictícia de uma moradora sobre um festival",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u02:16",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: denn · sondern · trotzdem · dass\nIch räume ein, ____ das Festival Gäste in die Stadt bringt.",
+          "reference": "Ich räume ein, dass das Festival Gäste in die Stadt bringt.",
+          "accepted": [
+            "dass"
+          ],
+          "explanation": "Einräumen introduz o conteúdo admitido com dass. Ich räume ein, dass… concede benefícios; a segunda frase concentra a crítica na localização e no horário, não no festival em si.",
+          "context": "Carta fictícia de uma moradora sobre um festival",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u02:17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIch räume ein, dass das Sommerfestival Gäste in die Stadt bringt und manchen Geschäften zusätzliche Einnahmen beschert, schreibt Frau Brandt. Dass die Bühne aber direkt vor dem Seniorenheim steht und bis Mitternacht beschallt wird, halte ich für unzumutbar.\nCopie a avaliação que Frau Brandt faz da situação.",
+          "reference": "unzumutbar",
+          "accepted": [
+            "unzumutbar"
+          ],
+          "explanation": "A palavra expressa a crítica central. Ich räume ein, dass… concede benefícios; a segunda frase concentra a crítica na localização e no horário, não no festival em si.",
+          "context": "Carta fictícia de uma moradora sobre um festival",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u02:18",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nIch räume ein, dass das Festival Vorteile hat.",
+          "reference": "Ich räume ein, dass das Festival Vorteile hat.",
+          "accepted": [
+            "Ich räume ein, dass das Festival Vorteile hat.",
+            "Ich räume ein dass das Festival Vorteile hat."
+          ],
+          "speakText": "Ich räume ein, dass das Festival Vorteile hat.",
+          "explanation": "O modelo concede antes de criticar. Ich räume ein, dass… concede benefícios; a segunda frase concentra a crítica na localização e no horário, não no festival em si.",
+          "context": "Carta fictícia de uma moradora sobre um festival",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u02:19",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u02:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B2:de-b2-u02:de-b2-u02:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo concede e mantém a posição. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista.",
+            "examples": [
+              [
+                "Zwar ist die Bahn teurer, aber sie befördert mehr Menschen.",
+                "Editorial fictício sobre uma linha de bonde"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Editorial fictício sobre uma linha de bonde\nDie Straßenbahn kostet ____ mehr, aber sie befördert mehr Menschen.",
+              "options": [
+                "zwar",
+                "obwohl",
+                "weil",
+                "denn"
+              ],
+              "answer": "zwar",
+              "feedback": "Die Straßenbahn kostet zwar mehr, aber sie befördert mehr Menschen.\nZwar fica no meio da oração principal e prepara o aber seguinte. Zwar admite o custo maior; aber introduz os argumentos que mantêm a posição do comentarista."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u02:de-b2-u02:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo reconhece um argumento contrário. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos.",
+            "examples": [
+              [
+                "Es lässt sich nicht bestreiten, dass Hausaufgaben Zeit kosten.",
+                "Discussão fictícia sobre lição de casa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Discussão fictícia sobre lição de casa\nFrau Sommer hält kurze Aufgaben ____ für sinnvoll.",
+              "options": [
+                "dennoch",
+                "weil",
+                "obwohl",
+                "wenngleich"
+              ],
+              "answer": "dennoch",
+              "feedback": "Frau Sommer hält kurze Aufgaben dennoch für sinnvoll.\nDennoch é advérbio e cabe no meio da principal; os outros pediriam uma subordinada. Es lässt sich nicht bestreiten reconhece o argumento contrário; dennoch mantém a posição com dois motivos."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "046159d54ef7a13c54254f30b4ac2b0cf44b4c98876a77c70197b74135f8d5ef"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nBefürworter betonen, ein autofreies Viertel senke Lärm und schaffe Platz für Spielflächen. Gegner räumen ein, dass das zutreffen könne, verweisen aber auf Handwerksbetriebe, die täglich Material liefern müssen. Ein Kompromissvorschlag sieht Lieferzeiten zwischen sechs und zehn Uhr vor.\nSe uma oficina disser que precisa entregar material às 11h, o que se conclui sobre o compromisso proposto?",
+          "reference": "A janela considera a necessidade de entregas, mas o caso das 11h ainda exige ajuste ou alternativa negociada",
+          "accepted": [
+            "A janela considera a necessidade de entregas, mas o caso das 11h ainda exige ajuste ou alternativa negociada"
+          ],
+          "options": [
+            "A entrega às 11h já está autorizada, pois a proposta reconhece que as oficinas precisam transportar material",
+            "A janela considera a necessidade de entregas, mas o caso das 11h ainda exige ajuste ou alternativa negociada",
+            "A oficina deve aceitar a janela sem discutir sua necessidade, pois os opositores já admitiram vantagens da proposta",
+            "A necessidade das 11h basta para rejeitar qualquer restrição de carros, sem avaliar outros horários ou soluções"
+          ],
+          "correctIndex": 1,
+          "explanation": "A proposta permite entregas entre seis e dez horas; admitir a necessidade geral não resolve automaticamente uma entrega indispensável às 11h. Os opositores concedem parte do argumento e apontam uma necessidade concreta; a proposta cria uma janela de entregas, cuja adequação depende dos horários de cada empresa.",
+          "context": "Duas posições fictícias sobre um bairro sem carros",
+          "locale": "de-DE",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:de-b2-u02:20",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Duas posições fictícias sobre um bairro sem carros. Ouça. Qual horário de entrega é proposto?",
+          "reference": "Der Kompromiss sieht Lieferzeiten zwischen sechs und zehn Uhr vor.",
+          "accepted": [
+            "Entre seis e dez horas"
+          ],
+          "options": [
+            "Entre seis e dez horas",
+            "Sem limite",
+            "Só à noite",
+            "Entre dez e dezesseis horas"
+          ],
+          "correctIndex": 0,
+          "speakText": "Der Kompromiss sieht Lieferzeiten zwischen sechs und zehn Uhr vor.",
+          "explanation": "Zwischen sechs und zehn Uhr delimita a janela. Os opositores concedem parte do argumento e apontam uma necessidade concreta; a proposta cria uma janela de entregas, cuja adequação depende dos horários de cada empresa.",
+          "context": "Duas posições fictícias sobre um bairro sem carros",
+          "locale": "de-DE",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:de-b2-u02:21",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: können · kannst · gekonnt · könne\nGegner räumen ein, dass das zutreffen ____.",
+          "reference": "Gegner räumen ein, dass das zutreffen könne.",
+          "accepted": [
+            "könne"
+          ],
+          "explanation": "Das é singular; könne marca a concessão relatada com Konjunktiv I. Os opositores concedem parte do argumento e apontam uma necessidade concreta; a proposta cria uma janela de entregas, cuja adequação depende dos horários de cada empresa.",
+          "context": "Duas posições fictícias sobre um bairro sem carros",
+          "locale": "de-DE",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:de-b2-u02:22",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBefürworter betonen, ein autofreies Viertel senke Lärm und schaffe Platz für Spielflächen. Gegner räumen ein, dass das zutreffen könne, verweisen aber auf Handwerksbetriebe, die täglich Material liefern müssen. Ein Kompromissvorschlag sieht Lieferzeiten zwischen sechs und zehn Uhr vor.\nCopie quem precisa entregar material diariamente.",
+          "reference": "Handwerksbetriebe",
+          "accepted": [
+            "Handwerksbetriebe"
+          ],
+          "explanation": "A palavra nomeia o grupo da objeção. Os opositores concedem parte do argumento e apontam uma necessidade concreta; a proposta cria uma janela de entregas, cuja adequação depende dos horários de cada empresa.",
+          "context": "Duas posições fictícias sobre um bairro sem carros",
+          "locale": "de-DE",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:de-b2-u02:23",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDas mag zutreffen, aber die Betriebe brauchen Lieferzeiten.",
+          "reference": "Das mag zutreffen, aber die Betriebe brauchen Lieferzeiten.",
+          "accepted": [
+            "Das mag zutreffen, aber die Betriebe brauchen Lieferzeiten.",
+            "Das mag zutreffen aber die Betriebe brauchen Lieferzeiten."
+          ],
+          "speakText": "Das mag zutreffen, aber die Betriebe brauchen Lieferzeiten.",
+          "explanation": "O modelo concede e aponta uma necessidade. Os opositores concedem parte do argumento e apontam uma necessidade concreta; a proposta cria uma janela de entregas, cuja adequação depende dos horários de cada empresa.",
+          "context": "Duas posições fictícias sobre um bairro sem carros",
+          "locale": "de-DE",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:de-b2-u02:24",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Conceder e manter a posição",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,974 @@
+{
+  "id": "it-a2-u01",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A2",
+  "title": "Acontecimentos recentes",
+  "objective": "Contar o que aconteceu recentemente com o passato prossimo, escolhendo entre avere e essere e fazendo a concordância do particípio.",
+  "description": "Contar o que aconteceu recentemente com o passato prossimo, escolhendo entre avere e essere e fazendo a concordância do particípio.\nPassato prossimo = avere/essere no presente + particípio. Andare, tornare, cadere e rimanere usam essere; os reflexivos também: è andata, ci siamo seduti. Com essere, o particípio concorda com o sujeito. Già e ancora podem aparecer entre auxiliar e particípio: ho già risposto, non ho ancora preparato. Non vem antes do auxiliar. Piacere usa essere: il corso mi è piaciuto.\nAplicação aberta (reflexão, sem correção automática): Conte em italiano, para você mesmo, três coisas que fez no último fim de semana.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a2-u01"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a2-u01:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Acontecimentos recentes",
+        "summary": "Contar o que aconteceu recentemente com o passato prossimo, escolhendo entre avere e essere e fazendo a concordância do particípio.",
+        "notes": [
+          "Tornati e stata concordam com seus sujeitos. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u01:it-a2-u01:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u01:it-a2-u01:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Tornati e stata concordam com seus sujeitos. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere.",
+            "examples": [
+              [
+                "Siamo tornati tardi, ma è stata una bella giornata.",
+                "Mensagem de segunda-feira de Irene para a irmã"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem de segunda-feira de Irene para a irmã\nSabato Irene è ____ a Verona.",
+              "options": [
+                "andata",
+                "andate",
+                "andato",
+                "andati"
+              ],
+              "answer": "andata",
+              "feedback": "Sabato Irene è andata a Verona.\nCom essere, o particípio concorda com Irene, feminino singular: andata. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9946c4d64ee00737b25e3268410a1d29ddb730f4ac7469848dd8ebe6df802090"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nSabato sono andata a Verona con Paolo. Abbiamo visitato l'Arena e abbiamo mangiato in una trattoria vicino al fiume. Siamo tornati tardi, ma è stata una bella giornata.\nO que Irene e Paolo fizeram depois da visita?",
+          "reference": "Comeram perto do rio",
+          "accepted": [
+            "Comeram perto do rio"
+          ],
+          "options": [
+            "Comeram perto do rio",
+            "Voltaram cedo para casa",
+            "Visitaram um museu",
+            "Foram ao teatro"
+          ],
+          "correctIndex": 0,
+          "explanation": "Abbiamo mangiato in una trattoria vicino al fiume. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere.",
+          "context": "Mensagem de segunda-feira de Irene para a irmã",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a2-u01:0",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Mensagem de segunda-feira de Irene para a irmã. Ouça. O que a pessoa fez ontem à noite?",
+          "reference": "Ieri sera sono uscito con i colleghi.",
+          "accepted": [
+            "Saiu com os colegas"
+          ],
+          "options": [
+            "Saiu com os colegas",
+            "Jantou sozinha",
+            "Trabalhou até tarde",
+            "Ficou em casa"
+          ],
+          "correctIndex": 0,
+          "speakText": "Ieri sera sono uscito con i colleghi.",
+          "explanation": "Sono uscito con i colleghi: saí com os colegas. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere.",
+          "context": "Mensagem de segunda-feira de Irene para a irmã",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a2-u01:1",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: andate · andata · andato · andati\nSabato Irene è ____ a Verona.",
+          "reference": "Sabato Irene è andata a Verona.",
+          "accepted": [
+            "andata"
+          ],
+          "explanation": "Com essere, o particípio concorda com Irene, feminino singular: andata. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere.",
+          "context": "Mensagem de segunda-feira de Irene para a irmã",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a2-u01:2",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nSabato sono andata a Verona con Paolo. Abbiamo visitato l'Arena e abbiamo mangiato in una trattoria vicino al fiume. Siamo tornati tardi, ma è stata una bella giornata.\nQue monumento eles visitaram?",
+          "reference": "l'Arena",
+          "accepted": [
+            "l'Arena"
+          ],
+          "explanation": "Abbiamo visitato l'Arena. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere.",
+          "context": "Mensagem de segunda-feira de Irene para a irmã",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a2-u01:3",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nSiamo tornati tardi, ma è stata una bella giornata.",
+          "reference": "Siamo tornati tardi, ma è stata una bella giornata.",
+          "accepted": [
+            "Siamo tornati tardi, ma è stata una bella giornata.",
+            "Siamo tornati tardi ma è stata una bella giornata."
+          ],
+          "speakText": "Siamo tornati tardi, ma è stata una bella giornata.",
+          "explanation": "Tornati e stata concordam com seus sujeitos. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere.",
+          "context": "Mensagem de segunda-feira de Irene para a irmã",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a2-u01:4",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u01:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Acontecimentos recentes",
+        "summary": "Contar o que aconteceu recentemente com o passato prossimo, escolhendo entre avere e essere e fazendo a concordância do particípio.",
+        "notes": [
+          "Non vem antes de ho; ancora aparece entre o auxiliar e o particípio. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u01:it-a2-u01:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u01:it-a2-u01:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Non vem antes de ho; ancora aparece entre o auxiliar e o particípio. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar.",
+            "examples": [
+              [
+                "Non ho ancora preparato il preventivo.",
+                "Reunião de segunda-feira em uma agência de turismo de Gênova"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Reunião de segunda-feira em uma agência de turismo de Gênova\nIl cliente non deve aspettare: ho ____ risposto alla sua email stamattina.",
+              "options": [
+                "già",
+                "rispondevo",
+                "risponderò",
+                "rispondo"
+              ],
+              "answer": "già",
+              "feedback": "Il cliente non deve aspettare: ho già risposto alla sua email stamattina.\nGià indica que a resposta já foi dada; nesta frase aparece entre ho e risposto. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e7e51e9dc2dde4c657561100c8bb9dd63c1cd8460f287e072c152ecf7155a949"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nStamattina ho già risposto a venti email e ho chiamato due clienti. Non ho ancora preparato il preventivo per la famiglia Russo.\nO que ainda não foi feito?",
+          "reference": "O orçamento da família Russo",
+          "accepted": [
+            "O orçamento da família Russo"
+          ],
+          "options": [
+            "O orçamento da família Russo",
+            "A leitura da agenda",
+            "As ligações para clientes",
+            "As respostas aos e-mails"
+          ],
+          "correctIndex": 0,
+          "explanation": "Non ho ancora preparato il preventivo. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar.",
+          "context": "Reunião de segunda-feira em uma agência de turismo de Gênova",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a2-u01:5",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Reunião de segunda-feira em uma agência de turismo de Gênova. Ouça. O que a pessoa pergunta?",
+          "reference": "Hai già prenotato l'albergo?",
+          "accepted": [
+            "Se o hotel já foi reservado"
+          ],
+          "options": [
+            "Se o hotel é bom",
+            "Quanto custa o hotel",
+            "Onde fica o hotel",
+            "Se o hotel já foi reservado"
+          ],
+          "correctIndex": 3,
+          "speakText": "Hai già prenotato l'albergo?",
+          "explanation": "Hai già prenotato? pergunta se a reserva já foi feita. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar.",
+          "context": "Reunião de segunda-feira em uma agência de turismo de Gênova",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a2-u01:6",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: già · rispondevo · risponderò · rispondo\nIl cliente non deve aspettare: ho ____ risposto alla sua email stamattina.",
+          "reference": "Il cliente non deve aspettare: ho già risposto alla sua email stamattina.",
+          "accepted": [
+            "già"
+          ],
+          "explanation": "Già indica que a resposta já foi dada; nesta frase aparece entre ho e risposto. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar.",
+          "context": "Reunião de segunda-feira em uma agência de turismo de Gênova",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a2-u01:7",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nStamattina ho già risposto a venti email e ho chiamato due clienti. Non ho ancora preparato il preventivo per la famiglia Russo.\nA quantos e-mails a pessoa já respondeu? Copie o número e a palavra email, sem a preposição.",
+          "reference": "venti email",
+          "accepted": [
+            "venti email"
+          ],
+          "explanation": "Ho già risposto a venti email. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar.",
+          "context": "Reunião de segunda-feira em uma agência de turismo de Gênova",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a2-u01:8",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nNon ho ancora preparato il preventivo.",
+          "reference": "Non ho ancora preparato il preventivo.",
+          "accepted": [
+            "Non ho ancora preparato il preventivo."
+          ],
+          "speakText": "Non ho ancora preparato il preventivo.",
+          "explanation": "Non vem antes de ho; ancora aparece entre o auxiliar e o particípio. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar.",
+          "context": "Reunião de segunda-feira em uma agência de turismo de Gênova",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a2-u01:9",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u01:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Acontecimentos recentes",
+        "summary": "Contar o que aconteceu recentemente com o passato prossimo, escolhendo entre avere e essere e fazendo a concordância do particípio.",
+        "notes": [
+          "Non… nessuno forma a negação com nessuno depois do verbo. Cadere, rimanere e farsi male usam essere; nessuno depois do verbo exige non antes dele."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u01:it-a2-u01:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u01:it-a2-u01:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Non… nessuno forma a negação com nessuno depois do verbo. Cadere, rimanere e farsi male usam essere; nessuno depois do verbo exige non antes dele.",
+            "examples": [
+              [
+                "Per fortuna non si è fatto male nessuno.",
+                "Conversa no portão da escola em Lodi"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa no portão da escola em Lodi\nLa strada è ____ chiusa tutto il pomeriggio.",
+              "options": [
+                "rimasta",
+                "rimaste",
+                "rimasti",
+                "rimasto"
+              ],
+              "answer": "rimasta",
+              "feedback": "La strada è rimasta chiusa tutto il pomeriggio.\nRimanere usa essere e concorda com strada: rimasta. Cadere, rimanere e farsi male usam essere; nessuno depois do verbo exige non antes dele."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "dda2601e9916dcf784f14ace0d843effc21f4fa2cae2f62fd207cf1dd4295858"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nHai saputo? Ieri è caduto un albero in via Mazzini. Per fortuna non si è fatto male nessuno, ma la strada è rimasta chiusa tutto il pomeriggio.\nQual foi a consequência da queda?",
+          "reference": "A rua ficou fechada à tarde",
+          "accepted": [
+            "A rua ficou fechada à tarde"
+          ],
+          "options": [
+            "Faltou luz no bairro",
+            "A escola fechou",
+            "Uma pessoa se feriu",
+            "A rua ficou fechada à tarde"
+          ],
+          "correctIndex": 3,
+          "explanation": "La strada è rimasta chiusa tutto il pomeriggio; non si è fatto male nessuno. Cadere, rimanere e farsi male usam essere; nessuno depois do verbo exige non antes dele.",
+          "context": "Conversa no portão da escola em Lodi",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a2-u01:10",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Conversa no portão da escola em Lodi. Ouça. O que aconteceu com a filha?",
+          "reference": "Mia figlia si è rotta un braccio giocando a pallavolo.",
+          "accepted": [
+            "Quebrou o braço jogando vôlei"
+          ],
+          "options": [
+            "Ganhou um jogo de vôlei",
+            "Quebrou a perna jogando futebol",
+            "Quebrou o braço jogando vôlei",
+            "Machucou a mão na escola"
+          ],
+          "correctIndex": 2,
+          "speakText": "Mia figlia si è rotta un braccio giocando a pallavolo.",
+          "explanation": "Si è rotta un braccio: quebrou o braço; pallavolo é vôlei. Cadere, rimanere e farsi male usam essere; nessuno depois do verbo exige non antes dele.",
+          "context": "Conversa no portão da escola em Lodi",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a2-u01:11",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: rimasta · rimaste · rimasti · rimasto\nLa strada è ____ chiusa tutto il pomeriggio.",
+          "reference": "La strada è rimasta chiusa tutto il pomeriggio.",
+          "accepted": [
+            "rimasta"
+          ],
+          "explanation": "Rimanere usa essere e concorda com strada: rimasta. Cadere, rimanere e farsi male usam essere; nessuno depois do verbo exige non antes dele.",
+          "context": "Conversa no portão da escola em Lodi",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a2-u01:12",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nHai saputo? Ieri è caduto un albero in via Mazzini. Per fortuna non si è fatto male nessuno, ma la strada è rimasta chiusa tutto il pomeriggio.\nEm que rua caiu a árvore?",
+          "reference": "in via Mazzini",
+          "accepted": [
+            "in via Mazzini",
+            "via Mazzini"
+          ],
+          "explanation": "È caduto un albero in via Mazzini. Cadere, rimanere e farsi male usam essere; nessuno depois do verbo exige non antes dele.",
+          "context": "Conversa no portão da escola em Lodi",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a2-u01:13",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nPer fortuna non si è fatto male nessuno.",
+          "reference": "Per fortuna non si è fatto male nessuno.",
+          "accepted": [
+            "Per fortuna non si è fatto male nessuno."
+          ],
+          "speakText": "Per fortuna non si è fatto male nessuno.",
+          "explanation": "Non… nessuno forma a negação com nessuno depois do verbo. Cadere, rimanere e farsi male usam essere; nessuno depois do verbo exige non antes dele.",
+          "context": "Conversa no portão da escola em Lodi",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a2-u01:14",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u01:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Acontecimentos recentes",
+        "summary": "Contar o que aconteceu recentemente com o passato prossimo, escolhendo entre avere e essere e fazendo a concordância do particípio.",
+        "notes": [
+          "Piaciuto concorda com corso, masculino singular. Piacere no passato prossimo usa essere e concorda com a coisa: il corso mi è piaciuto, le lezioni mi sono piaciute."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u01:it-a2-u01:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u01:it-a2-u01:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Piaciuto concorda com corso, masculino singular. Piacere no passato prossimo usa essere e concorda com a coisa: il corso mi è piaciuto, le lezioni mi sono piaciute.",
+            "examples": [
+              [
+                "Il corso di fotografia mi è piaciuto molto.",
+                "Avaliação de um curso de fotografia em Urbino"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Avaliação de um curso de fotografia em Urbino\nLe lezioni mi sono ____ molto.",
+              "options": [
+                "piaciute",
+                "piaciuto",
+                "piaciuta",
+                "piaciuti"
+              ],
+              "answer": "piaciute",
+              "feedback": "Le lezioni mi sono piaciute molto.\nLezioni é feminino plural; com essere, o particípio fica piaciute. Piacere no passato prossimo usa essere e concorda com a coisa: il corso mi è piaciuto, le lezioni mi sono piaciute."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "56bf193e17e37fcbcf8f3bdd4bffd81d59646bb09d0ffc7fed3e5a4acb46eb0c"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nIl corso di fotografia mi è piaciuto molto. L'insegnante ha spiegato bene e abbiamo fatto molti esercizi. Però le lezioni sono finite troppo tardi.\nQual foi a crítica ao curso?",
+          "reference": "As aulas terminaram muito tarde",
+          "accepted": [
+            "As aulas terminaram muito tarde"
+          ],
+          "options": [
+            "Houve poucos exercícios",
+            "O curso foi caro",
+            "As aulas terminaram muito tarde",
+            "O professor explicou mal"
+          ],
+          "correctIndex": 2,
+          "explanation": "Però le lezioni sono finite troppo tardi. Piacere no passato prossimo usa essere e concorda com a coisa: il corso mi è piaciuto, le lezioni mi sono piaciute.",
+          "context": "Avaliação de um curso de fotografia em Urbino",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a2-u01:15",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Avaliação de um curso de fotografia em Urbino. Ouça. O que a pessoa achou das músicas?",
+          "reference": "Le canzoni del concerto mi sono piaciute tanto.",
+          "accepted": [
+            "Gostou muito"
+          ],
+          "options": [
+            "Achou longas demais",
+            "Não ouviu bem",
+            "Gostou muito",
+            "Não gostou"
+          ],
+          "correctIndex": 2,
+          "speakText": "Le canzoni del concerto mi sono piaciute tanto.",
+          "explanation": "Mi sono piaciute tanto: gostei muito. Piacere no passato prossimo usa essere e concorda com a coisa: il corso mi è piaciuto, le lezioni mi sono piaciute.",
+          "context": "Avaliação de um curso de fotografia em Urbino",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a2-u01:16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: piaciute · piaciuto · piaciuta · piaciuti\nLe lezioni mi sono ____ molto.",
+          "reference": "Le lezioni mi sono piaciute molto.",
+          "accepted": [
+            "piaciute"
+          ],
+          "explanation": "Lezioni é feminino plural; com essere, o particípio fica piaciute. Piacere no passato prossimo usa essere e concorda com a coisa: il corso mi è piaciuto, le lezioni mi sono piaciute.",
+          "context": "Avaliação de um curso de fotografia em Urbino",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a2-u01:17",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIl corso di fotografia mi è piaciuto molto. L'insegnante ha spiegato bene e abbiamo fatto molti esercizi. Però le lezioni sono finite troppo tardi.\nComo o professor explicou?",
+          "reference": "ha spiegato bene",
+          "accepted": [
+            "ha spiegato bene",
+            "bene"
+          ],
+          "explanation": "L'insegnante ha spiegato bene. Piacere no passato prossimo usa essere e concorda com a coisa: il corso mi è piaciuto, le lezioni mi sono piaciute.",
+          "context": "Avaliação de um curso de fotografia em Urbino",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a2-u01:18",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nIl corso di fotografia mi è piaciuto molto.",
+          "reference": "Il corso di fotografia mi è piaciuto molto.",
+          "accepted": [
+            "Il corso di fotografia mi è piaciuto molto."
+          ],
+          "speakText": "Il corso di fotografia mi è piaciuto molto.",
+          "explanation": "Piaciuto concorda com corso, masculino singular. Piacere no passato prossimo usa essere e concorda com a coisa: il corso mi è piaciuto, le lezioni mi sono piaciute.",
+          "context": "Avaliação de um curso de fotografia em Urbino",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a2-u01:19",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u01:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A2:it-a2-u01:it-a2-u01:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u01:it-a2-u01:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Tornati e stata concordam com seus sujeitos. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere.",
+            "examples": [
+              [
+                "Siamo tornati tardi, ma è stata una bella giornata.",
+                "Mensagem de segunda-feira de Irene para a irmã"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Mensagem de segunda-feira de Irene para a irmã\nSabato Irene è ____ a Verona.",
+              "options": [
+                "andata",
+                "andate",
+                "andato",
+                "andati"
+              ],
+              "answer": "andata",
+              "feedback": "Sabato Irene è andata a Verona.\nCom essere, o particípio concorda com Irene, feminino singular: andata. Verbos de movimento como andare e tornare usam essere e concordam com o sujeito (sono andata, siamo tornati); visitare e mangiare usam avere."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A2:it-a2-u01:it-a2-u01:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Non vem antes de ho; ancora aparece entre o auxiliar e o particípio. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar.",
+            "examples": [
+              [
+                "Non ho ancora preparato il preventivo.",
+                "Reunião de segunda-feira em uma agência de turismo de Gênova"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Reunião de segunda-feira em uma agência de turismo de Gênova\nIl cliente non deve aspettare: ho ____ risposto alla sua email stamattina.",
+              "options": [
+                "già",
+                "rispondevo",
+                "risponderò",
+                "rispondo"
+              ],
+              "answer": "già",
+              "feedback": "Il cliente non deve aspettare: ho già risposto alla sua email stamattina.\nGià indica que a resposta já foi dada; nesta frase aparece entre ho e risposto. Già significa já; non… ancora significa ainda não. Nos exemplos ho già risposto e non ho ancora preparato, già e ancora ficam entre auxiliar e particípio; non vem antes do auxiliar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "cde7381dd627e1e22b69c0365b8b435e53d0e12669a919bd499399ea62e8e182"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nOggi sono arrivato al festival alle otto. Ho montato le sedie con altri volontari e ho aiutato una signora a trovare il suo posto. Alla fine ci siamo seduti a guardare lo spettacolo.\nO que o voluntário fez ao final?",
+          "reference": "Sentou-se para ver o espetáculo",
+          "accepted": [
+            "Sentou-se para ver o espetáculo"
+          ],
+          "options": [
+            "Voltou para casa",
+            "Vendeu ingressos",
+            "Sentou-se para ver o espetáculo",
+            "Desmontou as cadeiras"
+          ],
+          "correctIndex": 2,
+          "explanation": "Alla fine ci siamo seduti a guardare lo spettacolo. Sedersi é reflexivo e usa essere: ci siamo seduti; montare e aiutare usam avere.",
+          "context": "Diário de um voluntário em um festival em Spoleto",
+          "locale": "it-IT",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:it-a2-u01:20",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Diário de um voluntário em um festival em Spoleto. Ouça. O que terminou às onze?",
+          "reference": "Abbiamo finito di pulire la sala alle undici.",
+          "accepted": [
+            "A limpeza da sala"
+          ],
+          "options": [
+            "A limpeza da sala",
+            "O jantar",
+            "A montagem das cadeiras",
+            "O espetáculo"
+          ],
+          "correctIndex": 0,
+          "speakText": "Abbiamo finito di pulire la sala alle undici.",
+          "explanation": "Finito di pulire la sala: terminamos de limpar a sala. Sedersi é reflexivo e usa essere: ci siamo seduti; montare e aiutare usam avere.",
+          "context": "Diário de um voluntário em um festival em Spoleto",
+          "locale": "it-IT",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:it-a2-u01:21",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: seduti · seduto · seduta · sedute\nAlla fine io e Marco ci siamo ____ a guardare lo spettacolo.",
+          "reference": "Alla fine io e Marco ci siamo seduti a guardare lo spettacolo.",
+          "accepted": [
+            "seduti"
+          ],
+          "explanation": "Io e Marco formam um grupo com homem: masculino plural, seduti. Sedersi é reflexivo e usa essere: ci siamo seduti; montare e aiutare usam avere.",
+          "context": "Diário de um voluntário em um festival em Spoleto",
+          "locale": "it-IT",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:it-a2-u01:22",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nOggi sono arrivato al festival alle otto. Ho montato le sedie con altri volontari e ho aiutato una signora a trovare il suo posto. Alla fine ci siamo seduti a guardare lo spettacolo.\nA que horas o voluntário chegou?",
+          "reference": "alle otto",
+          "accepted": [
+            "alle otto"
+          ],
+          "explanation": "Sono arrivato al festival alle otto. Sedersi é reflexivo e usa essere: ci siamo seduti; montare e aiutare usam avere.",
+          "context": "Diário de um voluntário em um festival em Spoleto",
+          "locale": "it-IT",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:it-a2-u01:23",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nHo aiutato una signora a trovare il suo posto.",
+          "reference": "Ho aiutato una signora a trovare il suo posto.",
+          "accepted": [
+            "Ho aiutato una signora a trovare il suo posto."
+          ],
+          "speakText": "Ho aiutato una signora a trovare il suo posto.",
+          "explanation": "Aiutare qualcuno a + infinitivo. Sedersi é reflexivo e usa essere: ci siamo seduti; montare e aiutare usam avere.",
+          "context": "Diário de um voluntário em um festival em Spoleto",
+          "locale": "it-IT",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:it-a2-u01:24",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Acontecimentos recentes",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

@@ -21,3 +21,11 @@ bench/.venv/
 .acclivitas-audio-cache/
 .acclivitas-local-tts.json
 .acclivitas-tts-local/
+
+# Instaladores: manter somente as duas entregas selecionadas em artifacts/.
+*.apk
+*.aab
+*.ipa
+/artifacts/*.zip
+!/artifacts/acclivitas-kmp-0.0.4-ui.apk
+!/artifacts/acclivitas-nativo-0.0.01-code10-release.apk

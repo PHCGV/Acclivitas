@@ -1,0 +1,946 @@
+{
+  "id": "en-a2-05",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A2",
+  "title": "Seguir instruções em sequência",
+  "objective": "Reconhecer a ordem de ações em uma instrução curta e simples.",
+  "description": "Reconhecer a ordem de ações em uma instrução curta e simples.\nFirst, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Goal-oriented co-operation'; páginas impressas 76–77; descritor-alvo: bloco inferior da faixa A2, imediatamente acima da faixa A1; primeiro descritor desse bloco, excluindo a subfaixa A2+; associação editorial: Reconhecer a ordem de ações em uma instrução curta e simples."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: CLAUSES / Imperatives; DISCOURSE MARKERS. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Escreva em inglês três instruções para uma tarefa familiar. Use first, then e finally.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "First choose a book. Then write your name on the list. Finally take the book to the desk.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-US"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a2-05:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Seguir instruções em sequência",
+        "summary": "Reconhecer a ordem de ações em uma instrução curta e simples.",
+        "notes": [
+          "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-05:en-a2-05:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-05:en-a2-05:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+            "examples": [
+              [
+                "First wash the vegetables. Then cut them into small pieces.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'save' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nFirst ____ the document. Then close the programme.",
+              "options": [
+                "save",
+                "wash",
+                "read",
+                "buy"
+              ],
+              "answer": "save",
+              "feedback": "First save the document. Then close the programme.\nFirst, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "2ab0bf906d169703cbdeaf112400d5e5df48138299e17473ebaa28f72463957d"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Qual é a primeira ação? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nFirst wash the vegetables. Then cut them into small pieces.\nQual é a primeira ação?",
+          "reference": "wash",
+          "accepted": [
+            "wash"
+          ],
+          "options": [
+            "choose",
+            "read",
+            "wash",
+            "accessible accommodation"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-05:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "O que os alunos devem fazer primeiro? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. O que os alunos devem fazer primeiro?",
+          "reference": "First read the text. Then answer the questions in pairs.",
+          "speakText": "First read the text. Then answer the questions in pairs.",
+          "accepted": [
+            "read"
+          ],
+          "options": [
+            "choose",
+            "wash",
+            "read",
+            "accessible accommodation"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-05:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Complete a lacuna com a expressão 'save' do banco. Observe como ela funciona na frase. Banco: wash · read · save · buy · choose\nFirst ____ the document. Then close the programme.",
+          "reference": "First save the document. Then close the programme.",
+          "accepted": [
+            "save"
+          ],
+          "id": "course:en-a2-05:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "O que o passageiro deve fazer antes de entrar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nFirst buy a ticket. Then go through the gate.\nO que o passageiro deve fazer antes de entrar?",
+          "reference": "buy",
+          "accepted": [
+            "buy"
+          ],
+          "id": "course:en-a2-05:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Repita a frase em inglês.\nFirst wash the vegetables. Then cut them into small pieces.",
+          "reference": "First wash the vegetables. Then cut them into small pieces.",
+          "speakText": "First wash the vegetables. Then cut them into small pieces.",
+          "accepted": [
+            "First wash the vegetables. Then cut them into small pieces."
+          ],
+          "id": "course:en-a2-05:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-05:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Seguir instruções em sequência",
+        "summary": "Reconhecer a ordem de ações em uma instrução curta e simples.",
+        "notes": [
+          "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-05:en-a2-05:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-05:en-a2-05:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+            "examples": [
+              [
+                "First read the text. Then answer the questions in pairs.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'buy' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nFirst ____ a ticket. Then go through the gate.",
+              "options": [
+                "buy",
+                "wash",
+                "read",
+                "save"
+              ],
+              "answer": "buy",
+              "feedback": "First buy a ticket. Then go through the gate.\nFirst, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e856cc7fe6be1841f2e122696c7c08b7c5254f4f8e905e613241da45af95560b"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "O que os alunos devem fazer primeiro? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nFirst read the text. Then answer the questions in pairs.\nO que os alunos devem fazer primeiro?",
+          "reference": "read",
+          "accepted": [
+            "read"
+          ],
+          "options": [
+            "read",
+            "choose",
+            "wash",
+            "accessible accommodation"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-05:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "O que deve ser feito antes de fechar o programa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. O que deve ser feito antes de fechar o programa?",
+          "reference": "First save the document. Then close the programme.",
+          "speakText": "First save the document. Then close the programme.",
+          "accepted": [
+            "save"
+          ],
+          "options": [
+            "inspection",
+            "buy",
+            "save",
+            "a digital draft"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-05:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Complete a lacuna com a expressão 'buy' do banco. Observe como ela funciona na frase. Banco: wash · read · save · buy · choose\nFirst ____ a ticket. Then go through the gate.",
+          "reference": "First buy a ticket. Then go through the gate.",
+          "accepted": [
+            "buy"
+          ],
+          "id": "course:en-a2-05:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Qual é a primeira ação? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nFirst wash the vegetables. Then cut them into small pieces.\nQual é a primeira ação?",
+          "reference": "wash",
+          "accepted": [
+            "wash"
+          ],
+          "id": "course:en-a2-05:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Repita a frase em inglês.\nFirst read the text. Then answer the questions in pairs.",
+          "reference": "First read the text. Then answer the questions in pairs.",
+          "speakText": "First read the text. Then answer the questions in pairs.",
+          "accepted": [
+            "First read the text. Then answer the questions in pairs."
+          ],
+          "id": "course:en-a2-05:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-05:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Seguir instruções em sequência",
+        "summary": "Reconhecer a ordem de ações em uma instrução curta e simples.",
+        "notes": [
+          "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-05:en-a2-05:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-05:en-a2-05:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+            "examples": [
+              [
+                "First save the document. Then close the programme.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'wash' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nFirst ____ the vegetables. Then cut them into small pieces.",
+              "options": [
+                "wash",
+                "read",
+                "save",
+                "buy"
+              ],
+              "answer": "wash",
+              "feedback": "First wash the vegetables. Then cut them into small pieces.\nFirst, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "1443693302209e12ae8ce6ab60641f78f856fac9a0b8429f02c7be2918b7b858"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "O que deve ser feito antes de fechar o programa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nFirst save the document. Then close the programme.\nO que deve ser feito antes de fechar o programa?",
+          "reference": "save",
+          "accepted": [
+            "save"
+          ],
+          "options": [
+            "inspection",
+            "buy",
+            "a digital draft",
+            "save"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-05:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "O que o passageiro deve fazer antes de entrar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. O que o passageiro deve fazer antes de entrar?",
+          "reference": "First buy a ticket. Then go through the gate.",
+          "speakText": "First buy a ticket. Then go through the gate.",
+          "accepted": [
+            "buy"
+          ],
+          "options": [
+            "collect",
+            "your ticket",
+            "buy",
+            "save"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-05:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Complete a lacuna com a expressão 'wash' do banco. Observe como ela funciona na frase. Banco: wash · read · save · buy · choose\nFirst ____ the vegetables. Then cut them into small pieces.",
+          "reference": "First wash the vegetables. Then cut them into small pieces.",
+          "accepted": [
+            "wash"
+          ],
+          "id": "course:en-a2-05:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "O que os alunos devem fazer primeiro? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nFirst read the text. Then answer the questions in pairs.\nO que os alunos devem fazer primeiro?",
+          "reference": "read",
+          "accepted": [
+            "read"
+          ],
+          "id": "course:en-a2-05:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Repita a frase em inglês.\nFirst save the document. Then close the programme.",
+          "reference": "First save the document. Then close the programme.",
+          "speakText": "First save the document. Then close the programme.",
+          "accepted": [
+            "First save the document. Then close the programme."
+          ],
+          "id": "course:en-a2-05:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-05:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Seguir instruções em sequência",
+        "summary": "Reconhecer a ordem de ações em uma instrução curta e simples.",
+        "notes": [
+          "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-05:en-a2-05:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-05:en-a2-05:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+            "examples": [
+              [
+                "First buy a ticket. Then go through the gate.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'read' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nFirst ____ the text. Then answer the questions in pairs.",
+              "options": [
+                "read",
+                "wash",
+                "save",
+                "buy"
+              ],
+              "answer": "read",
+              "feedback": "First read the text. Then answer the questions in pairs.\nFirst, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "fa7f61544a5b179663e79682276a2dc2364a0c6143eb3c6d488cf9a00b5b6309"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "O que o passageiro deve fazer antes de entrar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nFirst buy a ticket. Then go through the gate.\nO que o passageiro deve fazer antes de entrar?",
+          "reference": "buy",
+          "accepted": [
+            "buy"
+          ],
+          "options": [
+            "collect",
+            "your ticket",
+            "save",
+            "buy"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-05:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Qual é a primeira ação? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Qual é a primeira ação?",
+          "reference": "First wash the vegetables. Then cut them into small pieces.",
+          "speakText": "First wash the vegetables. Then cut them into small pieces.",
+          "accepted": [
+            "wash"
+          ],
+          "options": [
+            "choose",
+            "read",
+            "accessible accommodation",
+            "wash"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-05:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Complete a lacuna com a expressão 'read' do banco. Observe como ela funciona na frase. Banco: wash · read · save · buy · choose\nFirst ____ the text. Then answer the questions in pairs.",
+          "reference": "First read the text. Then answer the questions in pairs.",
+          "accepted": [
+            "read"
+          ],
+          "id": "course:en-a2-05:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "O que deve ser feito antes de fechar o programa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nFirst save the document. Then close the programme.\nO que deve ser feito antes de fechar o programa?",
+          "reference": "save",
+          "accepted": [
+            "save"
+          ],
+          "id": "course:en-a2-05:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Repita a frase em inglês.\nFirst buy a ticket. Then go through the gate.",
+          "reference": "First buy a ticket. Then go through the gate.",
+          "speakText": "First buy a ticket. Then go through the gate.",
+          "accepted": [
+            "First buy a ticket. Then go through the gate."
+          ],
+          "id": "course:en-a2-05:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-05:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A2:en-a2-05:en-a2-05:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "4149e713d934f9e4fcda72bd1e724248a463f01065ec5baf12f98fa591a79d69"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Qual é a primeira etapa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nFirst choose a game. Then ask two friends to join you.\nQual é a primeira etapa?",
+          "reference": "choose",
+          "accepted": [
+            "choose"
+          ],
+          "options": [
+            "choose",
+            "wash",
+            "read",
+            "a shared shopping list"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-05:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Qual é a primeira etapa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. Qual é a primeira etapa?",
+          "reference": "First choose a game. Then ask two friends to join you.",
+          "speakText": "First choose a game. Then ask two friends to join you.",
+          "accepted": [
+            "choose"
+          ],
+          "options": [
+            "choose",
+            "wash",
+            "read",
+            "a shared shopping list"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-05:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Complete a lacuna com a expressão 'choose' do banco. Observe como ela funciona na frase. Banco: wash · read · save · buy · choose\nFirst ____ a game. Then ask two friends to join you.",
+          "reference": "First choose a game. Then ask two friends to join you.",
+          "accepted": [
+            "choose"
+          ],
+          "id": "course:en-a2-05:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Qual é a primeira etapa? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nFirst choose a game. Then ask two friends to join you.\nQual é a primeira etapa?",
+          "reference": "choose",
+          "accepted": [
+            "choose"
+          ],
+          "id": "course:en-a2-05:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.\nObjetivo: Reconhecer a ordem de ações em uma instrução curta e simples.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. First, then e finally organizam etapas. Before e after alteram a ordem. Não execute a segunda etapa antes da primeira.",
+          "prompt": "Repita a frase em inglês.\nFirst choose a game. Then ask two friends to join you.",
+          "reference": "First choose a game. Then ask two friends to join you.",
+          "speakText": "First choose a game. Then ask two friends to join you.",
+          "accepted": [
+            "First choose a game. Then ask two friends to join you."
+          ],
+          "id": "course:en-a2-05:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Seguir instruções em sequência",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

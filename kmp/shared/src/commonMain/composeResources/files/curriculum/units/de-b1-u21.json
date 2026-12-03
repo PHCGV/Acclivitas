@@ -1,0 +1,1085 @@
+{
+  "id": "de-b1-u21",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B1",
+  "title": "Ações ambientais no dia a dia",
+  "objective": "Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.",
+  "description": "Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.\nA passiva com modal (sollen gedruckt werden) descreve regras. Damit e um … zu indicam metas. Para avaliar um efeito, observe os dados e suas fontes; metas e expectativas ficam como intenção, e uma suposição de alguém não equivale a um dado contado.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b1-u21"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b1-u21:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Ações ambientais no dia a dia",
+        "summary": "Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.",
+        "notes": [
+          "O modelo descreve uma regra na passiva. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u21:de-b1-u21:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo descreve uma regra na passiva. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição.",
+            "examples": [
+              [
+                "Bei uns sollen Dokumente nur noch auf Wunsch gedruckt werden.",
+                "Regra fictícia de um escritório sobre impressão"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Regra fictícia de um escritório sobre impressão\nDokumente sollen nur noch auf Wunsch gedruckt ____.",
+              "options": [
+                "werden",
+                "worden",
+                "wurden",
+                "wird"
+              ],
+              "answer": "werden",
+              "feedback": "Dokumente sollen nur noch auf Wunsch gedruckt werden.\nDepois de sollen, a passiva usa particípio + werden no infinitivo. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo descreve uma regra na passiva. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição.",
+            "examples": [
+              [
+                "Bei uns sollen Dokumente nur noch auf Wunsch gedruckt werden.",
+                "Regra fictícia de um escritório sobre impressão"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e90c413dd0f1c8e44182f023933712a6e43238212d0f9418af35207119febc5a"
+      },
+      "items": [
+        {
+          "id": "de-b1-u21-l1-01",
+          "kind": "CHOICE",
+          "context": "Regra fictícia de um escritório sobre impressão",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIm Büro von Frau Lang sollen Dokumente nur noch auf Wunsch gedruckt werden. Seit der Regel im März wurden laut Druckerzähler etwa ein Drittel weniger Seiten gedruckt als im gleichen Zeitraum des Vorjahres.\nO que a medição mostra?",
+          "reference": "Cerca de um terço a menos de páginas que no mesmo período do ano anterior",
+          "accepted": [
+            "Cerca de um terço a menos de páginas que no mesmo período do ano anterior"
+          ],
+          "options": [
+            "O número de páginas aumentou",
+            "O escritório economizou um terço de todo o orçamento",
+            "Nenhuma página foi impressa desde março",
+            "Cerca de um terço a menos de páginas que no mesmo período do ano anterior"
+          ],
+          "correctIndex": 3,
+          "explanation": "A medição se refere a páginas, não ao orçamento total. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l1-02",
+          "kind": "LISTEN",
+          "context": "Regra fictícia de um escritório sobre impressão",
+          "locale": "de-DE",
+          "prompt": "Situação: Regra fictícia de um escritório sobre impressão. Ouça. Qual é a nova regra?",
+          "reference": "Dokumente sollen nur noch auf Wunsch gedruckt werden.",
+          "speakText": "Dokumente sollen nur noch auf Wunsch gedruckt werden.",
+          "accepted": [
+            "Imprimir só quando solicitado"
+          ],
+          "options": [
+            "Imprimir só às sextas",
+            "Imprimir só quando solicitado",
+            "Imprimir tudo em frente e verso",
+            "Não imprimir nunca"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nur noch auf Wunsch limita a impressão. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l1-03",
+          "kind": "GAP",
+          "context": "Regra fictícia de um escritório sobre impressão",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: worden · wurden · werden · wird\nDokumente sollen nur noch auf Wunsch gedruckt ____.",
+          "reference": "Dokumente sollen nur noch auf Wunsch gedruckt werden.",
+          "accepted": [
+            "werden"
+          ],
+          "explanation": "Depois de sollen, a passiva usa particípio + werden no infinitivo. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l1-04",
+          "kind": "TEXT",
+          "context": "Regra fictícia de um escritório sobre impressão",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIm Büro von Frau Lang sollen Dokumente nur noch auf Wunsch gedruckt werden. Seit der Regel im März wurden laut Druckerzähler etwa ein Drittel weniger Seiten gedruckt als im gleichen Zeitraum des Vorjahres.\nCopie a fonte da medição, com a preposição.",
+          "reference": "laut Druckerzähler",
+          "accepted": [
+            "laut Druckerzähler"
+          ],
+          "explanation": "O trecho atribui o dado ao contador. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l1-05",
+          "kind": "SPEAK",
+          "context": "Regra fictícia de um escritório sobre impressão",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nBei uns sollen Dokumente nur noch auf Wunsch gedruckt werden.",
+          "reference": "Bei uns sollen Dokumente nur noch auf Wunsch gedruckt werden.",
+          "speakText": "Bei uns sollen Dokumente nur noch auf Wunsch gedruckt werden.",
+          "accepted": [
+            "Bei uns sollen Dokumente nur noch auf Wunsch gedruckt werden."
+          ],
+          "explanation": "O modelo descreve uma regra na passiva. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u21:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Ações ambientais no dia a dia",
+        "summary": "Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.",
+        "notes": [
+          "O modelo separa ação e verificação. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u21:de-b1-u21:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo separa ação e verificação. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar.",
+            "examples": [
+              [
+                "Wir senken die Temperatur und prüfen dann die Abrechnung.",
+                "Decisão fictícia de uma casa compartilhada sobre aquecimento"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Decisão fictícia de uma casa compartilhada sobre aquecimento\nDie WG hat beschlossen, die Temperatur auf 20 Grad zu ____.",
+              "options": [
+                "senken",
+                "senkt",
+                "gesenkt",
+                "senkte"
+              ],
+              "answer": "senken",
+              "feedback": "Die WG hat beschlossen, die Temperatur auf 20 Grad zu senken.\nDepois de zu vem o infinitivo. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo separa ação e verificação. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar.",
+            "examples": [
+              [
+                "Wir senken die Temperatur und prüfen dann die Abrechnung.",
+                "Decisão fictícia de uma casa compartilhada sobre aquecimento"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7ce72bf1407ba814903097504c0c8d30ff35c32549e0bb81f0baac227eb10db5"
+      },
+      "items": [
+        {
+          "id": "de-b1-u21-l2-01",
+          "kind": "CHOICE",
+          "context": "Decisão fictícia de uma casa compartilhada sobre aquecimento",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie WG möchte im Winter weniger heizen. Sie hat beschlossen, die Temperatur im Wohnzimmer auf 20 Grad zu senken und die Fenster nur kurz, aber weit zu öffnen. Ob dadurch Kosten sinken, will sie mit der nächsten Abrechnung prüfen.\nO que a casa já sabe sobre a economia?",
+          "reference": "Ainda não sabe; vai verificar na próxima conta",
+          "accepted": [
+            "Ainda não sabe; vai verificar na próxima conta"
+          ],
+          "options": [
+            "Deixou de pagar aquecimento",
+            "Gastou mais por abrir as janelas",
+            "Economizou vinte por cento",
+            "Ainda não sabe; vai verificar na próxima conta"
+          ],
+          "correctIndex": 3,
+          "explanation": "A oração com ob mostra que o efeito ainda será verificado. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l2-02",
+          "kind": "LISTEN",
+          "context": "Decisão fictícia de uma casa compartilhada sobre aquecimento",
+          "locale": "de-DE",
+          "prompt": "Situação: Decisão fictícia de uma casa compartilhada sobre aquecimento. Ouça. Para quanto vai a temperatura da sala?",
+          "reference": "Die Temperatur im Wohnzimmer wird auf 20 Grad gesenkt.",
+          "speakText": "Die Temperatur im Wohnzimmer wird auf 20 Grad gesenkt.",
+          "accepted": [
+            "20 graus"
+          ],
+          "options": [
+            "20 graus",
+            "25 graus",
+            "18 graus",
+            "22 graus"
+          ],
+          "correctIndex": 0,
+          "explanation": "Auf zwanzig Grad indica o novo valor. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l2-03",
+          "kind": "GAP",
+          "context": "Decisão fictícia de uma casa compartilhada sobre aquecimento",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: senken · senkt · gesenkt · senkte\nDie WG hat beschlossen, die Temperatur auf 20 Grad zu ____.",
+          "reference": "Die WG hat beschlossen, die Temperatur auf 20 Grad zu senken.",
+          "accepted": [
+            "senken"
+          ],
+          "explanation": "Depois de zu vem o infinitivo. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l2-04",
+          "kind": "TEXT",
+          "context": "Decisão fictícia de uma casa compartilhada sobre aquecimento",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie WG möchte im Winter weniger heizen. Sie hat beschlossen, die Temperatur im Wohnzimmer auf 20 Grad zu senken und die Fenster nur kurz, aber weit zu öffnen. Ob dadurch Kosten sinken, will sie mit der nächsten Abrechnung prüfen.\nCopie como as janelas devem ser abertas.",
+          "reference": "nur kurz, aber weit",
+          "accepted": [
+            "nur kurz, aber weit",
+            "nur kurz aber weit"
+          ],
+          "explanation": "O trecho descreve a forma de ventilar. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l2-05",
+          "kind": "SPEAK",
+          "context": "Decisão fictícia de uma casa compartilhada sobre aquecimento",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nWir senken die Temperatur und prüfen dann die Abrechnung.",
+          "reference": "Wir senken die Temperatur und prüfen dann die Abrechnung.",
+          "speakText": "Wir senken die Temperatur und prüfen dann die Abrechnung.",
+          "accepted": [
+            "Wir senken die Temperatur und prüfen dann die Abrechnung."
+          ],
+          "explanation": "O modelo separa ação e verificação. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u21:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Ações ambientais no dia a dia",
+        "summary": "Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.",
+        "notes": [
+          "O modelo descreve a devolução. Erhoben e zurückbekommt explicam o sistema de depósito; o valor volta para quem devolve a garrafa."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u21:de-b1-u21:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo descreve a devolução. Erhoben e zurückbekommt explicam o sistema de depósito; o valor volta para quem devolve a garrafa.",
+            "examples": [
+              [
+                "Die leere Flasche gebe ich am Ausgang zurück.",
+                "Garrafas retornáveis fictícias numa cantina"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Garrafas retornáveis fictícias numa cantina\nAuf jede Flasche wird ein Pfand von 25 Cent ____.",
+              "options": [
+                "erhoben",
+                "erhebt",
+                "erhob",
+                "erheben"
+              ],
+              "answer": "erhoben",
+              "feedback": "Auf jede Flasche wird ein Pfand von 25 Cent erhoben.\nWird + particípio forma a passiva. Erhoben e zurückbekommt explicam o sistema de depósito; o valor volta para quem devolve a garrafa."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo descreve a devolução. Erhoben e zurückbekommt explicam o sistema de depósito; o valor volta para quem devolve a garrafa.",
+            "examples": [
+              [
+                "Die leere Flasche gebe ich am Ausgang zurück.",
+                "Garrafas retornáveis fictícias numa cantina"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e6b56faf747e225048d494cc8c7d27056353c2ca10f726092d7b55f03ca85905"
+      },
+      "items": [
+        {
+          "id": "de-b1-u21-l3-01",
+          "kind": "CHOICE",
+          "context": "Garrafas retornáveis fictícias numa cantina",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Kantine bietet Getränke seit Mai in Mehrwegflaschen an. Auf jede Flasche wird ein Pfand von 25 Cent erhoben, das man bei der Rückgabe zurückbekommt. Leere Flaschen werden am Ausgang gesammelt.\nO que acontece com os 25 centavos ao devolver a garrafa?",
+          "reference": "São devolvidos",
+          "accepted": [
+            "São devolvidos"
+          ],
+          "options": [
+            "Viram desconto na próxima refeição",
+            "São doados",
+            "São devolvidos",
+            "Ficam com a cantina"
+          ],
+          "correctIndex": 2,
+          "explanation": "Zurückbekommt indica que o valor retorna. Erhoben e zurückbekommt explicam o sistema de depósito; o valor volta para quem devolve a garrafa.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l3-02",
+          "kind": "LISTEN",
+          "context": "Garrafas retornáveis fictícias numa cantina",
+          "locale": "de-DE",
+          "prompt": "Situação: Garrafas retornáveis fictícias numa cantina. Ouça. Onde as garrafas vazias são recolhidas?",
+          "reference": "Leere Flaschen werden am Ausgang gesammelt.",
+          "speakText": "Leere Flaschen werden am Ausgang gesammelt.",
+          "accepted": [
+            "Na saída"
+          ],
+          "options": [
+            "Na cozinha",
+            "No estacionamento",
+            "Na saída",
+            "No caixa"
+          ],
+          "correctIndex": 2,
+          "explanation": "Am Ausgang indica a saída. Erhoben e zurückbekommt explicam o sistema de depósito; o valor volta para quem devolve a garrafa.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l3-03",
+          "kind": "GAP",
+          "context": "Garrafas retornáveis fictícias numa cantina",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: erhebt · erhob · erhoben · erheben\nAuf jede Flasche wird ein Pfand von 25 Cent ____.",
+          "reference": "Auf jede Flasche wird ein Pfand von 25 Cent erhoben.",
+          "accepted": [
+            "erhoben"
+          ],
+          "explanation": "Wird + particípio forma a passiva. Erhoben e zurückbekommt explicam o sistema de depósito; o valor volta para quem devolve a garrafa.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l3-04",
+          "kind": "TEXT",
+          "context": "Garrafas retornáveis fictícias numa cantina",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Kantine bietet Getränke seit Mai in Mehrwegflaschen an. Auf jede Flasche wird ein Pfand von 25 Cent erhoben, das man bei der Rückgabe zurückbekommt. Leere Flaschen werden am Ausgang gesammelt.\nCopie desde quando há garrafas retornáveis.",
+          "reference": "seit Mai",
+          "accepted": [
+            "seit Mai"
+          ],
+          "explanation": "O trecho data a mudança. Erhoben e zurückbekommt explicam o sistema de depósito; o valor volta para quem devolve a garrafa.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l3-05",
+          "kind": "SPEAK",
+          "context": "Garrafas retornáveis fictícias numa cantina",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie leere Flasche gebe ich am Ausgang zurück.",
+          "reference": "Die leere Flasche gebe ich am Ausgang zurück.",
+          "speakText": "Die leere Flasche gebe ich am Ausgang zurück.",
+          "accepted": [
+            "Die leere Flasche gebe ich am Ausgang zurück."
+          ],
+          "explanation": "O modelo descreve a devolução. Erhoben e zurückbekommt explicam o sistema de depósito; o valor volta para quem devolve a garrafa.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u21:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Ações ambientais no dia a dia",
+        "summary": "Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.",
+        "notes": [
+          "O modelo mantém o efeito como incerto. Damit expressa a meta da cidade; befürchten e a falta de estudo mostram que o efeito ainda é incerto."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B1:de-b1-u21:de-b1-u21:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo mantém o efeito como incerto. Damit expressa a meta da cidade; befürchten e a falta de estudo mostram que o efeito ainda é incerto.",
+            "examples": [
+              [
+                "Die Stadt plant weniger Parkplätze, aber die Wirkung ist noch unklar.",
+                "Debate fictício sobre vagas no centro"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Debate fictício sobre vagas no centro\nDie Stadt plant, im Zentrum weniger Parkplätze ____.",
+              "options": [
+                "anzubieten",
+                "bietet an",
+                "zu anbieten",
+                "anbieten"
+              ],
+              "answer": "anzubieten",
+              "feedback": "Die Stadt plant, im Zentrum weniger Parkplätze anzubieten.\nPlanen pede infinitivo com zu, inserido entre partícula e verbo. Damit expressa a meta da cidade; befürchten e a falta de estudo mostram que o efeito ainda é incerto."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo mantém o efeito como incerto. Damit expressa a meta da cidade; befürchten e a falta de estudo mostram que o efeito ainda é incerto.",
+            "examples": [
+              [
+                "Die Stadt plant weniger Parkplätze, aber die Wirkung ist noch unklar.",
+                "Debate fictício sobre vagas no centro"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Discutir medidas ambientais concretas com passiva com modal, sollen e orações subordinadas, distinguindo efeito medido, meta e suposição.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "97bf4ed85e9f6ac1b68e7285c9e9ff45f360f6cd981d03a356a351c96b93dbee"
+      },
+      "items": [
+        {
+          "id": "de-b1-u21-l4-01",
+          "kind": "CHOICE",
+          "context": "Debate fictício sobre vagas no centro",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie Stadt plant, im Zentrum weniger Parkplätze anzubieten, damit mehr Menschen mit dem Rad fahren. Händler befürchten, dass dann weniger Kundschaft kommt; eine Studie liegt noch nicht vor.\nQual afirmação o texto sustenta?",
+          "reference": "A cidade tem uma meta e os comerciantes têm um receio, mas falta estudo",
+          "accepted": [
+            "A cidade tem uma meta e os comerciantes têm um receio, mas falta estudo"
+          ],
+          "options": [
+            "Os comerciantes já perderam clientes",
+            "Um estudo comprovou o efeito positivo",
+            "A cidade tem uma meta e os comerciantes têm um receio, mas falta estudo",
+            "Menos vagas já aumentaram o uso de bicicletas"
+          ],
+          "correctIndex": 2,
+          "explanation": "Meta e receio são intenções ou expectativas; não há dado. Damit expressa a meta da cidade; befürchten e a falta de estudo mostram que o efeito ainda é incerto.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l4-02",
+          "kind": "LISTEN",
+          "context": "Debate fictício sobre vagas no centro",
+          "locale": "de-DE",
+          "prompt": "Situação: Debate fictício sobre vagas no centro. Ouça. O que ainda não está disponível?",
+          "reference": "Eine Studie liegt noch nicht vor.",
+          "speakText": "Eine Studie liegt noch nicht vor.",
+          "accepted": [
+            "Um estudo"
+          ],
+          "options": [
+            "Um estudo",
+            "Comércio no centro",
+            "Ciclovias",
+            "Um plano"
+          ],
+          "correctIndex": 0,
+          "explanation": "Liegt noch nicht vor indica que o estudo ainda não está disponível. Damit expressa a meta da cidade; befürchten e a falta de estudo mostram que o efeito ainda é incerto.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l4-03",
+          "kind": "GAP",
+          "context": "Debate fictício sobre vagas no centro",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: anzubieten · bietet an · zu anbieten · anbieten\nDie Stadt plant, im Zentrum weniger Parkplätze ____.",
+          "reference": "Die Stadt plant, im Zentrum weniger Parkplätze anzubieten.",
+          "accepted": [
+            "anzubieten"
+          ],
+          "explanation": "Planen pede infinitivo com zu, inserido entre partícula e verbo. Damit expressa a meta da cidade; befürchten e a falta de estudo mostram que o efeito ainda é incerto.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l4-04",
+          "kind": "TEXT",
+          "context": "Debate fictício sobre vagas no centro",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie Stadt plant, im Zentrum weniger Parkplätze anzubieten, damit mehr Menschen mit dem Rad fahren. Händler befürchten, dass dann weniger Kundschaft kommt; eine Studie liegt noch nicht vor.\nCopie quem teme perder clientes.",
+          "reference": "Händler",
+          "accepted": [
+            "Händler"
+          ],
+          "explanation": "A palavra é o sujeito de befürchten. Damit expressa a meta da cidade; befürchten e a falta de estudo mostram que o efeito ainda é incerto.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-l4-05",
+          "kind": "SPEAK",
+          "context": "Debate fictício sobre vagas no centro",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Stadt plant weniger Parkplätze, aber die Wirkung ist noch unklar.",
+          "reference": "Die Stadt plant weniger Parkplätze, aber die Wirkung ist noch unklar.",
+          "speakText": "Die Stadt plant weniger Parkplätze, aber die Wirkung ist noch unklar.",
+          "accepted": [
+            "Die Stadt plant weniger Parkplätze, aber die Wirkung ist noch unklar.",
+            "Die Stadt plant weniger Parkplätze aber die Wirkung ist noch unklar."
+          ],
+          "explanation": "O modelo mantém o efeito como incerto. Damit expressa a meta da cidade; befürchten e a falta de estudo mostram que o efeito ainda é incerto.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b1-u21:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B1:de-b1-u21:de-b1-u21:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo descreve uma regra na passiva. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição.",
+            "examples": [
+              [
+                "Bei uns sollen Dokumente nur noch auf Wunsch gedruckt werden.",
+                "Regra fictícia de um escritório sobre impressão"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Regra fictícia de um escritório sobre impressão\nDokumente sollen nur noch auf Wunsch gedruckt ____.",
+              "options": [
+                "werden",
+                "worden",
+                "wurden",
+                "wird"
+              ],
+              "answer": "werden",
+              "feedback": "Dokumente sollen nur noch auf Wunsch gedruckt werden.\nDepois de sollen, a passiva usa particípio + werden no infinitivo. Sollen … gedruckt werden expressa a regra; laut Druckerzähler indica a fonte da medição."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B1:de-b1-u21:de-b1-u21:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo separa ação e verificação. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar.",
+            "examples": [
+              [
+                "Wir senken die Temperatur und prüfen dann die Abrechnung.",
+                "Decisão fictícia de uma casa compartilhada sobre aquecimento"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Decisão fictícia de uma casa compartilhada sobre aquecimento\nDie WG hat beschlossen, die Temperatur auf 20 Grad zu ____.",
+              "options": [
+                "senken",
+                "senkt",
+                "gesenkt",
+                "senkte"
+              ],
+              "answer": "senken",
+              "feedback": "Die WG hat beschlossen, die Temperatur auf 20 Grad zu senken.\nDepois de zu vem o infinitivo. Beschlossen indica decisão; ob … prüfen mostra que a economia ainda é uma expectativa a verificar."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7c7fa923db265023210a9a223577a7d9bb4129010948e77355abb2af074d2024"
+      },
+      "items": [
+        {
+          "id": "de-b1-u21-cp-01",
+          "kind": "CHOICE",
+          "context": "Relatório fictício de um projeto escolar de compostagem",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nSeit Januar sammelt die Schule Essensreste für einen Komposthaufen im Garten. Die Restmülltonne wird jetzt nur noch alle zwei Wochen statt jede Woche geleert. Der Hausmeister vermutet, dass auch die Kinder bewusster mit Essen umgehen, hat das aber nicht gezählt.\nQual frase separa corretamente dado e suposição?",
+          "reference": "A coleta passou a ocorrer a cada duas semanas; a mudança no comportamento das crianças é só suposição",
+          "accepted": [
+            "A coleta passou a ocorrer a cada duas semanas; a mudança no comportamento das crianças é só suposição"
+          ],
+          "options": [
+            "As crianças desperdiçam menos comida, como mostra a contagem",
+            "A lixeira nunca mais precisou ser esvaziada",
+            "O composto substituiu todo o lixo da escola",
+            "A coleta passou a ocorrer a cada duas semanas; a mudança no comportamento das crianças é só suposição"
+          ],
+          "correctIndex": 3,
+          "explanation": "Vermutet e nicht gezählt marcam a suposição. A coleta menos frequente é um dado observado; a mudança de comportamento das crianças é suposição não medida.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-cp-02",
+          "kind": "LISTEN",
+          "context": "Relatório fictício de um projeto escolar de compostagem",
+          "locale": "de-DE",
+          "prompt": "Situação: Relatório fictício de um projeto escolar de compostagem. Ouça. Com que frequência a lixeira é esvaziada agora?",
+          "reference": "Die Restmülltonne wird nur noch alle zwei Wochen geleert.",
+          "speakText": "Die Restmülltonne wird nur noch alle zwei Wochen geleert.",
+          "accepted": [
+            "A cada duas semanas"
+          ],
+          "options": [
+            "A cada duas semanas",
+            "Toda semana",
+            "Uma vez por mês",
+            "Todo dia"
+          ],
+          "correctIndex": 0,
+          "explanation": "Alle zwei Wochen significa a cada duas semanas. A coleta menos frequente é um dado observado; a mudança de comportamento das crianças é suposição não medida.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-cp-03",
+          "kind": "GAP",
+          "context": "Relatório fictício de um projeto escolar de compostagem",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: gehen um · umgegangen · umgehen · umgeht\nDer Hausmeister vermutet, dass die Kinder bewusster mit Essen ____.",
+          "reference": "Der Hausmeister vermutet, dass die Kinder bewusster mit Essen umgehen.",
+          "accepted": [
+            "umgehen"
+          ],
+          "explanation": "Die Kinder é plural; o verbo separável fica unido no fim da oração com dass. A coleta menos frequente é um dado observado; a mudança de comportamento das crianças é suposição não medida.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-cp-04",
+          "kind": "TEXT",
+          "context": "Relatório fictício de um projeto escolar de compostagem",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nSeit Januar sammelt die Schule Essensreste für einen Komposthaufen im Garten. Die Restmülltonne wird jetzt nur noch alle zwei Wochen statt jede Woche geleert. Der Hausmeister vermutet, dass auch die Kinder bewusster mit Essen umgehen, hat das aber nicht gezählt.\nCopie desde quando a escola coleta restos de comida.",
+          "reference": "Seit Januar",
+          "accepted": [
+            "Seit Januar"
+          ],
+          "explanation": "O trecho inicia o relatório. A coleta menos frequente é um dado observado; a mudança de comportamento das crianças é suposição não medida.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b1-u21-cp-05",
+          "kind": "SPEAK",
+          "context": "Relatório fictício de um projeto escolar de compostagem",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDas ist eine Vermutung, gezählt wurde es nicht.",
+          "reference": "Das ist eine Vermutung, gezählt wurde es nicht.",
+          "speakText": "Das ist eine Vermutung, gezählt wurde es nicht.",
+          "accepted": [
+            "Das ist eine Vermutung, gezählt wurde es nicht.",
+            "Das ist eine Vermutung gezählt wurde es nicht."
+          ],
+          "explanation": "O modelo marca o limite da afirmação. A coleta menos frequente é um dado observado; a mudança de comportamento das crianças é suposição não medida.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Ações ambientais no dia a dia",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

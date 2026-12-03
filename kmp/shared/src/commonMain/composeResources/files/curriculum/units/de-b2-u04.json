@@ -1,0 +1,1086 @@
+{
+  "id": "de-b2-u04",
+  "courseId": "german-cefr-1",
+  "version": "german-cefr-1:v1:34fd6efa68460daf",
+  "language": "de",
+  "level": "B2",
+  "title": "Causas múltiplas e seu peso",
+  "objective": "Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.",
+  "description": "Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.\nZum einen … zum anderen organiza causas paralelas; aufgrund e infolge pedem genitivo. Etwas trägt dazu bei, dass… indica contribuição, não causa única. Der entscheidende Faktor e eine Rolle spielen graduam a importância. Um texto cuidadoso diz quando o peso de cada fator não foi medido.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-de-a1-b2-2026-11-17",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 17/11/2026.",
+      "version": "acclivitas-de-a1-b2-2026-11-17"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-de-a1-b2-2026-11-17",
+      "locator": "de-b2-u04"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "de-b2-u04:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Causas múltiplas e seu peso",
+        "summary": "Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.",
+        "notes": [
+          "O modelo organiza duas causas. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u04:de-b2-u04:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo organiza duas causas. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão.",
+            "examples": [
+              [
+                "Zum einen fehlt Personal, zum anderen gibt es mehr Anträge.",
+                "Reportagem fictícia sobre filas num posto de atendimento"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Reportagem fictícia sobre filas num posto de atendimento\nZum einen sind drei Stellen unbesetzt, zum ____ gibt es mehr Anträge.",
+              "options": [
+                "anderen",
+                "anderer",
+                "anderem",
+                "andere"
+              ],
+              "answer": "anderen",
+              "feedback": "Zum einen sind drei Stellen unbesetzt, zum anderen gibt es mehr Anträge.\nA expressão fixa é zum anderen. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:0:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo organiza duas causas. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão.",
+            "examples": [
+              [
+                "Zum einen fehlt Personal, zum anderen gibt es mehr Anträge.",
+                "Reportagem fictícia sobre filas num posto de atendimento"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e6769998572a4c790a771949a02c9e616ad94d0871b2090abbb90dc532036a96"
+      },
+      "items": [
+        {
+          "id": "de-b2-u04-l1-01",
+          "kind": "CHOICE",
+          "context": "Reportagem fictícia sobre filas num posto de atendimento",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDie langen Wartezeiten im Bürgeramt Nord haben laut Amtsleitung zwei Ursachen: Zum einen sind drei Stellen unbesetzt, zum anderen hat sich die Zahl der Anträge seit dem Umzug einer Behörde ins Viertel fast verdoppelt.\nQuais causas a direção aponta?",
+          "reference": "Vagas não preenchidas e quase o dobro de pedidos",
+          "accepted": [
+            "Vagas não preenchidas e quase o dobro de pedidos"
+          ],
+          "options": [
+            "Falta de salas e de impressoras",
+            "Mudança de horário e greve",
+            "Sistema lento e funcionários novos",
+            "Vagas não preenchidas e quase o dobro de pedidos"
+          ],
+          "correctIndex": 3,
+          "explanation": "As duas causas aparecem depois de zum einen e zum anderen. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l1-02",
+          "kind": "LISTEN",
+          "context": "Reportagem fictícia sobre filas num posto de atendimento",
+          "locale": "de-DE",
+          "prompt": "Situação: Reportagem fictícia sobre filas num posto de atendimento. Ouça. Quantos postos estão vagos?",
+          "reference": "Drei Stellen sind unbesetzt.",
+          "speakText": "Drei Stellen sind unbesetzt.",
+          "accepted": [
+            "Três"
+          ],
+          "options": [
+            "Três",
+            "Treze",
+            "Dois",
+            "Trinta"
+          ],
+          "correctIndex": 0,
+          "explanation": "Drei Stellen indica três postos. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l1-03",
+          "kind": "GAP",
+          "context": "Reportagem fictícia sobre filas num posto de atendimento",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: anderen · anderer · anderem · andere\nZum einen sind drei Stellen unbesetzt, zum ____ gibt es mehr Anträge.",
+          "reference": "Zum einen sind drei Stellen unbesetzt, zum anderen gibt es mehr Anträge.",
+          "accepted": [
+            "anderen"
+          ],
+          "explanation": "A expressão fixa é zum anderen. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l1-04",
+          "kind": "TEXT",
+          "context": "Reportagem fictícia sobre filas num posto de atendimento",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDie langen Wartezeiten im Bürgeramt Nord haben laut Amtsleitung zwei Ursachen: Zum einen sind drei Stellen unbesetzt, zum anderen hat sich die Zahl der Anträge seit dem Umzug einer Behörde ins Viertel fast verdoppelt.\nCopie desde quando os pedidos aumentaram, a partir de seit.",
+          "reference": "seit dem Umzug einer Behörde ins Viertel",
+          "accepted": [
+            "seit dem Umzug einer Behörde ins Viertel"
+          ],
+          "explanation": "O trecho data o aumento. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l1-05",
+          "kind": "SPEAK",
+          "context": "Reportagem fictícia sobre filas num posto de atendimento",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nZum einen fehlt Personal, zum anderen gibt es mehr Anträge.",
+          "reference": "Zum einen fehlt Personal, zum anderen gibt es mehr Anträge.",
+          "speakText": "Zum einen fehlt Personal, zum anderen gibt es mehr Anträge.",
+          "accepted": [
+            "Zum einen fehlt Personal, zum anderen gibt es mehr Anträge.",
+            "Zum einen fehlt Personal zum anderen gibt es mehr Anträge."
+          ],
+          "explanation": "O modelo organiza duas causas. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u04:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Causas múltiplas e seu peso",
+        "summary": "Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.",
+        "notes": [
+          "O modelo gradua a importância de um fator. Aufgrund pede genitivo; a cidade hierarquiza os fatores: um é decisivo, o outro apenas acelerou a decisão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u04:de-b2-u04:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo gradua a importância de um fator. Aufgrund pede genitivo; a cidade hierarquiza os fatores: um é decisivo, o outro apenas acelerou a decisão.",
+            "examples": [
+              [
+                "Die Energiekosten haben die Entscheidung lediglich beschleunigt.",
+                "Explicação fictícia sobre o fechamento de uma piscina"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Explicação fictícia sobre o fechamento de uma piscina\nAufgrund ____ Sanierungsbedarfs schließt das Freibad vorübergehend.",
+              "options": [
+                "des",
+                "der",
+                "den",
+                "dem"
+              ],
+              "answer": "des",
+              "feedback": "Aufgrund des Sanierungsbedarfs schließt das Freibad vorübergehend.\nAufgrund pede genitivo; Sanierungsbedarf é masculino. Aufgrund pede genitivo; a cidade hierarquiza os fatores: um é decisivo, o outro apenas acelerou a decisão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:1:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo gradua a importância de um fator. Aufgrund pede genitivo; a cidade hierarquiza os fatores: um é decisivo, o outro apenas acelerou a decisão.",
+            "examples": [
+              [
+                "Die Energiekosten haben die Entscheidung lediglich beschleunigt.",
+                "Explicação fictícia sobre o fechamento de uma piscina"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5fdd4c5070f02f6a878f35443cb0b6ba6d1ab63fe2f204cec18ecac646f850e9"
+      },
+      "items": [
+        {
+          "id": "de-b2-u04-l2-01",
+          "kind": "CHOICE",
+          "context": "Explicação fictícia sobre o fechamento de uma piscina",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nAufgrund gestiegener Energiekosten und eines Sanierungsbedarfs am Dach schließt das Freibad am Fluss vorübergehend. Die Stadt betont, der Sanierungsbedarf sei der entscheidende Faktor gewesen; die Energiekosten hätten die Entscheidung lediglich beschleunigt.\nQue peso a cidade atribui aos custos de energia?",
+          "reference": "Aceleraram a decisão, mas não foram o fator decisivo",
+          "accepted": [
+            "Aceleraram a decisão, mas não foram o fator decisivo"
+          ],
+          "options": [
+            "Impediram a reforma do telhado",
+            "Aceleraram a decisão, mas não foram o fator decisivo",
+            "Foram a única causa",
+            "Não tiveram nenhuma influência"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lediglich beschleunigt reduz o papel desse fator. Aufgrund pede genitivo; a cidade hierarquiza os fatores: um é decisivo, o outro apenas acelerou a decisão.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l2-02",
+          "kind": "LISTEN",
+          "context": "Explicação fictícia sobre o fechamento de uma piscina",
+          "locale": "de-DE",
+          "prompt": "Situação: Explicação fictícia sobre o fechamento de uma piscina. Ouça. Qual foi o fator decisivo?",
+          "reference": "Der Sanierungsbedarf war der entscheidende Faktor.",
+          "speakText": "Der Sanierungsbedarf war der entscheidende Faktor.",
+          "accepted": [
+            "A necessidade de reforma"
+          ],
+          "options": [
+            "O clima",
+            "A necessidade de reforma",
+            "Os custos de energia",
+            "A falta de visitantes"
+          ],
+          "correctIndex": 1,
+          "explanation": "Der entscheidende Faktor identifica a reforma. Aufgrund pede genitivo; a cidade hierarquiza os fatores: um é decisivo, o outro apenas acelerou a decisão.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l2-03",
+          "kind": "GAP",
+          "context": "Explicação fictícia sobre o fechamento de uma piscina",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: der · den · dem · des\nAufgrund ____ Sanierungsbedarfs schließt das Freibad vorübergehend.",
+          "reference": "Aufgrund des Sanierungsbedarfs schließt das Freibad vorübergehend.",
+          "accepted": [
+            "des"
+          ],
+          "explanation": "Aufgrund pede genitivo; Sanierungsbedarf é masculino. Aufgrund pede genitivo; a cidade hierarquiza os fatores: um é decisivo, o outro apenas acelerou a decisão.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l2-04",
+          "kind": "TEXT",
+          "context": "Explicação fictícia sobre o fechamento de uma piscina",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAufgrund gestiegener Energiekosten und eines Sanierungsbedarfs am Dach schließt das Freibad am Fluss vorübergehend. Die Stadt betont, der Sanierungsbedarf sei der entscheidende Faktor gewesen; die Energiekosten hätten die Entscheidung lediglich beschleunigt.\nCopie a palavra que reduz o papel dos custos de energia.",
+          "reference": "lediglich",
+          "accepted": [
+            "lediglich"
+          ],
+          "explanation": "A palavra limita o efeito atribuído. Aufgrund pede genitivo; a cidade hierarquiza os fatores: um é decisivo, o outro apenas acelerou a decisão.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l2-05",
+          "kind": "SPEAK",
+          "context": "Explicação fictícia sobre o fechamento de uma piscina",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Energiekosten haben die Entscheidung lediglich beschleunigt.",
+          "reference": "Die Energiekosten haben die Entscheidung lediglich beschleunigt.",
+          "speakText": "Die Energiekosten haben die Entscheidung lediglich beschleunigt.",
+          "accepted": [
+            "Die Energiekosten haben die Entscheidung lediglich beschleunigt."
+          ],
+          "explanation": "O modelo gradua a importância de um fator. Aufgrund pede genitivo; a cidade hierarquiza os fatores: um é decisivo, o outro apenas acelerou a decisão.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u04:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Causas múltiplas e seu peso",
+        "summary": "Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.",
+        "notes": [
+          "O modelo indica contribuição sem medir o peso. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u04:de-b2-u04:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo indica contribuição sem medir o peso. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido.",
+            "examples": [
+              [
+                "Die Preiserhöhung hat dazu beigetragen, aber wie stark, wissen wir nicht.",
+                "Análise fictícia da perda de assinantes de um jornal local"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Análise fictícia da perda de assinantes de um jornal local\nEine Preiserhöhung trug dazu bei, ____ viele Abos gekündigt wurden.",
+              "options": [
+                "dass",
+                "sondern",
+                "denn",
+                "deshalb"
+              ],
+              "answer": "dass",
+              "feedback": "Eine Preiserhöhung trug dazu bei, dass viele Abos gekündigt wurden.\nDazu beitragen antecipa uma oração com dass. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:2:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo indica contribuição sem medir o peso. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido.",
+            "examples": [
+              [
+                "Die Preiserhöhung hat dazu beigetragen, aber wie stark, wissen wir nicht.",
+                "Análise fictícia da perda de assinantes de um jornal local"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ef444f6963cfb1871aca4f3abb0a0f70d732278c5e98f7df70d62af70132d335"
+      },
+      "items": [
+        {
+          "id": "de-b2-u04-l3-01",
+          "kind": "CHOICE",
+          "context": "Análise fictícia da perda de assinantes de um jornal local",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nInfolge der Digitalisierung haben viele Lokalzeitungen Abonnenten verloren. Beim fiktiven Talboten trug außerdem eine Preiserhöhung dazu bei, dass im letzten Jahr rund 900 Abos gekündigt wurden. Wie groß der Anteil jedes Faktors ist, hat der Verlag nicht untersucht.\nO que o texto não permite afirmar?",
+          "reference": "Quanto do cancelamento se deve ao aumento de preço",
+          "accepted": [
+            "Quanto do cancelamento se deve ao aumento de preço"
+          ],
+          "options": [
+            "Que houve cerca de 900 cancelamentos",
+            "Quanto do cancelamento se deve ao aumento de preço",
+            "Que a digitalização é citada como fator",
+            "Que houve aumento de preço"
+          ],
+          "correctIndex": 1,
+          "explanation": "A última frase diz que a proporção não foi investigada. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l3-02",
+          "kind": "LISTEN",
+          "context": "Análise fictícia da perda de assinantes de um jornal local",
+          "locale": "de-DE",
+          "prompt": "Situação: Análise fictícia da perda de assinantes de um jornal local. Ouça. Quantas assinaturas foram canceladas?",
+          "reference": "Im letzten Jahr wurden rund neunhundert Abos gekündigt.",
+          "speakText": "Im letzten Jahr wurden rund neunhundert Abos gekündigt.",
+          "accepted": [
+            "Cerca de 900"
+          ],
+          "options": [
+            "Cerca de 1.900",
+            "Cerca de 9.000",
+            "Cerca de 90",
+            "Cerca de 900"
+          ],
+          "correctIndex": 3,
+          "explanation": "Rund neunhundert é cerca de 900. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l3-03",
+          "kind": "GAP",
+          "context": "Análise fictícia da perda de assinantes de um jornal local",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sondern · denn · dass · deshalb\nEine Preiserhöhung trug dazu bei, ____ viele Abos gekündigt wurden.",
+          "reference": "Eine Preiserhöhung trug dazu bei, dass viele Abos gekündigt wurden.",
+          "accepted": [
+            "dass"
+          ],
+          "explanation": "Dazu beitragen antecipa uma oração com dass. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l3-04",
+          "kind": "TEXT",
+          "context": "Análise fictícia da perda de assinantes de um jornal local",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nInfolge der Digitalisierung haben viele Lokalzeitungen Abonnenten verloren. Beim fiktiven Talboten trug außerdem eine Preiserhöhung dazu bei, dass im letzten Jahr rund 900 Abos gekündigt wurden. Wie groß der Anteil jedes Faktors ist, hat der Verlag nicht untersucht.\nCopie o que o jornal não investigou, a partir de Wie.",
+          "reference": "Wie groß der Anteil jedes Faktors ist",
+          "accepted": [
+            "Wie groß der Anteil jedes Faktors ist"
+          ],
+          "explanation": "O trecho formula a lacuna de dados. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l3-05",
+          "kind": "SPEAK",
+          "context": "Análise fictícia da perda de assinantes de um jornal local",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Preiserhöhung hat dazu beigetragen, aber wie stark, wissen wir nicht.",
+          "reference": "Die Preiserhöhung hat dazu beigetragen, aber wie stark, wissen wir nicht.",
+          "speakText": "Die Preiserhöhung hat dazu beigetragen, aber wie stark, wissen wir nicht.",
+          "accepted": [
+            "Die Preiserhöhung hat dazu beigetragen, aber wie stark, wissen wir nicht.",
+            "Die Preiserhöhung hat dazu beigetragen aber wie stark wissen wir nicht."
+          ],
+          "explanation": "O modelo indica contribuição sem medir o peso. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u04:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Causas múltiplas e seu peso",
+        "summary": "Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.",
+        "notes": [
+          "O modelo admite mais de uma causa. Spielte eine Rolle e nach Einschätzung marcam avaliação com graus de certeza; o novo horário de ônibus é um fator adicional apontado."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "de:B2:de-b2-u04:de-b2-u04:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo admite mais de uma causa. Spielte eine Rolle e nach Einschätzung marcam avaliação com graus de certeza; o novo horário de ônibus é um fator adicional apontado.",
+            "examples": [
+              [
+                "Die Grippewelle spielte eine Rolle, aber nicht die einzige.",
+                "Avaliação fictícia de uma professora sobre faltas"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Avaliação fictícia de uma professora sobre faltas\nEine Grippewelle ____ sicher eine Rolle.",
+              "options": [
+                "spielte",
+                "gespielt",
+                "spielten",
+                "spieltest"
+              ],
+              "answer": "spielte",
+              "feedback": "Eine Grippewelle spielte sicher eine Rolle.\nEine Grippewelle é singular e pede spielte. Spielte eine Rolle e nach Einschätzung marcam avaliação com graus de certeza; o novo horário de ônibus é um fator adicional apontado."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:3:progressive-v2:1",
+            "phase": "production",
+            "title": "Aprenda antes de praticar",
+            "note": "O modelo admite mais de uma causa. Spielte eine Rolle e nach Einschätzung marcam avaliação com graus de certeza; o novo horário de ônibus é um fator adicional apontado.",
+            "examples": [
+              [
+                "Die Grippewelle spielte eine Rolle, aber nicht die einzige.",
+                "Avaliação fictícia de uma professora sobre faltas"
+              ]
+            ],
+            "question": null,
+            "productionPrompt": "Agora use o que estudou para este objetivo: Explicar fenômenos com várias causas usando zum einen … zum anderen, aufgrund, infolge e dazu beitragen, avaliando o peso que o texto atribui a cada fator.. Escreva duas frases com suas próprias informações. Releia para conferir o sentido e a ligação entre as ideias.",
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5b5b031588a96912f0ae9b2669dc99d8b4d3f92397099de3978664264e6c9712"
+      },
+      "items": [
+        {
+          "id": "de-b2-u04-l4-01",
+          "kind": "CHOICE",
+          "context": "Avaliação fictícia de uma professora sobre faltas",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nDass in der Klasse 10c im Winter mehr Schüler fehlten, hat nach Einschätzung der Klassenlehrerin mehrere Gründe. Eine Grippewelle spielte sicher eine Rolle, aber auch der neue Busfahrplan, durch den einige Kinder morgens über eine Stunde unterwegs sind.\nQue segundo fator a professora aponta?",
+          "reference": "O novo horário de ônibus, que alonga o trajeto",
+          "accepted": [
+            "O novo horário de ônibus, que alonga o trajeto"
+          ],
+          "options": [
+            "Provas difíceis",
+            "Uma reforma na escola",
+            "O novo horário de ônibus, que alonga o trajeto",
+            "Troca de professores"
+          ],
+          "correctIndex": 2,
+          "explanation": "Aber auch introduz o segundo fator. Spielte eine Rolle e nach Einschätzung marcam avaliação com graus de certeza; o novo horário de ônibus é um fator adicional apontado.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l4-02",
+          "kind": "LISTEN",
+          "context": "Avaliação fictícia de uma professora sobre faltas",
+          "locale": "de-DE",
+          "prompt": "Situação: Avaliação fictícia de uma professora sobre faltas. Ouça. Quanto tempo algumas crianças levam de manhã?",
+          "reference": "Einige Kinder sind morgens über eine Stunde unterwegs.",
+          "speakText": "Einige Kinder sind morgens über eine Stunde unterwegs.",
+          "accepted": [
+            "Mais de uma hora"
+          ],
+          "options": [
+            "Dez minutos",
+            "Meia hora",
+            "Mais de uma hora",
+            "Exatamente duas horas"
+          ],
+          "correctIndex": 2,
+          "explanation": "Über eine Stunde é mais de uma hora. Spielte eine Rolle e nach Einschätzung marcam avaliação com graus de certeza; o novo horário de ônibus é um fator adicional apontado.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l4-03",
+          "kind": "GAP",
+          "context": "Avaliação fictícia de uma professora sobre faltas",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: gespielt · spielte · spielten · spieltest\nEine Grippewelle ____ sicher eine Rolle.",
+          "reference": "Eine Grippewelle spielte sicher eine Rolle.",
+          "accepted": [
+            "spielte"
+          ],
+          "explanation": "Eine Grippewelle é singular e pede spielte. Spielte eine Rolle e nach Einschätzung marcam avaliação com graus de certeza; o novo horário de ônibus é um fator adicional apontado.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l4-04",
+          "kind": "TEXT",
+          "context": "Avaliação fictícia de uma professora sobre faltas",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nDass in der Klasse 10c im Winter mehr Schüler fehlten, hat nach Einschätzung der Klassenlehrerin mehrere Gründe. Eine Grippewelle spielte sicher eine Rolle, aber auch der neue Busfahrplan, durch den einige Kinder morgens über eine Stunde unterwegs sind.\nCopie de quem é a avaliação sobre as causas, com o artigo.",
+          "reference": "der Klassenlehrerin",
+          "accepted": [
+            "der Klassenlehrerin"
+          ],
+          "explanation": "O trecho atribui a avaliação. Spielte eine Rolle e nach Einschätzung marcam avaliação com graus de certeza; o novo horário de ônibus é um fator adicional apontado.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-l4-05",
+          "kind": "SPEAK",
+          "context": "Avaliação fictícia de uma professora sobre faltas",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nDie Grippewelle spielte eine Rolle, aber nicht die einzige.",
+          "reference": "Die Grippewelle spielte eine Rolle, aber nicht die einzige.",
+          "speakText": "Die Grippewelle spielte eine Rolle, aber nicht die einzige.",
+          "accepted": [
+            "Die Grippewelle spielte eine Rolle, aber nicht die einzige.",
+            "Die Grippewelle spielte eine Rolle aber nicht die einzige."
+          ],
+          "explanation": "O modelo admite mais de uma causa. Spielte eine Rolle e nach Einschätzung marcam avaliação com graus de certeza; o novo horário de ônibus é um fator adicional apontado.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "de-b2-u04:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "de:B2:de-b2-u04:de-b2-u04:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo organiza duas causas. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão.",
+            "examples": [
+              [
+                "Zum einen fehlt Personal, zum anderen gibt es mehr Anträge.",
+                "Reportagem fictícia sobre filas num posto de atendimento"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Reportagem fictícia sobre filas num posto de atendimento\nZum einen sind drei Stellen unbesetzt, zum ____ gibt es mehr Anträge.",
+              "options": [
+                "anderen",
+                "anderer",
+                "anderem",
+                "andere"
+              ],
+              "answer": "anderen",
+              "feedback": "Zum einen sind drei Stellen unbesetzt, zum anderen gibt es mehr Anträge.\nA expressão fixa é zum anderen. Zum einen … zum anderen apresenta duas causas paralelas, atribuídas à direção do órgão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "de:B2:de-b2-u04:de-b2-u04:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "O modelo indica contribuição sem medir o peso. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido.",
+            "examples": [
+              [
+                "Die Preiserhöhung hat dazu beigetragen, aber wie stark, wissen wir nicht.",
+                "Análise fictícia da perda de assinantes de um jornal local"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Análise fictícia da perda de assinantes de um jornal local\nEine Preiserhöhung trug dazu bei, ____ viele Abos gekündigt wurden.",
+              "options": [
+                "dass",
+                "sondern",
+                "denn",
+                "deshalb"
+              ],
+              "answer": "dass",
+              "feedback": "Eine Preiserhöhung trug dazu bei, dass viele Abos gekündigt wurden.\nDazu beitragen antecipa uma oração com dass. Trug dazu bei indica contribuição; a última frase deixa claro que o peso de cada causa não foi medido."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e8ac6f0b4e4ead10dec47f2904ffffee52be4a0c7a4e41fb0a2c85d1ef316f19"
+      },
+      "items": [
+        {
+          "id": "de-b2-u04-cp-01",
+          "kind": "CHOICE",
+          "context": "Debate fictício sobre o aumento de bicicletas numa cidade",
+          "locale": "de-DE",
+          "prompt": "Leia a situação e escolha a resposta.\nIn Hafenstadt hat sich der Radverkehr in fünf Jahren verdoppelt. Im selben Zeitraum wurden zwölf Kilometer Radwege gebaut, Mietfahrräder eingeführt und die Parkgebühren im Zentrum erhöht. Ein Stadtrat schreibt den Erfolg allein den neuen Radwegen zu; eine Verkehrsplanerin hält das für voreilig.\nO vereador propõe comparar o crescimento do uso da bicicleta em ruas com e sem novas ciclovias. Que cuidado é essencial?",
+          "reference": "Verificar se bicicletas de aluguel, taxas de estacionamento e outras diferenças também variaram entre os grupos comparados",
+          "accepted": [
+            "Verificar se bicicletas de aluguel, taxas de estacionamento e outras diferenças também variaram entre os grupos comparados"
+          ],
+          "options": [
+            "Excluir usuários de bicicletas de aluguel e considerar as taxas de estacionamento irrelevantes para os demais ciclistas",
+            "Dividir o crescimento total da cidade pelos quilômetros construídos e atribuir o resultado às ciclovias",
+            "Comparar apenas os quilômetros de ciclovia, pois pertencer à mesma cidade já controla as outras diferenças",
+            "Verificar se bicicletas de aluguel, taxas de estacionamento e outras diferenças também variaram entre os grupos comparados"
+          ],
+          "correctIndex": 3,
+          "explanation": "A comparação só ajudaria a isolar o efeito das ciclovias se considerar diferenças relevantes entre os grupos e as demais medidas. Três medidas ocorreram ao mesmo tempo; atribuir o resultado a uma só delas exige dados que o texto não apresenta.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-cp-02",
+          "kind": "LISTEN",
+          "context": "Debate fictício sobre o aumento de bicicletas numa cidade",
+          "locale": "de-DE",
+          "prompt": "Situação: Debate fictício sobre o aumento de bicicletas numa cidade. Ouça. O que aconteceu com o tráfego de bicicletas?",
+          "reference": "Der Radverkehr hat sich in fünf Jahren verdoppelt.",
+          "speakText": "Der Radverkehr hat sich in fünf Jahren verdoppelt.",
+          "accepted": [
+            "Dobrou em cinco anos"
+          ],
+          "options": [
+            "Dobrou em cinco anos",
+            "Triplicou em um ano",
+            "Ficou estável",
+            "Caiu pela metade"
+          ],
+          "correctIndex": 0,
+          "explanation": "Verdoppelt significa dobrou. Três medidas ocorreram ao mesmo tempo; atribuir o resultado a uma só delas exige dados que o texto não apresenta.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-cp-03",
+          "kind": "GAP",
+          "context": "Debate fictício sobre o aumento de bicicletas numa cidade",
+          "locale": "de-DE",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: den · der · die · dem\nEin Stadtrat schreibt den Erfolg allein ____ neuen Radwegen zu.",
+          "reference": "Ein Stadtrat schreibt den Erfolg allein den neuen Radwegen zu.",
+          "accepted": [
+            "den"
+          ],
+          "explanation": "Zuschreiben pede dativo para aquilo a que se atribui algo; no plural, den. Três medidas ocorreram ao mesmo tempo; atribuir o resultado a uma só delas exige dados que o texto não apresenta.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-cp-04",
+          "kind": "TEXT",
+          "context": "Debate fictício sobre o aumento de bicicletas numa cidade",
+          "locale": "de-DE",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIn Hafenstadt hat sich der Radverkehr in fünf Jahren verdoppelt. Im selben Zeitraum wurden zwölf Kilometer Radwege gebaut, Mietfahrräder eingeführt und die Parkgebühren im Zentrum erhöht. Ein Stadtrat schreibt den Erfolg allein den neuen Radwegen zu; eine Verkehrsplanerin hält das für voreilig.\nCopie quantos quilômetros de ciclovias foram construídos.",
+          "reference": "zwölf Kilometer",
+          "accepted": [
+            "zwölf Kilometer"
+          ],
+          "explanation": "O trecho quantifica uma das medidas. Três medidas ocorreram ao mesmo tempo; atribuir o resultado a uma só delas exige dados que o texto não apresenta.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "de-b2-u04-cp-05",
+          "kind": "SPEAK",
+          "context": "Debate fictício sobre o aumento de bicicletas numa cidade",
+          "locale": "de-DE",
+          "prompt": "Repita a frase em Alemão. Confira a transcrição antes de confirmar.\nMehrere Maßnahmen kamen zusammen, deshalb ist die Ursache nicht eindeutig.",
+          "reference": "Mehrere Maßnahmen kamen zusammen, deshalb ist die Ursache nicht eindeutig.",
+          "speakText": "Mehrere Maßnahmen kamen zusammen, deshalb ist die Ursache nicht eindeutig.",
+          "accepted": [
+            "Mehrere Maßnahmen kamen zusammen, deshalb ist die Ursache nicht eindeutig.",
+            "Mehrere Maßnahmen kamen zusammen deshalb ist die Ursache nicht eindeutig."
+          ],
+          "explanation": "O modelo evita a causa única. Três medidas ocorreram ao mesmo tempo; atribuir o resultado a uma só delas exige dados que o texto não apresenta.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-de-a1-b2-2026-11-17",
+          "language": "de",
+          "courseId": "german-cefr-1",
+          "curriculumVersion": "german-cefr-1:v1:34fd6efa68460daf",
+          "sourceRefs": [
+            "acclivitas-de-a1-b2-2026-11-17"
+          ],
+          "topic": "Causas múltiplas e seu peso",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

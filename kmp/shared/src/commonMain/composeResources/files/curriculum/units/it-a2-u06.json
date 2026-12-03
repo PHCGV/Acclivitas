@@ -1,0 +1,1022 @@
+{
+  "id": "it-a2-u06",
+  "courseId": "italian-cefr-1",
+  "version": "italian-cefr-1:v1:035ff6abbc1e50b4",
+  "language": "it",
+  "level": "A2",
+  "title": "Viagem, reservas e imprevistos",
+  "objective": "Reservar hospedagem, entender avisos de voo e de trem, pedir uma troca e confirmar dados de uma reserva.",
+  "description": "Reservar hospedagem, entender avisos de voo e de trem, pedir uma troca e confirmar dados de uma reserva.\nVorrei prenotare…; dal… al… delimita datas; compreso = incluído. Imbarco, bagaglio a mano, binario, convalidare. Andare + particípio expressa obrigação: il biglietto va convalidato. Avevo prenotato indica algo anterior a outro fato passado. Dare su = ter vista para.\nAplicação aberta (reflexão, sem correção automática): Escreva em italiano o pedido de reserva de uma viagem que você gostaria de fazer.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-it-a1-b2-2026-11-16",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 16/11/2026.",
+      "version": "acclivitas-it-a1-b2-2026-11-16"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-it-a1-b2-2026-11-16",
+      "locator": "it-a2-u06"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "it-a2-u06:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Viagem, reservas e imprevistos",
+        "summary": "Reservar hospedagem, entender avisos de voo e de trem, pedir uma troca e confirmar dados de uma reserva.",
+        "notes": [
+          "Pergunta usual ao reservar. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u06:it-a2-u06:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u06:it-a2-u06:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Pergunta usual ao reservar. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído.",
+            "examples": [
+              [
+                "È compresa la colazione?",
+                "Telefonema para reservar um quarto em um agriturismo da Úmbria"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Telefonema para reservar um quarto em um agriturismo da Úmbria\nVorrei una camera doppia ____ 12 al 15 agosto.",
+              "options": [
+                "dal",
+                "al",
+                "del",
+                "nel"
+              ],
+              "answer": "dal",
+              "feedback": "Vorrei una camera doppia dal 12 al 15 agosto.\nDal… al… delimita o período: da + il = dal. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "ec5f0555f4dbf2b0fbaa504b554df59e2f5b0464f7a020c6c2ae52be0ce8d48b"
+      },
+      "items": [
+        {
+          "id": "it-a2-u06-l1-01",
+          "kind": "CHOICE",
+          "context": "Telefonema para reservar um quarto em um agriturismo da Úmbria",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nBuongiorno, vorrei prenotare una camera doppia dal 12 al 15 agosto. È compresa la colazione? E c'è un parcheggio per gli ospiti?\nQuantas noites a pessoa quer reservar?",
+          "reference": "Três",
+          "accepted": [
+            "Três"
+          ],
+          "options": [
+            "Quatro",
+            "Três",
+            "Quinze",
+            "Duas"
+          ],
+          "correctIndex": 1,
+          "explanation": "Do dia 12 ao 15 de agosto são três noites. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l1-02",
+          "kind": "LISTEN",
+          "context": "Telefonema para reservar um quarto em um agriturismo da Úmbria",
+          "locale": "it-IT",
+          "prompt": "Situação: Telefonema para reservar um quarto em um agriturismo da Úmbria. Ouça. O que a pessoa informa?",
+          "reference": "La colazione è compresa nel prezzo.",
+          "speakText": "La colazione è compresa nel prezzo.",
+          "accepted": [
+            "O café da manhã está incluído"
+          ],
+          "options": [
+            "O café da manhã está incluído",
+            "O café é servido no quarto",
+            "Não há café da manhã",
+            "O café da manhã é pago à parte"
+          ],
+          "correctIndex": 0,
+          "explanation": "Compresa nel prezzo: incluída no preço. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l1-03",
+          "kind": "GAP",
+          "context": "Telefonema para reservar um quarto em um agriturismo da Úmbria",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: al · del · nel · dal\nVorrei una camera doppia ____ 12 al 15 agosto.",
+          "reference": "Vorrei una camera doppia dal 12 al 15 agosto.",
+          "accepted": [
+            "dal"
+          ],
+          "explanation": "Dal… al… delimita o período: da + il = dal. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l1-04",
+          "kind": "TEXT",
+          "context": "Telefonema para reservar um quarto em um agriturismo da Úmbria",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nBuongiorno, vorrei prenotare una camera doppia dal 12 al 15 agosto. È compresa la colazione? E c'è un parcheggio per gli ospiti?\nQue tipo de quarto a pessoa quer? Copie as duas palavras começando por camera.",
+          "reference": "camera doppia",
+          "accepted": [
+            "camera doppia"
+          ],
+          "explanation": "Vorrei prenotare una camera doppia. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l1-05",
+          "kind": "SPEAK",
+          "context": "Telefonema para reservar um quarto em um agriturismo da Úmbria",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nÈ compresa la colazione?",
+          "reference": "È compresa la colazione?",
+          "speakText": "È compresa la colazione?",
+          "accepted": [
+            "È compresa la colazione?"
+          ],
+          "explanation": "Pergunta usual ao reservar. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u06:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Viagem, reservas e imprevistos",
+        "summary": "Reservar hospedagem, entender avisos de voo e de trem, pedir uma troca e confirmar dados de uma reserva.",
+        "notes": [
+          "In ritardo di + tempo. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u06:it-a2-u06:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u06:it-a2-u06:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "In ritardo di + tempo. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de.",
+            "examples": [
+              [
+                "Il volo per Bari è in ritardo di quaranta minuti.",
+                "Painel e anúncio no aeroporto de Fiumicino"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Painel e anúncio no aeroporto de Fiumicino\nIl bagaglio a mano non deve ____ i dieci chili.",
+              "options": [
+                "superare",
+                "prendere",
+                "portare",
+                "pesare"
+              ],
+              "answer": "superare",
+              "feedback": "Il bagaglio a mano non deve superare i dieci chili.\nSuperare un limite é ultrapassar um limite. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e6d8a97137e3b2f3481cf4241957810a0186ca239769ddb9893002ba4c6fd4e8"
+      },
+      "items": [
+        {
+          "id": "it-a2-u06-l2-01",
+          "kind": "CHOICE",
+          "context": "Painel e anúncio no aeroporto de Fiumicino",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nIl volo per Bari è in ritardo di quaranta minuti. L'imbarco è al gate B14. Ricordate: il bagaglio a mano non deve superare i dieci chili.\nQual é o limite da bagagem de mão?",
+          "reference": "10 quilos",
+          "accepted": [
+            "10 quilos"
+          ],
+          "options": [
+            "8 quilos",
+            "10 quilos",
+            "14 quilos",
+            "40 quilos"
+          ],
+          "correctIndex": 1,
+          "explanation": "Non deve superare i dieci chili. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l2-02",
+          "kind": "LISTEN",
+          "context": "Painel e anúncio no aeroporto de Fiumicino",
+          "locale": "it-IT",
+          "prompt": "Situação: Painel e anúncio no aeroporto de Fiumicino. Ouça. O que aconteceu com o voo?",
+          "reference": "Il volo è stato cancellato per maltempo.",
+          "speakText": "Il volo è stato cancellato per maltempo.",
+          "accepted": [
+            "Foi cancelado por mau tempo"
+          ],
+          "options": [
+            "Partiu mais cedo",
+            "Mudou de portão",
+            "Foi cancelado por mau tempo",
+            "Atrasou por greve"
+          ],
+          "correctIndex": 2,
+          "explanation": "Cancellato per maltempo: cancelado por mau tempo. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l2-03",
+          "kind": "GAP",
+          "context": "Painel e anúncio no aeroporto de Fiumicino",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: prendere · portare · pesare · superare\nIl bagaglio a mano non deve ____ i dieci chili.",
+          "reference": "Il bagaglio a mano non deve superare i dieci chili.",
+          "accepted": [
+            "superare"
+          ],
+          "explanation": "Superare un limite é ultrapassar um limite. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l2-04",
+          "kind": "TEXT",
+          "context": "Painel e anúncio no aeroporto de Fiumicino",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nIl volo per Bari è in ritardo di quaranta minuti. L'imbarco è al gate B14. Ricordate: il bagaglio a mano non deve superare i dieci chili.\nQual é o portão de embarque?",
+          "reference": "gate B14",
+          "accepted": [
+            "gate B14",
+            "B14"
+          ],
+          "explanation": "L'imbarco è al gate B14. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l2-05",
+          "kind": "SPEAK",
+          "context": "Painel e anúncio no aeroporto de Fiumicino",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nIl volo per Bari è in ritardo di quaranta minuti.",
+          "reference": "Il volo per Bari è in ritardo di quaranta minuti.",
+          "speakText": "Il volo per Bari è in ritardo di quaranta minuti.",
+          "accepted": [
+            "Il volo per Bari è in ritardo di quaranta minuti."
+          ],
+          "explanation": "In ritardo di + tempo. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u06:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Viagem, reservas e imprevistos",
+        "summary": "Reservar hospedagem, entender avisos de voo e de trem, pedir uma troca e confirmar dados de uma reserva.",
+        "notes": [
+          "Pedido de troca educado. Avevo prenotato (trapassato prossimo) indica uma ação anterior a outra passada; dare su significa ter vista para."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u06:it-a2-u06:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u06:it-a2-u06:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Pedido de troca educado. Avevo prenotato (trapassato prossimo) indica uma ação anterior a outra passada; dare su significa ter vista para.",
+            "examples": [
+              [
+                "È possibile cambiare camera?",
+                "Pedido na recepção de um hotel em Nápoles"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Pedido na recepção de um hotel em Nápoles\nQuesta camera ____ sul cortile, non sul mare.",
+              "options": [
+                "dà",
+                "sta",
+                "fa",
+                "va"
+              ],
+              "answer": "dà",
+              "feedback": "Questa camera dà sul cortile, non sul mare.\nDare su significa ter vista para: la camera dà sul cortile. Avevo prenotato (trapassato prossimo) indica uma ação anterior a outra passada; dare su significa ter vista para."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b7aa31a6cd84c78efad5f12e5705d872faf8275d2773d826420c6cf447622800"
+      },
+      "items": [
+        {
+          "id": "it-a2-u06-l3-01",
+          "kind": "CHOICE",
+          "context": "Pedido na recepção de um hotel em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nScusi, avevo prenotato una camera con vista sul mare, ma questa dà sul cortile. È possibile cambiarla? Se non ci sono camere libere oggi, va bene anche domani.\nO que a hóspede aceita se não houver quarto hoje?",
+          "reference": "Trocar amanhã",
+          "accepted": [
+            "Trocar amanhã"
+          ],
+          "options": [
+            "Ficar sem trocar",
+            "Trocar amanhã",
+            "Receber um desconto",
+            "Mudar de hotel"
+          ],
+          "correctIndex": 1,
+          "explanation": "Va bene anche domani. Avevo prenotato (trapassato prossimo) indica uma ação anterior a outra passada; dare su significa ter vista para.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l3-02",
+          "kind": "LISTEN",
+          "context": "Pedido na recepção de um hotel em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Situação: Pedido na recepção de um hotel em Nápoles. Ouça. Qual é o problema do quarto?",
+          "reference": "La camera dà sulla strada ed è rumorosa.",
+          "speakText": "La camera dà sulla strada ed è rumorosa.",
+          "accepted": [
+            "Dá para a rua e é barulhento"
+          ],
+          "options": [
+            "Está sujo",
+            "Não tem banheiro",
+            "É pequeno e escuro",
+            "Dá para a rua e é barulhento"
+          ],
+          "correctIndex": 3,
+          "explanation": "Dà sulla strada… rumorosa. Avevo prenotato (trapassato prossimo) indica uma ação anterior a outra passada; dare su significa ter vista para.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l3-03",
+          "kind": "GAP",
+          "context": "Pedido na recepção de um hotel em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sta · dà · fa · va\nQuesta camera ____ sul cortile, non sul mare.",
+          "reference": "Questa camera dà sul cortile, non sul mare.",
+          "accepted": [
+            "dà"
+          ],
+          "explanation": "Dare su significa ter vista para: la camera dà sul cortile. Avevo prenotato (trapassato prossimo) indica uma ação anterior a outra passada; dare su significa ter vista para.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l3-04",
+          "kind": "TEXT",
+          "context": "Pedido na recepção de um hotel em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nScusi, avevo prenotato una camera con vista sul mare, ma questa dà sul cortile. È possibile cambiarla? Se non ci sono camere libere oggi, va bene anche domani.\nQue tipo de quarto ela tinha reservado? Copie o trecho de una camera até mare.",
+          "reference": "una camera con vista sul mare",
+          "accepted": [
+            "una camera con vista sul mare"
+          ],
+          "explanation": "Avevo prenotato una camera con vista sul mare. Avevo prenotato (trapassato prossimo) indica uma ação anterior a outra passada; dare su significa ter vista para.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l3-05",
+          "kind": "SPEAK",
+          "context": "Pedido na recepção de um hotel em Nápoles",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nÈ possibile cambiare camera?",
+          "reference": "È possibile cambiare camera?",
+          "speakText": "È possibile cambiare camera?",
+          "accepted": [
+            "È possibile cambiare camera?"
+          ],
+          "explanation": "Pedido de troca educado. Avevo prenotato (trapassato prossimo) indica uma ação anterior a outra passada; dare su significa ter vista para.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u06:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Viagem, reservas e imprevistos",
+        "summary": "Reservar hospedagem, entender avisos de voo e de trem, pedir uma troca e confirmar dados de uma reserva.",
+        "notes": [
+          "Va + particípio: deve ser. Va convalidato significa deve ser validado (andare + particípio expressa obrigação); multa é a penalidade."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "it:A2:it-a2-u06:it-a2-u06:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u06:it-a2-u06:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Va + particípio: deve ser. Va convalidato significa deve ser validado (andare + particípio expressa obrigação); multa é a penalidade.",
+            "examples": [
+              [
+                "Il biglietto va convalidato prima di salire.",
+                "Aviso em uma máquina de bilhetes de trem regional em Bolonha"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Aviso em uma máquina de bilhetes de trem regional em Bolonha\nIl biglietto ____ convalidato prima di salire.",
+              "options": [
+                "va",
+                "fa",
+                "ha",
+                "sta"
+              ],
+              "answer": "va",
+              "feedback": "Il biglietto va convalidato prima di salire.\nAndare + particípio expressa obrigação: va convalidato. Va convalidato significa deve ser validado (andare + particípio expressa obrigação); multa é a penalidade."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b07a897036c98e98a3467e92c27feb88fd36f364a413c08f8341ccf6ee873d74"
+      },
+      "items": [
+        {
+          "id": "it-a2-u06-l4-01",
+          "kind": "CHOICE",
+          "context": "Aviso em uma máquina de bilhetes de trem regional em Bolonha",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nAttenzione: il biglietto regionale va convalidato prima di salire sul treno. Senza convalida potete ricevere una multa. Il biglietto vale quattro ore.\nO que pode acontecer sem validar a passagem?",
+          "reference": "Receber uma multa",
+          "accepted": [
+            "Receber uma multa"
+          ],
+          "options": [
+            "Receber uma multa",
+            "Nada, é opcional",
+            "Pagar de novo na plataforma",
+            "Perder o trem"
+          ],
+          "correctIndex": 0,
+          "explanation": "Senza convalida potete ricevere una multa. Va convalidato significa deve ser validado (andare + particípio expressa obrigação); multa é a penalidade.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l4-02",
+          "kind": "LISTEN",
+          "context": "Aviso em uma máquina de bilhetes de trem regional em Bolonha",
+          "locale": "it-IT",
+          "prompt": "Situação: Aviso em uma máquina de bilhetes de trem regional em Bolonha. Ouça. O que é preciso fazer?",
+          "reference": "Il biglietto va timbrato prima della partenza.",
+          "speakText": "Il biglietto va timbrato prima della partenza.",
+          "accepted": [
+            "Validar o bilhete antes da partida"
+          ],
+          "options": [
+            "Mostrar o bilhete na saída",
+            "Imprimir o bilhete",
+            "Validar o bilhete antes da partida",
+            "Comprar o bilhete no trem"
+          ],
+          "correctIndex": 2,
+          "explanation": "Va timbrato: deve ser carimbado, validado. Va convalidato significa deve ser validado (andare + particípio expressa obrigação); multa é a penalidade.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l4-03",
+          "kind": "GAP",
+          "context": "Aviso em uma máquina de bilhetes de trem regional em Bolonha",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: fa · va · ha · sta\nIl biglietto ____ convalidato prima di salire.",
+          "reference": "Il biglietto va convalidato prima di salire.",
+          "accepted": [
+            "va"
+          ],
+          "explanation": "Andare + particípio expressa obrigação: va convalidato. Va convalidato significa deve ser validado (andare + particípio expressa obrigação); multa é a penalidade.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l4-04",
+          "kind": "TEXT",
+          "context": "Aviso em uma máquina de bilhetes de trem regional em Bolonha",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAttenzione: il biglietto regionale va convalidato prima di salire sul treno. Senza convalida potete ricevere una multa. Il biglietto vale quattro ore.\nPor quanto tempo o bilhete vale?",
+          "reference": "quattro ore",
+          "accepted": [
+            "quattro ore"
+          ],
+          "explanation": "Il biglietto vale quattro ore. Va convalidato significa deve ser validado (andare + particípio expressa obrigação); multa é a penalidade.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-l4-05",
+          "kind": "SPEAK",
+          "context": "Aviso em uma máquina de bilhetes de trem regional em Bolonha",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nIl biglietto va convalidato prima di salire.",
+          "reference": "Il biglietto va convalidato prima di salire.",
+          "speakText": "Il biglietto va convalidato prima di salire.",
+          "accepted": [
+            "Il biglietto va convalidato prima di salire."
+          ],
+          "explanation": "Va + particípio: deve ser. Va convalidato significa deve ser validado (andare + particípio expressa obrigação); multa é a penalidade.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "it-a2-u06:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "it:A2:it-a2-u06:it-a2-u06:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "it:A2:it-a2-u06:it-a2-u06:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Pergunta usual ao reservar. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído.",
+            "examples": [
+              [
+                "È compresa la colazione?",
+                "Telefonema para reservar um quarto em um agriturismo da Úmbria"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Telefonema para reservar um quarto em um agriturismo da Úmbria\nVorrei una camera doppia ____ 12 al 15 agosto.",
+              "options": [
+                "dal",
+                "al",
+                "del",
+                "nel"
+              ],
+              "answer": "dal",
+              "feedback": "Vorrei una camera doppia dal 12 al 15 agosto.\nDal… al… delimita o período: da + il = dal. Vorrei prenotare é o pedido de reserva; dal… al… delimita as datas; compreso significa incluído."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "it:A2:it-a2-u06:it-a2-u06:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "In ritardo di + tempo. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de.",
+            "examples": [
+              [
+                "Il volo per Bari è in ritardo di quaranta minuti.",
+                "Painel e anúncio no aeroporto de Fiumicino"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Painel e anúncio no aeroporto de Fiumicino\nIl bagaglio a mano non deve ____ i dieci chili.",
+              "options": [
+                "superare",
+                "prendere",
+                "portare",
+                "pesare"
+              ],
+              "answer": "superare",
+              "feedback": "Il bagaglio a mano non deve superare i dieci chili.\nSuperare un limite é ultrapassar um limite. Imbarco é embarque; bagaglio a mano, bagagem de mão; non deve superare significa não pode passar de."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "7d612bd6130db78c830519a7abfbcc01601afd407eb2d4d8d8d78549854c81d5"
+      },
+      "items": [
+        {
+          "id": "it-a2-u06-cp-01",
+          "kind": "CHOICE",
+          "context": "E-mail de confirmação de um albergue em Florença",
+          "locale": "it-IT",
+          "prompt": "Leia a situação e escolha a resposta.\nGentile ospite, confermiamo la sua prenotazione per due notti, dal 3 al 5 maggio. Il check-in è dalle 14 alle 22. Se arriverà più tardi, ci avvisi per telefono.\nO que o hóspede deve fazer se chegar depois das 22h?",
+          "reference": "Avisar por telefone",
+          "accepted": [
+            "Avisar por telefone"
+          ],
+          "options": [
+            "Pagar uma taxa",
+            "Chegar no dia seguinte",
+            "Avisar por telefone",
+            "Mandar um e-mail"
+          ],
+          "correctIndex": 2,
+          "explanation": "Se arriverà più tardi, ci avvisi per telefono. Ci avvisi é imperativo formal com pronome (avise-nos); se arriverà + imperativo forma uma instrução condicional.",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-cp-02",
+          "kind": "LISTEN",
+          "context": "E-mail de confirmação de um albergue em Florença",
+          "locale": "it-IT",
+          "prompt": "Situação: E-mail de confirmação de um albergue em Florença. Ouça. O que a pessoa informa?",
+          "reference": "La reception chiude a mezzanotte.",
+          "speakText": "La reception chiude a mezzanotte.",
+          "accepted": [
+            "A recepção fecha à meia-noite"
+          ],
+          "options": [
+            "A recepção fecha à meia-noite",
+            "O hotel fecha à meia-noite",
+            "O check-in termina ao meio-dia",
+            "A recepção abre à meia-noite"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chiude a mezzanotte: fecha à meia-noite. Ci avvisi é imperativo formal com pronome (avise-nos); se arriverà + imperativo forma uma instrução condicional.",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-cp-03",
+          "kind": "GAP",
+          "context": "E-mail de confirmação de um albergue em Florença",
+          "locale": "it-IT",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: si · ne · ci · vi\nSe arriverà più tardi, ____ avvisi per telefono.",
+          "reference": "Se arriverà più tardi, ci avvisi per telefono.",
+          "accepted": [
+            "ci"
+          ],
+          "explanation": "Avvisare qualcuno: ci avvisi significa avise-nos. Ci avvisi é imperativo formal com pronome (avise-nos); se arriverà + imperativo forma uma instrução condicional.",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-cp-04",
+          "kind": "TEXT",
+          "context": "E-mail de confirmação de um albergue em Florença",
+          "locale": "it-IT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nGentile ospite, confermiamo la sua prenotazione per due notti, dal 3 al 5 maggio. Il check-in è dalle 14 alle 22. Se arriverà più tardi, ci avvisi per telefono.\nQuantas noites foram reservadas? Copie o número e a palavra notti.",
+          "reference": "due notti",
+          "accepted": [
+            "due notti"
+          ],
+          "explanation": "Per due notti. Ci avvisi é imperativo formal com pronome (avise-nos); se arriverà + imperativo forma uma instrução condicional.",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "id": "it-a2-u06-cp-05",
+          "kind": "SPEAK",
+          "context": "E-mail de confirmação de um albergue em Florença",
+          "locale": "it-IT",
+          "prompt": "Repita a frase em italiano. Confira a transcrição antes de confirmar.\nConfermiamo la sua prenotazione per due notti.",
+          "reference": "Confermiamo la sua prenotazione per due notti.",
+          "speakText": "Confermiamo la sua prenotazione per due notti.",
+          "accepted": [
+            "Confermiamo la sua prenotazione per due notti."
+          ],
+          "explanation": "Linguagem de confirmação formal. Ci avvisi é imperativo formal com pronome (avise-nos); se arriverà + imperativo forma uma instrução condicional.",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "editorialStatus": "original — revisão humana de idioma pendente",
+          "provenance": "acclivitas-it-a1-b2-2026-11-16",
+          "language": "it",
+          "courseId": "italian-cefr-1",
+          "curriculumVersion": "italian-cefr-1:v1:035ff6abbc1e50b4",
+          "sourceRefs": [
+            "acclivitas-it-a1-b2-2026-11-16"
+          ],
+          "topic": "Viagem, reservas e imprevistos",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

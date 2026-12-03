@@ -20,7 +20,7 @@ DEFAULT_CONFIG = dict(threads=4, max_output_tokens=256, context_tokens=4096, tem
 
 
 def baseline_metadata():
-    paths = [ROOT/"android/core/src/main/kotlin/br/com/pausa/core/StudyRules.kt",
+    paths = [ROOT/"legacy/android/core/src/main/kotlin/br/com/pausa/core/StudyRules.kt",
              ROOT/"bench/baseline/src/main/kotlin/br/com/pausa/bench/Main.kt"]
     h = hashlib.sha256()
     for p in paths:

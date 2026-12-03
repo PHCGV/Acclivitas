@@ -1,0 +1,918 @@
+{
+  "id": "es-a1-07",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A1",
+  "title": "Escrever sobre preferências pessoais",
+  "objective": "Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+  "description": "Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.\nCom gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.2.1.2; Overall written production; p. 66; faixa A1; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A1; 5. Funciones; 3. Expresar gustos, deseos y sentimientos; gostos"
+    }
+  ],
+  "application": {
+    "prompt": "Escreva três frases sobre coisas de que você gosta. Escolha comida, lazer ou estudo. Uma preferência pode ser diferente da apresentada no modelo.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Me gusta el arroz. Me gusta bailar. Me gustan los libros.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a1-07:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever sobre preferências pessoais",
+        "summary": "Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-07:es-a1-07:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-07:es-a1-07:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Me gusta el chocolate después de comer.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Trabalho e colaboração”?",
+              "options": [
+                "Me gusta la música durante el descanso.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Me gusta la música durante el descanso.",
+              "feedback": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "df835d98967036b599194f8c5885b2d1e0dcf8c92c316292bed99bab89004e9b"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nMe gusta el chocolate después de comer.\nDe qual alimento a pessoa gosta?",
+          "reference": "chocolate",
+          "accepted": [
+            "chocolate"
+          ],
+          "options": [
+            "chocolate",
+            "historia",
+            "música",
+            "cine"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-07:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Me gusta la historia; es mi asignatura favorita.",
+          "speakText": "Me gusta la historia; es mi asignatura favorita.",
+          "accepted": [
+            "Expressar uma preferência pessoal."
+          ],
+          "options": [
+            "Fazer uma reclamação formal.",
+            "Expressar uma preferência pessoal.",
+            "Narrar uma viagem passada.",
+            "Descrever uma obrigação."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-07:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: música. Banco: gusta\nMe ____ la música durante el descanso.",
+          "reference": "Me gusta la música durante el descanso.",
+          "accepted": [
+            "gusta"
+          ],
+          "id": "course:es-a1-07:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nMe gusta el cine y busco una sala cerca.\nDe qual atividade a pessoa gosta?",
+          "reference": "cine",
+          "accepted": [
+            "cine"
+          ],
+          "id": "course:es-a1-07:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nMe gusta el chocolate después de comer.",
+          "reference": "Me gusta el chocolate después de comer.",
+          "speakText": "Me gusta el chocolate después de comer.",
+          "accepted": [
+            "Me gusta el chocolate después de comer."
+          ],
+          "id": "course:es-a1-07:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-07:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever sobre preferências pessoais",
+        "summary": "Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-07:es-a1-07:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-07:es-a1-07:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Me gusta la historia; es mi asignatura favorita.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Viagem e serviços”?",
+              "options": [
+                "Me gusta el cine y busco una sala cerca.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Me gusta el cine y busco una sala cerca.",
+              "feedback": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "50af88d057e85c54565d255402064ab022de302a34f885782b68ef3adf89f363"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nMe gusta la historia; es mi asignatura favorita.\nQual é a matéria favorita?",
+          "reference": "historia",
+          "accepted": [
+            "historia"
+          ],
+          "options": [
+            "chocolate",
+            "historia",
+            "música",
+            "cine"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-07:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Me gusta la música durante el descanso.",
+          "speakText": "Me gusta la música durante el descanso.",
+          "accepted": [
+            "Expressar uma preferência pessoal."
+          ],
+          "options": [
+            "Fazer uma reclamação formal.",
+            "Narrar uma viagem passada.",
+            "Expressar uma preferência pessoal.",
+            "Descrever uma obrigação."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-07:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: cine. Banco: gusta\nMe ____ el cine y busco una sala cerca.",
+          "reference": "Me gusta el cine y busco una sala cerca.",
+          "accepted": [
+            "gusta"
+          ],
+          "id": "course:es-a1-07:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nMe gusta el chocolate después de comer.\nDe qual alimento a pessoa gosta?",
+          "reference": "chocolate",
+          "accepted": [
+            "chocolate"
+          ],
+          "id": "course:es-a1-07:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nMe gusta la historia; es mi asignatura favorita.",
+          "reference": "Me gusta la historia; es mi asignatura favorita.",
+          "speakText": "Me gusta la historia; es mi asignatura favorita.",
+          "accepted": [
+            "Me gusta la historia; es mi asignatura favorita."
+          ],
+          "id": "course:es-a1-07:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-07:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever sobre preferências pessoais",
+        "summary": "Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-07:es-a1-07:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-07:es-a1-07:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Me gusta la música durante el descanso.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Conversa e convivência”?",
+              "options": [
+                "Me gusta el chocolate después de comer.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Me gusta el chocolate después de comer.",
+              "feedback": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "16ace1e225bd5c8b35fc6411a5e6b21c21c2c68e015edf7a0e3a410f1dbb7499"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nMe gusta la música durante el descanso.\nDo que a pessoa gosta durante o descanso?",
+          "reference": "música",
+          "accepted": [
+            "música"
+          ],
+          "options": [
+            "chocolate",
+            "historia",
+            "música",
+            "cine"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-07:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Me gusta el cine y busco una sala cerca.",
+          "speakText": "Me gusta el cine y busco una sala cerca.",
+          "accepted": [
+            "Expressar uma preferência pessoal."
+          ],
+          "options": [
+            "Fazer uma reclamação formal.",
+            "Narrar uma viagem passada.",
+            "Descrever uma obrigação.",
+            "Expressar uma preferência pessoal."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-07:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: chocolate. Banco: gusta\nMe ____ el chocolate después de comer.",
+          "reference": "Me gusta el chocolate después de comer.",
+          "accepted": [
+            "gusta"
+          ],
+          "id": "course:es-a1-07:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nMe gusta la historia; es mi asignatura favorita.\nQual é a matéria favorita?",
+          "reference": "historia",
+          "accepted": [
+            "historia"
+          ],
+          "id": "course:es-a1-07:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nMe gusta la música durante el descanso.",
+          "reference": "Me gusta la música durante el descanso.",
+          "speakText": "Me gusta la música durante el descanso.",
+          "accepted": [
+            "Me gusta la música durante el descanso."
+          ],
+          "id": "course:es-a1-07:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-07:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Escrever sobre preferências pessoais",
+        "summary": "Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-07:es-a1-07:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-07:es-a1-07:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Me gusta el cine y busco una sala cerca.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Qual frase inteira corresponde à situação “Estudo e cultura”?",
+              "options": [
+                "Me gusta la historia; es mi asignatura favorita.",
+                "Uma informação sobre o lugar que não aparece na fala.",
+                "Uma pergunta diferente da apresentada."
+              ],
+              "answer": "Me gusta la historia; es mi asignatura favorita.",
+              "feedback": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "3c915e298a9566f886c56b9551936d52c9be85da74944abafcf3b1ceac3d6498"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nMe gusta el cine y busco una sala cerca.\nDe qual atividade a pessoa gosta?",
+          "reference": "cine",
+          "accepted": [
+            "cine"
+          ],
+          "options": [
+            "chocolate",
+            "historia",
+            "música",
+            "cine"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-07:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Me gusta el chocolate después de comer.",
+          "speakText": "Me gusta el chocolate después de comer.",
+          "accepted": [
+            "Expressar uma preferência pessoal."
+          ],
+          "options": [
+            "Expressar uma preferência pessoal.",
+            "Fazer uma reclamação formal.",
+            "Narrar uma viagem passada.",
+            "Descrever uma obrigação."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-07:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: historia. Banco: gusta\nMe ____ la historia; es mi asignatura favorita.",
+          "reference": "Me gusta la historia; es mi asignatura favorita.",
+          "accepted": [
+            "gusta"
+          ],
+          "id": "course:es-a1-07:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nMe gusta la música durante el descanso.\nDo que a pessoa gosta durante o descanso?",
+          "reference": "música",
+          "accepted": [
+            "música"
+          ],
+          "id": "course:es-a1-07:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nMe gusta el cine y busco una sala cerca.",
+          "reference": "Me gusta el cine y busco una sala cerca.",
+          "speakText": "Me gusta el cine y busco una sala cerca.",
+          "accepted": [
+            "Me gusta el cine y busco una sala cerca."
+          ],
+          "id": "course:es-a1-07:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-07:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A1:es-a1-07:es-a1-07:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "9651cf9f89468885be5fc6ed12db4e390176870b2e2f6601c26694fd79474a3f"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nMe gusta la fotografía y traigo mi cámara.\nQual é o interesse informado?",
+          "reference": "fotografía",
+          "accepted": [
+            "fotografía"
+          ],
+          "options": [
+            "fotografía",
+            "chocolate",
+            "historia",
+            "música"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-07:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Me gusta la fotografía y traigo mi cámara.",
+          "speakText": "Me gusta la fotografía y traigo mi cámara.",
+          "accepted": [
+            "Expressar uma preferência pessoal."
+          ],
+          "options": [
+            "Fazer uma reclamação formal.",
+            "Expressar uma preferência pessoal.",
+            "Narrar uma viagem passada.",
+            "Descrever uma obrigação."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-07:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: fotografía. Banco: gusta\nMe ____ la fotografía y traigo mi cámara.",
+          "reference": "Me gusta la fotografía y traigo mi cámara.",
+          "accepted": [
+            "gusta"
+          ],
+          "id": "course:es-a1-07:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nMe gusta la fotografía y traigo mi cámara.\nQual é o interesse informado?",
+          "reference": "fotografía",
+          "accepted": [
+            "fotografía"
+          ],
+          "id": "course:es-a1-07:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Com gustar, me gusta acompanha um nome singular ou infinitivo; me gustan acompanha nomes plurais. A atividade pratica expressão escrita simples, sem exigir argumentação.\nObjetivo: Escrever sobre preferências pessoais com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nMe gusta la fotografía y traigo mi cámara.",
+          "reference": "Me gusta la fotografía y traigo mi cámara.",
+          "speakText": "Me gusta la fotografía y traigo mi cámara.",
+          "accepted": [
+            "Me gusta la fotografía y traigo mi cámara."
+          ],
+          "id": "course:es-a1-07:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Escrever sobre preferências pessoais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

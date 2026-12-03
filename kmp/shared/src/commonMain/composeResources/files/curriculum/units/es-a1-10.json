@@ -1,0 +1,918 @@
+{
+  "id": "es-a1-10",
+  "courseId": "spanish-cefr-1",
+  "version": "spanish-cefr-1:v1:20bd787524093cd0",
+  "language": "es",
+  "level": "A1",
+  "title": "Compreender uma mensagem breve",
+  "objective": "Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+  "description": "Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.\nTrae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.",
+  "editorialStatus": "NOT_DECLARED_REQUIRES_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "April 2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-05"
+    },
+    {
+      "id": "PCIC-2006",
+      "title": "Instituto Cervantes — Plan curricular. Niveles de referencia para el español",
+      "version": "2006; edição digital CVC",
+      "url": "https://cervantes.org/es/sobre-nosotros/publicaciones/plan-curricular-instituto-cervantes-niveles-referencia-espanol",
+      "digitalUrl": "https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+      "accessedAt": "2026-11-05"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "3.3.1.2; Correspondence; pp. 82–83; faixa A1; associação editorial à ação descrita no objetivo"
+    },
+    {
+      "sourceId": "PCIC-2006",
+      "locator": "Inventário A1-A2; coluna A1; 5. Funciones; 1. Dar y pedir información; mensagens práticas"
+    }
+  ],
+  "application": {
+    "prompt": "Escreva um recado curto pedindo a alguém que traga um objeto. Identifique a pessoa e o objeto; escolha tú, ustedes ou vosotros de modo coerente.\nVocê pode criar uma situação fictícia usando vocabulário já estudado.\nEscolha um contexto familiar. Planeje, escreva ou fale, confira o exemplo e avalie cada critério. O modelo ilustra uma possibilidade; não precisa ser copiado.",
+    "example": "Lucía, trae un cuaderno para la clase, por favor.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada.",
+      "Preservei as informações necessárias ao objetivo.",
+      "Organizei a mensagem de modo compreensível para o destinatário.",
+      "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "es-ES"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "es-a1-10:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender uma mensagem breve",
+        "summary": "Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-10:es-a1-10:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-10:es-a1-10:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Ana, trae las llaves. Te espero en casa.",
+                "Conversa e convivência"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: la carpeta.\nSituação: Trabalho e colaboração\nEquipo, ____ la carpeta de documentos.",
+              "options": [
+                "traigan",
+                "trae",
+                "traed"
+              ],
+              "answer": "traigan",
+              "feedback": "Equipo, traigan la carpeta de documentos.\nTrae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "9ab660873277a32af216219eb5625460cd76827e405302ab7632c80e76507929"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nAna, trae las llaves. Te espero en casa.\nO que Ana precisa trazer?",
+          "reference": "las llaves",
+          "accepted": [
+            "las llaves"
+          ],
+          "options": [
+            "las llaves",
+            "el diccionario",
+            "la carpeta",
+            "el pasaporte"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-10:0",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Compañeros, traed el diccionario para la actividad.",
+          "speakText": "Compañeros, traed el diccionario para la actividad.",
+          "accepted": [
+            "Dar uma orientação prática por mensagem."
+          ],
+          "options": [
+            "Fazer uma avaliação de qualidade.",
+            "Dar uma orientação prática por mensagem.",
+            "Expressar uma hipótese.",
+            "Apresentar uma desculpa."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-10:1",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: la carpeta. Banco: trae · traed · traigan\nEquipo, ____ la carpeta de documentos.",
+          "reference": "Equipo, traigan la carpeta de documentos.",
+          "accepted": [
+            "traigan"
+          ],
+          "id": "course:es-a1-10:2",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nLuis, trae el pasaporte para el viaje.\nO que Luis precisa trazer?",
+          "reference": "el pasaporte",
+          "accepted": [
+            "el pasaporte"
+          ],
+          "id": "course:es-a1-10:3",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nAna, trae las llaves. Te espero en casa.",
+          "reference": "Ana, trae las llaves. Te espero en casa.",
+          "speakText": "Ana, trae las llaves. Te espero en casa.",
+          "accepted": [
+            "Ana, trae las llaves. Te espero en casa."
+          ],
+          "id": "course:es-a1-10:4",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-10:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender uma mensagem breve",
+        "summary": "Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-10:es-a1-10:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-10:es-a1-10:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Compañeros, traed el diccionario para la actividad.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el pasaporte.\nSituação: Viagem e serviços\nLuis, ____ el pasaporte para el viaje.",
+              "options": [
+                "trae",
+                "traed",
+                "traigan"
+              ],
+              "answer": "trae",
+              "feedback": "Luis, trae el pasaporte para el viaje.\nTrae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "324c95140face5cc1152ce7159f4265f7699f9d410ff926818175ab8d5ba0c17"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nCompañeros, traed el diccionario para la actividad.\nO que os colegas precisam trazer?",
+          "reference": "el diccionario",
+          "accepted": [
+            "el diccionario"
+          ],
+          "options": [
+            "las llaves",
+            "el diccionario",
+            "la carpeta",
+            "el pasaporte"
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-10:5",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Equipo, traigan la carpeta de documentos.",
+          "speakText": "Equipo, traigan la carpeta de documentos.",
+          "accepted": [
+            "Dar uma orientação prática por mensagem."
+          ],
+          "options": [
+            "Fazer uma avaliação de qualidade.",
+            "Expressar uma hipótese.",
+            "Dar uma orientação prática por mensagem.",
+            "Apresentar uma desculpa."
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-10:6",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el pasaporte. Banco: trae · traed · traigan\nLuis, ____ el pasaporte para el viaje.",
+          "reference": "Luis, trae el pasaporte para el viaje.",
+          "accepted": [
+            "trae"
+          ],
+          "id": "course:es-a1-10:7",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nAna, trae las llaves. Te espero en casa.\nO que Ana precisa trazer?",
+          "reference": "las llaves",
+          "accepted": [
+            "las llaves"
+          ],
+          "id": "course:es-a1-10:8",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nCompañeros, traed el diccionario para la actividad.",
+          "reference": "Compañeros, traed el diccionario para la actividad.",
+          "speakText": "Compañeros, traed el diccionario para la actividad.",
+          "accepted": [
+            "Compañeros, traed el diccionario para la actividad."
+          ],
+          "id": "course:es-a1-10:9",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-10:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender uma mensagem breve",
+        "summary": "Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-10:es-a1-10:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-10:es-a1-10:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Equipo, traigan la carpeta de documentos.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: las llaves.\nSituação: Conversa e convivência\nAna, ____ las llaves. Te espero en casa.",
+              "options": [
+                "trae",
+                "traed",
+                "traigan"
+              ],
+              "answer": "trae",
+              "feedback": "Ana, trae las llaves. Te espero en casa.\nTrae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "6c51db7b433480f40c128f5f8a22702d26dd2251e049c28c0b5d5b350a4275ee"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nEquipo, traigan la carpeta de documentos.\nO que a equipe precisa trazer?",
+          "reference": "la carpeta",
+          "accepted": [
+            "la carpeta"
+          ],
+          "options": [
+            "las llaves",
+            "el diccionario",
+            "la carpeta",
+            "el pasaporte"
+          ],
+          "correctIndex": 2,
+          "id": "course:es-a1-10:10",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Luis, trae el pasaporte para el viaje.",
+          "speakText": "Luis, trae el pasaporte para el viaje.",
+          "accepted": [
+            "Dar uma orientação prática por mensagem."
+          ],
+          "options": [
+            "Fazer uma avaliação de qualidade.",
+            "Expressar uma hipótese.",
+            "Apresentar uma desculpa.",
+            "Dar uma orientação prática por mensagem."
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-10:11",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: las llaves. Banco: trae · traed · traigan\nAna, ____ las llaves. Te espero en casa.",
+          "reference": "Ana, trae las llaves. Te espero en casa.",
+          "accepted": [
+            "trae"
+          ],
+          "id": "course:es-a1-10:12",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nCompañeros, traed el diccionario para la actividad.\nO que os colegas precisam trazer?",
+          "reference": "el diccionario",
+          "accepted": [
+            "el diccionario"
+          ],
+          "id": "course:es-a1-10:13",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nEquipo, traigan la carpeta de documentos.",
+          "reference": "Equipo, traigan la carpeta de documentos.",
+          "speakText": "Equipo, traigan la carpeta de documentos.",
+          "accepted": [
+            "Equipo, traigan la carpeta de documentos."
+          ],
+          "id": "course:es-a1-10:14",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-10:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Compreender uma mensagem breve",
+        "summary": "Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+        "notes": [
+          "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "es:A1:es-a1-10:es-a1-10:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "es:A1:es-a1-10:es-a1-10:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+            "examples": [
+              [
+                "Luis, trae el pasaporte para el viaje.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete com uma expressão do banco. Pista de informação: el diccionario.\nSituação: Estudo e cultura\nCompañeros, ____ el diccionario para la actividad.",
+              "options": [
+                "traed",
+                "trae",
+                "traigan"
+              ],
+              "answer": "traed",
+              "feedback": "Compañeros, traed el diccionario para la actividad.\nTrae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "8f53259449a1b31ede3d290a4aece39e03eaa4cb2643e0734fe8779f044171dd"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nLuis, trae el pasaporte para el viaje.\nO que Luis precisa trazer?",
+          "reference": "el pasaporte",
+          "accepted": [
+            "el pasaporte"
+          ],
+          "options": [
+            "las llaves",
+            "el diccionario",
+            "la carpeta",
+            "el pasaporte"
+          ],
+          "correctIndex": 3,
+          "id": "course:es-a1-10:15",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Conversa e convivência",
+          "locale": "es-MX",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Conversa e convivência. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Ana, trae las llaves. Te espero en casa.",
+          "speakText": "Ana, trae las llaves. Te espero en casa.",
+          "accepted": [
+            "Dar uma orientação prática por mensagem."
+          ],
+          "options": [
+            "Dar uma orientação prática por mensagem.",
+            "Fazer uma avaliação de qualidade.",
+            "Expressar uma hipótese.",
+            "Apresentar uma desculpa."
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-10:16",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: el diccionario. Banco: trae · traed · traigan\nCompañeros, ____ el diccionario para la actividad.",
+          "reference": "Compañeros, traed el diccionario para la actividad.",
+          "accepted": [
+            "traed"
+          ],
+          "id": "course:es-a1-10:17",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "es-AR",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nEquipo, traigan la carpeta de documentos.\nO que a equipe precisa trazer?",
+          "reference": "la carpeta",
+          "accepted": [
+            "la carpeta"
+          ],
+          "id": "course:es-a1-10:18",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "es-CO",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nLuis, trae el pasaporte para el viaje.",
+          "reference": "Luis, trae el pasaporte para el viaje.",
+          "speakText": "Luis, trae el pasaporte para el viaje.",
+          "accepted": [
+            "Luis, trae el pasaporte para el viaje."
+          ],
+          "id": "course:es-a1-10:19",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "es-a1-10:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "es:A1:es-a1-10:es-a1-10:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "1b10ff48a34044e06292574f9f10c7488515138da68f320fd1a9d9b87dec6d18"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Leia a situação em espanhol.\nPara el taller, traed unas tijeras.\nQual material é solicitado para o encontro?",
+          "reference": "unas tijeras",
+          "accepted": [
+            "unas tijeras"
+          ],
+          "options": [
+            "unas tijeras",
+            "las llaves",
+            "el diccionario",
+            "la carpeta"
+          ],
+          "correctIndex": 0,
+          "id": "course:es-a1-10:20",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Situação: Organização de uma atividade. Ouça. Qual é a intenção de quem fala?",
+          "reference": "Para el taller, traed unas tijeras.",
+          "speakText": "Para el taller, traed unas tijeras.",
+          "accepted": [
+            "Dar uma orientação prática por mensagem."
+          ],
+          "options": [
+            "Fazer uma avaliação de qualidade.",
+            "Dar uma orientação prática por mensagem.",
+            "Expressar uma hipótese.",
+            "Apresentar uma desculpa."
+          ],
+          "correctIndex": 1,
+          "id": "course:es-a1-10:21",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Complete com uma expressão do banco. Pista de informação: unas tijeras. Banco: trae · traed · traigan\nPara el taller, ____ unas tijeras.",
+          "reference": "Para el taller, traed unas tijeras.",
+          "accepted": [
+            "traed"
+          ],
+          "id": "course:es-a1-10:22",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Copie do texto apenas a resposta em espanhol.\nPara el taller, traed unas tijeras.\nQual material é solicitado para o encontro?",
+          "reference": "unas tijeras",
+          "accepted": [
+            "unas tijeras"
+          ],
+          "id": "course:es-a1-10:23",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Organização de uma atividade",
+          "locale": "es-ES",
+          "explanation": "Trae é uma instrução dirigida a tú; traigan se dirige a ustedes; traed se dirige a vosotros. Os usos regionais são apresentados em contextos separados.\nObjetivo: Compreender uma mensagem breve com frases curtas, vocabulário familiar e apoio explícito.",
+          "prompt": "Repita a frase em espanhol.\nPara el taller, traed unas tijeras.",
+          "reference": "Para el taller, traed unas tijeras.",
+          "speakText": "Para el taller, traed unas tijeras.",
+          "accepted": [
+            "Para el taller, traed unas tijeras."
+          ],
+          "id": "course:es-a1-10:24",
+          "language": "es",
+          "courseId": "spanish-cefr-1",
+          "curriculumVersion": "spanish-cefr-1:v1:20bd787524093cd0",
+          "sourceRefs": [
+            "CEFR-2020",
+            "PCIC-2006"
+          ],
+          "topic": "Compreender uma mensagem breve",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

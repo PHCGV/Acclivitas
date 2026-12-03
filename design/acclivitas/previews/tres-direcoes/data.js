@@ -1,4 +1,6 @@
 // Amostras dos cursos Android em android/app/src/main/assets/course.
+// Revisões editoriais da prévia web: contexto, variantes e cópia (26/11/2026).
+// Não sincroniza conteúdo ou pontuação dos aplicativos nativos.
 const COURSES = {
   "en": {
     "name": "Inglês",
@@ -54,7 +56,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'I'm' do banco. Observe como ela funciona na frase. Banco: is · am · I'm · guide · neighbour\nGood morning. ____ Priya, the new assistant.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: is · am · I'm · guide · neighbour\nGood morning. ____ Priya, the new assistant.",
                 "reference": "Good morning. I'm Priya, the new assistant.",
                 "accepted": [
                   "I'm"
@@ -62,7 +64,7 @@ const COURSES = {
                 "explanation": "I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais.\nObjetivo: Cumprimentar e apresentar nome e papel em contatos simples.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -75,7 +77,14 @@ const COURSES = {
                 "explanation": "I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais.\nObjetivo: Cumprimentar e apresentar nome e papel em contatos simples.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Qual é o papel de Sam? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
+                "helpPt": "Apresente o nome solicitado em uma frase. Você pode começar com um cumprimento e usar uma apresentação com my name is ou I am.",
+                "responseMode": "short",
+                "equivalents": [
+                  "Hi, my name is Sam.",
+                  "Hello, my name is Sam.",
+                  "Hi, I'm Sam.",
+                  "Hello, I'm Sam."
+                ]
               },
               {
                 "kind": "SPEAK",
@@ -133,7 +142,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'guide' do banco. Observe como ela funciona na frase. Banco: is · am · I'm · guide · neighbour\nHello, my name is Sam. I am your ____.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Situação: Um aluno novo chega ao centro de idiomas. Sam conduz a visita pelo prédio e ajuda a turma a se orientar. Banco: is · am · I'm · guide · neighbour\nHello, my name is Sam. I am your ____.",
                 "reference": "Hello, my name is Sam. I am your guide.",
                 "accepted": [
                   "guide"
@@ -141,7 +150,8 @@ const COURSES = {
                 "explanation": "I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais.\nObjetivo: Cumprimentar e apresentar nome e papel em contatos simples.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "Um aluno novo chega ao centro de idiomas. Sam conduz a visita pelo prédio e ajuda a turma a se orientar."
               },
               {
                 "kind": "TEXT",
@@ -211,7 +221,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'is' do banco. Observe como ela funciona na frase. Banco: is · am · I'm · guide · neighbour\nHello. My name ____ Maya. Nice to meet you.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: is · am · I'm · guide · neighbour\nHello. My name ____ Maya. Nice to meet you.",
                 "reference": "Hello. My name is Maya. Nice to meet you.",
                 "accepted": [
                   "is"
@@ -219,7 +229,7 @@ const COURSES = {
                 "explanation": "I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais.\nObjetivo: Cumprimentar e apresentar nome e papel em contatos simples.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -289,7 +299,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'am' do banco. Observe como ela funciona na frase. Banco: is · am · I'm · guide · neighbour\nHi, I ____ Leo, your classmate.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: is · am · I'm · guide · neighbour\nHi, I ____ Leo, your classmate.",
                 "reference": "Hi, I am Leo, your classmate.",
                 "accepted": [
                   "am"
@@ -297,7 +307,7 @@ const COURSES = {
                 "explanation": "I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais.\nObjetivo: Cumprimentar e apresentar nome e papel em contatos simples.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -367,7 +377,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'neighbour' do banco. Observe como ela funciona na frase. Banco: is · am · I'm · guide · neighbour\nHi, I'm Alex, your ____.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Situação: Alex mora na casa ao lado e se apresenta à pessoa que acabou de se mudar para a vizinhança. Banco: is · am · I'm · guide · neighbour\nHi, I'm Alex, your ____.",
                 "reference": "Hi, I'm Alex, your neighbour.",
                 "accepted": [
                   "neighbour"
@@ -375,7 +385,8 @@ const COURSES = {
                 "explanation": "I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais.\nObjetivo: Cumprimentar e apresentar nome e papel em contatos simples.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. I am e my name is apresentam a pessoa. Nice to meet you é uma saudação. O nome pode ser fictício; não é necessário expor dados pessoais."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "Alex mora na casa ao lado e se apresenta à pessoa que acabou de se mudar para a vizinhança."
               },
               {
                 "kind": "TEXT",
@@ -413,7 +424,8 @@ const COURSES = {
               "Organizei as ideias com conexões e detalhes adequados à tarefa.",
               "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         },
         {
           "id": "en-a1-02",
@@ -463,7 +475,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'am' do banco. Observe como ela funciona na frase. Banco: live · is · am · in · from\nI ____ from Mumbai. I work here.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: live · is · am · in · from\nI ____ from Mumbai. I work here.",
                 "reference": "I am from Mumbai. I work here.",
                 "accepted": [
                   "am"
@@ -471,7 +483,7 @@ const COURSES = {
                 "explanation": "Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado.\nObjetivo: Perguntar e informar origem e lugar de residência com frases curtas.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -541,7 +553,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'in' do banco. Observe como ela funciona na frase. Banco: live · is · am · in · from\nMy friend lives ____ Perth.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: live · is · am · in · from\nMy friend lives ____ Perth.",
                 "reference": "My friend lives in Perth.",
                 "accepted": [
                   "in"
@@ -549,7 +561,7 @@ const COURSES = {
                 "explanation": "Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado.\nObjetivo: Perguntar e informar origem e lugar de residência com frases curtas.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -619,7 +631,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'live' do banco. Observe como ela funciona na frase. Banco: live · is · am · in · from\nI ____ in Recife, near the beach.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: live · is · am · in · from\nI ____ in Recife, near the beach.",
                 "reference": "I live in Recife, near the beach.",
                 "accepted": [
                   "live"
@@ -627,7 +639,7 @@ const COURSES = {
                 "explanation": "Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado.\nObjetivo: Perguntar e informar origem e lugar de residência com frases curtas.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -697,7 +709,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'is' do banco. Observe como ela funciona na frase. Banco: live · is · am · in · from\nOur teacher ____ from Leeds.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: live · is · am · in · from\nOur teacher ____ from Leeds.",
                 "reference": "Our teacher is from Leeds.",
                 "accepted": [
                   "is"
@@ -705,7 +717,7 @@ const COURSES = {
                 "explanation": "Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado.\nObjetivo: Perguntar e informar origem e lugar de residência com frases curtas.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -775,7 +787,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'from' do banco. Observe como ela funciona na frase. Banco: live · is · am · in · from\nI'm ____ Toronto, but I live in Ottawa.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: live · is · am · in · from\nI'm ____ Toronto, but I live in Ottawa.",
                 "reference": "I'm from Toronto, but I live in Ottawa.",
                 "accepted": [
                   "from"
@@ -783,7 +795,7 @@ const COURSES = {
                 "explanation": "Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado.\nObjetivo: Perguntar e informar origem e lugar de residência com frases curtas.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Where pergunta sobre lugar. I'm from informa origem; I live in informa residência. Copie apenas o lugar solicitado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -821,7 +833,8 @@ const COURSES = {
               "Organizei as ideias com conexões e detalhes adequados à tarefa.",
               "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         }
       ],
       "A2": [
@@ -873,7 +886,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'finished' do banco. Observe como ela funciona na frase. Banco: visited · went · finished · bought · watched\nI ____ the report on Tuesday. My manager read it on Wednesday.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: visited · went · finished · bought · watched\nI ____ the report on Tuesday. My manager read it on Wednesday.",
                 "reference": "I finished the report on Tuesday. My manager read it on Wednesday.",
                 "accepted": [
                   "finished"
@@ -881,7 +894,7 @@ const COURSES = {
                 "explanation": "O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado.\nObjetivo: Relatar uma experiência recente curta e identificar ações no passado.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -951,7 +964,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'bought' do banco. Observe como ela funciona na frase. Banco: visited · went · finished · bought · watched\nWe ____ our tickets at the station before breakfast.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: visited · went · finished · bought · watched\nWe ____ our tickets at the station before breakfast.",
                 "reference": "We bought our tickets at the station before breakfast.",
                 "accepted": [
                   "bought"
@@ -959,7 +972,7 @@ const COURSES = {
                 "explanation": "O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado.\nObjetivo: Relatar uma experiência recente curta e identificar ações no passado.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -1029,7 +1042,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'visited' do banco. Observe como ela funciona na frase. Banco: visited · went · finished · bought · watched\nI ____ my cousin last weekend. We cooked lunch together.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: visited · went · finished · bought · watched\nI ____ my cousin last weekend. We cooked lunch together.",
                 "reference": "I visited my cousin last weekend. We cooked lunch together.",
                 "accepted": [
                   "visited"
@@ -1037,7 +1050,7 @@ const COURSES = {
                 "explanation": "O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado.\nObjetivo: Relatar uma experiência recente curta e identificar ações no passado.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -1107,7 +1120,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'went' do banco. Observe como ela funciona na frase. Banco: visited · went · finished · bought · watched\nOur class ____ to the science museum yesterday. We saw a new exhibition.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: visited · went · finished · bought · watched\nOur class ____ to the science museum yesterday. We saw a new exhibition.",
                 "reference": "Our class went to the science museum yesterday. We saw a new exhibition.",
                 "accepted": [
                   "went"
@@ -1115,7 +1128,7 @@ const COURSES = {
                 "explanation": "O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado.\nObjetivo: Relatar uma experiência recente curta e identificar ações no passado.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -1185,7 +1198,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'watched' do banco. Observe como ela funciona na frase. Banco: visited · went · finished · bought · watched\nI ____ a comedy with my neighbours on Friday.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: visited · went · finished · bought · watched\nI ____ a comedy with my neighbours on Friday.",
                 "reference": "I watched a comedy with my neighbours on Friday.",
                 "accepted": [
                   "watched"
@@ -1193,7 +1206,7 @@ const COURSES = {
                 "explanation": "O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado.\nObjetivo: Relatar uma experiência recente curta e identificar ações no passado.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado simples apresenta ações concluídas. Went é passado de go; bought é passado de buy. Last weekend situa o evento no passado."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -1231,7 +1244,8 @@ const COURSES = {
               "Organizei as ideias com conexões e detalhes adequados à tarefa.",
               "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         },
         {
           "id": "en-a2-02",
@@ -1281,7 +1295,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'larger' do banco. Observe como ela funciona na frase. Banco: quieter · cheaper · larger · faster · friendlier\nThe new desk is ____ than my old one. It holds both screens.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: quieter · cheaper · larger · faster · friendlier\nThe new desk is ____ than my old one. It holds both screens.",
                 "reference": "The new desk is larger than my old one. It holds both screens.",
                 "accepted": [
                   "larger"
@@ -1289,7 +1303,7 @@ const COURSES = {
                 "explanation": "Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha.\nObjetivo: Comparar duas opções e indicar uma razão simples para a escolha.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -1359,7 +1373,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'faster' do banco. Observe como ela funciona na frase. Banco: quieter · cheaper · larger · faster · friendlier\nThe train is ____ than the bus, so we can arrive before lunch.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: quieter · cheaper · larger · faster · friendlier\nThe train is ____ than the bus, so we can arrive before lunch.",
                 "reference": "The train is faster than the bus, so we can arrive before lunch.",
                 "accepted": [
                   "faster"
@@ -1367,7 +1381,7 @@ const COURSES = {
                 "explanation": "Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha.\nObjetivo: Comparar duas opções e indicar uma razão simples para a escolha.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -1437,7 +1451,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'quieter' do banco. Observe como ela funciona na frase. Banco: quieter · cheaper · larger · faster · friendlier\nThis room is ____ than the kitchen, so I study here.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: quieter · cheaper · larger · faster · friendlier\nThis room is ____ than the kitchen, so I study here.",
                 "reference": "This room is quieter than the kitchen, so I study here.",
                 "accepted": [
                   "quieter"
@@ -1445,7 +1459,7 @@ const COURSES = {
                 "explanation": "Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha.\nObjetivo: Comparar duas opções e indicar uma razão simples para a escolha.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -1515,7 +1529,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'cheaper' do banco. Observe como ela funciona na frase. Banco: quieter · cheaper · larger · faster · friendlier\nThe online course is ____ than the evening class. I can afford it.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: quieter · cheaper · larger · faster · friendlier\nThe online course is ____ than the evening class. I can afford it.",
                 "reference": "The online course is cheaper than the evening class. I can afford it.",
                 "accepted": [
                   "cheaper"
@@ -1523,7 +1537,7 @@ const COURSES = {
                 "explanation": "Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha.\nObjetivo: Comparar duas opções e indicar uma razão simples para a escolha.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -1593,7 +1607,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete a lacuna com a expressão 'friendlier' do banco. Observe como ela funciona na frase. Banco: quieter · cheaper · larger · faster · friendlier\nThe small café is ____ than the one near the park.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Situação: Os funcionários lembraram o pedido habitual da pessoa e a receberam com atenção e simpatia. Banco: quieter · cheaper · larger · faster · friendlier\nThe small café is ____ than the one near the park.",
                 "reference": "The small café is friendlier than the one near the park.",
                 "accepted": [
                   "friendlier"
@@ -1601,7 +1615,8 @@ const COURSES = {
                 "explanation": "Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha.\nObjetivo: Comparar duas opções e indicar uma razão simples para a escolha.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Comparativos como cheaper, quieter e more comfortable contrastam opções. Than introduz a opção comparada. Identifique o critério, não apenas a escolha."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "Os funcionários lembraram o pedido habitual da pessoa e a receberam com atenção e simpatia."
               },
               {
                 "kind": "TEXT",
@@ -1639,7 +1654,8 @@ const COURSES = {
               "Organizei as ideias com conexões e detalhes adequados à tarefa.",
               "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         }
       ],
       "B1": [
@@ -1691,15 +1707,19 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'Finally' from the bank. Bank: eventually · Afterwards · Finally · In the end · Later\n____, he left the boxes with the security guard at the side entrance.",
+                "prompt": "Marque o desfecho após as tentativas relatadas. Situação: Após tentar entregar as caixas na recepção e na porta principal, o entregador conclui a entrega deixando-as com o segurança pela entrada lateral. Banco: Finally · Because · Before · However\n____, he left the boxes with the security guard at the side entrance.",
                 "reference": "Finally, he left the boxes with the security guard at the side entrance.",
                 "accepted": [
-                  "Finally"
+                  "Finally",
+                  "Eventually",
+                  "In the end",
+                  "At last"
                 ],
-                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.",
+                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.\nOutras expressões aceitas nesta lacuna: Eventually · In the end · At last.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "Após tentar entregar as caixas na recepção e na porta principal, o entregador conclui a entrega deixando-as com o segurança pela entrada lateral."
               },
               {
                 "kind": "TEXT",
@@ -1769,15 +1789,19 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'In the end' from the bank. Bank: eventually · Afterwards · Finally · In the end · Later\n____, we reached the village by local train.",
+                "prompt": "Marque o desfecho após as tentativas relatadas. Situação: As conexões anteriores foram canceladas. Como solução que restou, o grupo chega à aldeia usando o trem local. Banco: In the end · Because · Before · However\n____, we reached the village by local train.",
                 "reference": "In the end, we reached the village by local train.",
                 "accepted": [
-                  "In the end"
+                  "In the end",
+                  "Eventually",
+                  "Finally",
+                  "Ultimately"
                 ],
-                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.",
+                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.\nOutras expressões aceitas nesta lacuna: Eventually · Finally · Ultimately.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "As conexões anteriores foram canceladas. Como solução que restou, o grupo chega à aldeia usando o trem local."
               },
               {
                 "kind": "TEXT",
@@ -1847,15 +1871,19 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'eventually' from the bank. Bank: eventually · Afterwards · Finally · In the end · Later\nWe ____ found the dog behind the bakery, where someone had left a bowl of water.",
+                "prompt": "Marque o desfecho após as tentativas relatadas. Situação: O grupo procurou o cão por bastante tempo e só o encontrou atrás da padaria, perto de uma tigela de água. Banco: eventually · Because · Before · However\nWe ____ found the dog behind the bakery, where someone had left a bowl of water.",
                 "reference": "We eventually found the dog behind the bakery, where someone had left a bowl of water.",
                 "accepted": [
-                  "eventually"
+                  "eventually",
+                  "finally",
+                  "in the end",
+                  "at last"
                 ],
-                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.",
+                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.\nOutras expressões aceitas nesta lacuna: finally · in the end · at last.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O grupo procurou o cão por bastante tempo e só o encontrou atrás da padaria, perto de uma tigela de água."
               },
               {
                 "kind": "TEXT",
@@ -1925,15 +1953,21 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'Afterwards' from the bank. Bank: eventually · Afterwards · Finally · In the end · Later\n____, we borrowed a phone and finished recording in the courtyard.",
+                "prompt": "Marque a ação que aconteceu em seguida. Situação: A bateria da câmera acabou no meio da gravação. O grupo trocou para um telefone e terminou a filmagem no pátio. Banco: Afterwards · Because · Before · However\n____, we borrowed a phone and finished recording in the courtyard.",
                 "reference": "Afterwards, we borrowed a phone and finished recording in the courtyard.",
                 "accepted": [
-                  "Afterwards"
+                  "Afterwards",
+                  "Later",
+                  "Then",
+                  "Subsequently",
+                  "After that",
+                  "Following that"
                 ],
-                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.",
+                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.\nOutras expressões aceitas nesta lacuna: Later · Then · Subsequently · After that · Following that.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "A bateria da câmera acabou no meio da gravação. O grupo trocou para um telefone e terminou a filmagem no pátio."
               },
               {
                 "kind": "TEXT",
@@ -2003,15 +2037,21 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'Later' from the bank. Bank: eventually · Afterwards · Finally · In the end · Later\n____, the musicians performed in the school hall.",
+                "prompt": "Marque a ação que aconteceu em seguida. Situação: A chuva interrompeu o concerto ao ar livre. Depois que os voluntários moveram os instrumentos e as cadeiras, a apresentação continuou no salão da escola. Banco: Later · Because · Before · However\n____, the musicians performed in the school hall.",
                 "reference": "Later, the musicians performed in the school hall.",
                 "accepted": [
-                  "Later"
+                  "Later",
+                  "Afterwards",
+                  "Then",
+                  "Subsequently",
+                  "After that",
+                  "Following that"
                 ],
-                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.",
+                "explanation": "Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho.\nObjetivo: Relatar um acontecimento familiar com ordem temporal, causa e desfecho.\nOutras expressões aceitas nesta lacuna: Afterwards · Then · Subsequently · After that · Following that.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Afterwards e eventually ordenam acontecimentos. O passado simples mantém a linha principal da narrativa. A pergunta exige distinguir o primeiro plano do desfecho."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "A chuva interrompeu o concerto ao ar livre. Depois que os voluntários moveram os instrumentos e as cadeiras, a apresentação continuou no salão da escola."
               },
               {
                 "kind": "TEXT",
@@ -2049,7 +2089,8 @@ const COURSES = {
               "Organizei as ideias com conexões e detalhes adequados à tarefa.",
               "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         },
         {
           "id": "en-b1-02",
@@ -2099,15 +2140,19 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'was sharing' from the bank. Bank: was looking · was reading · was sharing · were buying · were hanging\nOur colleague ____ a diagram when the connection failed.",
+                "prompt": "Descreva a ação em andamento no passado; outras formulações naturais com o mesmo sentido também contam. Situação: Uma pessoa descreve a apresentação de um diagrama que estava em andamento quando a conexão caiu. Banco: was looking · was reading · was sharing · were buying · were hanging\nOur colleague ____ a diagram when the connection failed.",
                 "reference": "Our colleague was sharing a diagram when the connection failed.",
                 "accepted": [
-                  "was sharing"
+                  "was sharing",
+                  "was showing",
+                  "was presenting",
+                  "was displaying"
                 ],
-                "explanation": "O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento.\nObjetivo: Distinguir contexto em andamento e acontecimento que o interrompe.",
+                "explanation": "O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento.\nObjetivo: Distinguir contexto em andamento e acontecimento que o interrompe.\nOutras expressões aceitas nesta lacuna: was showing · was presenting · was displaying.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "Uma pessoa descreve a apresentação de um diagrama que estava em andamento quando a conexão caiu."
               },
               {
                 "kind": "TEXT",
@@ -2177,15 +2222,17 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'were buying' from the bank. Bank: was looking · was reading · was sharing · were buying · were hanging\nSeveral passengers ____ snacks when the announcement started.",
+                "prompt": "Descreva a ação em andamento no passado; outras formulações naturais com o mesmo sentido também contam. Situação: Vários passageiros estavam comprando lanches quando começou o aviso sonoro. Banco: was looking · was reading · was sharing · were buying · were hanging\nSeveral passengers ____ snacks when the announcement started.",
                 "reference": "Several passengers were buying snacks when the announcement started.",
                 "accepted": [
-                  "were buying"
+                  "were buying",
+                  "were purchasing"
                 ],
-                "explanation": "O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento.\nObjetivo: Distinguir contexto em andamento e acontecimento que o interrompe.",
+                "explanation": "O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento.\nObjetivo: Distinguir contexto em andamento e acontecimento que o interrompe.\nOutras expressões aceitas nesta lacuna: were purchasing.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "Vários passageiros estavam comprando lanches quando começou o aviso sonoro."
               },
               {
                 "kind": "TEXT",
@@ -2255,15 +2302,17 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'was looking' from the bank. Bank: was looking · was reading · was sharing · were buying · were hanging\nMy brother ____ for a torch when the lights came back on.",
+                "prompt": "Descreva a ação em andamento no passado; outras formulações naturais com o mesmo sentido também contam. Situação: Meu irmão procurava uma lanterna quando as luzes voltaram. Banco: was looking · was reading · was sharing · were buying · were hanging\nMy brother ____ for a torch when the lights came back on.",
                 "reference": "My brother was looking for a torch when the lights came back on.",
                 "accepted": [
-                  "was looking"
+                  "was looking",
+                  "was searching"
                 ],
-                "explanation": "O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento.\nObjetivo: Distinguir contexto em andamento e acontecimento que o interrompe.",
+                "explanation": "O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento.\nObjetivo: Distinguir contexto em andamento e acontecimento que o interrompe.\nOutras expressões aceitas nesta lacuna: was searching.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "Meu irmão procurava uma lanterna quando as luzes voltaram."
               },
               {
                 "kind": "TEXT",
@@ -2333,7 +2382,7 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'was reading' from the bank. Bank: was looking · was reading · was sharing · were buying · were hanging\nI ____ a history article when the phone rang.",
+                "prompt": "Descreva a ação em andamento no passado. A frase deve preservar a atividade descrita. Situação: A pessoa lia um artigo de história quando o telefone tocou. Banco: was looking · was reading · was sharing · were buying · were hanging\nI ____ a history article when the phone rang.",
                 "reference": "I was reading a history article when the phone rang.",
                 "accepted": [
                   "was reading"
@@ -2341,7 +2390,8 @@ const COURSES = {
                 "explanation": "O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento.\nObjetivo: Distinguir contexto em andamento e acontecimento que o interrompe.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "A pessoa lia um artigo de história quando o telefone tocou."
               },
               {
                 "kind": "TEXT",
@@ -2411,15 +2461,17 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'were hanging' from the bank. Bank: was looking · was reading · was sharing · were buying · were hanging\nThe volunteers ____ photographs when the first drops fell.",
+                "prompt": "Descreva a ação em andamento no passado; outras formulações naturais com o mesmo sentido também contam. Situação: Os voluntários colocavam fotografias para exposição quando caíram as primeiras gotas de chuva. Banco: was looking · was reading · was sharing · were buying · were hanging\nThe volunteers ____ photographs when the first drops fell.",
                 "reference": "The volunteers were hanging photographs when the first drops fell.",
                 "accepted": [
-                  "were hanging"
+                  "were hanging",
+                  "were putting up"
                 ],
-                "explanation": "O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento.\nObjetivo: Distinguir contexto em andamento e acontecimento que o interrompe.",
+                "explanation": "O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento.\nObjetivo: Distinguir contexto em andamento e acontecimento que o interrompe.\nOutras expressões aceitas nesta lacuna: were putting up.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. O passado contínuo constrói o pano de fundo; o passado simples destaca o evento. While costuma introduzir a ação que já estava em andamento."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "Os voluntários colocavam fotografias para exposição quando caíram as primeiras gotas de chuva."
               },
               {
                 "kind": "TEXT",
@@ -2457,7 +2509,8 @@ const COURSES = {
               "Organizei as ideias com conexões e detalhes adequados à tarefa.",
               "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         }
       ],
       "B2": [
@@ -2465,7 +2518,7 @@ const COURSES = {
           "id": "en-b2-01",
           "title": "Sustentar uma proposta com razões e exemplos",
           "objective": "Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
-          "description": "Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.\nUma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.",
+          "description": "Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.\nFor instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.",
           "lessons": [
             [
               {
@@ -2482,10 +2535,10 @@ const COURSES = {
                   "By claiming that the proposal has already been implemented."
                 ],
                 "correctIndex": 2,
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               },
               {
                 "kind": "LISTEN",
@@ -2502,22 +2555,25 @@ const COURSES = {
                 ],
                 "correctIndex": 3,
                 "speakText": "Our class could publish a short guide for next year's learners rather than keep all our project work private. Explaining ideas for a real audience would give us a reason to revise carefully. It would also leave something useful after the course ends. For example, a page on using the library could answer questions that new learners ask every term.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
                 "helpPt": "Procure o exemplo que conecta público e utilidade. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'In particular' from the bank. Bank: For instance · For example · In particular\n____, discussing a sample customer request would let everyone hear the same explanation.",
+                "prompt": "Introduza um exemplo concreto ou uma possibilidade específica da proposta. Situação: A equipe quer que todos compreendam o procedimento de atendimento. Discutir um pedido de cliente é uma possibilidade concreta de colocar isso em prática. Banco: In particular · However · Therefore · Meanwhile\n____, discussing a sample customer request would let everyone hear the same explanation.",
                 "reference": "In particular, discussing a sample customer request would let everyone hear the same explanation.",
                 "accepted": [
-                  "In particular"
+                  "In particular",
+                  "For example",
+                  "For instance"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.\nOutras expressões aceitas nesta lacuna: For example · For instance.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "A equipe quer que todos compreendam o procedimento de atendimento. Discutir um pedido de cliente é uma possibilidade concreta de colocar isso em prática."
               },
               {
                 "kind": "TEXT",
@@ -2526,7 +2582,7 @@ const COURSES = {
                 "accepted": [
                   "the old harbour"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
                 "helpPt": "Procure a parada que funciona como ligação entre áreas. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -2539,10 +2595,10 @@ const COURSES = {
                   "For instance, a shared list would stop us buying two bags of rice when we only need one."
                 ],
                 "speakText": "For instance, a shared list would stop us buying two bags of rice when we only need one.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               }
             ],
             [
@@ -2560,10 +2616,10 @@ const COURSES = {
                   "By claiming that the proposal has already been implemented."
                 ],
                 "correctIndex": 1,
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               },
               {
                 "kind": "LISTEN",
@@ -2580,22 +2636,25 @@ const COURSES = {
                 ],
                 "correctIndex": 1,
                 "speakText": "I propose setting aside a short daily period for questions from new staff. At present, each question interrupts someone at a different time, and answers are sometimes inconsistent. A shared session would make support easier to find without removing informal help. In particular, discussing a sample customer request would let everyone hear the same explanation.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
                 "helpPt": "Identifique o caso concreto proposto para a sessão. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'For instance' from the bank. Bank: For instance · For example · In particular\n____, a stop by the old harbour could connect the transport museum with the fishing district.",
+                "prompt": "Introduza um exemplo concreto ou uma possibilidade específica da proposta. Situação: A proposta de passeio precisa mostrar uma possibilidade concreta de ligação entre dois pontos da cidade. Banco: For instance · However · Therefore · Meanwhile\n____, a stop by the old harbour could connect the transport museum with the fishing district.",
                 "reference": "For instance, a stop by the old harbour could connect the transport museum with the fishing district.",
                 "accepted": [
-                  "For instance"
+                  "For instance",
+                  "For example",
+                  "In particular"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.\nOutras expressões aceitas nesta lacuna: For example · In particular.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "A proposta de passeio precisa mostrar uma possibilidade concreta de ligação entre dois pontos da cidade."
               },
               {
                 "kind": "TEXT",
@@ -2604,7 +2663,7 @@ const COURSES = {
                 "accepted": [
                   "two bags of rice"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
                 "helpPt": "Identifique a compra duplicada usada como exemplo. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -2617,10 +2676,10 @@ const COURSES = {
                   "For example, a page on using the library could answer questions that new learners ask every term."
                 ],
                 "speakText": "For example, a page on using the library could answer questions that new learners ask every term.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               }
             ],
             [
@@ -2638,10 +2697,10 @@ const COURSES = {
                   "By linking a practical benefit to a concrete example."
                 ],
                 "correctIndex": 3,
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               },
               {
                 "kind": "LISTEN",
@@ -2658,22 +2717,24 @@ const COURSES = {
                 ],
                 "correctIndex": 2,
                 "speakText": "A walking route could give visitors a more connected view of the town than a list of separate attractions. The route should include resting places and clear signs, so that people can choose a comfortable pace. It would not need to replace guided tours. For instance, a stop by the old harbour could connect the transport museum with the fishing district.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
                 "helpPt": "Procure a parada que funciona como ligação entre áreas. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'For instance' from the bank. Bank: For instance · For example · In particular\n____, a shared list would stop us buying two bags of rice when we only need one.",
+                "prompt": "Introduza um exemplo concreto ou uma possibilidade específica da proposta. Banco: For instance · However · Therefore · Meanwhile\n____, a shared list would stop us buying two bags of rice when we only need one.",
                 "reference": "For instance, a shared list would stop us buying two bags of rice when we only need one.",
                 "accepted": [
-                  "For instance"
+                  "For instance",
+                  "For example",
+                  "In particular"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.\nOutras expressões aceitas nesta lacuna: For example · In particular.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -2682,7 +2743,7 @@ const COURSES = {
                 "accepted": [
                   "using the library"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
                 "helpPt": "Procure o exemplo que conecta público e utilidade. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -2695,10 +2756,10 @@ const COURSES = {
                   "In particular, discussing a sample customer request would let everyone hear the same explanation."
                 ],
                 "speakText": "In particular, discussing a sample customer request would let everyone hear the same explanation.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               }
             ],
             [
@@ -2716,10 +2777,10 @@ const COURSES = {
                   "By claiming that the proposal has already been implemented."
                 ],
                 "correctIndex": 2,
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               },
               {
                 "kind": "LISTEN",
@@ -2736,22 +2797,24 @@ const COURSES = {
                 ],
                 "correctIndex": 0,
                 "speakText": "Our household wants to reduce food waste, but simply buying less could leave us short of meals. I propose planning three shared dinners before we shop. That would let us match quantities to the people who are actually at home. For instance, a shared list would stop us buying two bags of rice when we only need one.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
                 "helpPt": "Identifique a compra duplicada usada como exemplo. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'For example' from the bank. Bank: For instance · For example · In particular\n____, a page on using the library could answer questions that new learners ask every term.",
+                "prompt": "Introduza um exemplo concreto ou uma possibilidade específica da proposta. Banco: For example · However · Therefore · Meanwhile\n____, a page on using the library could answer questions that new learners ask every term.",
                 "reference": "For example, a page on using the library could answer questions that new learners ask every term.",
                 "accepted": [
-                  "For example"
+                  "For example",
+                  "For instance",
+                  "In particular"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.\nOutras expressões aceitas nesta lacuna: For instance · In particular.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -2760,7 +2823,7 @@ const COURSES = {
                 "accepted": [
                   "a sample customer request"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
                 "helpPt": "Identifique o caso concreto proposto para a sessão. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -2773,10 +2836,10 @@ const COURSES = {
                   "For instance, a stop by the old harbour could connect the transport museum with the fishing district."
                 ],
                 "speakText": "For instance, a stop by the old harbour could connect the transport museum with the fishing district.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               }
             ],
             [
@@ -2794,10 +2857,10 @@ const COURSES = {
                   "By linking a practical benefit to a concrete example."
                 ],
                 "correctIndex": 3,
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               },
               {
                 "kind": "LISTEN",
@@ -2814,22 +2877,24 @@ const COURSES = {
                 ],
                 "correctIndex": 2,
                 "speakText": "The club could hold a monthly open rehearsal to welcome people who are unsure about joining. Watching for a short time would help them understand the activity before making a commitment. Current members could explain how beginners are supported. For example, a visitor could try a simple rhythm alongside an experienced player.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
                 "helpPt": "Identifique a participação concreta que ilustra a proposta. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'For example' from the bank. Bank: For instance · For example · In particular\n____, a visitor could try a simple rhythm alongside an experienced player.",
+                "prompt": "Introduza um exemplo concreto ou uma possibilidade específica da proposta. Banco: For example · However · Therefore · Meanwhile\n____, a visitor could try a simple rhythm alongside an experienced player.",
                 "reference": "For example, a visitor could try a simple rhythm alongside an experienced player.",
                 "accepted": [
-                  "For example"
+                  "For example",
+                  "For instance",
+                  "In particular"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.\nOutras expressões aceitas nesta lacuna: For instance · In particular.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -2838,7 +2903,7 @@ const COURSES = {
                 "accepted": [
                   "a simple rhythm"
                 ],
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
                 "helpPt": "Identifique a participação concreta que ilustra a proposta. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -2851,10 +2916,10 @@ const COURSES = {
                   "For example, a visitor could try a simple rhythm alongside an experienced player."
                 ],
                 "speakText": "For example, a visitor could try a simple rhythm alongside an experienced player.",
-                "explanation": "Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
+                "explanation": "For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade.\nObjetivo: Desenvolver uma proposta clara, relacionar razões a consequências e usar exemplos pertinentes.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Uma argumentação útil conecta afirmação, razão e exemplo. For instance ilustra um ponto; não demonstra que uma proposta funcionará em todos os casos. O destinatário deve conseguir acompanhar por que a recomendação atende ao objetivo."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. For instance e for example significam “por exemplo” e introduzem um caso concreto que ilustra a proposta. In particular significa “em especial” e destaca um aspecto. Would apresenta um resultado imaginado; could indica uma possibilidade."
               }
             ]
           ],
@@ -2867,13 +2932,14 @@ const COURSES = {
               "Organizei as ideias com conexões e detalhes adequados à tarefa.",
               "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         },
         {
           "id": "en-b2-02",
           "title": "Reconhecer uma ressalva sem abandonar a posição",
           "objective": "Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
-          "description": "Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.\nAlthough, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.",
+          "description": "Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.\nAlthough e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.",
           "lessons": [
             [
               {
@@ -2890,10 +2956,10 @@ const COURSES = {
                   "It guarantees that the suggested adjustment removes every problem."
                 ],
                 "correctIndex": 2,
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               },
               {
                 "kind": "LISTEN",
@@ -2910,22 +2976,25 @@ const COURSES = {
                 ],
                 "correctIndex": 1,
                 "speakText": "Some learners find peer feedback uncomfortable because they worry about giving incorrect advice. That is a reasonable concern, and the tutor should explain what to look for. Working with clear questions could make the process more useful. Even though learners are not professional editors, they can tell a writer which part they found unclear.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
                 "helpPt": "Procure a contribuição possível apesar da limitação reconhecida. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'Nevertheless' from the bank. Bank: Although · Even though · Nevertheless · Despite\n____, I support a shorter meeting with a separate question period afterwards.",
+                "prompt": "Complete a ressalva: o apoio à proposta se mantém apesar da limitação apresentada. Banco: Although · Even though · Nevertheless · Despite\n____, I support a shorter meeting with a separate question period afterwards.",
                 "reference": "Nevertheless, I support a shorter meeting with a separate question period afterwards.",
                 "accepted": [
-                  "Nevertheless"
+                  "Nevertheless",
+                  "Nonetheless",
+                  "Even so",
+                  "Still"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.\nOutras expressões aceitas nesta lacuna: Nonetheless · Even so · Still.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -2934,7 +3003,7 @@ const COURSES = {
                 "accepted": [
                   "the train"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
                 "helpPt": "Preserve a escolha final mesmo com a limitação reconhecida. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -2947,10 +3016,10 @@ const COURSES = {
                   "Although a timetable would need occasional changes, I still favour trying it for two weeks."
                 ],
                 "speakText": "Although a timetable would need occasional changes, I still favour trying it for two weeks.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               }
             ],
             [
@@ -2968,10 +3037,10 @@ const COURSES = {
                   "It guarantees that the suggested adjustment removes every problem."
                 ],
                 "correctIndex": 1,
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               },
               {
                 "kind": "LISTEN",
@@ -2988,22 +3057,23 @@ const COURSES = {
                 ],
                 "correctIndex": 0,
                 "speakText": "A shorter working meeting might leave less time for unexpected questions. We should not ignore that risk. Still, our current meetings often repeat updates that could be read beforehand, leaving little energy for difficult decisions. Nevertheless, I support a shorter meeting with a separate question period afterwards.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
                 "helpPt": "Identifique como a proposta acomoda a objeção. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'Despite' from the bank. Bank: Although · Even though · Nevertheless · Despite\n____ the longer journey, I would choose the train for this particular trip.",
+                "prompt": "Complete a ressalva: o apoio à proposta se mantém apesar da limitação apresentada. Banco: Although · Even though · Nevertheless · Despite\n____ the longer journey, I would choose the train for this particular trip.",
                 "reference": "Despite the longer journey, I would choose the train for this particular trip.",
                 "accepted": [
-                  "Despite"
+                  "Despite",
+                  "In spite of"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.\nOutras expressões aceitas nesta lacuna: In spite of.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3012,7 +3082,7 @@ const COURSES = {
                 "accepted": [
                   "two weeks"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
                 "helpPt": "Identifique a duração limitada do teste proposto. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -3025,10 +3095,10 @@ const COURSES = {
                   "Even though learners are not professional editors, they can tell a writer which part they found unclear."
                 ],
                 "speakText": "Even though learners are not professional editors, they can tell a writer which part they found unclear.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               }
             ],
             [
@@ -3046,10 +3116,10 @@ const COURSES = {
                   "It recognises a difficulty while retaining support for the proposal."
                 ],
                 "correctIndex": 3,
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               },
               {
                 "kind": "LISTEN",
@@ -3066,22 +3136,24 @@ const COURSES = {
                 ],
                 "correctIndex": 2,
                 "speakText": "Travelling by train takes longer than flying on this route. However, the station is central, and we could work during much of the journey. The comparison should include transfers rather than flight time alone. Despite the longer journey, I would choose the train for this particular trip.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
                 "helpPt": "Preserve a escolha final mesmo com a limitação reconhecida. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'Although' from the bank. Bank: Although · Even though · Nevertheless · Despite\n____ a timetable would need occasional changes, I still favour trying it for two weeks.",
+                "prompt": "Complete a ressalva: o apoio à proposta se mantém apesar da limitação apresentada. Banco: Although · Even though · Nevertheless · Despite\n____ a timetable would need occasional changes, I still favour trying it for two weeks.",
                 "reference": "Although a timetable would need occasional changes, I still favour trying it for two weeks.",
                 "accepted": [
-                  "Although"
+                  "Although",
+                  "Even though",
+                  "Though"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.\nOutras expressões aceitas nesta lacuna: Even though · Though.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3090,7 +3162,7 @@ const COURSES = {
                 "accepted": [
                   "which part they found unclear"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
                 "helpPt": "Procure a contribuição possível apesar da limitação reconhecida. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -3103,10 +3175,10 @@ const COURSES = {
                   "Nevertheless, I support a shorter meeting with a separate question period afterwards."
                 ],
                 "speakText": "Nevertheless, I support a shorter meeting with a separate question period afterwards.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               }
             ],
             [
@@ -3124,10 +3196,10 @@ const COURSES = {
                   "It recognises a difficulty while retaining support for the proposal."
                 ],
                 "correctIndex": 3,
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               },
               {
                 "kind": "LISTEN",
@@ -3144,22 +3216,24 @@ const COURSES = {
                 ],
                 "correctIndex": 3,
                 "speakText": "A shared kitchen timetable might feel too formal for a household. I understand that concern, especially because we want to remain flexible. However, our repeated clashes have made evenings stressful, and a loose plan could help us coordinate. Although a timetable would need occasional changes, I still favour trying it for two weeks.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Convivência e vida pessoal",
                 "locale": "en-US",
                 "helpPt": "Identifique a duração limitada do teste proposto. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'Even though' from the bank. Bank: Although · Even though · Nevertheless · Despite\n____ learners are not professional editors, they can tell a writer which part they found unclear.",
+                "prompt": "Complete a ressalva: o apoio à proposta se mantém apesar da limitação apresentada. Banco: Although · Even though · Nevertheless · Despite\n____ learners are not professional editors, they can tell a writer which part they found unclear.",
                 "reference": "Even though learners are not professional editors, they can tell a writer which part they found unclear.",
                 "accepted": [
-                  "Even though"
+                  "Even though",
+                  "Although",
+                  "Though"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.\nOutras expressões aceitas nesta lacuna: Although · Though.",
                 "context": "Estudo e cultura",
                 "locale": "en-GB",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3168,7 +3242,7 @@ const COURSES = {
                 "accepted": [
                   "a separate question period"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Trabalho e colaboração",
                 "locale": "en-IN",
                 "helpPt": "Identifique como a proposta acomoda a objeção. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -3181,10 +3255,10 @@ const COURSES = {
                   "Despite the longer journey, I would choose the train for this particular trip."
                 ],
                 "speakText": "Despite the longer journey, I would choose the train for this particular trip.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Viagem e serviços",
                 "locale": "en-AU",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               }
             ],
             [
@@ -3202,10 +3276,10 @@ const COURSES = {
                   "It guarantees that the suggested adjustment removes every problem."
                 ],
                 "correctIndex": 0,
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e identifique a relação entre as ideias, mantendo condições e limites. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               },
               {
                 "kind": "LISTEN",
@@ -3222,22 +3296,24 @@ const COURSES = {
                 ],
                 "correctIndex": 3,
                 "speakText": "Outdoor performances depend on the weather, and moving equipment is inconvenient. Yet they can reach people who would not enter a concert hall. A small trial with a clear backup plan could test whether that benefit is worthwhile. Although rain remains a risk, I support a trial with an indoor backup venue.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
                 "helpPt": "Identifique a medida que responde ao risco sem eliminar a proposta. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete the gap with the expression 'Although' from the bank. Bank: Although · Even though · Nevertheless · Despite\n____ rain remains a risk, I support a trial with an indoor backup venue.",
+                "prompt": "Complete a ressalva: o apoio à proposta se mantém apesar da limitação apresentada. Banco: Although · Even though · Nevertheless · Despite\n____ rain remains a risk, I support a trial with an indoor backup venue.",
                 "reference": "Although rain remains a risk, I support a trial with an indoor backup venue.",
                 "accepted": [
-                  "Although"
+                  "Although",
+                  "Even though",
+                  "Though"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.\nOutras expressões aceitas nesta lacuna: Even though · Though.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3246,7 +3322,7 @@ const COURSES = {
                 "accepted": [
                   "an indoor backup venue"
                 ],
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
                 "helpPt": "Identifique a medida que responde ao risco sem eliminar a proposta. Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir."
@@ -3259,10 +3335,10 @@ const COURSES = {
                   "Although rain remains a risk, I support a trial with an indoor backup venue."
                 ],
                 "speakText": "Although rain remains a risk, I support a trial with an indoor backup venue.",
-                "explanation": "Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
+                "explanation": "Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta.\nObjetivo: Integrar uma objeção relevante e explicar por que uma posição ainda é defensável.",
                 "context": "Comunidade e lazer",
                 "locale": "en-CA",
-                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although, even though e nevertheless articulam concessão. Reconhecer um custo não equivale a retirar uma proposta. A conclusão precisa mostrar por que o benefício continua relevante diante da limitação admitida."
+                "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Although e even though significam “embora” e vêm antes de uma oração. Despite significa “apesar de” e vem antes de um nome ou grupo nominal: despite the longer journey, “apesar da viagem mais longa”. Nevertheless significa “mesmo assim/no entanto”. I still favour e I support indicam que a pessoa continua a apoiar a proposta."
               }
             ]
           ],
@@ -3275,7 +3351,8 @@ const COURSES = {
               "Organizei as ideias com conexões e detalhes adequados à tarefa.",
               "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         }
       ]
     }
@@ -3332,14 +3409,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Andrés. Banco: llamo · Soy · vos · es · soy\nHola, ____ sos Elena, ¿verdad? Yo soy Andrés.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: llamo · Soy · vos · es\nHola, ____ sos Elena, ¿verdad? Yo soy Andrés.",
                 "reference": "Hola, vos sos Elena, ¿verdad? Yo soy Andrés.",
                 "accepted": [
                   "vos"
                 ],
                 "explanation": "Me llamo apresenta o nome. Soy informa identidade ou origem. Encantado/encantada concorda com quem fala. Na Argentina, vos pode substituir tú; conhecer a variante não exige adotá-la em toda resposta.\nObjetivo: Cumprimentar, dizer meu nome e reconhecer quem se apresenta.",
                 "context": "Trabalho e colaboração",
-                "locale": "es-AR"
+                "locale": "es-AR",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3351,7 +3429,15 @@ const COURSES = {
                 ],
                 "explanation": "Me llamo apresenta o nome. Soy informa identidade ou origem. Encantado/encantada concorda com quem fala. Na Argentina, vos pode substituir tú; conhecer a variante não exige adotá-la em toda resposta.\nObjetivo: Cumprimentar, dizer meu nome e reconhecer quem se apresenta.",
                 "context": "Viagem e serviços",
-                "locale": "es-CO"
+                "locale": "es-CO",
+                "responseMode": "short",
+                "equivalents": [
+                  "Soy Camila.",
+                  "Hola, me llamo Camila.",
+                  "Hola, mi nombre es Camila.",
+                  "Hola, soy Camila."
+                ],
+                "helpPt": "Apresente o nome solicitado em uma frase. Você pode começar com um cumprimento e usar uma das formas de apresentação ensinadas."
               },
               {
                 "kind": "SPEAK",
@@ -3406,14 +3492,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Camila. Banco: llamo · Soy · vos · es · soy\nBuenas tardes. Mi nombre ____ Camila.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: llamo · Soy · vos · es\nBuenas tardes. Mi nombre ____ Camila.",
                 "reference": "Buenas tardes. Mi nombre es Camila.",
                 "accepted": [
                   "es"
                 ],
                 "explanation": "Me llamo apresenta o nome. Soy informa identidade ou origem. Encantado/encantada concorda com quem fala. Na Argentina, vos pode substituir tú; conhecer a variante não exige adotá-la em toda resposta.\nObjetivo: Cumprimentar, dizer meu nome e reconhecer quem se apresenta.",
                 "context": "Viagem e serviços",
-                "locale": "es-CO"
+                "locale": "es-CO",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3479,14 +3566,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Lucía. Banco: llamo · Soy · vos · es · soy\nHola, me ____ Lucía. Soy de México.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: llamo · Soy · vos · es\nHola, me ____ Lucía. Soy de México.",
                 "reference": "Hola, me llamo Lucía. Soy de México.",
                 "accepted": [
                   "llamo"
                 ],
                 "explanation": "Me llamo apresenta o nome. Soy informa identidade ou origem. Encantado/encantada concorda com quem fala. Na Argentina, vos pode substituir tú; conhecer a variante não exige adotá-la em toda resposta.\nObjetivo: Cumprimentar, dizer meu nome e reconhecer quem se apresenta.",
                 "context": "Conversa e convivência",
-                "locale": "es-MX"
+                "locale": "es-MX",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3552,14 +3640,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Pablo. Banco: llamo · Soy · vos · es · soy\nBuenos días. ____ Pablo, el nuevo alumno.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: llamo · Soy · vos · es\nBuenos días. ____ Pablo, el nuevo alumno.",
                 "reference": "Buenos días. Soy Pablo, el nuevo alumno.",
                 "accepted": [
                   "Soy"
                 ],
                 "explanation": "Me llamo apresenta o nome. Soy informa identidade ou origem. Encantado/encantada concorda com quem fala. Na Argentina, vos pode substituir tú; conhecer a variante não exige adotá-la em toda resposta.\nObjetivo: Cumprimentar, dizer meu nome e reconhecer quem se apresenta.",
                 "context": "Estudo e cultura",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3625,14 +3714,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Rafael. Banco: llamo · Soy · vos · es · soy\nHola, ____ Rafael. Es un placer conoceros.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: llamo · soy · vos · es\nHola, ____ Rafael. Es un placer conoceros.",
                 "reference": "Hola, soy Rafael. Es un placer conoceros.",
                 "accepted": [
                   "soy"
                 ],
                 "explanation": "Me llamo apresenta o nome. Soy informa identidade ou origem. Encantado/encantada concorda com quem fala. Na Argentina, vos pode substituir tú; conhecer a variante não exige adotá-la em toda resposta.\nObjetivo: Cumprimentar, dizer meu nome e reconhecer quem se apresenta.",
                 "context": "Organização de uma atividade",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3668,7 +3758,8 @@ const COURSES = {
               "Organizei a mensagem de modo compreensível para o destinatário.",
               "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         },
         {
           "id": "es-a1-02",
@@ -3716,14 +3807,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Córdoba. Banco: en · es · tiene · de · vive\nMi teléfono ____ el código de Córdoba.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: en · es · tiene · de · vive\nMi teléfono ____ el código de Córdoba.",
                 "reference": "Mi teléfono tiene el código de Córdoba.",
                 "accepted": [
                   "tiene"
                 ],
                 "explanation": "Soy de indica origem; vivo en informa residência. Edad se expressa com tener: tengo veinte años. Preservar nome, cidade e número ao responder.\nObjetivo: Perguntar e informar dados pessoais com frases curtas, vocabulário familiar e apoio explícito.",
                 "context": "Trabalho e colaboração",
-                "locale": "es-AR"
+                "locale": "es-AR",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3789,14 +3881,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Cartagena. Banco: en · es · tiene · de · vive\nSoy ____ Cartagena y estoy aquí de visita.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: en · es · tiene · de · vive\nSoy ____ Cartagena y estoy aquí de visita.",
                 "reference": "Soy de Cartagena y estoy aquí de visita.",
                 "accepted": [
                   "de"
                 ],
                 "explanation": "Soy de indica origem; vivo en informa residência. Edad se expressa com tener: tengo veinte años. Preservar nome, cidade e número ao responder.\nObjetivo: Perguntar e informar dados pessoais com frases curtas, vocabulário familiar e apoio explícito.",
                 "context": "Viagem e serviços",
-                "locale": "es-CO"
+                "locale": "es-CO",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3862,14 +3955,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Puebla. Banco: en · es · tiene · de · vive\nVivo ____ Puebla, cerca del centro.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: en · es · tiene · de · vive\nVivo ____ Puebla, cerca del centro.",
                 "reference": "Vivo en Puebla, cerca del centro.",
                 "accepted": [
                   "en"
                 ],
                 "explanation": "Soy de indica origem; vivo en informa residência. Edad se expressa com tener: tengo veinte años. Preservar nome, cidade e número ao responder.\nObjetivo: Perguntar e informar dados pessoais com frases curtas, vocabulário familiar e apoio explícito.",
                 "context": "Conversa e convivência",
-                "locale": "es-MX"
+                "locale": "es-MX",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -3935,14 +4029,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Sevilla. Banco: en · es · tiene · de · vive\nMi compañera ____ de Sevilla.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: en · es · tiene · de · vive\nMi compañera ____ de Sevilla.",
                 "reference": "Mi compañera es de Sevilla.",
                 "accepted": [
                   "es"
                 ],
                 "explanation": "Soy de indica origem; vivo en informa residência. Edad se expressa com tener: tengo veinte años. Preservar nome, cidade e número ao responder.\nObjetivo: Perguntar e informar dados pessoais com frases curtas, vocabulário familiar e apoio explícito.",
                 "context": "Estudo e cultura",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -4008,14 +4103,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Zaragoza. Banco: en · es · tiene · de · vive\nNuestro grupo ____ en Zaragoza.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: en · es · tiene · de · vive\nNuestro grupo ____ en Zaragoza.",
                 "reference": "Nuestro grupo vive en Zaragoza.",
                 "accepted": [
                   "vive"
                 ],
                 "explanation": "Soy de indica origem; vivo en informa residência. Edad se expressa com tener: tengo veinte años. Preservar nome, cidade e número ao responder.\nObjetivo: Perguntar e informar dados pessoais com frases curtas, vocabulário familiar e apoio explícito.",
                 "context": "Organização de uma atividade",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -4051,7 +4147,8 @@ const COURSES = {
               "Organizei a mensagem de modo compreensível para o destinatário.",
               "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         }
       ],
       "A2": [
@@ -4101,14 +4198,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: a las nueve. Banco: ceno · estudiamos · reviso · salgo · abrimos\nCada mañana ____ el correo a las nueve.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: ceno · estudiamos · reviso · salgo · abrimos\nCada mañana ____ el correo a las nueve.",
                 "reference": "Cada mañana reviso el correo a las nueve.",
                 "accepted": [
                   "reviso"
                 ],
                 "explanation": "O presente simples descreve hábitos. Siempre, normalmente e a veces indicam frequência. Uma resposta sobre horário precisa preservar a informação da situação.\nObjetivo: Trocar informações sobre a rotina em trocas cotidianas simples e situações previsíveis.",
                 "context": "Trabalho e colaboração",
-                "locale": "es-AR"
+                "locale": "es-AR",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -4174,14 +4272,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: a las siete. Banco: ceno · estudiamos · reviso · salgo · abrimos\nSiempre ____ del hotel a las siete para caminar.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: ceno · estudiamos · reviso · salgo · abrimos\nSiempre ____ del hotel a las siete para caminar.",
                 "reference": "Siempre salgo del hotel a las siete para caminar.",
                 "accepted": [
                   "salgo"
                 ],
                 "explanation": "O presente simples descreve hábitos. Siempre, normalmente e a veces indicam frequência. Uma resposta sobre horário precisa preservar a informação da situação.\nObjetivo: Trocar informações sobre a rotina em trocas cotidianas simples e situações previsíveis.",
                 "context": "Viagem e serviços",
-                "locale": "es-CO"
+                "locale": "es-CO",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -4247,14 +4346,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: a las ocho. Banco: ceno · estudiamos · reviso · salgo · abrimos\nNormalmente ____ a las ocho con mi familia.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: ceno · estudiamos · reviso · salgo · abrimos\nNormalmente ____ a las ocho con mi familia.",
                 "reference": "Normalmente ceno a las ocho con mi familia.",
                 "accepted": [
                   "ceno"
                 ],
                 "explanation": "O presente simples descreve hábitos. Siempre, normalmente e a veces indicam frequência. Uma resposta sobre horário precisa preservar a informação da situação.\nObjetivo: Trocar informações sobre a rotina em trocas cotidianas simples e situações previsíveis.",
                 "context": "Conversa e convivência",
-                "locale": "es-MX"
+                "locale": "es-MX",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -4320,14 +4420,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: a las seis. Banco: ceno · estudiamos · reviso · salgo · abrimos\nLos lunes ____ a las seis en la biblioteca.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: ceno · estudiamos · reviso · salgo · abrimos\nLos lunes ____ a las seis en la biblioteca.",
                 "reference": "Los lunes estudiamos a las seis en la biblioteca.",
                 "accepted": [
                   "estudiamos"
                 ],
                 "explanation": "O presente simples descreve hábitos. Siempre, normalmente e a veces indicam frequência. Uma resposta sobre horário precisa preservar a informação da situação.\nObjetivo: Trocar informações sobre a rotina em trocas cotidianas simples e situações previsíveis.",
                 "context": "Estudo e cultura",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -4393,14 +4494,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: a las diez. Banco: ceno · estudiamos · reviso · salgo · abrimos\nLos sábados ____ el taller a las diez.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: ceno · estudiamos · reviso · salgo · abrimos\nLos sábados ____ el taller a las diez.",
                 "reference": "Los sábados abrimos el taller a las diez.",
                 "accepted": [
                   "abrimos"
                 ],
                 "explanation": "O presente simples descreve hábitos. Siempre, normalmente e a veces indicam frequência. Uma resposta sobre horário precisa preservar a informação da situação.\nObjetivo: Trocar informações sobre a rotina em trocas cotidianas simples e situações previsíveis.",
                 "context": "Organização de uma atividade",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -4436,7 +4538,8 @@ const COURSES = {
               "Organizei a mensagem de modo compreensível para o destinatário.",
               "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         },
         {
           "id": "es-a2-02",
@@ -4484,14 +4587,15 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Rosario. Banco: visité · fuimos · trabajé · conocí · organizamos\nLa semana pasada ____ en Rosario.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: visité · fuimos · trabajé · conocí · organizamos\nLa semana pasada ____ en Rosario.",
                 "reference": "La semana pasada trabajé en Rosario.",
                 "accepted": [
                   "trabajé"
                 ],
                 "explanation": "O pretérito indefinido apresenta ações concluídas: fui, compré, visitamos. A escolha entre perfeito composto e simples varia entre regiões; preserve o contexto e as referências temporais.\nObjetivo: Relatar acontecimentos passados em trocas cotidianas simples e situações previsíveis.",
                 "context": "Trabalho e colaboração",
-                "locale": "es-AR"
+                "locale": "es-AR",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -4557,14 +4661,16 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Medellín. Banco: visité · fuimos · trabajé · conocí · organizamos\nDurante el viaje ____ el centro de Medellín.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Banco: visité · fuimos · trabajé · conocí · organizamos\nDurante el viaje ____ el centro de Medellín.",
                 "reference": "Durante el viaje conocí el centro de Medellín.",
                 "accepted": [
-                  "conocí"
+                  "conocí",
+                  "visité"
                 ],
-                "explanation": "O pretérito indefinido apresenta ações concluídas: fui, compré, visitamos. A escolha entre perfeito composto e simples varia entre regiões; preserve o contexto e as referências temporais.\nObjetivo: Relatar acontecimentos passados em trocas cotidianas simples e situações previsíveis.",
+                "explanation": "O pretérito indefinido apresenta ações concluídas: fui, compré, visitamos. A escolha entre perfeito composto e simples varia entre regiões; preserve o contexto e as referências temporais.\nObjetivo: Relatar acontecimentos passados em trocas cotidianas simples e situações previsíveis.\nOutras expressões aceitas nesta lacuna: visité.",
                 "context": "Viagem e serviços",
-                "locale": "es-CO"
+                "locale": "es-CO",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -4630,14 +4736,16 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Querétaro. Banco: visité · fuimos · trabajé · conocí · organizamos\nAyer ____ a mi abuela en Querétaro.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Situação: A pessoa já conhece a avó e foi à casa dela em Querétaro para passar a tarde juntas. Banco: visité · fuimos · trabajé · conocí · organizamos\nAyer ____ a mi abuela en Querétaro.",
                 "reference": "Ayer visité a mi abuela en Querétaro.",
                 "accepted": [
                   "visité"
                 ],
                 "explanation": "O pretérito indefinido apresenta ações concluídas: fui, compré, visitamos. A escolha entre perfeito composto e simples varia entre regiões; preserve o contexto e as referências temporais.\nObjetivo: Relatar acontecimentos passados em trocas cotidianas simples e situações previsíveis.",
                 "context": "Conversa e convivência",
-                "locale": "es-MX"
+                "locale": "es-MX",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "A pessoa já conhece a avó e foi à casa dela em Querétaro para passar a tarde juntas."
               },
               {
                 "kind": "TEXT",
@@ -4703,14 +4811,16 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Toledo. Banco: visité · fuimos · trabajé · conocí · organizamos\nEl viernes ____ a una exposición en Toledo.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Situação: Um grupo de colegas conta que participou junto de uma exposição em Toledo na sexta-feira. Banco: visité · fuimos · trabajé · conocí · organizamos\nEl viernes ____ a una exposición en Toledo.",
                 "reference": "El viernes fuimos a una exposición en Toledo.",
                 "accepted": [
                   "fuimos"
                 ],
                 "explanation": "O pretérito indefinido apresenta ações concluídas: fui, compré, visitamos. A escolha entre perfeito composto e simples varia entre regiões; preserve o contexto e as referências temporais.\nObjetivo: Relatar acontecimentos passados em trocas cotidianas simples e situações previsíveis.",
                 "context": "Estudo e cultura",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "Um grupo de colegas conta que participou junto de uma exposição em Toledo na sexta-feira."
               },
               {
                 "kind": "TEXT",
@@ -4776,14 +4886,16 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: Burgos. Banco: visité · fuimos · trabajé · conocí · organizamos\nEl mes pasado ____ una charla en Burgos.",
+                "prompt": "Complete a lacuna com uma expressão do banco. Situação: A equipe local preparou e realizou a palestra em Burgos no mês passado; a pessoa que responde participou da organização. Banco: visité · fuimos · trabajé · conocí · organizamos\nEl mes pasado ____ una charla en Burgos.",
                 "reference": "El mes pasado organizamos una charla en Burgos.",
                 "accepted": [
                   "organizamos"
                 ],
                 "explanation": "O pretérito indefinido apresenta ações concluídas: fui, compré, visitamos. A escolha entre perfeito composto e simples varia entre regiões; preserve o contexto e as referências temporais.\nObjetivo: Relatar acontecimentos passados em trocas cotidianas simples e situações previsíveis.",
                 "context": "Organização de uma atividade",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "A equipe local preparou e realizou a palestra em Burgos no mês passado; a pessoa que responde participou da organização."
               },
               {
                 "kind": "TEXT",
@@ -4819,7 +4931,8 @@ const COURSES = {
               "Organizei a mensagem de modo compreensível para o destinatário.",
               "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         }
       ],
       "B1": [
@@ -4869,14 +4982,19 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: el informe. Banco: después\nPrimero comprobamos los datos; ____ publicamos el informe.",
+                "prompt": "Indique a ação seguinte na sequência. Outros marcadores de sequência com o mesmo sentido também são aceitos. Situação: O narrador relata, em primeira pessoa do plural, ações concluídas uma após a outra: conferir os dados e então publicar o relatório. Banco: después · antes · mientras · aunque\nPrimero comprobamos los datos; ____ publicamos el informe.",
                 "reference": "Primero comprobamos los datos; después publicamos el informe.",
                 "accepted": [
-                  "después"
+                  "después",
+                  "luego",
+                  "a continuación",
+                  "posteriormente"
                 ],
-                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.",
+                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.\nOutras expressões aceitas nesta lacuna: luego · a continuación · posteriormente.",
                 "context": "Trabalho e colaboração",
-                "locale": "es-AR"
+                "locale": "es-AR",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O narrador relata, em primeira pessoa do plural, ações concluídas uma após a outra: conferir os dados e então publicar o relatório."
               },
               {
                 "kind": "TEXT",
@@ -4942,14 +5060,19 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: el barrio. Banco: después\nPrimero dejamos las maletas; ____ recorrimos el barrio.",
+                "prompt": "Indique a ação seguinte na sequência. Outros marcadores de sequência com o mesmo sentido também são aceitos. Situação: O grupo deixou as malas e, em seguida, percorreu o bairro. Banco: después · antes · mientras · aunque\nPrimero dejamos las maletas; ____ recorrimos el barrio.",
                 "reference": "Primero dejamos las maletas; después recorrimos el barrio.",
                 "accepted": [
-                  "después"
+                  "después",
+                  "luego",
+                  "a continuación",
+                  "posteriormente"
                 ],
-                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.",
+                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.\nOutras expressões aceitas nesta lacuna: luego · a continuación · posteriormente.",
                 "context": "Viagem e serviços",
-                "locale": "es-CO"
+                "locale": "es-CO",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O grupo deixou as malas e, em seguida, percorreu o bairro."
               },
               {
                 "kind": "TEXT",
@@ -5015,14 +5138,19 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: las tortillas. Banco: después\nPrimero buscamos los ingredientes; ____ preparamos las tortillas.",
+                "prompt": "Indique a ação seguinte na sequência. Outros marcadores de sequência com o mesmo sentido também são aceitos. Situação: O grupo procurou primeiro os ingredientes e começou a preparar as tortillas na etapa seguinte. Banco: después · antes · mientras · aunque\nPrimero buscamos los ingredientes; ____ preparamos las tortillas.",
                 "reference": "Primero buscamos los ingredientes; después preparamos las tortillas.",
                 "accepted": [
-                  "después"
+                  "después",
+                  "luego",
+                  "a continuación",
+                  "posteriormente"
                 ],
-                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.",
+                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.\nOutras expressões aceitas nesta lacuna: luego · a continuación · posteriormente.",
                 "context": "Conversa e convivência",
-                "locale": "es-MX"
+                "locale": "es-MX",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O grupo procurou primeiro os ingredientes e começou a preparar as tortillas na etapa seguinte."
               },
               {
                 "kind": "TEXT",
@@ -5088,14 +5216,19 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: el archivo. Banco: después\nPrimero leímos el relato; ____ visitamos el archivo del escritor.",
+                "prompt": "Indique a ação seguinte na sequência. Outros marcadores de sequência com o mesmo sentido também são aceitos. Situação: O grupo leu primeiro o relato e só depois visitou o arquivo do escritor. Banco: después · antes · mientras · aunque\nPrimero leímos el relato; ____ visitamos el archivo del escritor.",
                 "reference": "Primero leímos el relato; después visitamos el archivo del escritor.",
                 "accepted": [
-                  "después"
+                  "después",
+                  "luego",
+                  "a continuación",
+                  "posteriormente"
                 ],
-                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.",
+                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.\nOutras expressões aceitas nesta lacuna: luego · a continuación · posteriormente.",
                 "context": "Estudo e cultura",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O grupo leu primeiro o relato e só depois visitou o arquivo do escritor."
               },
               {
                 "kind": "TEXT",
@@ -5161,14 +5294,19 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: la exposición. Banco: después\nPrimero montamos las mesas; ____ abrimos la exposición.",
+                "prompt": "Indique a ação seguinte na sequência. Outros marcadores de sequência com o mesmo sentido também são aceitos. Situação: A equipe montou primeiro as mesas; abrir a exposição foi a etapa seguinte. Banco: después · antes · mientras · aunque\nPrimero montamos las mesas; ____ abrimos la exposición.",
                 "reference": "Primero montamos las mesas; después abrimos la exposición.",
                 "accepted": [
-                  "después"
+                  "después",
+                  "luego",
+                  "a continuación",
+                  "posteriormente"
                 ],
-                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.",
+                "explanation": "Use primeiro um marco temporal e depois conectores como después e finalmente. O pretérito descreve os acontecimentos; a ordem do relato deve conservar a sequência dos fatos.\nObjetivo: Narrar uma sequência de acontecimentos conectando informações sobre situações familiares e explicando relações relevantes.\nOutras expressões aceitas nesta lacuna: luego · a continuación · posteriormente.",
                 "context": "Organização de uma atividade",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "A equipe montou primeiro as mesas; abrir a exposição foi a etapa seguinte."
               },
               {
                 "kind": "TEXT",
@@ -5204,7 +5342,8 @@ const COURSES = {
               "Organizei a mensagem de modo compreensível para o destinatário.",
               "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         },
         {
           "id": "es-b1-02",
@@ -5252,14 +5391,16 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: en el despacho. Banco: Estábamos\n____ reunidos en el despacho cuando llegó el aviso.",
+                "prompt": "Use o imperfeito para descrever o estado em andamento quando ocorreu a interrupção. Situação: O narrador fala em primeira pessoa do plural sobre si e os colegas que participavam da reunião quando chegou o aviso. Banco: Estábamos · Estamos · Estaremos · Estaban\n____ reunidos en el despacho cuando llegó el aviso.",
                 "reference": "Estábamos reunidos en el despacho cuando llegó el aviso.",
                 "accepted": [
                   "Estábamos"
                 ],
                 "explanation": "O imperfeito descreve o cenário e ações em andamento; o indefinido apresenta um acontecimento que ocorre nesse cenário. Estaba lloviendo e empezó a llover não são equivalentes.\nObjetivo: Descrever o cenário de uma experiência conectando informações sobre situações familiares e explicando relações relevantes.",
                 "context": "Trabalho e colaboração",
-                "locale": "es-AR"
+                "locale": "es-AR",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O narrador fala em primeira pessoa do plural sobre si e os colegas que participavam da reunião quando chegou o aviso."
               },
               {
                 "kind": "TEXT",
@@ -5325,14 +5466,16 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: en el andén. Banco: Estábamos\n____ esperando en el andén cuando anunciaron el retraso.",
+                "prompt": "Use o imperfeito para descrever a ação em andamento quando ocorreu a interrupção. Situação: O narrador fala em primeira pessoa do plural sobre si e os demais passageiros que aguardavam na plataforma quando anunciaram o atraso. Banco: Estábamos · Estamos · Estaremos · Estaban\n____ esperando en el andén cuando anunciaron el retraso.",
                 "reference": "Estábamos esperando en el andén cuando anunciaron el retraso.",
                 "accepted": [
                   "Estábamos"
                 ],
                 "explanation": "O imperfeito descreve o cenário e ações em andamento; o indefinido apresenta um acontecimento que ocorre nesse cenário. Estaba lloviendo e empezó a llover não são equivalentes.\nObjetivo: Descrever o cenário de uma experiência conectando informações sobre situações familiares e explicando relações relevantes.",
                 "context": "Viagem e serviços",
-                "locale": "es-CO"
+                "locale": "es-CO",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O narrador fala em primeira pessoa do plural sobre si e os demais passageiros que aguardavam na plataforma quando anunciaram o atraso."
               },
               {
                 "kind": "TEXT",
@@ -5398,14 +5541,16 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: en la terraza. Banco: Estábamos\n____ cenando en la terraza cuando empezó a llover.",
+                "prompt": "Use o imperfeito para descrever a ação em andamento quando ocorreu a interrupção. Situação: O narrador fala em primeira pessoa do plural sobre si e as pessoas que jantavam na varanda quando começou a chover. Banco: Estábamos · Estamos · Estaremos · Estaban\n____ cenando en la terraza cuando empezó a llover.",
                 "reference": "Estábamos cenando en la terraza cuando empezó a llover.",
                 "accepted": [
                   "Estábamos"
                 ],
                 "explanation": "O imperfeito descreve o cenário e ações em andamento; o indefinido apresenta um acontecimento que ocorre nesse cenário. Estaba lloviendo e empezó a llover não são equivalentes.\nObjetivo: Descrever o cenário de uma experiência conectando informações sobre situações familiares e explicando relações relevantes.",
                 "context": "Conversa e convivência",
-                "locale": "es-MX"
+                "locale": "es-MX",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O narrador fala em primeira pessoa do plural sobre si e as pessoas que jantavam na varanda quando começou a chover."
               },
               {
                 "kind": "TEXT",
@@ -5471,14 +5616,16 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: en la biblioteca. Banco: Estábamos\n____ leyendo en la biblioteca cuando se fue la luz.",
+                "prompt": "Use o imperfeito para descrever a ação em andamento quando ocorreu a interrupção. Situação: O narrador fala em primeira pessoa do plural sobre si e as pessoas que liam na biblioteca quando faltou luz. Banco: Estábamos · Estamos · Estaremos · Estaban\n____ leyendo en la biblioteca cuando se fue la luz.",
                 "reference": "Estábamos leyendo en la biblioteca cuando se fue la luz.",
                 "accepted": [
                   "Estábamos"
                 ],
                 "explanation": "O imperfeito descreve o cenário e ações em andamento; o indefinido apresenta um acontecimento que ocorre nesse cenário. Estaba lloviendo e empezó a llover não são equivalentes.\nObjetivo: Descrever o cenário de uma experiência conectando informações sobre situações familiares e explicando relações relevantes.",
                 "context": "Estudo e cultura",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O narrador fala em primeira pessoa do plural sobre si e as pessoas que liam na biblioteca quando faltou luz."
               },
               {
                 "kind": "TEXT",
@@ -5544,14 +5691,16 @@ const COURSES = {
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: en el patio. Banco: Estábamos\n____ preparando el taller en el patio cuando llegaron los vecinos.",
+                "prompt": "Use o imperfeito para descrever a ação em andamento quando ocorreu a interrupção. Situação: O narrador fala em primeira pessoa do plural sobre si e os colegas que preparavam a oficina no pátio quando chegaram os vizinhos. Banco: Estábamos · Estamos · Estaremos · Estaban\n____ preparando el taller en el patio cuando llegaron los vecinos.",
                 "reference": "Estábamos preparando el taller en el patio cuando llegaron los vecinos.",
                 "accepted": [
                   "Estábamos"
                 ],
                 "explanation": "O imperfeito descreve o cenário e ações em andamento; o indefinido apresenta um acontecimento que ocorre nesse cenário. Estaba lloviendo e empezó a llover não são equivalentes.\nObjetivo: Descrever o cenário de uma experiência conectando informações sobre situações familiares e explicando relações relevantes.",
                 "context": "Organização de uma atividade",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado.",
+                "situationPt": "O narrador fala em primeira pessoa do plural sobre si e os colegas que preparavam a oficina no pátio quando chegaram os vizinhos."
               },
               {
                 "kind": "TEXT",
@@ -5587,7 +5736,8 @@ const COURSES = {
               "Organizei a mensagem de modo compreensível para o destinatário.",
               "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         }
       ],
       "B2": [
@@ -5595,7 +5745,7 @@ const COURSES = {
           "id": "es-b2-01",
           "title": "Distinguir tese, argumento e exemplo",
           "objective": "Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
-          "description": "Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.\nA tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.",
+          "description": "Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.\nDefiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.",
           "lessons": [
             [
               {
@@ -5612,7 +5762,7 @@ const COURSES = {
                   "Ele mostra que a proposta já foi adotada definitivamente."
                 ],
                 "correctIndex": 0,
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Conversa e convivência",
                 "locale": "es-MX"
               },
@@ -5631,20 +5781,24 @@ const COURSES = {
                 ],
                 "correctIndex": 1,
                 "speakText": "En una mesa de trabajo se comparan propuestas para mejorar una actividad colectiva. Una participante sostiene que la decisión debería basarse en un criterio explícito y no únicamente en la costumbre. Para apoyar su postura, relaciona una razón general con un ejemplo observado. Los demás distinguen entre lo que la experiencia permite afirmar y lo que todavía necesitaría comprobarse. El grupo no busca una frase llamativa, sino una explicación que pueda examinarse. Un caso concreto resulta útil para ilustrar el argumento, aunque por sí solo no demuestra que la misma solución funcione siempre. Defiendo alternar lecturas porque amplía las perspectivas; por ejemplo, incluir cuentos de distintas regiones facilitó la comparación de voces.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Estudo e cultura",
                 "locale": "es-ES"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: comprobar responsabilidades. Banco: porque\nDefiendo documentar los acuerdos ____ evita confusiones; por ejemplo, el acta permitió comprobar quién había aceptado cada tarea.",
+                "prompt": "Ligue a proposta à razão que a sustenta. Banco: porque · aunque · antes de · sin\nDefiendo documentar los acuerdos ____ evita confusiones; por ejemplo, el acta permitió comprobar quién había aceptado cada tarea.",
                 "reference": "Defiendo documentar los acuerdos porque evita confusiones; por ejemplo, el acta permitió comprobar quién había aceptado cada tarea.",
                 "accepted": [
-                  "porque"
+                  "porque",
+                  "ya que",
+                  "puesto que",
+                  "dado que"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: ya que · puesto que · dado que.",
                 "context": "Trabalho e colaboração",
-                "locale": "es-AR"
+                "locale": "es-AR",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
@@ -5653,7 +5807,7 @@ const COURSES = {
                 "accepted": [
                   "una conexión imposible"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Viagem e serviços",
                 "locale": "es-CO"
               },
@@ -5665,7 +5819,7 @@ const COURSES = {
                   "Defiendo comprar productos de temporada porque suelen ajustarse al presupuesto; por ejemplo, el menú del mes pasado redujo el desperdicio."
                 ],
                 "speakText": "Defiendo comprar productos de temporada porque suelen ajustarse al presupuesto; por ejemplo, el menú del mes pasado redujo el desperdicio.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Conversa e convivência",
                 "locale": "es-MX"
               }
@@ -5685,7 +5839,7 @@ const COURSES = {
                   "una conexión imposible"
                 ],
                 "correctIndex": 1,
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Estudo e cultura",
                 "locale": "es-ES"
               },
@@ -5704,29 +5858,33 @@ const COURSES = {
                 ],
                 "correctIndex": 2,
                 "speakText": "En una mesa de trabajo se comparan propuestas para mejorar una actividad colectiva. Una participante sostiene que la decisión debería basarse en un criterio explícito y no únicamente en la costumbre. Para apoyar su postura, relaciona una razón general con un ejemplo observado. Los demás distinguen entre lo que la experiencia permite afirmar y lo que todavía necesitaría comprobarse. El grupo no busca una frase llamativa, sino una explicación que pueda examinarse. Un caso concreto resulta útil para ilustrar el argumento, aunque por sí solo no demuestra que la misma solución funcione siempre. Defiendo documentar los acuerdos porque evita confusiones; por ejemplo, el acta permitió comprobar quién había aceptado cada tarea.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Trabalho e colaboração",
                 "locale": "es-AR"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: una conexión imposible. Banco: porque\nDefiendo comparar itinerarios ____ mejora la planificación; por ejemplo, revisar dos rutas permitió evitar una conexión imposible.",
+                "prompt": "Ligue a proposta à razão que a sustenta. Banco: porque · aunque · antes de · sin\nDefiendo comparar itinerarios ____ mejora la planificación; por ejemplo, revisar dos rutas permitió evitar una conexión imposible.",
                 "reference": "Defiendo comparar itinerarios porque mejora la planificación; por ejemplo, revisar dos rutas permitió evitar una conexión imposible.",
                 "accepted": [
-                  "porque"
+                  "porque",
+                  "ya que",
+                  "puesto que",
+                  "dado que"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: ya que · puesto que · dado que.",
                 "context": "Viagem e serviços",
-                "locale": "es-CO"
+                "locale": "es-CO",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
                 "prompt": "Copie do texto apenas a resposta em espanhol.\nEn una mesa de trabajo se comparan propuestas para mejorar una actividad colectiva. Una participante sostiene que la decisión debería basarse en un criterio explícito y no únicamente en la costumbre. Para apoyar su postura, relaciona una razón general con un ejemplo observado. Los demás distinguen entre lo que la experiencia permite afirmar y lo que todavía necesitaría comprobarse. El grupo no busca una frase llamativa, sino una explicación que pueda examinarse. Un caso concreto resulta útil para ilustrar el argumento, aunque por sí solo no demuestra que la misma solución funcione siempre. Defiendo comprar productos de temporada porque suelen ajustarse al presupuesto; por ejemplo, el menú del mes pasado redujo el desperdicio.\nQual resultado do exemplo apoia a proposta?",
-                "reference": "reducir el desperdicio",
+                "reference": "redujo el desperdicio",
                 "accepted": [
-                  "reducir el desperdicio"
+                  "redujo el desperdicio"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "O trecho “redujo el desperdicio” está no texto e responde à pergunta. Nesta atividade, copie esse trecho sem trocar a forma das palavras.\nDefiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Conversa e convivência",
                 "locale": "es-MX"
               },
@@ -5738,7 +5896,7 @@ const COURSES = {
                   "Defiendo alternar lecturas porque amplía las perspectivas; por ejemplo, incluir cuentos de distintas regiones facilitó la comparación de voces."
                 ],
                 "speakText": "Defiendo alternar lecturas porque amplía las perspectivas; por ejemplo, incluir cuentos de distintas regiones facilitó la comparación de voces.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Estudo e cultura",
                 "locale": "es-ES"
               }
@@ -5758,7 +5916,7 @@ const COURSES = {
                   "Ele mostra que a proposta já foi adotada definitivamente."
                 ],
                 "correctIndex": 2,
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Trabalho e colaboração",
                 "locale": "es-AR"
               },
@@ -5777,29 +5935,33 @@ const COURSES = {
                 ],
                 "correctIndex": 3,
                 "speakText": "En una mesa de trabajo se comparan propuestas para mejorar una actividad colectiva. Una participante sostiene que la decisión debería basarse en un criterio explícito y no únicamente en la costumbre. Para apoyar su postura, relaciona una razón general con un ejemplo observado. Los demás distinguen entre lo que la experiencia permite afirmar y lo que todavía necesitaría comprobarse. El grupo no busca una frase llamativa, sino una explicación que pueda examinarse. Un caso concreto resulta útil para ilustrar el argumento, aunque por sí solo no demuestra que la misma solución funcione siempre. Defiendo comparar itinerarios porque mejora la planificación; por ejemplo, revisar dos rutas permitió evitar una conexión imposible.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Viagem e serviços",
                 "locale": "es-CO"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: reducir el desperdicio. Banco: porque\nDefiendo comprar productos de temporada ____ suelen ajustarse al presupuesto; por ejemplo, el menú del mes pasado redujo el desperdicio.",
+                "prompt": "Ligue a proposta à razão que a sustenta. Banco: porque · aunque · antes de · sin\nDefiendo comprar productos de temporada ____ suelen ajustarse al presupuesto; por ejemplo, el menú del mes pasado redujo el desperdicio.",
                 "reference": "Defiendo comprar productos de temporada porque suelen ajustarse al presupuesto; por ejemplo, el menú del mes pasado redujo el desperdicio.",
                 "accepted": [
-                  "porque"
+                  "porque",
+                  "ya que",
+                  "puesto que",
+                  "dado que"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: ya que · puesto que · dado que.",
                 "context": "Conversa e convivência",
-                "locale": "es-MX"
+                "locale": "es-MX",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
                 "prompt": "Copie do texto apenas a resposta em espanhol.\nEn una mesa de trabajo se comparan propuestas para mejorar una actividad colectiva. Una participante sostiene que la decisión debería basarse en un criterio explícito y no únicamente en la costumbre. Para apoyar su postura, relaciona una razón general con un ejemplo observado. Los demás distinguen entre lo que la experiencia permite afirmar y lo que todavía necesitaría comprobarse. El grupo no busca una frase llamativa, sino una explicación que pueda examinarse. Un caso concreto resulta útil para ilustrar el argumento, aunque por sí solo no demuestra que la misma solución funcione siempre. Defiendo alternar lecturas porque amplía las perspectivas; por ejemplo, incluir cuentos de distintas regiones facilitó la comparación de voces.\nQual resultado do exemplo apoia alternar leituras?",
-                "reference": "comparar voces",
+                "reference": "la comparación de voces",
                 "accepted": [
-                  "comparar voces"
+                  "la comparación de voces"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "O trecho “la comparación de voces” está no texto e responde à pergunta. Nesta atividade, copie esse trecho sem trocar a forma das palavras.\nDefiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Estudo e cultura",
                 "locale": "es-ES"
               },
@@ -5811,7 +5973,7 @@ const COURSES = {
                   "Defiendo documentar los acuerdos porque evita confusiones; por ejemplo, el acta permitió comprobar quién había aceptado cada tarea."
                 ],
                 "speakText": "Defiendo documentar los acuerdos porque evita confusiones; por ejemplo, el acta permitió comprobar quién había aceptado cada tarea.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Trabalho e colaboração",
                 "locale": "es-AR"
               }
@@ -5831,7 +5993,7 @@ const COURSES = {
                   "una conexión imposible"
                 ],
                 "correctIndex": 3,
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Viagem e serviços",
                 "locale": "es-CO"
               },
@@ -5850,29 +6012,33 @@ const COURSES = {
                 ],
                 "correctIndex": 0,
                 "speakText": "En una mesa de trabajo se comparan propuestas para mejorar una actividad colectiva. Una participante sostiene que la decisión debería basarse en un criterio explícito y no únicamente en la costumbre. Para apoyar su postura, relaciona una razón general con un ejemplo observado. Los demás distinguen entre lo que la experiencia permite afirmar y lo que todavía necesitaría comprobarse. El grupo no busca una frase llamativa, sino una explicación que pueda examinarse. Un caso concreto resulta útil para ilustrar el argumento, aunque por sí solo no demuestra que la misma solución funcione siempre. Defiendo comprar productos de temporada porque suelen ajustarse al presupuesto; por ejemplo, el menú del mes pasado redujo el desperdicio.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Conversa e convivência",
                 "locale": "es-MX"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: comparar voces. Banco: porque\nDefiendo alternar lecturas ____ amplía las perspectivas; por ejemplo, incluir cuentos de distintas regiones facilitó la comparación de voces.",
+                "prompt": "Ligue a proposta à razão que a sustenta. Banco: porque · aunque · antes de · sin\nDefiendo alternar lecturas ____ amplía las perspectivas; por ejemplo, incluir cuentos de distintas regiones facilitó la comparación de voces.",
                 "reference": "Defiendo alternar lecturas porque amplía las perspectivas; por ejemplo, incluir cuentos de distintas regiones facilitó la comparación de voces.",
                 "accepted": [
-                  "porque"
+                  "porque",
+                  "ya que",
+                  "puesto que",
+                  "dado que"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: ya que · puesto que · dado que.",
                 "context": "Estudo e cultura",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
                 "prompt": "Copie do texto apenas a resposta em espanhol.\nEn una mesa de trabajo se comparan propuestas para mejorar una actividad colectiva. Una participante sostiene que la decisión debería basarse en un criterio explícito y no únicamente en la costumbre. Para apoyar su postura, relaciona una razón general con un ejemplo observado. Los demás distinguen entre lo que la experiencia permite afirmar y lo que todavía necesitaría comprobarse. El grupo no busca una frase llamativa, sino una explicación que pueda examinarse. Un caso concreto resulta útil para ilustrar el argumento, aunque por sí solo no demuestra que la misma solución funcione siempre. Defiendo documentar los acuerdos porque evita confusiones; por ejemplo, el acta permitió comprobar quién había aceptado cada tarea.\nQual resultado ilustra a utilidade da ata?",
-                "reference": "comprobar responsabilidades",
+                "reference": "comprobar quién había aceptado cada tarea",
                 "accepted": [
-                  "comprobar responsabilidades"
+                  "comprobar quién había aceptado cada tarea"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "O trecho “comprobar quién había aceptado cada tarea” está no texto e responde à pergunta. Nesta atividade, copie esse trecho sem trocar a forma das palavras.\nDefiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Trabalho e colaboração",
                 "locale": "es-AR"
               },
@@ -5884,7 +6050,7 @@ const COURSES = {
                   "Defiendo comparar itinerarios porque mejora la planificación; por ejemplo, revisar dos rutas permitió evitar una conexión imposible."
                 ],
                 "speakText": "Defiendo comparar itinerarios porque mejora la planificación; por ejemplo, revisar dos rutas permitió evitar una conexión imposible.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Viagem e serviços",
                 "locale": "es-CO"
               }
@@ -5904,7 +6070,7 @@ const COURSES = {
                   "Ele mostra que a proposta já foi adotada definitivamente."
                 ],
                 "correctIndex": 0,
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Organização de uma atividade",
                 "locale": "es-ES"
               },
@@ -5923,29 +6089,33 @@ const COURSES = {
                 ],
                 "correctIndex": 1,
                 "speakText": "En una mesa de trabajo se comparan propuestas para mejorar una actividad colectiva. Una participante sostiene que la decisión debería basarse en un criterio explícito y no únicamente en la costumbre. Para apoyar su postura, relaciona una razón general con un ejemplo observado. Los demás distinguen entre lo que la experiencia permite afirmar y lo que todavía necesitaría comprobarse. El grupo no busca una frase llamativa, sino una explicación que pueda examinarse. Un caso concreto resulta útil para ilustrar el argumento, aunque por sí solo no demuestra que la misma solución funcione siempre. Defiendo reservar plazas flexibles porque facilita la participación; por ejemplo, una lista de espera permitió incorporar a quienes confirmaron tarde.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Organização de uma atividade",
                 "locale": "es-ES"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: incorporar participantes tardíos. Banco: porque\nDefiendo reservar plazas flexibles ____ facilita la participación; por ejemplo, una lista de espera permitió incorporar a quienes confirmaron tarde.",
+                "prompt": "Ligue a proposta à razão que a sustenta. Banco: porque · aunque · antes de · sin\nDefiendo reservar plazas flexibles ____ facilita la participación; por ejemplo, una lista de espera permitió incorporar a quienes confirmaron tarde.",
                 "reference": "Defiendo reservar plazas flexibles porque facilita la participación; por ejemplo, una lista de espera permitió incorporar a quienes confirmaron tarde.",
                 "accepted": [
-                  "porque"
+                  "porque",
+                  "ya que",
+                  "puesto que",
+                  "dado que"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: ya que · puesto que · dado que.",
                 "context": "Organização de uma atividade",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
                 "prompt": "Copie do texto apenas a resposta em espanhol.\nEn una mesa de trabajo se comparan propuestas para mejorar una actividad colectiva. Una participante sostiene que la decisión debería basarse en un criterio explícito y no únicamente en la costumbre. Para apoyar su postura, relaciona una razón general con un ejemplo observado. Los demás distinguen entre lo que la experiencia permite afirmar y lo que todavía necesitaría comprobarse. El grupo no busca una frase llamativa, sino una explicación que pueda examinarse. Un caso concreto resulta útil para ilustrar el argumento, aunque por sí solo no demuestra que la misma solución funcione siempre. Defiendo reservar plazas flexibles porque facilita la participación; por ejemplo, una lista de espera permitió incorporar a quienes confirmaron tarde.\nO que a lista de espera permitiu?",
-                "reference": "incorporar participantes tardíos",
+                "reference": "incorporar a quienes confirmaron tarde",
                 "accepted": [
-                  "incorporar participantes tardíos"
+                  "incorporar a quienes confirmaron tarde"
                 ],
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "O trecho “incorporar a quienes confirmaron tarde” está no texto e responde à pergunta. Nesta atividade, copie esse trecho sem trocar a forma das palavras.\nDefiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Organização de uma atividade",
                 "locale": "es-ES"
               },
@@ -5957,7 +6127,7 @@ const COURSES = {
                   "Defiendo reservar plazas flexibles porque facilita la participación; por ejemplo, una lista de espera permitió incorporar a quienes confirmaron tarde."
                 ],
                 "speakText": "Defiendo reservar plazas flexibles porque facilita la participación; por ejemplo, una lista de espera permitió incorporar a quienes confirmaron tarde.",
-                "explanation": "A tese apresenta o que se defende; o argumento sustenta essa posição; o exemplo ilustra sem necessariamente provar uma regra geral. Observe o alcance de cada afirmação.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Defiendo significa “defendo” e apresenta a posição de quem fala. Porque introduz o motivo, como em português. Por ejemplo significa “por exemplo” e acrescenta um caso concreto. Depois de defiendo, o infinitivo diz o que a pessoa defende fazer.\nObjetivo: Distinguir tese, argumento e exemplo distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Organização de uma atividade",
                 "locale": "es-ES"
               }
@@ -5972,13 +6142,14 @@ const COURSES = {
               "Organizei a mensagem de modo compreensível para o destinatário.",
               "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         },
         {
           "id": "es-b2-02",
           "title": "Avaliar a relevância de uma evidência",
           "objective": "Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
-          "description": "Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.\nUm dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.",
+          "description": "Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.\nSabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.",
           "lessons": [
             [
               {
@@ -5995,7 +6166,7 @@ const COURSES = {
                   "Quantidade de oferta e utilização efetiva são a mesma informação."
                 ],
                 "correctIndex": 0,
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Conversa e convivência",
                 "locale": "es-MX"
               },
@@ -6014,29 +6185,32 @@ const COURSES = {
                 ],
                 "correctIndex": 1,
                 "speakText": "El grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántos alumnos asistieron, pero no cuánto aprendieron; el registro solo mide asistencia.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Estudo e cultura",
                 "locale": "es-ES"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: los envíos. Banco: pero\nSabemos cuántos correos salieron, ____ no si se comprendieron; el sistema solo mide envíos.",
+                "prompt": "Contraste o que os dados mostram com a informação que eles não fornecem. Banco: pero · porque · por eso · para\nSabemos cuántos correos salieron, ____ no si se comprendieron; el sistema solo mide envíos.",
                 "reference": "Sabemos cuántos correos salieron, pero no si se comprendieron; el sistema solo mide envíos.",
                 "accepted": [
-                  "pero"
+                  "pero",
+                  "aunque",
+                  "mas"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: aunque · mas.",
                 "context": "Trabalho e colaboração",
-                "locale": "es-AR"
+                "locale": "es-AR",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
                 "prompt": "Copie do texto apenas a resposta em espanhol.\nEl grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántos viajeros reservaron, pero no si viajarán; el informe solo mide reservas.\nO que o relatório contabiliza?",
-                "reference": "las reservas",
+                "reference": "reservas",
                 "accepted": [
-                  "las reservas"
+                  "reservas"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "O trecho “reservas” está no texto e responde à pergunta. Nesta atividade, copie esse trecho sem trocar a forma das palavras.\nSabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Viagem e serviços",
                 "locale": "es-CO"
               },
@@ -6048,7 +6222,7 @@ const COURSES = {
                   "Sabemos cuántas personas compraron, pero no si quedaron satisfechas; el registro solo mide ventas."
                 ],
                 "speakText": "Sabemos cuántas personas compraron, pero no si quedaron satisfechas; el registro solo mide ventas.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Conversa e convivência",
                 "locale": "es-MX"
               }
@@ -6068,7 +6242,7 @@ const COURSES = {
                   "las reservas"
                 ],
                 "correctIndex": 1,
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Estudo e cultura",
                 "locale": "es-ES"
               },
@@ -6087,29 +6261,32 @@ const COURSES = {
                 ],
                 "correctIndex": 2,
                 "speakText": "El grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántos correos salieron, pero no si se comprendieron; el sistema solo mide envíos.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Trabalho e colaboração",
                 "locale": "es-AR"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: las reservas. Banco: pero\nSabemos cuántos viajeros reservaron, ____ no si viajarán; el informe solo mide reservas.",
+                "prompt": "Contraste o que os dados mostram com a informação que eles não fornecem. Banco: pero · porque · por eso · para\nSabemos cuántos viajeros reservaron, ____ no si viajarán; el informe solo mide reservas.",
                 "reference": "Sabemos cuántos viajeros reservaron, pero no si viajarán; el informe solo mide reservas.",
                 "accepted": [
-                  "pero"
+                  "pero",
+                  "aunque",
+                  "mas"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: aunque · mas.",
                 "context": "Viagem e serviços",
-                "locale": "es-CO"
+                "locale": "es-CO",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
                 "prompt": "Copie do texto apenas a resposta em espanhol.\nEl grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántas personas compraron, pero no si quedaron satisfechas; el registro solo mide ventas.\nO que esse registro permite medir diretamente?",
-                "reference": "las ventas",
+                "reference": "ventas",
                 "accepted": [
-                  "las ventas"
+                  "ventas"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "O trecho “ventas” está no texto e responde à pergunta. Nesta atividade, copie esse trecho sem trocar a forma das palavras.\nSabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Conversa e convivência",
                 "locale": "es-MX"
               },
@@ -6121,7 +6298,7 @@ const COURSES = {
                   "Sabemos cuántos alumnos asistieron, pero no cuánto aprendieron; el registro solo mide asistencia."
                 ],
                 "speakText": "Sabemos cuántos alumnos asistieron, pero no cuánto aprendieron; el registro solo mide asistencia.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Estudo e cultura",
                 "locale": "es-ES"
               }
@@ -6141,7 +6318,7 @@ const COURSES = {
                   "Quantidade de oferta e utilização efetiva são a mesma informação."
                 ],
                 "correctIndex": 2,
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Trabalho e colaboração",
                 "locale": "es-AR"
               },
@@ -6160,29 +6337,32 @@ const COURSES = {
                 ],
                 "correctIndex": 3,
                 "speakText": "El grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántos viajeros reservaron, pero no si viajarán; el informe solo mide reservas.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Viagem e serviços",
                 "locale": "es-CO"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: las ventas. Banco: pero\nSabemos cuántas personas compraron, ____ no si quedaron satisfechas; el registro solo mide ventas.",
+                "prompt": "Contraste o que os dados mostram com a informação que eles não fornecem. Banco: pero · porque · por eso · para\nSabemos cuántas personas compraron, ____ no si quedaron satisfechas; el registro solo mide ventas.",
                 "reference": "Sabemos cuántas personas compraron, pero no si quedaron satisfechas; el registro solo mide ventas.",
                 "accepted": [
-                  "pero"
+                  "pero",
+                  "aunque",
+                  "mas"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: aunque · mas.",
                 "context": "Conversa e convivência",
-                "locale": "es-MX"
+                "locale": "es-MX",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
                 "prompt": "Copie do texto apenas a resposta em espanhol.\nEl grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántos alumnos asistieron, pero no cuánto aprendieron; el registro solo mide asistencia.\nO que esse registro mede diretamente?",
-                "reference": "la asistencia",
+                "reference": "asistencia",
                 "accepted": [
-                  "la asistencia"
+                  "asistencia"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "O trecho “asistencia” está no texto e responde à pergunta. Nesta atividade, copie esse trecho sem trocar a forma das palavras.\nSabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Estudo e cultura",
                 "locale": "es-ES"
               },
@@ -6194,7 +6374,7 @@ const COURSES = {
                   "Sabemos cuántos correos salieron, pero no si se comprendieron; el sistema solo mide envíos."
                 ],
                 "speakText": "Sabemos cuántos correos salieron, pero no si se comprendieron; el sistema solo mide envíos.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Trabalho e colaboração",
                 "locale": "es-AR"
               }
@@ -6214,7 +6394,7 @@ const COURSES = {
                   "las reservas"
                 ],
                 "correctIndex": 3,
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Viagem e serviços",
                 "locale": "es-CO"
               },
@@ -6233,29 +6413,32 @@ const COURSES = {
                 ],
                 "correctIndex": 0,
                 "speakText": "El grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántas personas compraron, pero no si quedaron satisfechas; el registro solo mide ventas.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Conversa e convivência",
                 "locale": "es-MX"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: la asistencia. Banco: pero\nSabemos cuántos alumnos asistieron, ____ no cuánto aprendieron; el registro solo mide asistencia.",
+                "prompt": "Contraste o que os dados mostram com a informação que eles não fornecem. Banco: pero · porque · por eso · para\nSabemos cuántos alumnos asistieron, ____ no cuánto aprendieron; el registro solo mide asistencia.",
                 "reference": "Sabemos cuántos alumnos asistieron, pero no cuánto aprendieron; el registro solo mide asistencia.",
                 "accepted": [
-                  "pero"
+                  "pero",
+                  "aunque",
+                  "mas"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: aunque · mas.",
                 "context": "Estudo e cultura",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
                 "prompt": "Copie do texto apenas a resposta em espanhol.\nEl grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántos correos salieron, pero no si se comprendieron; el sistema solo mide envíos.\nO que o sistema mede nesse caso?",
-                "reference": "los envíos",
+                "reference": "envíos",
                 "accepted": [
-                  "los envíos"
+                  "envíos"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "O trecho “envíos” está no texto e responde à pergunta. Nesta atividade, copie esse trecho sem trocar a forma das palavras.\nSabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Trabalho e colaboração",
                 "locale": "es-AR"
               },
@@ -6267,7 +6450,7 @@ const COURSES = {
                   "Sabemos cuántos viajeros reservaron, pero no si viajarán; el informe solo mide reservas."
                 ],
                 "speakText": "Sabemos cuántos viajeros reservaron, pero no si viajarán; el informe solo mide reservas.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Viagem e serviços",
                 "locale": "es-CO"
               }
@@ -6287,7 +6470,7 @@ const COURSES = {
                   "Quantidade de oferta e utilização efetiva são a mesma informação."
                 ],
                 "correctIndex": 0,
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Organização de uma atividade",
                 "locale": "es-ES"
               },
@@ -6306,29 +6489,32 @@ const COURSES = {
                 ],
                 "correctIndex": 1,
                 "speakText": "El grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántas plazas se ofrecieron, pero no cuántas se ocuparon; la lista solo mide oferta.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Organização de uma atividade",
                 "locale": "es-ES"
               },
               {
                 "kind": "GAP",
-                "prompt": "Complete com uma expressão do banco. Pista de informação: la oferta. Banco: pero\nSabemos cuántas plazas se ofrecieron, ____ no cuántas se ocuparon; la lista solo mide oferta.",
+                "prompt": "Contraste o que os dados mostram com a informação que eles não fornecem. Banco: pero · porque · por eso · para\nSabemos cuántas plazas se ofrecieron, ____ no cuántas se ocuparon; la lista solo mide oferta.",
                 "reference": "Sabemos cuántas plazas se ofrecieron, pero no cuántas se ocuparon; la lista solo mide oferta.",
                 "accepted": [
-                  "pero"
+                  "pero",
+                  "aunque",
+                  "mas"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.\nOutras expressões aceitas nesta lacuna: aunque · mas.",
                 "context": "Organização de uma atividade",
-                "locale": "es-ES"
+                "locale": "es-ES",
+                "helpPt": "Leia a situação e a frase inteira. Digite a expressão da lacuna ou a frase completa. Preserve as pessoas, o tempo verbal e o sentido solicitado."
               },
               {
                 "kind": "TEXT",
                 "prompt": "Copie do texto apenas a resposta em espanhol.\nEl grupo recibe un resumen con cifras y comentarios sobre una experiencia. Antes de utilizarlos para justificar una decisión, una persona pregunta qué se midió y a quiénes se observó. Un número preciso puede producir una impresión de seguridad, pero no resuelve por sí mismo esas preguntas. La discusión se centra en la relación entre el dato y la conclusión propuesta. Se acepta que la información es útil, al tiempo que se reconoce su alcance. La ausencia de una medida específica no autoriza a completarla con una suposición favorable o desfavorable. Sabemos cuántas plazas se ofrecieron, pero no cuántas se ocuparon; la lista solo mide oferta.\nO que a lista permite medir?",
-                "reference": "la oferta",
+                "reference": "oferta",
                 "accepted": [
-                  "la oferta"
+                  "oferta"
                 ],
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "O trecho “oferta” está no texto e responde à pergunta. Nesta atividade, copie esse trecho sem trocar a forma das palavras.\nSabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Organização de uma atividade",
                 "locale": "es-ES"
               },
@@ -6340,7 +6526,7 @@ const COURSES = {
                   "Sabemos cuántas plazas se ofrecieron, pero no cuántas se ocuparon; la lista solo mide oferta."
                 ],
                 "speakText": "Sabemos cuántas plazas se ofrecieron, pero no cuántas se ocuparon; la lista solo mide oferta.",
-                "explanation": "Um dado só sustenta uma conclusão quando se relaciona com ela. Participação, satisfação e resultado são medidas distintas; não troque uma pela outra ao interpretar um relatório.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
+                "explanation": "Sabemos significa “sabemos”. Cuántos/cuántas indicam “quantos/quantas”. Pero no significa “mas não” e marca o que continua desconhecido. Solo mide significa “mede apenas” e limita o que o registro permite concluir.\nObjetivo: Avaliar a relevância de uma evidência distinguindo posições, condições e nuances, com organização clara para o destinatário.",
                 "context": "Organização de uma atividade",
                 "locale": "es-ES"
               }
@@ -6355,7 +6541,8 @@ const COURSES = {
               "Organizei a mensagem de modo compreensível para o destinatário.",
               "Usei formas e registro adequados à situação; identifiquei o que preciso revisar."
             ]
-          }
+          },
+          "questionRevision": "review-v3"
         }
       ]
     }

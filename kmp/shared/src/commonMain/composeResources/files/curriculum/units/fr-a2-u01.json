@@ -1,0 +1,974 @@
+{
+  "id": "fr-a2-u01",
+  "courseId": "french-cefr-1",
+  "version": "french-cefr-1:v1:ed24ddd61fbf972b",
+  "language": "fr",
+  "level": "A2",
+  "title": "Passado recente e passé composé",
+  "objective": "Contar o que acabou de acontecer com venir de e narrar fatos passados com o passé composé (avoir e être).",
+  "description": "Contar o que acabou de acontecer com venir de e narrar fatos passados com o passé composé (avoir e être).\nVenir de + infinitivo = acabar de. Passé composé: avoir ou être no presente + particípio (j'ai mangé, je suis allé·e). Com être o particípio concorda: elle est partie. Negação: je n'ai pas vu. Marcadores: hier, la semaine dernière, il y a deux jours. Pessoas e fatos são fictícios.\nConteúdo original assistido por IA, com pessoas e dados fictícios; revisão humana de idioma pendente. A quantidade de unidades não certifica nível do QECR.",
+  "editorialStatus": "original — revisão humana de idioma pendente",
+  "sources": [
+    {
+      "id": "acclivitas-original-2026-11-11",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, descritores do nível A1 (Conselho da Europa): objetivos parafraseados; não é fonte das frases.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "piloto — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 11/11/2026.",
+      "version": "acclivitas-original-2026-11-11"
+    },
+    {
+      "id": "acclivitas-fr-a1-b2-2026-11-12",
+      "authorship": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "externalTextSources": [],
+      "curricularReference": "QECR/CEFR, escala global dos níveis comuns de referência (Conselho da Europa): objetivos parafraseados; não é fonte das frases nem dos exercícios.",
+      "curricularReferenceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+      "license": "Conteúdo original do projeto Acclivitas. Nenhuma licença aberta foi declarada; as condições de uso fora do projeto ficam a definir pelos responsáveis.",
+      "editorialStatus": "original — revisão humana de idioma pendente",
+      "title": "Elaboração original assistida por IA para o projeto Acclivitas, em 12/11/2026.",
+      "version": "acclivitas-fr-a1-b2-2026-11-12"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "acclivitas-fr-a1-b2-2026-11-12",
+      "locator": "fr-a2-u01"
+    }
+  ],
+  "application": null,
+  "practice": [],
+  "lessons": [
+    {
+      "id": "fr-a2-u01:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Passado recente e passé composé",
+        "summary": "Contar o que acabou de acontecer com venir de e narrar fatos passados com o passé composé (avoir e être).",
+        "notes": [
+          "Je viens de recevoir = acabei de receber. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u01:fr-a2-u01:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u01:fr-a2-u01:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Je viens de recevoir = acabei de receber. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent.",
+            "examples": [
+              [
+                "Je viens de recevoir ton message.",
+                "Ligação para a recepção do hotel"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ligação para a recepção do hotel\nNous ____ de finir le repas, vous voulez un dessert ?",
+              "options": [
+                "venons",
+                "sommes",
+                "avons",
+                "allons"
+              ],
+              "answer": "venons",
+              "feedback": "Nous venons de finir le repas, vous voulez un dessert ?\nVenir de + infinitivo: nous venons de finir = acabamos de terminar. Aller, être e avoir não formam essa estrutura com de. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e2f273b84881608305c9f01d9d58ff26541b8d44ed05ba70bc2603ae36ac37f3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nAllô ? Je viens d'arriver à l'hôtel, mais ma chambre n'est pas prête. Le réceptionniste vient de me donner un café.\nQual é a situação da pessoa?",
+          "reference": "Acabou de chegar e o quarto não está pronto",
+          "accepted": [
+            "Acabou de chegar e o quarto não está pronto"
+          ],
+          "options": [
+            "Está saindo do hotel",
+            "Vai chegar amanhã",
+            "Acabou de chegar e o quarto não está pronto",
+            "Perdeu a chave do quarto"
+          ],
+          "correctIndex": 2,
+          "explanation": "Je viens d'arriver = acabei de chegar; ma chambre n'est pas prête = meu quarto não está pronto. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent.",
+          "context": "Ligação para a recepção do hotel",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u01:0",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Ligação para a recepção do hotel. Ouça. O que aconteceu?",
+          "reference": "Le train vient de partir, il faut attendre le prochain.",
+          "accepted": [
+            "O trem acabou de sair."
+          ],
+          "options": [
+            "O trem acabou de sair.",
+            "O trem foi cancelado.",
+            "O trem está atrasado.",
+            "O trem vai sair agora."
+          ],
+          "correctIndex": 0,
+          "speakText": "Le train vient de partir, il faut attendre le prochain.",
+          "explanation": "Vient de partir = acabou de sair; il faut attendre = é preciso esperar. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent.",
+          "context": "Ligação para a recepção do hotel",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u01:1",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: sommes · avons · venons · allons\nNous ____ de finir le repas, vous voulez un dessert ?",
+          "reference": "Nous venons de finir le repas, vous voulez un dessert ?",
+          "accepted": [
+            "venons"
+          ],
+          "explanation": "Venir de + infinitivo: nous venons de finir = acabamos de terminar. Aller, être e avoir não formam essa estrutura com de. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent.",
+          "context": "Ligação para a recepção do hotel",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u01:2",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nAllô ? Je viens d'arriver à l'hôtel, mais ma chambre n'est pas prête. Le réceptionniste vient de me donner un café.\nO que o recepcionista acabou de dar? Copie com o artigo.",
+          "reference": "un café",
+          "accepted": [
+            "un café"
+          ],
+          "explanation": "Il vient de me donner un café = ele acabou de me dar um café. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent.",
+          "context": "Ligação para a recepção do hotel",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u01:3",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJe viens de recevoir ton message.",
+          "reference": "Je viens de recevoir ton message.",
+          "accepted": [
+            "Je viens de recevoir ton message."
+          ],
+          "speakText": "Je viens de recevoir ton message.",
+          "explanation": "Je viens de recevoir = acabei de receber. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent.",
+          "context": "Ligação para a recepção do hotel",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u01:4",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u01:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Passado recente e passé composé",
+        "summary": "Contar o que acabou de acontecer com venir de e narrar fatos passados com o passé composé (avoir e être).",
+        "notes": [
+          "Finir → fini: j'ai fini = terminei. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u01:fr-a2-u01:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u01:fr-a2-u01:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Finir → fini: j'ai fini = terminei. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu.",
+            "examples": [
+              [
+                "Hier soir, j'ai fini mon livre.",
+                "Conversa na segunda-feira de manhã"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa na segunda-feira de manhã\nSamedi, j'ai ____ un film au cinéma.",
+              "options": [
+                "vu",
+                "verrai",
+                "vois",
+                "voir"
+              ],
+              "answer": "vu",
+              "feedback": "Samedi, j'ai vu un film au cinéma.\nDepois do auxiliar avoir vem o particípio; o de voir é vu. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "710eee1695507961a9decdb7978a0d49e8250d026fa2bf132c7221c545fb6452"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nCe week-end, j'ai rangé mon appartement, j'ai fait un gâteau et j'ai regardé une série. Je n'ai pas vu mes amis.\nO que a pessoa NÃO fez no fim de semana?",
+          "reference": "Ver os amigos",
+          "accepted": [
+            "Ver os amigos"
+          ],
+          "options": [
+            "Arrumar o apartamento",
+            "Assistir a uma série",
+            "Ver os amigos",
+            "Fazer um bolo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Je n'ai pas vu mes amis = não vi meus amigos. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu.",
+          "context": "Conversa na segunda-feira de manhã",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u01:5",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Conversa na segunda-feira de manhã. Ouça. O que eles fizeram ontem?",
+          "reference": "Hier, nous avons dîné dans un restaurant italien.",
+          "accepted": [
+            "Jantaram num restaurante italiano."
+          ],
+          "options": [
+            "Jantaram num restaurante italiano.",
+            "Almoçaram em casa.",
+            "Viajaram para a Itália.",
+            "Cozinharam comida italiana."
+          ],
+          "correctIndex": 0,
+          "speakText": "Hier, nous avons dîné dans un restaurant italien.",
+          "explanation": "Nous avons dîné = jantamos; hier = ontem. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu.",
+          "context": "Conversa na segunda-feira de manhã",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u01:6",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: vu · verrai · vois · voir\nSamedi, j'ai ____ un film au cinéma.",
+          "reference": "Samedi, j'ai vu un film au cinéma.",
+          "accepted": [
+            "vu"
+          ],
+          "explanation": "Depois do auxiliar avoir vem o particípio; o de voir é vu. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu.",
+          "context": "Conversa na segunda-feira de manhã",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u01:7",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nCe week-end, j'ai rangé mon appartement, j'ai fait un gâteau et j'ai regardé une série. Je n'ai pas vu mes amis.\nO que a pessoa preparou? Copie com o artigo.",
+          "reference": "un gâteau",
+          "accepted": [
+            "un gâteau"
+          ],
+          "explanation": "J'ai fait un gâteau = fiz um bolo; fait é o particípio de faire. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu.",
+          "context": "Conversa na segunda-feira de manhã",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u01:8",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nHier soir, j'ai fini mon livre.",
+          "reference": "Hier soir, j'ai fini mon livre.",
+          "accepted": [
+            "Hier soir, j'ai fini mon livre.",
+            "Hier soir j'ai fini mon livre."
+          ],
+          "speakText": "Hier soir, j'ai fini mon livre.",
+          "explanation": "Finir → fini: j'ai fini = terminei. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu.",
+          "context": "Conversa na segunda-feira de manhã",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u01:9",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u01:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Passado recente e passé composé",
+        "summary": "Contar o que acabou de acontecer com venir de e narrar fatos passados com o passé composé (avoir e être).",
+        "notes": [
+          "Arriver usa être; arrivés concorda com nous. Aller, venir, partir, arriver, rester, rentrer, naître e outros verbos de movimento ou mudança usam être; o particípio concorda: elle est partie, ils sont rentrés."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u01:fr-a2-u01:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u01:fr-a2-u01:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Arriver usa être; arrivés concorda com nous. Aller, venir, partir, arriver, rester, rentrer, naître e outros verbos de movimento ou mudança usam être; o particípio concorda: elle est partie, ils sont rentrés.",
+            "examples": [
+              [
+                "Nous sommes arrivés en retard à la gare.",
+                "Viagem de uma amiga a Lisboa"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Viagem de uma amiga a Lisboa\nMa sœur est ____ à Paris l'année dernière.",
+              "options": [
+                "allée",
+                "allés",
+                "allé",
+                "aller"
+              ],
+              "answer": "allée",
+              "feedback": "Ma sœur est allée à Paris l'année dernière.\nCom être o particípio concorda com o sujeito: ma sœur est allée (feminino, -e). Aller, venir, partir, arriver, rester, rentrer, naître e outros verbos de movimento ou mudança usam être; o particípio concorda: elle est partie, ils sont rentrés."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "5fa0690d415febdbb14fd8c6fe17dcb3c0fcdb400ff3aa22cecbe43740b62e7c"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nSophie est partie à Lisbonne mardi. Elle est arrivée le soir et elle est restée trois jours chez une amie.\nQuanto tempo Sophie ficou?",
+          "reference": "Três dias",
+          "accepted": [
+            "Três dias"
+          ],
+          "options": [
+            "Um dia",
+            "Uma semana",
+            "Três dias",
+            "Dois dias"
+          ],
+          "correctIndex": 2,
+          "explanation": "Elle est restée trois jours = ela ficou três dias. Aller, venir, partir, arriver, rester, rentrer, naître e outros verbos de movimento ou mudança usam être; o particípio concorda: elle est partie, ils sont rentrés.",
+          "context": "Viagem de uma amiga a Lisboa",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u01:10",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Viagem de uma amiga a Lisboa. Ouça. O que aconteceu ontem à noite?",
+          "reference": "Mes parents sont rentrés de vacances hier soir.",
+          "accepted": [
+            "Os pais voltaram das férias."
+          ],
+          "options": [
+            "Os pais voltaram das férias.",
+            "Os pais reservaram as férias.",
+            "Os pais ligaram das férias.",
+            "Os pais saíram de férias."
+          ],
+          "correctIndex": 0,
+          "speakText": "Mes parents sont rentrés de vacances hier soir.",
+          "explanation": "Sont rentrés = voltaram; o particípio leva -s porque o sujeito é plural. Aller, venir, partir, arriver, rester, rentrer, naître e outros verbos de movimento ou mudança usam être; o particípio concorda: elle est partie, ils sont rentrés.",
+          "context": "Viagem de uma amiga a Lisboa",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u01:11",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: allés · allé · allée · aller\nMa sœur est ____ à Paris l'année dernière.",
+          "reference": "Ma sœur est allée à Paris l'année dernière.",
+          "accepted": [
+            "allée"
+          ],
+          "explanation": "Com être o particípio concorda com o sujeito: ma sœur est allée (feminino, -e). Aller, venir, partir, arriver, rester, rentrer, naître e outros verbos de movimento ou mudança usam être; o particípio concorda: elle est partie, ils sont rentrés.",
+          "context": "Viagem de uma amiga a Lisboa",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u01:12",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas a palavra que responde à pergunta.\nSophie est partie à Lisbonne mardi. Elle est arrivée le soir et elle est restée trois jours chez une amie.\nEm que dia Sophie partiu? Copie em francês.",
+          "reference": "mardi",
+          "accepted": [
+            "mardi"
+          ],
+          "explanation": "Sophie est partie à Lisbonne mardi = partiu na terça. Aller, venir, partir, arriver, rester, rentrer, naître e outros verbos de movimento ou mudança usam être; o particípio concorda: elle est partie, ils sont rentrés.",
+          "context": "Viagem de uma amiga a Lisboa",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u01:13",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nNous sommes arrivés en retard à la gare.",
+          "reference": "Nous sommes arrivés en retard à la gare.",
+          "accepted": [
+            "Nous sommes arrivés en retard à la gare."
+          ],
+          "speakText": "Nous sommes arrivés en retard à la gare.",
+          "explanation": "Arriver usa être; arrivés concorda com nous. Aller, venir, partir, arriver, rester, rentrer, naître e outros verbos de movimento ou mudança usam être; o particípio concorda: elle est partie, ils sont rentrés.",
+          "context": "Viagem de uma amiga a Lisboa",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u01:14",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u01:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Passado recente e passé composé",
+        "summary": "Contar o que acabou de acontecer com venir de e narrar fatos passados com o passé composé (avoir e être).",
+        "notes": [
+          "Il y a une heure = há uma hora; téléphoner à = telefonar para. Marcadores do passado: hier, avant-hier, la semaine dernière, le mois dernier e il y a + duração (há … atrás)."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "fr:A2:fr-a2-u01:fr-a2-u01:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u01:fr-a2-u01:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Il y a une heure = há uma hora; téléphoner à = telefonar para. Marcadores do passado: hier, avant-hier, la semaine dernière, le mois dernier e il y a + duração (há … atrás).",
+            "examples": [
+              [
+                "J'ai téléphoné à ma mère il y a une heure.",
+                "Formulário de objeto perdido"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Formulário de objeto perdido\nJe suis allé chez le médecin il y a une ____.",
+              "options": [
+                "semaine",
+                "dernière",
+                "hier",
+                "prochaine"
+              ],
+              "answer": "semaine",
+              "feedback": "Je suis allé chez le médecin il y a une semaine.\nIl y a + duração: il y a une semaine. Hier, dernière e prochaine não formam uma duração. Marcadores do passado: hier, avant-hier, la semaine dernière, le mois dernier e il y a + duração (há … atrás)."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "870c635fec77643edc11bd29aeedd311ade1c19e85780d33ce58a49fcb6227ab"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nJ'ai perdu mon sac il y a deux jours, dans le bus 21. Je suis allé au bureau des objets trouvés hier, mais il n'est pas là.\nQuando a pessoa perdeu a bolsa?",
+          "reference": "Há dois dias",
+          "accepted": [
+            "Há dois dias"
+          ],
+          "options": [
+            "Há dois dias",
+            "Na semana passada",
+            "Hoje de manhã",
+            "Ontem"
+          ],
+          "correctIndex": 0,
+          "explanation": "Il y a deux jours = há dois dias; hier foi quando ela foi aos achados e perdidos. Marcadores do passado: hier, avant-hier, la semaine dernière, le mois dernier e il y a + duração (há … atrás).",
+          "context": "Formulário de objeto perdido",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u01:15",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Formulário de objeto perdido. Ouça. Quando a pessoa mudou de emprego?",
+          "reference": "J'ai changé de travail le mois dernier.",
+          "accepted": [
+            "No mês passado."
+          ],
+          "options": [
+            "Há um ano.",
+            "Na semana passada.",
+            "No mês que vem.",
+            "No mês passado."
+          ],
+          "correctIndex": 3,
+          "speakText": "J'ai changé de travail le mois dernier.",
+          "explanation": "Le mois dernier = o mês passado; changer de travail = mudar de emprego. Marcadores do passado: hier, avant-hier, la semaine dernière, le mois dernier e il y a + duração (há … atrás).",
+          "context": "Formulário de objeto perdido",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u01:16",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: dernière · hier · semaine · prochaine\nJe suis allé chez le médecin il y a une ____.",
+          "reference": "Je suis allé chez le médecin il y a une semaine.",
+          "accepted": [
+            "semaine"
+          ],
+          "explanation": "Il y a + duração: il y a une semaine. Hier, dernière e prochaine não formam uma duração. Marcadores do passado: hier, avant-hier, la semaine dernière, le mois dernier e il y a + duração (há … atrás).",
+          "context": "Formulário de objeto perdido",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u01:17",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJ'ai perdu mon sac il y a deux jours, dans le bus 21. Je suis allé au bureau des objets trouvés hier, mais il n'est pas là.\nEm que ônibus a pessoa perdeu a bolsa? Copie em francês.",
+          "reference": "le bus 21",
+          "accepted": [
+            "le bus 21",
+            "bus 21"
+          ],
+          "explanation": "Dans le bus 21 = no ônibus 21 (linha fictícia). Marcadores do passado: hier, avant-hier, la semaine dernière, le mois dernier e il y a + duração (há … atrás).",
+          "context": "Formulário de objeto perdido",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u01:18",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nJ'ai téléphoné à ma mère il y a une heure.",
+          "reference": "J'ai téléphoné à ma mère il y a une heure.",
+          "accepted": [
+            "J'ai téléphoné à ma mère il y a une heure."
+          ],
+          "speakText": "J'ai téléphoné à ma mère il y a une heure.",
+          "explanation": "Il y a une heure = há uma hora; téléphoner à = telefonar para. Marcadores do passado: hier, avant-hier, la semaine dernière, le mois dernier e il y a + duração (há … atrás).",
+          "context": "Formulário de objeto perdido",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u01:19",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "fr-a2-u01:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "fr:A2:fr-a2-u01:fr-a2-u01:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [
+          {
+            "id": "fr:A2:fr-a2-u01:fr-a2-u01:4:progressive-v2:context-v3:0",
+            "phase": "guided",
+            "title": "Retome o que aprendeu",
+            "note": "Je viens de recevoir = acabei de receber. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent.",
+            "examples": [
+              [
+                "Je viens de recevoir ton message.",
+                "Ligação para a recepção do hotel"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Ligação para a recepção do hotel\nNous ____ de finir le repas, vous voulez un dessert ?",
+              "options": [
+                "venons",
+                "sommes",
+                "avons",
+                "allons"
+              ],
+              "answer": "venons",
+              "feedback": "Nous venons de finir le repas, vous voulez un dessert ?\nVenir de + infinitivo: nous venons de finir = acabamos de terminar. Aller, être e avoir não formam essa estrutura com de. Venir de + infinitivo = acabar de (passado muito recente). Venir no presente: je viens, nous venons, ils viennent."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          },
+          {
+            "id": "fr:A2:fr-a2-u01:fr-a2-u01:4:progressive-v2:context-v3:1",
+            "phase": "transfer",
+            "title": "Retome o que aprendeu",
+            "note": "Finir → fini: j'ai fini = terminei. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu.",
+            "examples": [
+              [
+                "Hier soir, j'ai fini mon livre.",
+                "Conversa na segunda-feira de manhã"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a conversa com uma expressão do banco.\nSituação: Conversa na segunda-feira de manhã\nSamedi, j'ai ____ un film au cinéma.",
+              "options": [
+                "vu",
+                "verrai",
+                "vois",
+                "voir"
+              ],
+              "answer": "vu",
+              "feedback": "Samedi, j'ai vu un film au cinéma.\nDepois do auxiliar avoir vem o particípio; o de voir é vu. Passé composé com avoir: j'ai + particípio (rangé, fait, vu, fini). Na negação, ne … pas cerca o auxiliar: je n'ai pas vu."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e1821b7915fd9aab1a146f288e78f4a4e3e1ad515321b47603c25675fe03d109"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "prompt": "Leia a situação e escolha a resposta.\nJe viens de rentrer de la fête de Malik ! On a dansé jusqu'à deux heures. Clara est venue avec son frère, mais Paul n'est pas venu.\nQuem não foi à festa?",
+          "reference": "Paul",
+          "accepted": [
+            "Paul"
+          ],
+          "options": [
+            "Clara",
+            "O irmão de Clara",
+            "Paul",
+            "Malik"
+          ],
+          "correctIndex": 2,
+          "explanation": "Paul n'est pas venu = Paul não veio; a negação cerca o auxiliar est. Retomada: venir de para o passado recente, passé composé com avoir (on a dansé) e com être (elle est venue) e a negação ne … pas.",
+          "context": "Mensagem depois de uma festa",
+          "locale": "fr-FR",
+          "helpPt": "Releia o texto com calma e localize a frase que responde exatamente à pergunta.",
+          "id": "course:fr-a2-u01:20",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "prompt": "Situação: Mensagem depois de uma festa. Ouça. O que a pessoa responde?",
+          "reference": "Tu as déjà mangé ? — Oui, je viens de déjeuner.",
+          "accepted": [
+            "Que acabou de almoçar."
+          ],
+          "options": [
+            "Que não almoçou.",
+            "Que almoçou ontem.",
+            "Que acabou de almoçar.",
+            "Que vai almoçar."
+          ],
+          "correctIndex": 2,
+          "speakText": "Tu as déjà mangé ? — Oui, je viens de déjeuner.",
+          "explanation": "Je viens de déjeuner = acabei de almoçar; déjà = já. Retomada: venir de para o passado recente, passé composé com avoir (on a dansé) e com être (elle est venue) e a negação ne … pas.",
+          "context": "Mensagem depois de uma festa",
+          "locale": "fr-FR",
+          "helpPt": "Ouça de novo e preste atenção ao verbo e às palavras-chave; o texto aparece depois da conferência.",
+          "id": "course:fr-a2-u01:21",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "prompt": "Complete a conversa com uma expressão do banco. Banco: viens · venir · venu · venue\nClara est ____ avec son frère.",
+          "reference": "Clara est venue avec son frère.",
+          "accepted": [
+            "venue"
+          ],
+          "explanation": "Venir usa être e Clara é feminino: elle est venue. Retomada: venir de para o passado recente, passé composé com avoir (on a dansé) e com être (elle est venue) e a negação ne … pas.",
+          "context": "Mensagem depois de uma festa",
+          "locale": "fr-FR",
+          "helpPt": "Leia a frase inteira e observe sujeito, gênero, número e tempo antes de escolher no banco.",
+          "id": "course:fr-a2-u01:22",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "prompt": "Copie do texto apenas as palavras que respondem à pergunta.\nJe viens de rentrer de la fête de Malik ! On a dansé jusqu'à deux heures. Clara est venue avec son frère, mais Paul n'est pas venu.\nAté que horas eles dançaram? Copie em francês.",
+          "reference": "jusqu'à deux heures",
+          "accepted": [
+            "jusqu'à deux heures",
+            "deux heures"
+          ],
+          "explanation": "On a dansé jusqu'à deux heures = dançamos até as duas. Retomada: venir de para o passado recente, passé composé com avoir (on a dansé) e com être (elle est venue) e a negação ne … pas.",
+          "context": "Mensagem depois de uma festa",
+          "locale": "fr-FR",
+          "helpPt": "Localize no texto o trecho exato e copie-o com os acentos; não acrescente palavras.",
+          "id": "course:fr-a2-u01:23",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "prompt": "Repita a frase em francês. Confira a transcrição antes de confirmar.\nNous avons dansé toute la nuit.",
+          "reference": "Nous avons dansé toute la nuit.",
+          "accepted": [
+            "Nous avons dansé toute la nuit."
+          ],
+          "speakText": "Nous avons dansé toute la nuit.",
+          "explanation": "Danser usa avoir: nous avons dansé; toute la nuit = a noite toda. Retomada: venir de para o passado recente, passé composé com avoir (on a dansé) e com être (elle est venue) e a negação ne … pas.",
+          "context": "Mensagem depois de uma festa",
+          "locale": "fr-FR",
+          "helpPt": "Escreva a frase como aparece; maiúsculas e ponto final não contam. A pronúncia não é avaliada.",
+          "id": "course:fr-a2-u01:24",
+          "language": "fr",
+          "courseId": "french-cefr-1",
+          "curriculumVersion": "french-cefr-1:v1:ed24ddd61fbf972b",
+          "sourceRefs": [
+            "acclivitas-fr-a1-b2-2026-11-12"
+          ],
+          "topic": "Passado recente e passé composé",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

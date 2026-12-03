@@ -1,0 +1,946 @@
+{
+  "id": "en-a2-08",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A2",
+  "title": "Expressar sentimentos e explicar por quê",
+  "objective": "Descrever uma reação simples e conectá-la a uma razão.",
+  "description": "Descrever uma reação simples e conectá-la a uma razão.\nBecause introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.2.1.1; quadro 'Sustained monologue: describing experience'; páginas impressas 62–63; descritor-alvo: bloco inferior da faixa A2, imediatamente acima da faixa A1; primeiro descritor desse bloco, excluindo a subfaixa A2+; associação editorial: Descrever uma reação simples e conectá-la a uma razão."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: CONJUNCTIONS / Subordinating; ADJECTIVES. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Escreva três frases em inglês sobre sentimentos em situações diferentes. Em cada uma, explique uma razão com because.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "I'm excited because I'm starting a new class. I'm a little nervous because I don't know anyone. I'm happy because my friend is coming too.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-GB"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a2-08:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Expressar sentimentos e explicar por quê",
+        "summary": "Descrever uma reação simples e conectá-la a uma razão.",
+        "notes": [
+          "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-08:en-a2-08:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-08:en-a2-08:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+            "examples": [
+              [
+                "I'm happy because my sister is visiting us today.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'pleased' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nWe're ____ because we finished the project on time.",
+              "options": [
+                "pleased",
+                "happy",
+                "nervous",
+                "tired"
+              ],
+              "answer": "pleased",
+              "feedback": "We're pleased because we finished the project on time.\nBecause introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "3abee35c7b5ac99ff8438abf59351fa99b4bd760aad300eb13683daafa20a50d"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como a pessoa se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nI'm happy because my sister is visiting us today.\nComo a pessoa se sente?",
+          "reference": "happy",
+          "accepted": [
+            "happy"
+          ],
+          "options": [
+            "excited",
+            "tired",
+            "pleased",
+            "happy"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-08:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como o estudante se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Como o estudante se sente?",
+          "reference": "I'm nervous because this is my first presentation.",
+          "speakText": "I'm nervous because this is my first presentation.",
+          "accepted": [
+            "nervous"
+          ],
+          "options": [
+            "excited",
+            "happy",
+            "pleased",
+            "nervous"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-08:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Complete a lacuna com a expressão 'pleased' do banco. Observe como ela funciona na frase. Banco: happy · nervous · pleased · tired · excited\nWe're ____ because we finished the project on time.",
+          "reference": "We're pleased because we finished the project on time.",
+          "accepted": [
+            "pleased"
+          ],
+          "id": "course:en-a2-08:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como o viajante se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nI'm tired because the journey was very long.\nComo o viajante se sente?",
+          "reference": "tired",
+          "accepted": [
+            "tired"
+          ],
+          "id": "course:en-a2-08:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Repita a frase em inglês.\nI'm happy because my sister is visiting us today.",
+          "reference": "I'm happy because my sister is visiting us today.",
+          "speakText": "I'm happy because my sister is visiting us today.",
+          "accepted": [
+            "I'm happy because my sister is visiting us today."
+          ],
+          "id": "course:en-a2-08:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-08:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Expressar sentimentos e explicar por quê",
+        "summary": "Descrever uma reação simples e conectá-la a uma razão.",
+        "notes": [
+          "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-08:en-a2-08:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-08:en-a2-08:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+            "examples": [
+              [
+                "I'm nervous because this is my first presentation.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'tired' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nI'm ____ because the journey was very long.",
+              "options": [
+                "tired",
+                "happy",
+                "nervous",
+                "pleased"
+              ],
+              "answer": "tired",
+              "feedback": "I'm tired because the journey was very long.\nBecause introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "f8b8f544710fa8cc777768beba3c7ad0cbbb14b01d206fc96b14507f3f0e1b66"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como o estudante se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nI'm nervous because this is my first presentation.\nComo o estudante se sente?",
+          "reference": "nervous",
+          "accepted": [
+            "nervous"
+          ],
+          "options": [
+            "excited",
+            "happy",
+            "nervous",
+            "pleased"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-08:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como a equipe se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Como a equipe se sente?",
+          "reference": "We're pleased because we finished the project on time.",
+          "speakText": "We're pleased because we finished the project on time.",
+          "accepted": [
+            "pleased"
+          ],
+          "options": [
+            "pleased",
+            "excited",
+            "happy",
+            "nervous"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-08:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Complete a lacuna com a expressão 'tired' do banco. Observe como ela funciona na frase. Banco: happy · nervous · pleased · tired · excited\nI'm ____ because the journey was very long.",
+          "reference": "I'm tired because the journey was very long.",
+          "accepted": [
+            "tired"
+          ],
+          "id": "course:en-a2-08:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como a pessoa se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nI'm happy because my sister is visiting us today.\nComo a pessoa se sente?",
+          "reference": "happy",
+          "accepted": [
+            "happy"
+          ],
+          "id": "course:en-a2-08:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Repita a frase em inglês.\nI'm nervous because this is my first presentation.",
+          "reference": "I'm nervous because this is my first presentation.",
+          "speakText": "I'm nervous because this is my first presentation.",
+          "accepted": [
+            "I'm nervous because this is my first presentation."
+          ],
+          "id": "course:en-a2-08:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-08:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Expressar sentimentos e explicar por quê",
+        "summary": "Descrever uma reação simples e conectá-la a uma razão.",
+        "notes": [
+          "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-08:en-a2-08:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-08:en-a2-08:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+            "examples": [
+              [
+                "We're pleased because we finished the project on time.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'happy' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nI'm ____ because my sister is visiting us today.",
+              "options": [
+                "happy",
+                "nervous",
+                "pleased",
+                "tired"
+              ],
+              "answer": "happy",
+              "feedback": "I'm happy because my sister is visiting us today.\nBecause introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b6f359d8462225b85d6fb8e5dc0f60d0326c1bcdbcb626d0c746540d8f0c05e6"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como a equipe se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nWe're pleased because we finished the project on time.\nComo a equipe se sente?",
+          "reference": "pleased",
+          "accepted": [
+            "pleased"
+          ],
+          "options": [
+            "excited",
+            "happy",
+            "nervous",
+            "pleased"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-08:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como o viajante se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Como o viajante se sente?",
+          "reference": "I'm tired because the journey was very long.",
+          "speakText": "I'm tired because the journey was very long.",
+          "accepted": [
+            "tired"
+          ],
+          "options": [
+            "excited",
+            "tired",
+            "happy",
+            "nervous"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-08:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Complete a lacuna com a expressão 'happy' do banco. Observe como ela funciona na frase. Banco: happy · nervous · pleased · tired · excited\nI'm ____ because my sister is visiting us today.",
+          "reference": "I'm happy because my sister is visiting us today.",
+          "accepted": [
+            "happy"
+          ],
+          "id": "course:en-a2-08:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como o estudante se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nI'm nervous because this is my first presentation.\nComo o estudante se sente?",
+          "reference": "nervous",
+          "accepted": [
+            "nervous"
+          ],
+          "id": "course:en-a2-08:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Repita a frase em inglês.\nWe're pleased because we finished the project on time.",
+          "reference": "We're pleased because we finished the project on time.",
+          "speakText": "We're pleased because we finished the project on time.",
+          "accepted": [
+            "We're pleased because we finished the project on time."
+          ],
+          "id": "course:en-a2-08:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-08:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Expressar sentimentos e explicar por quê",
+        "summary": "Descrever uma reação simples e conectá-la a uma razão.",
+        "notes": [
+          "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-08:en-a2-08:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-08:en-a2-08:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+            "examples": [
+              [
+                "I'm tired because the journey was very long.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'nervous' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nI'm ____ because this is my first presentation.",
+              "options": [
+                "nervous",
+                "happy",
+                "pleased",
+                "tired"
+              ],
+              "answer": "nervous",
+              "feedback": "I'm nervous because this is my first presentation.\nBecause introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e707cbfb31b4dd1bc5dad6dbf448df3fe622b366ec0541a7cef32a797a623ef3"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como o viajante se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nI'm tired because the journey was very long.\nComo o viajante se sente?",
+          "reference": "tired",
+          "accepted": [
+            "tired"
+          ],
+          "options": [
+            "excited",
+            "happy",
+            "nervous",
+            "tired"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-08:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como a pessoa se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Como a pessoa se sente?",
+          "reference": "I'm happy because my sister is visiting us today.",
+          "speakText": "I'm happy because my sister is visiting us today.",
+          "accepted": [
+            "happy"
+          ],
+          "options": [
+            "excited",
+            "happy",
+            "tired",
+            "pleased"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-08:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Complete a lacuna com a expressão 'nervous' do banco. Observe como ela funciona na frase. Banco: happy · nervous · pleased · tired · excited\nI'm ____ because this is my first presentation.",
+          "reference": "I'm nervous because this is my first presentation.",
+          "accepted": [
+            "nervous"
+          ],
+          "id": "course:en-a2-08:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como a equipe se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nWe're pleased because we finished the project on time.\nComo a equipe se sente?",
+          "reference": "pleased",
+          "accepted": [
+            "pleased"
+          ],
+          "id": "course:en-a2-08:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Repita a frase em inglês.\nI'm tired because the journey was very long.",
+          "reference": "I'm tired because the journey was very long.",
+          "speakText": "I'm tired because the journey was very long.",
+          "accepted": [
+            "I'm tired because the journey was very long."
+          ],
+          "id": "course:en-a2-08:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-08:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A2:en-a2-08:en-a2-08:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "650df9fe5306e4b310acef01e587d74a0c6e9a016127d6319b07c57478c185de"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como a pessoa se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nI'm excited because our favourite band is playing tonight.\nComo a pessoa se sente?",
+          "reference": "excited",
+          "accepted": [
+            "excited"
+          ],
+          "options": [
+            "happy",
+            "excited",
+            "tired",
+            "pleased"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-08:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como a pessoa se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. Como a pessoa se sente?",
+          "reference": "I'm excited because our favourite band is playing tonight.",
+          "speakText": "I'm excited because our favourite band is playing tonight.",
+          "accepted": [
+            "excited"
+          ],
+          "options": [
+            "happy",
+            "tired",
+            "excited",
+            "pleased"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-08:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Complete a lacuna com a expressão 'excited' do banco. Observe como ela funciona na frase. Banco: happy · nervous · pleased · tired · excited\nI'm ____ because our favourite band is playing tonight.",
+          "reference": "I'm excited because our favourite band is playing tonight.",
+          "accepted": [
+            "excited"
+          ],
+          "id": "course:en-a2-08:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Como a pessoa se sente? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nI'm excited because our favourite band is playing tonight.\nComo a pessoa se sente?",
+          "reference": "excited",
+          "accepted": [
+            "excited"
+          ],
+          "id": "course:en-a2-08:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.\nObjetivo: Descrever uma reação simples e conectá-la a uma razão.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Because introduz a razão de uma reação. Excited e worried descrevem estados de pessoas. A razão pode ser boa ou ruim independentemente da intensidade.",
+          "prompt": "Repita a frase em inglês.\nI'm excited because our favourite band is playing tonight.",
+          "reference": "I'm excited because our favourite band is playing tonight.",
+          "speakText": "I'm excited because our favourite band is playing tonight.",
+          "accepted": [
+            "I'm excited because our favourite band is playing tonight."
+          ],
+          "id": "course:en-a2-08:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Expressar sentimentos e explicar por quê",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

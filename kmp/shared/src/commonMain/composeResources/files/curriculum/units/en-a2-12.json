@@ -1,0 +1,946 @@
+{
+  "id": "en-a2-12",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A2",
+  "title": "Repassar informações essenciais",
+  "objective": "Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+  "description": "Selecionar dados principais de um aviso familiar e repassá-los sem mudança.\nAo repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.4.1.1; quadro 'Relaying specific information'; páginas impressas 93–95; descritor-alvo: bloco inferior da faixa A2, imediatamente acima da faixa A1; primeiro descritor desse bloco, excluindo a subfaixa A2+; coluna da esquerda (speech or sign); associação editorial: Selecionar dados principais de um aviso familiar e repassá-los sem mudança."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: PREPOSITIONS; CONJUNCTIONS / Coordinating. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Avisos fictícios: 'Art workshop: Saturday at ten, Room Blue. Bring a pencil.' 'Music club: Sunday at four, main hall.' Em inglês, convide alguém para uma das atividades e transmita as informações necessárias.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "Would you like to come to the art workshop? It is on Saturday at ten in Room Blue. Please bring a pencil. We can meet at the entrance.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "SPEECH",
+    "locale": "en-GB"
+  },
+  "practice": [],
+  "lessons": [
+    {
+      "id": "en-a2-12:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Repassar informações essenciais",
+        "summary": "Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+        "notes": [
+          "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-12:en-a2-12:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-12:en-a2-12:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+            "examples": [
+              [
+                "The family lunch is on Sunday at noon. Please bring a dessert.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'half past two' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nThe team call starts at ____. Use the link in your email.",
+              "options": [
+                "half past two",
+                "noon",
+                "eight",
+                "ten"
+              ],
+              "answer": "half past two",
+              "feedback": "The team call starts at half past two. Use the link in your email.\nAo repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "d76e5c5307a0217b7a7aa50cd5f44d972737719caaf59a1ebda47535eb488fe9"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas é o almoço? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe family lunch is on Sunday at noon. Please bring a dessert.\nA que horas é o almoço?",
+          "reference": "noon",
+          "accepted": [
+            "noon"
+          ],
+          "options": [
+            "seven",
+            "noon",
+            "ten",
+            "eight"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-12:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas sai a excursão? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. A que horas sai a excursão?",
+          "reference": "The school trip leaves on Friday at eight. Bring a coat.",
+          "speakText": "The school trip leaves on Friday at eight. Bring a coat.",
+          "accepted": [
+            "eight"
+          ],
+          "options": [
+            "eight",
+            "six",
+            "noon",
+            "seven"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-12:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Complete a lacuna com a expressão 'half past two' do banco. Observe como ela funciona na frase. Banco: noon · eight · half past two · ten · seven\nThe team call starts at ____. Use the link in your email.",
+          "reference": "The team call starts at half past two. Use the link in your email.",
+          "accepted": [
+            "half past two"
+          ],
+          "id": "course:en-a2-12:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas começa a visita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe guided tour starts at ten. Meet at the north entrance.\nA que horas começa a visita?",
+          "reference": "ten",
+          "accepted": [
+            "ten"
+          ],
+          "id": "course:en-a2-12:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Repita a frase em inglês.\nThe family lunch is on Sunday at noon. Please bring a dessert.",
+          "reference": "The family lunch is on Sunday at noon. Please bring a dessert.",
+          "speakText": "The family lunch is on Sunday at noon. Please bring a dessert.",
+          "accepted": [
+            "The family lunch is on Sunday at noon. Please bring a dessert."
+          ],
+          "id": "course:en-a2-12:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-12:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Repassar informações essenciais",
+        "summary": "Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+        "notes": [
+          "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-12:en-a2-12:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-12:en-a2-12:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+            "examples": [
+              [
+                "The school trip leaves on Friday at eight. Bring a coat.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'ten' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nThe guided tour starts at ____. Meet at the north entrance.",
+              "options": [
+                "ten",
+                "noon",
+                "eight",
+                "half past two"
+              ],
+              "answer": "ten",
+              "feedback": "The guided tour starts at ten. Meet at the north entrance.\nAo repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c17bdd7257420eacbbad09f8753ae61a0016c116f453feb30181133dade85a28"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas sai a excursão? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe school trip leaves on Friday at eight. Bring a coat.\nA que horas sai a excursão?",
+          "reference": "eight",
+          "accepted": [
+            "eight"
+          ],
+          "options": [
+            "six",
+            "noon",
+            "eight",
+            "seven"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-12:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas começa a chamada? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. A que horas começa a chamada?",
+          "reference": "The team call starts at half past two. Use the link in your email.",
+          "speakText": "The team call starts at half past two. Use the link in your email.",
+          "accepted": [
+            "half past two"
+          ],
+          "options": [
+            "ten",
+            "nine",
+            "eleven",
+            "half past two"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-12:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Complete a lacuna com a expressão 'ten' do banco. Observe como ela funciona na frase. Banco: noon · eight · half past two · ten · seven\nThe guided tour starts at ____. Meet at the north entrance.",
+          "reference": "The guided tour starts at ten. Meet at the north entrance.",
+          "accepted": [
+            "ten"
+          ],
+          "id": "course:en-a2-12:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas é o almoço? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe family lunch is on Sunday at noon. Please bring a dessert.\nA que horas é o almoço?",
+          "reference": "noon",
+          "accepted": [
+            "noon"
+          ],
+          "id": "course:en-a2-12:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Repita a frase em inglês.\nThe school trip leaves on Friday at eight. Bring a coat.",
+          "reference": "The school trip leaves on Friday at eight. Bring a coat.",
+          "speakText": "The school trip leaves on Friday at eight. Bring a coat.",
+          "accepted": [
+            "The school trip leaves on Friday at eight. Bring a coat."
+          ],
+          "id": "course:en-a2-12:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-12:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Repassar informações essenciais",
+        "summary": "Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+        "notes": [
+          "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-12:en-a2-12:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-12:en-a2-12:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+            "examples": [
+              [
+                "The team call starts at half past two. Use the link in your email.",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'noon' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nThe family lunch is on Sunday at ____. Please bring a dessert.",
+              "options": [
+                "noon",
+                "eight",
+                "half past two",
+                "ten"
+              ],
+              "answer": "noon",
+              "feedback": "The family lunch is on Sunday at noon. Please bring a dessert.\nAo repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "b804e863642b412e69f8db033e02548120c47b13b03b949e92b24638c9c7246f"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas começa a chamada? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe team call starts at half past two. Use the link in your email.\nA que horas começa a chamada?",
+          "reference": "half past two",
+          "accepted": [
+            "half past two"
+          ],
+          "options": [
+            "ten",
+            "nine",
+            "half past two",
+            "eleven"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-12:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas começa a visita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. A que horas começa a visita?",
+          "reference": "The guided tour starts at ten. Meet at the north entrance.",
+          "speakText": "The guided tour starts at ten. Meet at the north entrance.",
+          "accepted": [
+            "ten"
+          ],
+          "options": [
+            "ten",
+            "half past two",
+            "eleven",
+            "nine"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a2-12:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Complete a lacuna com a expressão 'noon' do banco. Observe como ela funciona na frase. Banco: noon · eight · half past two · ten · seven\nThe family lunch is on Sunday at ____. Please bring a dessert.",
+          "reference": "The family lunch is on Sunday at noon. Please bring a dessert.",
+          "accepted": [
+            "noon"
+          ],
+          "id": "course:en-a2-12:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas sai a excursão? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe school trip leaves on Friday at eight. Bring a coat.\nA que horas sai a excursão?",
+          "reference": "eight",
+          "accepted": [
+            "eight"
+          ],
+          "id": "course:en-a2-12:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Repita a frase em inglês.\nThe team call starts at half past two. Use the link in your email.",
+          "reference": "The team call starts at half past two. Use the link in your email.",
+          "speakText": "The team call starts at half past two. Use the link in your email.",
+          "accepted": [
+            "The team call starts at half past two. Use the link in your email."
+          ],
+          "id": "course:en-a2-12:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-12:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Repassar informações essenciais",
+        "summary": "Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+        "notes": [
+          "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A2:en-a2-12:en-a2-12:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A2:en-a2-12:en-a2-12:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+            "examples": [
+              [
+                "The guided tour starts at ten. Meet at the north entrance.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'eight' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nThe school trip leaves on Friday at ____. Bring a coat.",
+              "options": [
+                "eight",
+                "noon",
+                "half past two",
+                "ten"
+              ],
+              "answer": "eight",
+              "feedback": "The school trip leaves on Friday at eight. Bring a coat.\nAo repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "c60ad569eef344bfb722dd64852c0f9e8d5252b9edf88005ca6b737c087ef866"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas começa a visita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe guided tour starts at ten. Meet at the north entrance.\nA que horas começa a visita?",
+          "reference": "ten",
+          "accepted": [
+            "ten"
+          ],
+          "options": [
+            "half past two",
+            "eleven",
+            "ten",
+            "nine"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-12:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas é o almoço? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. A que horas é o almoço?",
+          "reference": "The family lunch is on Sunday at noon. Please bring a dessert.",
+          "speakText": "The family lunch is on Sunday at noon. Please bring a dessert.",
+          "accepted": [
+            "noon"
+          ],
+          "options": [
+            "seven",
+            "noon",
+            "ten",
+            "eight"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a2-12:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Complete a lacuna com a expressão 'eight' do banco. Observe como ela funciona na frase. Banco: noon · eight · half past two · ten · seven\nThe school trip leaves on Friday at ____. Bring a coat.",
+          "reference": "The school trip leaves on Friday at eight. Bring a coat.",
+          "accepted": [
+            "eight"
+          ],
+          "id": "course:en-a2-12:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas começa a chamada? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe team call starts at half past two. Use the link in your email.\nA que horas começa a chamada?",
+          "reference": "half past two",
+          "accepted": [
+            "half past two"
+          ],
+          "id": "course:en-a2-12:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Repita a frase em inglês.\nThe guided tour starts at ten. Meet at the north entrance.",
+          "reference": "The guided tour starts at ten. Meet at the north entrance.",
+          "speakText": "The guided tour starts at ten. Meet at the north entrance.",
+          "accepted": [
+            "The guided tour starts at ten. Meet at the north entrance."
+          ],
+          "id": "course:en-a2-12:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-12:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A2:en-a2-12:en-a2-12:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "276bbd6906d0dc065b60abbf926f94667491d8b871959138e1aefb3e6ea5ec10"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas começa o filme? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nThe community film begins at seven. Seats are free.\nA que horas começa o filme?",
+          "reference": "seven",
+          "accepted": [
+            "seven"
+          ],
+          "options": [
+            "noon",
+            "ten",
+            "seven",
+            "eight"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a2-12:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas começa o filme? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. A que horas começa o filme?",
+          "reference": "The community film begins at seven. Seats are free.",
+          "speakText": "The community film begins at seven. Seats are free.",
+          "accepted": [
+            "seven"
+          ],
+          "options": [
+            "noon",
+            "ten",
+            "eight",
+            "seven"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a2-12:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Complete a lacuna com a expressão 'seven' do banco. Observe como ela funciona na frase. Banco: noon · eight · half past two · ten · seven\nThe community film begins at ____. Seats are free.",
+          "reference": "The community film begins at seven. Seats are free.",
+          "accepted": [
+            "seven"
+          ],
+          "id": "course:en-a2-12:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "A que horas começa o filme? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nThe community film begins at seven. Seats are free.\nA que horas começa o filme?",
+          "reference": "seven",
+          "accepted": [
+            "seven"
+          ],
+          "id": "course:en-a2-12:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.\nObjetivo: Selecionar dados principais de um aviso familiar e repassá-los sem mudança.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Ao repassar informações, diferencie data, lugar e instrução. Uma frase curta e fiel é mais útil que copiar dados que não foram pedidos.",
+          "prompt": "Repita a frase em inglês.\nThe community film begins at seven. Seats are free.",
+          "reference": "The community film begins at seven. Seats are free.",
+          "speakText": "The community film begins at seven. Seats are free.",
+          "accepted": [
+            "The community film begins at seven. Seats are free."
+          ],
+          "id": "course:en-a2-12:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Repassar informações essenciais",
+          "equivalents": [],
+          "lexicalHints": [],
+          "skillId": null
+        }
+      ]
+    }
+  ]
+}

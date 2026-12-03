@@ -1,0 +1,2481 @@
+{
+  "id": "en-a1-11",
+  "courseId": "english-cefr-1",
+  "version": "english-cefr-1:v1:fb9563b84eb4b920",
+  "language": "en",
+  "level": "A1",
+  "title": "Combinar um encontro simples",
+  "objective": "Convidar e reconhecer dia e lugar de um encontro.",
+  "description": "Convidar e reconhecer dia e lugar de um encontro.\nLet's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+  "editorialStatus": "DRAFT_REQUIRES_PEDAGOGICAL_REVIEW",
+  "sources": [
+    {
+      "id": "CEFR-2020",
+      "title": "Council of Europe — CEFR Companion volume",
+      "version": "2020; ISBN 978-92-871-8621-8",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "accessedAt": "2026-11-06"
+    },
+    {
+      "id": "EP-public-2026",
+      "title": "English Profile — public resource description (methodological reference)",
+      "version": "Public web description consulted 2026-11-06; no corpus/entry data reproduced",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "accessedAt": "2026-11-06"
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "CEFR-2020",
+      "locator": "§3.3.1.1; quadro 'Conversation'; páginas impressas 73–74; descritor-alvo: faixa A1; primeiro descritor do bloco A1; associação editorial: Convidar e reconhecer dia e lugar de um encontro."
+    },
+    {
+      "sourceId": "EP-public-2026",
+      "locator": "Página pública 'English Vocabulary Profile'; seções 'Much more than a list of words!' e 'SUPER CATEGORIES'; comparação metodológica de sentidos e usos por nível; categorias para conferência editorial: QUESTIONS / Yes/no; PREPOSITIONS. Não é classificação de entrada nem validação de nível pelo English Profile."
+    }
+  ],
+  "application": {
+    "prompt": "Convide uma pessoa em inglês para uma atividade. Informe dia, hora e lugar. Acrescente uma aceitação curta.\nEscolha um contexto familiar. Pode usar dados fictícios. Planeje, compare com o modelo e avalie cada critério. O modelo é uma possibilidade, não um roteiro obrigatório.",
+    "example": "Let's meet on Saturday at ten. We can meet at the park. Yes, great! See you there.",
+    "rubric": [
+      "Realizei a ação comunicativa solicitada e adaptei a mensagem ao destinatário.",
+      "Preservei informações, condições e distinções importantes para o objetivo.",
+      "Organizei as ideias com conexões e detalhes adequados à tarefa.",
+      "Usei formas e registro compreensíveis e identifiquei algo concreto para revisar."
+    ],
+    "modality": "TEXT",
+    "locale": "en-US"
+  },
+  "practice": [
+    {
+      "id": "en-meeting",
+      "language": "en",
+      "unitId": "en-a1-11",
+      "title": "Entender dia e lugar de um encontro",
+      "teaching": "Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu.",
+      "examples": [
+        [
+          "Let's have lunch on Monday at the office.",
+          "Vamos almoçar na segunda-feira no escritório."
+        ],
+        [
+          "Let's meet on Friday at the park.",
+          "Vamos nos encontrar na sexta-feira no parque."
+        ]
+      ],
+      "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+      "variants": [
+        {
+          "id": "en-meeting:variant:0",
+          "prompt": "Aviso: Let's meet on Tuesday at the library.\nEm qual dia será o encontro?",
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Friday"
+          ],
+          "correctIndex": 1,
+          "feedback": "Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu.",
+          "lexicalHints": [
+            {
+              "id": "option:0:0:6",
+              "field": "option:0",
+              "start": 0,
+              "end": 6,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:7",
+              "field": "option:1",
+              "start": 0,
+              "end": 7,
+              "surface": "Tuesday",
+              "translation": "terça-feira",
+              "senseId": "en:Tuesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:6",
+              "field": "option:2",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:7:12",
+              "field": "prompt",
+              "start": 7,
+              "end": 12,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:13:17",
+              "field": "prompt",
+              "start": 13,
+              "end": 17,
+              "surface": "meet",
+              "translation": "encontrar",
+              "senseId": "en:meet",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:21:28",
+              "field": "prompt",
+              "start": 21,
+              "end": 28,
+              "surface": "Tuesday",
+              "translation": "terça-feira",
+              "senseId": "en:Tuesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:36:43",
+              "field": "prompt",
+              "start": 36,
+              "end": 43,
+              "surface": "library",
+              "translation": "biblioteca",
+              "senseId": "en:library",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ]
+        },
+        {
+          "id": "en-meeting:variant:1",
+          "prompt": "Mensagem: Let's have lunch on Wednesday at the office.\nOnde será o almoço?",
+          "options": [
+            "at the park",
+            "at the library",
+            "at the office"
+          ],
+          "correctIndex": 2,
+          "feedback": "Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu.",
+          "lexicalHints": [
+            {
+              "id": "option:0:7:11",
+              "field": "option:0",
+              "start": 7,
+              "end": 11,
+              "surface": "park",
+              "translation": "parque",
+              "senseId": "en:park",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:7:14",
+              "field": "option:1",
+              "start": 7,
+              "end": 14,
+              "surface": "library",
+              "translation": "biblioteca",
+              "senseId": "en:library",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:7:13",
+              "field": "option:2",
+              "start": 7,
+              "end": 13,
+              "surface": "office",
+              "translation": "escritório",
+              "senseId": "en:office",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:10:15",
+              "field": "prompt",
+              "start": 10,
+              "end": 15,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:21:26",
+              "field": "prompt",
+              "start": 21,
+              "end": 26,
+              "surface": "lunch",
+              "translation": "almoço",
+              "senseId": "en:lunch",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:30:39",
+              "field": "prompt",
+              "start": 30,
+              "end": 39,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:47:53",
+              "field": "prompt",
+              "start": 47,
+              "end": 53,
+              "surface": "office",
+              "translation": "escritório",
+              "senseId": "en:office",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ]
+        },
+        {
+          "id": "en-meeting:variant:2",
+          "prompt": "Diálogo: Let's meet on Thursday at the museum.\nQual resposta aceita esse encontro sem mudar dia e lugar?",
+          "options": [
+            "Yes, Thursday at the museum.",
+            "Yes, Friday at the museum.",
+            "Yes, Thursday at the office."
+          ],
+          "correctIndex": 0,
+          "feedback": "Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu.",
+          "lexicalHints": [
+            {
+              "id": "option:0:5:13",
+              "field": "option:0",
+              "start": 5,
+              "end": 13,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:0:21:27",
+              "field": "option:0",
+              "start": 21,
+              "end": 27,
+              "surface": "museum",
+              "translation": "museu",
+              "senseId": "en:museum",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:5:11",
+              "field": "option:1",
+              "start": 5,
+              "end": 11,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:19:25",
+              "field": "option:1",
+              "start": 19,
+              "end": 25,
+              "surface": "museum",
+              "translation": "museu",
+              "senseId": "en:museum",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:5:13",
+              "field": "option:2",
+              "start": 5,
+              "end": 13,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:21:27",
+              "field": "option:2",
+              "start": 21,
+              "end": 27,
+              "surface": "office",
+              "translation": "escritório",
+              "senseId": "en:office",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:9:14",
+              "field": "prompt",
+              "start": 9,
+              "end": 14,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:15:19",
+              "field": "prompt",
+              "start": 15,
+              "end": 19,
+              "surface": "meet",
+              "translation": "encontrar",
+              "senseId": "en:meet",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:23:31",
+              "field": "prompt",
+              "start": 23,
+              "end": 31,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:39:45",
+              "field": "prompt",
+              "start": 39,
+              "end": 45,
+              "surface": "museum",
+              "translation": "museu",
+              "senseId": "en:museum",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-a1-11:0",
+      "title": "Lição 1",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar um encontro simples",
+        "summary": "Convidar e reconhecer dia e lugar de um encontro.",
+        "notes": [
+          "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro. Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-11:en-a1-11:0:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-11:en-a1-11:0:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro. Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu.",
+            "examples": [
+              [
+                "Let's have lunch on Monday.",
+                "Convivência e vida pessoal"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'Thursday' do banco. Observe como ela funciona na frase.\nSituação: Trabalho e colaboração\nCan we meet on ____ at the office?",
+              "options": [
+                "Thursday",
+                "Monday",
+                "Wednesday",
+                "Friday"
+              ],
+              "answer": "Thursday",
+              "feedback": "Can we meet on Thursday at the office?\nLet's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "544bb9a2b55b4e11225c257b225f1f81b73217b4a4e9428c675a487fef2c36fe"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é o almoço? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nLet's have lunch on Monday.\nEm qual dia é o almoço?",
+          "reference": "Monday",
+          "accepted": [
+            "Monday"
+          ],
+          "options": [
+            "Wednesday",
+            "Sunday",
+            "Friday",
+            "Monday"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a1-11:0",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:9",
+              "field": "option:0",
+              "start": 0,
+              "end": 9,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:6",
+              "field": "option:1",
+              "start": 0,
+              "end": 6,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:6",
+              "field": "option:2",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:6",
+              "field": "option:3",
+              "start": 0,
+              "end": 6,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:38:43",
+              "field": "prompt",
+              "start": 38,
+              "end": 43,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:49:54",
+              "field": "prompt",
+              "start": 49,
+              "end": 54,
+              "surface": "lunch",
+              "translation": "almoço",
+              "senseId": "en:lunch",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:58:64",
+              "field": "prompt",
+              "start": 58,
+              "end": 64,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia eles vão estudar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Estudo e cultura. Ouça. Em qual dia eles vão estudar?",
+          "reference": "Let's study together on Wednesday.",
+          "speakText": "Let's study together on Wednesday.",
+          "accepted": [
+            "Wednesday"
+          ],
+          "options": [
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Thursday"
+          ],
+          "correctIndex": 1,
+          "id": "course:en-a1-11:1",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:7",
+              "field": "option:0",
+              "start": 0,
+              "end": 7,
+              "surface": "Tuesday",
+              "translation": "terça-feira",
+              "senseId": "en:Tuesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:9",
+              "field": "option:1",
+              "start": 0,
+              "end": 9,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:6",
+              "field": "option:2",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:8",
+              "field": "option:3",
+              "start": 0,
+              "end": 8,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "GAP",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Complete a lacuna com a expressão 'Thursday' do banco. Observe como ela funciona na frase. Banco: Monday · Wednesday · Thursday · Friday · Sunday\nCan we meet on ____ at the office?",
+          "reference": "Can we meet on Thursday at the office?",
+          "accepted": [
+            "Thursday"
+          ],
+          "id": "course:en-a1-11:2",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:35:43",
+              "field": "prompt",
+              "start": 35,
+              "end": 43,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:98:104",
+              "field": "prompt",
+              "start": 98,
+              "end": 104,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:107:116",
+              "field": "prompt",
+              "start": 107,
+              "end": 116,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:119:127",
+              "field": "prompt",
+              "start": 119,
+              "end": 127,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:130:136",
+              "field": "prompt",
+              "start": 130,
+              "end": 136,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:139:145",
+              "field": "prompt",
+              "start": 139,
+              "end": 145,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:153:157",
+              "field": "prompt",
+              "start": 153,
+              "end": 157,
+              "surface": "meet",
+              "translation": "encontrar",
+              "senseId": "en:meet",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:173:179",
+              "field": "prompt",
+              "start": 173,
+              "end": 179,
+              "surface": "office",
+              "translation": "escritório",
+              "senseId": "en:office",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "TEXT",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é a visita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nLet's visit the museum on Friday.\nEm qual dia é a visita?",
+          "reference": "Friday",
+          "accepted": [
+            "Friday"
+          ],
+          "id": "course:en-a1-11:3",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:44:49",
+              "field": "prompt",
+              "start": 44,
+              "end": 49,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:60:66",
+              "field": "prompt",
+              "start": 60,
+              "end": 66,
+              "surface": "museum",
+              "translation": "museu",
+              "senseId": "en:museum",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:70:76",
+              "field": "prompt",
+              "start": 70,
+              "end": 76,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Repita a frase em inglês.\nLet's have lunch on Monday.",
+          "reference": "Let's have lunch on Monday.",
+          "speakText": "Let's have lunch on Monday.",
+          "accepted": [
+            "Let's have lunch on Monday."
+          ],
+          "id": "course:en-a1-11:4",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:26:31",
+              "field": "prompt",
+              "start": 26,
+              "end": 31,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:37:42",
+              "field": "prompt",
+              "start": 37,
+              "end": 42,
+              "surface": "lunch",
+              "translation": "almoço",
+              "senseId": "en:lunch",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:46:52",
+              "field": "prompt",
+              "start": 46,
+              "end": 52,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        }
+      ]
+    },
+    {
+      "id": "en-a1-11:1",
+      "title": "Lição 2",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar um encontro simples",
+        "summary": "Convidar e reconhecer dia e lugar de um encontro.",
+        "notes": [
+          "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro. Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-11:en-a1-11:1:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-11:en-a1-11:1:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro. Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu.",
+            "examples": [
+              [
+                "Let's study together on Wednesday.",
+                "Estudo e cultura"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'Friday' do banco. Observe como ela funciona na frase.\nSituação: Viagem e serviços\nLet's visit the museum on ____.",
+              "options": [
+                "Friday",
+                "Monday",
+                "Wednesday",
+                "Thursday"
+              ],
+              "answer": "Friday",
+              "feedback": "Let's visit the museum on Friday.\nLet's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "69fb1aba3c954c7b11fda79f4e0557cb8a91a5a5000034c8b6644b34c227fdbe"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia eles vão estudar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nLet's study together on Wednesday.\nEm qual dia eles vão estudar?",
+          "reference": "Wednesday",
+          "accepted": [
+            "Wednesday"
+          ],
+          "options": [
+            "Wednesday",
+            "Tuesday",
+            "Friday",
+            "Thursday"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-11:5",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:9",
+              "field": "option:0",
+              "start": 0,
+              "end": 9,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:7",
+              "field": "option:1",
+              "start": 0,
+              "end": 7,
+              "surface": "Tuesday",
+              "translation": "terça-feira",
+              "senseId": "en:Tuesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:6",
+              "field": "option:2",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:8",
+              "field": "option:3",
+              "start": 0,
+              "end": 8,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:38:43",
+              "field": "prompt",
+              "start": 38,
+              "end": 43,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:44:49",
+              "field": "prompt",
+              "start": 44,
+              "end": 49,
+              "surface": "study",
+              "translation": "estudar",
+              "senseId": "en:study",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:62:71",
+              "field": "prompt",
+              "start": 62,
+              "end": 71,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é o encontro? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Trabalho e colaboração. Ouça. Em qual dia é o encontro?",
+          "reference": "Can we meet on Thursday at the office?",
+          "speakText": "Can we meet on Thursday at the office?",
+          "accepted": [
+            "Thursday"
+          ],
+          "options": [
+            "Sunday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-11:6",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:6",
+              "field": "option:0",
+              "start": 0,
+              "end": 6,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:9",
+              "field": "option:1",
+              "start": 0,
+              "end": 9,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:8",
+              "field": "option:2",
+              "start": 0,
+              "end": 8,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:6",
+              "field": "option:3",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "GAP",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Complete a lacuna com a expressão 'Friday' do banco. Observe como ela funciona na frase. Banco: Monday · Wednesday · Thursday · Friday · Sunday\nLet's visit the museum on ____.",
+          "reference": "Let's visit the museum on Friday.",
+          "accepted": [
+            "Friday"
+          ],
+          "id": "course:en-a1-11:7",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:35:41",
+              "field": "prompt",
+              "start": 35,
+              "end": 41,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:96:102",
+              "field": "prompt",
+              "start": 96,
+              "end": 102,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:105:114",
+              "field": "prompt",
+              "start": 105,
+              "end": 114,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:117:125",
+              "field": "prompt",
+              "start": 117,
+              "end": 125,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:128:134",
+              "field": "prompt",
+              "start": 128,
+              "end": 134,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:137:143",
+              "field": "prompt",
+              "start": 137,
+              "end": 143,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:144:149",
+              "field": "prompt",
+              "start": 144,
+              "end": 149,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:160:166",
+              "field": "prompt",
+              "start": 160,
+              "end": 166,
+              "surface": "museum",
+              "translation": "museu",
+              "senseId": "en:museum",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "TEXT",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é o almoço? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nLet's have lunch on Monday.\nEm qual dia é o almoço?",
+          "reference": "Monday",
+          "accepted": [
+            "Monday"
+          ],
+          "id": "course:en-a1-11:8",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:44:49",
+              "field": "prompt",
+              "start": 44,
+              "end": 49,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:55:60",
+              "field": "prompt",
+              "start": 55,
+              "end": 60,
+              "surface": "lunch",
+              "translation": "almoço",
+              "senseId": "en:lunch",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:64:70",
+              "field": "prompt",
+              "start": 64,
+              "end": 70,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Repita a frase em inglês.\nLet's study together on Wednesday.",
+          "reference": "Let's study together on Wednesday.",
+          "speakText": "Let's study together on Wednesday.",
+          "accepted": [
+            "Let's study together on Wednesday."
+          ],
+          "id": "course:en-a1-11:9",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:26:31",
+              "field": "prompt",
+              "start": 26,
+              "end": 31,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:32:37",
+              "field": "prompt",
+              "start": 32,
+              "end": 37,
+              "surface": "study",
+              "translation": "estudar",
+              "senseId": "en:study",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:50:59",
+              "field": "prompt",
+              "start": 50,
+              "end": 59,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        }
+      ]
+    },
+    {
+      "id": "en-a1-11:2",
+      "title": "Lição 3",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar um encontro simples",
+        "summary": "Convidar e reconhecer dia e lugar de um encontro.",
+        "notes": [
+          "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro. Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-11:en-a1-11:2:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-11:en-a1-11:2:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro. Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu.",
+            "examples": [
+              [
+                "Can we meet on Thursday at the office?",
+                "Trabalho e colaboração"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'Monday' do banco. Observe como ela funciona na frase.\nSituação: Convivência e vida pessoal\nLet's have lunch on ____.",
+              "options": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "answer": "Monday",
+              "feedback": "Let's have lunch on Monday.\nLet's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "67d6a7933f1e303160b5625ac4fcf33850f4b76c3dd417dbc84e328623ee5425"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é o encontro? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nCan we meet on Thursday at the office?\nEm qual dia é o encontro?",
+          "reference": "Thursday",
+          "accepted": [
+            "Thursday"
+          ],
+          "options": [
+            "Sunday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-11:10",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:6",
+              "field": "option:0",
+              "start": 0,
+              "end": 6,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:9",
+              "field": "option:1",
+              "start": 0,
+              "end": 9,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:8",
+              "field": "option:2",
+              "start": 0,
+              "end": 8,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:6",
+              "field": "option:3",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:45:49",
+              "field": "prompt",
+              "start": 45,
+              "end": 49,
+              "surface": "meet",
+              "translation": "encontrar",
+              "senseId": "en:meet",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:53:61",
+              "field": "prompt",
+              "start": 53,
+              "end": 61,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:69:75",
+              "field": "prompt",
+              "start": 69,
+              "end": 75,
+              "surface": "office",
+              "translation": "escritório",
+              "senseId": "en:office",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é a visita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Viagem e serviços. Ouça. Em qual dia é a visita?",
+          "reference": "Let's visit the museum on Friday.",
+          "speakText": "Let's visit the museum on Friday.",
+          "accepted": [
+            "Friday"
+          ],
+          "options": [
+            "Sunday",
+            "Wednesday",
+            "Monday",
+            "Friday"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a1-11:11",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:6",
+              "field": "option:0",
+              "start": 0,
+              "end": 6,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:9",
+              "field": "option:1",
+              "start": 0,
+              "end": 9,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:6",
+              "field": "option:2",
+              "start": 0,
+              "end": 6,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:6",
+              "field": "option:3",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "GAP",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Complete a lacuna com a expressão 'Monday' do banco. Observe como ela funciona na frase. Banco: Monday · Wednesday · Thursday · Friday · Sunday\nLet's have lunch on ____.",
+          "reference": "Let's have lunch on Monday.",
+          "accepted": [
+            "Monday"
+          ],
+          "id": "course:en-a1-11:12",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:35:41",
+              "field": "prompt",
+              "start": 35,
+              "end": 41,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:96:102",
+              "field": "prompt",
+              "start": 96,
+              "end": 102,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:105:114",
+              "field": "prompt",
+              "start": 105,
+              "end": 114,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:117:125",
+              "field": "prompt",
+              "start": 117,
+              "end": 125,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:128:134",
+              "field": "prompt",
+              "start": 128,
+              "end": 134,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:137:143",
+              "field": "prompt",
+              "start": 137,
+              "end": 143,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:144:149",
+              "field": "prompt",
+              "start": 144,
+              "end": 149,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:155:160",
+              "field": "prompt",
+              "start": 155,
+              "end": 160,
+              "surface": "lunch",
+              "translation": "almoço",
+              "senseId": "en:lunch",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "TEXT",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia eles vão estudar? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nLet's study together on Wednesday.\nEm qual dia eles vão estudar?",
+          "reference": "Wednesday",
+          "accepted": [
+            "Wednesday"
+          ],
+          "id": "course:en-a1-11:13",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:44:49",
+              "field": "prompt",
+              "start": 44,
+              "end": 49,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:50:55",
+              "field": "prompt",
+              "start": 50,
+              "end": 55,
+              "surface": "study",
+              "translation": "estudar",
+              "senseId": "en:study",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:68:77",
+              "field": "prompt",
+              "start": 68,
+              "end": 77,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Repita a frase em inglês.\nCan we meet on Thursday at the office?",
+          "reference": "Can we meet on Thursday at the office?",
+          "speakText": "Can we meet on Thursday at the office?",
+          "accepted": [
+            "Can we meet on Thursday at the office?"
+          ],
+          "id": "course:en-a1-11:14",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:33:37",
+              "field": "prompt",
+              "start": 33,
+              "end": 37,
+              "surface": "meet",
+              "translation": "encontrar",
+              "senseId": "en:meet",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:41:49",
+              "field": "prompt",
+              "start": 41,
+              "end": 49,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:57:63",
+              "field": "prompt",
+              "start": 57,
+              "end": 63,
+              "surface": "office",
+              "translation": "escritório",
+              "senseId": "en:office",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        }
+      ]
+    },
+    {
+      "id": "en-a1-11:3",
+      "title": "Lição 4",
+      "checkpoint": false,
+      "preparation": {
+        "title": "Combinar um encontro simples",
+        "summary": "Convidar e reconhecer dia e lugar de um encontro.",
+        "notes": [
+          "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro. Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu."
+        ],
+        "isSyntheticSample": false
+      },
+      "guided": {
+        "id": "en:A1:en-a1-11:en-a1-11:3:progressive-v2",
+        "checkpoint": false,
+        "entries": [
+          {
+            "id": "en:A1:en-a1-11:en-a1-11:3:progressive-v2:0",
+            "phase": "guided",
+            "title": "Aprenda antes de praticar",
+            "note": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro. Let's propõe fazer algo juntos. On acompanha dia; at pode acompanhar lugar ou hora. Em Let's meet on Monday at the library, o encontro é na segunda-feira, na biblioteca. Monday = segunda-feira; Tuesday = terça-feira; Wednesday = quarta-feira; Thursday = quinta-feira; Friday = sexta-feira. Library = biblioteca; office = escritório; park = parque; museum = museu; lunch = almoço; meet = encontrar. Yes significa sim: Yes, Thursday at the museum aceita o convite para quinta-feira no museu.",
+            "examples": [
+              [
+                "Let's visit the museum on Friday.",
+                "Viagem e serviços"
+              ]
+            ],
+            "question": {
+              "prompt": "Complete a lacuna com a expressão 'Wednesday' do banco. Observe como ela funciona na frase.\nSituação: Estudo e cultura\nLet's study together on ____.",
+              "options": [
+                "Wednesday",
+                "Monday",
+                "Thursday",
+                "Friday"
+              ],
+              "answer": "Wednesday",
+              "feedback": "Let's study together on Wednesday.\nLet's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro."
+            },
+            "productionPrompt": null,
+            "composition": [],
+            "writingStage": null,
+            "writingAlphabet": false,
+            "exploration": null
+          }
+        ],
+        "version": "e7d1ecacfc26c2c56e3b063a6e02e410feb4efa92977f89e599b22a685becbc2"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é a visita? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nLet's visit the museum on Friday.\nEm qual dia é a visita?",
+          "reference": "Friday",
+          "accepted": [
+            "Friday"
+          ],
+          "options": [
+            "Friday",
+            "Sunday",
+            "Wednesday",
+            "Monday"
+          ],
+          "correctIndex": 0,
+          "id": "course:en-a1-11:15",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:6",
+              "field": "option:0",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:6",
+              "field": "option:1",
+              "start": 0,
+              "end": 6,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:9",
+              "field": "option:2",
+              "start": 0,
+              "end": 9,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:6",
+              "field": "option:3",
+              "start": 0,
+              "end": 6,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:38:43",
+              "field": "prompt",
+              "start": 38,
+              "end": 43,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:54:60",
+              "field": "prompt",
+              "start": 54,
+              "end": 60,
+              "surface": "museum",
+              "translation": "museu",
+              "senseId": "en:museum",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:64:70",
+              "field": "prompt",
+              "start": 64,
+              "end": 70,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Convivência e vida pessoal",
+          "locale": "en-US",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é o almoço? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Convivência e vida pessoal. Ouça. Em qual dia é o almoço?",
+          "reference": "Let's have lunch on Monday.",
+          "speakText": "Let's have lunch on Monday.",
+          "accepted": [
+            "Monday"
+          ],
+          "options": [
+            "Wednesday",
+            "Sunday",
+            "Monday",
+            "Friday"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-11:16",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:9",
+              "field": "option:0",
+              "start": 0,
+              "end": 9,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:6",
+              "field": "option:1",
+              "start": 0,
+              "end": 6,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:6",
+              "field": "option:2",
+              "start": 0,
+              "end": 6,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:6",
+              "field": "option:3",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "GAP",
+          "context": "Estudo e cultura",
+          "locale": "en-GB",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Complete a lacuna com a expressão 'Wednesday' do banco. Observe como ela funciona na frase. Banco: Monday · Wednesday · Thursday · Friday · Sunday\nLet's study together on ____.",
+          "reference": "Let's study together on Wednesday.",
+          "accepted": [
+            "Wednesday"
+          ],
+          "id": "course:en-a1-11:17",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:35:44",
+              "field": "prompt",
+              "start": 35,
+              "end": 44,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:99:105",
+              "field": "prompt",
+              "start": 99,
+              "end": 105,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:108:117",
+              "field": "prompt",
+              "start": 108,
+              "end": 117,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:120:128",
+              "field": "prompt",
+              "start": 120,
+              "end": 128,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:131:137",
+              "field": "prompt",
+              "start": 131,
+              "end": 137,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:140:146",
+              "field": "prompt",
+              "start": 140,
+              "end": 146,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:147:152",
+              "field": "prompt",
+              "start": 147,
+              "end": 152,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:153:158",
+              "field": "prompt",
+              "start": 153,
+              "end": 158,
+              "surface": "study",
+              "translation": "estudar",
+              "senseId": "en:study",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "TEXT",
+          "context": "Trabalho e colaboração",
+          "locale": "en-IN",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é o encontro? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nCan we meet on Thursday at the office?\nEm qual dia é o encontro?",
+          "reference": "Thursday",
+          "accepted": [
+            "Thursday"
+          ],
+          "id": "course:en-a1-11:18",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:51:55",
+              "field": "prompt",
+              "start": 51,
+              "end": 55,
+              "surface": "meet",
+              "translation": "encontrar",
+              "senseId": "en:meet",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:59:67",
+              "field": "prompt",
+              "start": 59,
+              "end": 67,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:75:81",
+              "field": "prompt",
+              "start": 75,
+              "end": 81,
+              "surface": "office",
+              "translation": "escritório",
+              "senseId": "en:office",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Viagem e serviços",
+          "locale": "en-AU",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Repita a frase em inglês.\nLet's visit the museum on Friday.",
+          "reference": "Let's visit the museum on Friday.",
+          "speakText": "Let's visit the museum on Friday.",
+          "accepted": [
+            "Let's visit the museum on Friday."
+          ],
+          "id": "course:en-a1-11:19",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:26:31",
+              "field": "prompt",
+              "start": 26,
+              "end": 31,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:42:48",
+              "field": "prompt",
+              "start": 42,
+              "end": 48,
+              "surface": "museum",
+              "translation": "museu",
+              "senseId": "en:museum",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:52:58",
+              "field": "prompt",
+              "start": 52,
+              "end": 58,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        }
+      ]
+    },
+    {
+      "id": "en-a1-11:4",
+      "title": "Checkpoint",
+      "checkpoint": true,
+      "preparation": null,
+      "guided": {
+        "id": "en:A1:en-a1-11:en-a1-11:4:progressive-v2:context-v3",
+        "checkpoint": true,
+        "entries": [],
+        "version": "6e13415b32ca9b819c73a674485f26708d0c68227208ffe68b471f3e24e9a00d"
+      },
+      "items": [
+        {
+          "kind": "CHOICE",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é o tênis? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Leia a situação e escolha a resposta.\nLet's play tennis on Sunday.\nEm qual dia é o tênis?",
+          "reference": "Sunday",
+          "accepted": [
+            "Sunday"
+          ],
+          "options": [
+            "Thursday",
+            "Friday",
+            "Sunday",
+            "Monday"
+          ],
+          "correctIndex": 2,
+          "id": "course:en-a1-11:20",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:8",
+              "field": "option:0",
+              "start": 0,
+              "end": 8,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:6",
+              "field": "option:1",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:6",
+              "field": "option:2",
+              "start": 0,
+              "end": 6,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:6",
+              "field": "option:3",
+              "start": 0,
+              "end": 6,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:38:43",
+              "field": "prompt",
+              "start": 38,
+              "end": 43,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:59:65",
+              "field": "prompt",
+              "start": 59,
+              "end": 65,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "LISTEN",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é o tênis? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Situação: Comunidade e lazer. Ouça. Em qual dia é o tênis?",
+          "reference": "Let's play tennis on Sunday.",
+          "speakText": "Let's play tennis on Sunday.",
+          "accepted": [
+            "Sunday"
+          ],
+          "options": [
+            "Thursday",
+            "Friday",
+            "Monday",
+            "Sunday"
+          ],
+          "correctIndex": 3,
+          "id": "course:en-a1-11:21",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "option:0:0:8",
+              "field": "option:0",
+              "start": 0,
+              "end": 8,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:1:0:6",
+              "field": "option:1",
+              "start": 0,
+              "end": 6,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:2:0:6",
+              "field": "option:2",
+              "start": 0,
+              "end": 6,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "option:3:0:6",
+              "field": "option:3",
+              "start": 0,
+              "end": 6,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "GAP",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Esta é uma prática guiada de forma e sentido. Use exatamente a expressão indicada no banco; depois releia a frase completa. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Complete a lacuna com a expressão 'Sunday' do banco. Observe como ela funciona na frase. Banco: Monday · Wednesday · Thursday · Friday · Sunday\nLet's play tennis on ____.",
+          "reference": "Let's play tennis on Sunday.",
+          "accepted": [
+            "Sunday"
+          ],
+          "id": "course:en-a1-11:22",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:35:41",
+              "field": "prompt",
+              "start": 35,
+              "end": 41,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:96:102",
+              "field": "prompt",
+              "start": 96,
+              "end": 102,
+              "surface": "Monday",
+              "translation": "segunda-feira",
+              "senseId": "en:Monday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:105:114",
+              "field": "prompt",
+              "start": 105,
+              "end": 114,
+              "surface": "Wednesday",
+              "translation": "quarta-feira",
+              "senseId": "en:Wednesday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:117:125",
+              "field": "prompt",
+              "start": 117,
+              "end": 125,
+              "surface": "Thursday",
+              "translation": "quinta-feira",
+              "senseId": "en:Thursday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:128:134",
+              "field": "prompt",
+              "start": 128,
+              "end": 134,
+              "surface": "Friday",
+              "translation": "sexta-feira",
+              "senseId": "en:Friday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:137:143",
+              "field": "prompt",
+              "start": 137,
+              "end": 143,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:144:149",
+              "field": "prompt",
+              "start": 144,
+              "end": 149,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "TEXT",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Em qual dia é o tênis? Leia ou ouça a situação antes de responder. Você pode voltar ao texto para conferir.",
+          "prompt": "Copie do texto apenas a resposta em inglês.\nLet's play tennis on Sunday.\nEm qual dia é o tênis?",
+          "reference": "Sunday",
+          "accepted": [
+            "Sunday"
+          ],
+          "id": "course:en-a1-11:23",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:44:49",
+              "field": "prompt",
+              "start": 44,
+              "end": 49,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:65:71",
+              "field": "prompt",
+              "start": 65,
+              "end": 71,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        },
+        {
+          "kind": "SPEAK",
+          "context": "Comunidade e lazer",
+          "locale": "en-CA",
+          "explanation": "Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.\nObjetivo: Convidar e reconhecer dia e lugar de um encontro.",
+          "helpPt": "Repita a frase mostrada em inglês. A transcrição é uma ajuda de prática; ela não mede fluência ou pronúncia. Let's propõe uma ação conjunta. On acompanha dia; at acompanha lugar ou hora. Extraia apenas o dia quando a pergunta pedir quando.",
+          "prompt": "Repita a frase em inglês.\nLet's play tennis on Sunday.",
+          "reference": "Let's play tennis on Sunday.",
+          "speakText": "Let's play tennis on Sunday.",
+          "accepted": [
+            "Let's play tennis on Sunday."
+          ],
+          "id": "course:en-a1-11:24",
+          "language": "en",
+          "courseId": "english-cefr-1",
+          "curriculumVersion": "english-cefr-1:v1:fb9563b84eb4b920",
+          "sourceRefs": [
+            "CEFR-2020",
+            "EP-public-2026"
+          ],
+          "topic": "Combinar um encontro simples",
+          "equivalents": [],
+          "lexicalHints": [
+            {
+              "id": "prompt:26:31",
+              "field": "prompt",
+              "start": 26,
+              "end": 31,
+              "surface": "Let's",
+              "translation": "Vamos; convite para fazer algo juntos",
+              "senseId": "en:Let's",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            },
+            {
+              "id": "prompt:47:53",
+              "field": "prompt",
+              "start": 47,
+              "end": 53,
+              "surface": "Sunday",
+              "translation": "domingo",
+              "senseId": "en:Sunday",
+              "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW"
+            }
+          ],
+          "skillId": "en-meeting"
+        }
+      ]
+    }
+  ]
+}
