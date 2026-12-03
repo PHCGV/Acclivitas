@@ -31,6 +31,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.unit.dp
 import br.com.acclivitas.prototype.shared.presentation.presentStudyQuestion
 import br.com.acclivitas.prototype.shared.data.RecordedAnswer
@@ -61,26 +62,30 @@ internal fun ActivityAndFeedbackScreen(
     onAcknowledgeFeedback: (sessionId: String, itemId: String) -> Unit,
     onExitToHome: () -> Unit,
     onLearningHelp: (suspend (br.com.acclivitas.prototype.shared.data.LearningHelp, String) -> String)? = null,
+    reviewing: Boolean = false, reviewResult: Boolean? = null, acknowledgementLabel: String? = null,
 ) {
     val tokens = LocalAcclivitasTokens.current
+    val mobile = session.sourceKind in listOf("LESSON", "REVIEW") && br.com.pausa.core.StudyCourse.entries.any { it.id == session.courseId }
+    val topInk = if (mobile) tokens.ink else tokens.studyOnBlue
+    val tooltips = remember { MobileTooltipState() }
     val fontScale = LocalDensity.current.fontScale
     val scope = rememberCoroutineScope()
-    var showOptionsDialog by rememberSaveable(session.id, item.id) { mutableStateOf(false) }
-    var chooseWord by rememberSaveable(session.id, item.id) { mutableStateOf(false) }
+    var showOptionsDialog by rememberSaveable(session.id, item.id, reviewing) { mutableStateOf(false) }
+    var chooseWord by rememberSaveable(session.id, item.id, reviewing) { mutableStateOf(false) }
     var lookupBusy by remember { mutableStateOf(false) }
     var translation by remember(session.id,item.id) { mutableStateOf<Pair<String,String>?>(null) }
     var lookupError by remember(session.id,item.id) { mutableStateOf<String?>(null) }
 
     val draftForItem = session.currentDraft?.takeIf { it.itemId == item.id }
-    var hasLocalEdits by rememberSaveable(session.id, item.id) { mutableStateOf(false) }
-    var selectedChoice by rememberSaveable(session.id, item.id) {
+    var hasLocalEdits by rememberSaveable(session.id, item.id, reviewing) { mutableStateOf(false) }
+    var selectedChoice by rememberSaveable(session.id, item.id, reviewing) {
         mutableStateOf((draftForItem?.answer as? StudyAnswer.Choice)?.index)
     }
-    var typedText by rememberSaveable(session.id, item.id) {
-        mutableStateOf((draftForItem?.answer as? StudyAnswer.Text)?.value ?: "")
+    var typedText by rememberSaveable(session.id, item.id, reviewing, stateSaver = TextFieldValue.Saver) {
+        mutableStateOf(TextFieldValue((draftForItem?.answer as? StudyAnswer.Text)?.value.orEmpty()))
     }
-    var finalTranscript by rememberSaveable(session.id, item.id) { mutableStateOf<String?>(null) }
-    var cardRevealed by rememberSaveable(session.id, item.id) { mutableStateOf(false) }
+    var finalTranscript by rememberSaveable(session.id, item.id, reviewing) { mutableStateOf<String?>(null) }
+    var cardRevealed by rememberSaveable(session.id, item.id, reviewing) { mutableStateOf(false) }
     var debounceJob by remember(session.id, item.id) { mutableStateOf<Job?>(null) }
     var flushingExit by remember(session.id, item.id) { mutableStateOf(false) }
 
@@ -89,20 +94,20 @@ internal fun ActivityAndFeedbackScreen(
         if (recordedAnswer == null && !hasLocalEdits && draftForItem != null) {
             when (val draftAns = draftForItem.answer) {
                 is StudyAnswer.Choice -> selectedChoice = draftAns.index
-                is StudyAnswer.Text -> typedText = draftAns.value
+                is StudyAnswer.Text -> typedText = TextFieldValue(draftAns.value)
                 else -> Unit
             }
         }
     }
 
     val presentation = remember(item) { presentStudyQuestion(item) }
-    val isAnswered = recordedAnswer != null
+    val isAnswered = recordedAnswer != null || reviewResult != null
     val isChoice = item.kind == ExerciseKind.CHOICE || item.kind == ExerciseKind.LISTEN
 
     fun currentPendingDraftAnswer(): StudyAnswer? = if (item.kind in listOf(ExerciseKind.SPEAK, ExerciseKind.FLASHCARD)) null else if (isChoice) {
         selectedChoice?.let { StudyAnswer.Choice(it) }
     } else {
-        typedText.takeIf { it.isNotEmpty() }?.let { StudyAnswer.Text(it) }
+        typedText.text.takeIf { it.isNotEmpty() }?.let { StudyAnswer.Text(it) }
     }
 
     fun scheduleTextDraftSave(newText: String) {
@@ -137,8 +142,9 @@ internal fun ActivityAndFeedbackScreen(
         }
     }
 
-    fun consult(hint: br.com.pausa.core.LexicalHint) {
+    fun consult(hint: br.com.pausa.core.LexicalHint, reveal: ((String) -> Unit)? = null) {
         if (lookupBusy || onLearningHelp == null) return
+        tooltips.active = null
         lookupBusy = true
         debounceJob?.cancel()
         scope.launch {
@@ -146,7 +152,7 @@ internal fun ActivityAndFeedbackScreen(
                 if (!isAnswered && !onSaveDraftSync(session.id,item.id,currentPendingDraftAnswer())) return@launch
                 val text = onLearningHelp(br.com.acclivitas.prototype.shared.data.LearningHelp.WORD,hint.id)
                 chooseWord = false
-                translation = hint.surface to text
+                if (reveal != null) reveal(text) else translation = hint.surface to text
             } catch (cancelled: kotlinx.coroutines.CancellationException) { throw cancelled }
             catch (e: Exception) { lookupError = e.message ?: "Não foi possível consultar. Tente novamente." }
             finally { lookupBusy = false }
@@ -157,7 +163,9 @@ internal fun ActivityAndFeedbackScreen(
         flushAndExit()
     }
 
+    MobileTooltipHost(tooltips) {
     StudyBlueSurfaceScaffold(
+        mobileLayout = mobile,
         actionError = actionError,
         onRetryActionError = onRetryActionError,
         onDismissActionError = onDismissActionError,
@@ -167,28 +175,31 @@ internal fun ActivityAndFeedbackScreen(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
+                if (mobile) BackIconButton(onClick = ::flushAndExit, tint = topInk)
                 LanguageFlag(languageCode = item.language ?: session.language)
                 val sourceCaption = if (session.sourceKind == "REVIEW") "Revisar" else
                     br.com.pausa.core.StudyLanguage.entries.firstOrNull { it.code == item.language }?.label ?: "Estudo"
                 Text(
-                    text = "$sourceCaption · ${displayIndex + 1}/${session.items.size}",
+                    text = if (reviewing) "Revisão · ${(session.preparation?.mobileProgress?.reviewIndex ?: 0) + 1}/${session.preparation?.mobileProgress?.reviewItemIds?.size ?: 1}"
+                        else "$sourceCaption · ${displayIndex + 1}/${session.items.size}",
                     style = MaterialTheme.typography.labelLarge,
                     fontWeight = FontWeight(650),
-                    color = tokens.studyOnBlue,
+                    color = topInk,
                     modifier = Modifier.weight(1f),
                 )
                 OptionsOverflowButton(
-                    onClick = { showOptionsDialog = true },
-                    tint = tokens.studyOnBlue,
+                    onClick = { tooltips.active = null; showOptionsDialog = true },
+                    tint = topInk,
                 )
             }
             SegmentedProgressBar(
-                completedSteps = displayIndex + if (isAnswered) 1 else 0,
-                totalSteps = session.items.size,
-                fillColor = PureWhite,
-                trackColor = PureWhite.copy(alpha = 0.28f),
+                completedSteps = if (reviewing) (session.preparation?.mobileProgress?.reviewIndex ?: 0) + if (isAnswered) 1 else 0
+                    else displayIndex + if (isAnswered) 1 else 0,
+                totalSteps = if (reviewing) session.preparation?.mobileProgress?.reviewItemIds?.size ?: session.items.size else session.items.size,
+                fillColor = if (mobile) tokens.accent else PureWhite,
+                trackColor = if (mobile) tokens.soft else PureWhite.copy(alpha = 0.28f),
             )
-            Text(
+            if (!(mobile && isAnswered)) Text(
                 text = presentation.title,
                 fontFamily = curriculumFontFor(presentation.title),
                 style = if (fontScale >= 1.5f) {
@@ -196,10 +207,20 @@ internal fun ActivityAndFeedbackScreen(
                 } else {
                     MaterialTheme.typography.headlineLarge
                 },
-                color = tokens.studyOnBlue,
+                color = topInk,
             )
         },
         bottomContent = {
+            if (mobile && isAnswered) {
+                val positive = reviewResult ?: (recordedAnswer?.correct == true)
+                MobileLessonFeedbackPanel(item, positive, reviewing, "${session.id}:${item.id}:feedback:$reviewing",
+                    verdictLabel = if (reviewing) { if (positive) "Correto" else "Ainda não" }
+                        else recordedAnswer?.let { answerVerdictLabel(item, it) },
+                    reviewScheduled = session.preparation?.mobileProgress != null,
+                    givenAnswer = (recordedAnswer?.answer as? StudyAnswer.Choice)?.index?.let(item.options::getOrNull),
+                    onConsult = if (onLearningHelp != null) ({ hint, reveal -> consult(hint, reveal) }) else null,
+                    consultationEnabled = !busy && !lookupBusy)
+            } else {
             StudyMediaBlock(item.media, "front")
             if (isAnswered || (item.kind == ExerciseKind.FLASHCARD && cardRevealed)) StudyMediaBlock(item.media, "back")
             if (!isAnswered && item.kind in listOf(ExerciseKind.LISTEN, ExerciseKind.SPEAK)) {
@@ -209,7 +230,8 @@ internal fun ActivityAndFeedbackScreen(
             if (presentation.support.isNotBlank()) Text(presentation.support, style = MaterialTheme.typography.bodyMedium,
                 fontFamily = curriculumFontFor(presentation.support), color = tokens.muted)
             if (presentation.passage.isNotBlank()) ConsultableText(item,"prompt",presentation.passage,
-                enabled = !busy && !lookupBusy && onLearningHelp != null,onSelect = ::consult,style = MaterialTheme.typography.titleMedium)
+                enabled = !busy && !lookupBusy && onLearningHelp != null,onSelect = { consult(it) },style = MaterialTheme.typography.titleMedium,
+                onConsult = { hint, reveal -> consult(hint, reveal) }, fieldOffset = presentation.passageStart)
             if (onLearningHelp != null) {
                 androidx.compose.material3.TextButton(onClick = { chooseWord = true },enabled = !busy && !lookupBusy) { Text("Consultar palavra") }
                 if (lookupBusy) Text("Consultando…")
@@ -226,7 +248,7 @@ internal fun ActivityAndFeedbackScreen(
                 ChoiceAnswersBlock(
                     options = item.options,
                     correctIndex = item.correctIndex,
-                    selectedIndex = if (isAnswered) (recordedAnswer.answer as? StudyAnswer.Choice)?.index else selectedChoice,
+                    selectedIndex = if (isAnswered) (recordedAnswer?.answer as? StudyAnswer.Choice)?.index else selectedChoice,
                     isAnswered = isAnswered,
                     enabled = !isAnswered && !busy && !flushingExit && !lookupBusy,
                     onSelect = { index ->
@@ -251,17 +273,17 @@ internal fun ActivityAndFeedbackScreen(
                     )
                 }
                 val displayedText = if (isAnswered) {
-                    (recordedAnswer.answer as? StudyAnswer.Text)?.value ?: typedText
+                    TextFieldValue((recordedAnswer?.answer as? StudyAnswer.Text)?.value ?: typedText.text)
                 } else {
                     typedText
                 }
                 OutlinedTextField(
                     value = displayedText,
                     onValueChange = { next ->
-                        if (!isAnswered && !flushingExit) {
+                        if (!isAnswered && !flushingExit && next.text.length <= 10_000) {
                             hasLocalEdits = true
-                            typedText = next.take(10_000)
-                            scheduleTextDraftSave(typedText)
+                            typedText = next
+                            if (next.composition == null) scheduleTextDraftSave(next.text) else debounceJob?.cancel()
                         }
                     },
                     label = { Text("Sua resposta") },
@@ -279,9 +301,10 @@ internal fun ActivityAndFeedbackScreen(
                     isLastItem = displayIndex == session.items.lastIndex,
                 )
             }
+            }
         },
         footerContent = {
-            if (recordedAnswer != null) {
+            if (isAnswered) {
                 Button(
                     onClick = { onAcknowledgeFeedback(session.id, item.id) },
                     enabled = !busy && !flushingExit && !lookupBusy,
@@ -294,7 +317,7 @@ internal fun ActivityAndFeedbackScreen(
                     ) {
                         ArrowRightGlyph(color = tokens.onAccent, modifier = Modifier.size(18.dp))
                         Text(
-                            text = if (displayIndex == session.items.lastIndex) {
+                            text = acknowledgementLabel ?: if (displayIndex == session.items.lastIndex) {
                                 "Ver resultado"
                             } else {
                                 "Próxima questão"
@@ -321,7 +344,7 @@ internal fun ActivityAndFeedbackScreen(
                 } else if (item.kind == ExerciseKind.SPEAK) {
                     !finalTranscript.isNullOrBlank()
                 } else {
-                    typedText.isNotBlank()
+                    typedText.text.isNotBlank() && typedText.composition == null
                 }
                 Button(
                     onClick = {
@@ -330,7 +353,7 @@ internal fun ActivityAndFeedbackScreen(
                         } else if (item.kind == ExerciseKind.SPEAK) {
                             finalTranscript?.let { StudyAnswer.Spoken(it, final = true) }
                         } else {
-                            typedText.takeIf { it.isNotBlank() }?.let { StudyAnswer.Text(it) }
+                            typedText.text.takeIf { it.isNotBlank() && typedText.composition == null }?.let { StudyAnswer.Text(it) }
                         }
                         if (answer != null) {
                             debounceJob?.cancel()
@@ -350,6 +373,7 @@ internal fun ActivityAndFeedbackScreen(
         },
     )
 
+    }
     if (showOptionsDialog) {
         val helpUnavailableReason = when {
             isAnswered -> "A correção desta atividade já está disponível."
@@ -376,7 +400,7 @@ internal fun ActivityAndFeedbackScreen(
             onExitLesson = ::flushAndExit,
         )
     }
-    if (chooseWord) WordChooser(item,onSelect=::consult,onDismiss={chooseWord=false})
+    if (chooseWord) WordChooser(item,onSelect={ consult(it) },onDismiss={chooseWord=false})
     translation?.let { (word,text) -> TranslationPanel(word,text) { translation=null } }
     lookupError?.let { message -> TranslationPanel("Consulta indisponível",message) { lookupError=null } }
 

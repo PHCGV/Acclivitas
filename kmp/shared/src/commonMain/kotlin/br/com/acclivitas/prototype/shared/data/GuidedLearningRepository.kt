@@ -15,6 +15,7 @@ sealed interface GuidedTarget {
 data class GuidedState(
     val profile: Profile, val target: GuidedTarget, val progressKey: String,
     val plan: GuidedPlan, val nextIndex: Int,
+    val language: String? = null, val locale: String? = null,
 ) {
     val complete: Boolean get() = nextIndex >= plan.entries.size
 }
@@ -54,24 +55,27 @@ class GuidedLearningRepository(
         val course: CurriculumCourse
         val level: String
         val plan: GuidedPlan
+        val locale: String
         when (target) {
             is GuidedTarget.Foundation -> {
                 course = catalog.courses.firstOrNull { it.language == target.language }
                     ?: throw IllegalArgumentException("Idioma indisponível.")
                 level = "A1"
                 plan = catalog.foundations(target.language)
+                locale = br.com.pausa.core.StudyLanguage.from(course.language).locale
             }
             is GuidedTarget.Lesson -> {
                 val context = catalog.lessonContext(target.lessonId)
                 course = context.course
                 level = context.unit.level
                 plan = context.lesson.guided
+                locale = context.lesson.items.firstOrNull()?.locale ?: br.com.pausa.core.StudyLanguage.from(course.language).locale
             }
         }
         val key = listOf(course.id, course.version, course.language, level, plan.id, plan.version).joinToString("|")
         val index = dao.guidedProgress(profile.name, key)?.nextIndex ?: 0
         check(index in 0..plan.entries.size) { "Progresso guiado incompatível com esta versão." }
-        return GuidedState(profile, target, key, plan, index)
+        return GuidedState(profile, target, key, plan, index, course.language, locale)
     }
 
     suspend fun pendingForLesson(profile: Profile, lessonId: String): GuidedState? {

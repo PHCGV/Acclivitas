@@ -14,6 +14,7 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -25,34 +26,44 @@ import br.com.acclivitas.prototype.shared.presentation.mobileRewardPreview
 import br.com.acclivitas.prototype.shared.presentation.mobileResumableSession
 
 @Composable
-internal fun MobileEnglishTrail(
+internal fun MobileCurriculumTrail(
     course: CurriculumCourse, snapshot: StudySnapshot, busy: Boolean, onLesson: (String) -> Unit,
     onSelect: (String, String) -> Unit, catalog: CurriculumCatalog,
     onFoundations: (String) -> Unit, onReview: () -> Unit, onApplication: (String) -> Unit,
-    onSkills: (() -> Unit)?,
+    onSkills: (() -> Unit)?, level: String, error: String?,
 ) {
     val tokens = LocalAcclivitasTokens.current
     val stationHeight = (150 * LocalDensity.current.fontScale.coerceAtLeast(1f)).dp
-    var selected by remember { mutableStateOf<CurriculumLessonReference?>(null) }
+    var selected by remember(course.id, course.version, level) { mutableStateOf<CurriculumLessonReference?>(null) }
     var chooseLanguage by remember { mutableStateOf(false) }
-    val next = nextCurriculumLesson(course, "A1", snapshot)
-    val resumableId = mobileResumableSession(snapshot, MobileFirstLesson.LESSON_ID, course.version)?.sourceId
+    val next = nextCurriculumLesson(course, level, snapshot)
+    val resumableId = snapshot.sessions.firstOrNull {
+        it.sourceKind == "LESSON" && it.courseId == course.id && it.courseVersion == course.version &&
+            it.profile == snapshot.budget.profile && it.generation == snapshot.budget.generation &&
+            !it.isResultReady && it.countForBalance && it.originAppId == null &&
+            course.units.any { unit -> unit.level == level && unit.lessons.any { lesson -> lesson.id == it.sourceId } }
+    }?.sourceId
     PageScrollContainer(applySafeDrawingPadding = false) {
+        error?.let { Text(it, color = tokens.error) }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text("Seu caminho", style = MaterialTheme.typography.headlineLarge)
-                Text("Inglês · Iniciante", color = tokens.muted)
+                Text("Uma etapa de cada vez", color = tokens.muted)
             }
-            TextButton(onClick = { chooseLanguage = true }) { LanguageFlag("en"); Text("Inglês · A1", Modifier.padding(start = 6.dp)) }
+            TextButton(onClick = { chooseLanguage = true }) { LanguageFlag(course.language); Text("${course.label} · $level", Modifier.padding(start = 6.dp)) }
         }
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             LivaArtwork(LivaPose.GUIDE, Modifier.size(90.dp))
             Column(Modifier.weight(1f)) {
-                Text("Vamos conhecer alguém?", style = MaterialTheme.typography.titleLarge)
-                Text("Comece pelos cumprimentos e diga seu nome.", color = tokens.muted)
+                Text("Seu próximo passo", style = MaterialTheme.typography.titleLarge)
+                Text("Aprenda, pratique e retome o que precisa rever.", color = tokens.muted)
             }
         }
-        course.units.filter { it.level == "A1" }.forEachIndexed { unitIndex, unit ->
+        OutlinedButton(onClick = { onFoundations(course.language) }, enabled = !busy,
+            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+            Text(if (course.language in listOf("ja", "ko")) "Aprender escrita" else "Explorar fundamentos")
+        }
+        course.units.filter { it.level == level }.forEachIndexed { unitIndex, unit ->
             Text("UNIDADE ${unitIndex + 1}", style = MaterialTheme.typography.labelMedium, color = tokens.accent)
             Text(unit.title, style = MaterialTheme.typography.headlineSmall)
             Box(Modifier.fillMaxWidth()) {
@@ -75,15 +86,20 @@ internal fun MobileEnglishTrail(
                         val unlocked = isCurriculumLessonUnlocked(course, lesson.id, snapshot)
                         val done = snapshot.completions.any { it.lessonId == lesson.id && it.courseVersion == course.version }
                         val current = lesson.id == (resumableId ?: next?.id)
+                        val pending = snapshot.sessions.firstOrNull { it.sourceId == lesson.id && it.courseVersion == course.version &&
+                            it.profile == snapshot.budget.profile && it.generation == snapshot.budget.generation && !it.isResultReady && it.countForBalance && it.originAppId == null }
+                        val reviewPending = pending?.preparation?.mobileProgress?.phase in listOf(MobileCurriculumPhase.REVIEW, MobileCurriculumPhase.REVIEW_FEEDBACK) ||
+                            pending?.preparation?.mobileLesson?.phase in listOf(MobileLessonPhase.REVIEW, MobileLessonPhase.REVIEW_FEEDBACK)
                         Box(Modifier.fillMaxWidth().height(stationHeight), contentAlignment = if (index % 2 == 0) Alignment.TopStart else Alignment.TopEnd) {
                             Column(Modifier.width(190.dp), horizontalAlignment = Alignment.CenterHorizontally,
                                 verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                                Surface(onClick = { selected = lesson }, enabled = unlocked && !busy,
+                                Surface(onClick = { if (lesson.id == MobileFirstLesson.LESSON_ID) selected = lesson else onLesson(lesson.id) }, enabled = unlocked && !busy,
                                     shape = CircleShape, shadowElevation = if (current) 8.dp else 0.dp,
                                     color = if (current) tokens.accent else tokens.surface,
                                     border = BorderStroke(if (current) 4.dp else 2.dp, if (current) tokens.onAccent else tokens.line),
                                     modifier = Modifier.size(84.dp).semantics {
-                                        contentDescription = "Abrir " + if (lesson.id == MobileFirstLesson.LESSON_ID) MobileFirstLesson.TITLE else lesson.title
+                                        contentDescription = "Abrir " + if (lesson.id == MobileFirstLesson.LESSON_ID) MobileFirstLesson.TITLE else "${lesson.title} · Unidade ${unitIndex + 1}"
+                                        stateDescription = when { reviewPending -> "Revisão pendente"; pending?.isCompleted == true -> "Correção pendente"; done -> "Concluída"; current -> "Etapa atual"; unlocked -> "Disponível"; else -> "Conclua a etapa anterior" }
                                     }) {
                                     Box(contentAlignment = Alignment.Center) {
                                         if (done) CheckGlyph(tokens.good, Modifier.size(30.dp))
@@ -98,30 +114,34 @@ internal fun MobileEnglishTrail(
                                         modifier = Modifier.padding(horizontal = 6.dp))
                                 }
                                 if (current) Surface(color = tokens.soft, shape = CircleShape) {
-                                    Text(if (lesson.id == resumableId) "CONTINUAR" else "COMECE AQUI", color = tokens.accent, style = MaterialTheme.typography.labelSmall, modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp))
+                                    Text(if (reviewPending) "REVISAR" else if (lesson.id == resumableId) "CONTINUAR" else "COMECE AQUI", color = tokens.accent, style = MaterialTheme.typography.labelSmall, modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp))
                                 }
+                                if (!unlocked) Text("Conclua a anterior", color = tokens.muted, style = MaterialTheme.typography.labelSmall)
                             }
                         }
                     }
                 }
             }
             if (unit.lessons.all { lesson -> snapshot.completions.any { it.lessonId == lesson.id && it.courseVersion == course.version } }) {
-                TextButton(onClick = { onApplication(unit.id) }) { Text("Aplicar o que aprendi") }
+                CompletedUnitApplication(catalog, unit.id, course.version, busy) { onApplication(unit.id) }
             }
         }
-        TextButton(onClick = { onFoundations("en") }) { Text("Explorar fundamentos") }
         TextButton(onClick = onReview) { Text("Revisar") }
+        next?.let { lesson -> TextButton(onClick = { onLesson(lesson.id) }, enabled = !busy) { Text("Continuar lição") } }
         onSkills?.let { TextButton(onClick = it) { Text("Minhas habilidades") } }
     }
     selected?.let { lesson ->
         MobileLessonDialog(onDismissRequest = { selected = null },
             title = { Text(if (lesson.id == MobileFirstLesson.LESSON_ID) MobileFirstLesson.TITLE else lesson.title) },
             text = { Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(if (lesson.id == MobileFirstLesson.LESSON_ID) "Aprenda a cumprimentar e dizer seu nome em inglês." else "Continue seu caminho no inglês.")
+                Text(course.units.first { unit -> unit.lessons.any { it.id == lesson.id } }.title,
+                    style = MaterialTheme.typography.titleMedium)
+                Text(if (lesson.checkpoint) "Retome o conteúdo desta unidade em cinco atividades." else
+                    "Conheça os exemplos e depois pratique em cinco atividades de ${course.label.lowercase()}.")
             } },
             confirmButton = {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    if (lesson.id == MobileFirstLesson.LESSON_ID) LessonRewardBadge(mobileRewardPreview(snapshot, lesson.id, course.version))
+                    LessonRewardBadge(mobileRewardPreview(snapshot, lesson.id, course.version))
                     Button(onClick = { selected = null; onLesson(lesson.id) }, enabled = !busy) {
                         Text(if (lesson.id == resumableId) "Continuar" else "Começar")
                     }
@@ -132,13 +152,31 @@ internal fun MobileEnglishTrail(
     if (chooseLanguage) AlertDialog(onDismissRequest = { chooseLanguage = false }, title = { Text("Seu idioma") },
         text = { Column(Modifier.verticalScroll(rememberScrollState())) {
             catalog.courses.forEach { item ->
-                TextButton(onClick = { chooseLanguage = false; onSelect(item.language, "A1") }) {
+                TextButton(onClick = { chooseLanguage = false; onSelect(item.language, if (item.language == course.language) level else "A1") }) {
                     LanguageFlag(item.language)
-                    Text(item.label, Modifier.padding(start = 6.dp))
+                    Column(Modifier.padding(start = 6.dp)) {
+                        Text(item.label)
+                        Text(if (item.language == course.language) "Atual · $level" else "Começa em A1", style = MaterialTheme.typography.bodySmall)
+                    }
                 }
             }
             Row { course.units.map { it.level }.distinct().forEach { level ->
-                TextButton(onClick = { chooseLanguage = false; onSelect("en", level) }) { Text(level) }
+                TextButton(onClick = { chooseLanguage = false; onSelect(course.language, level) }) { Text(level) }
             } }
         } }, confirmButton = { TextButton(onClick = { chooseLanguage = false }) { Text("Concluir") } })
+}
+
+@Composable
+private fun CompletedUnitApplication(catalog: CurriculumCatalog, unitId: String, version: String,
+    busy: Boolean, onOpen: () -> Unit) {
+    var available by remember(unitId, version) { mutableStateOf(false) }
+    var failure by remember(unitId, version) { mutableStateOf(false) }
+    var retry by remember(unitId, version) { mutableStateOf(0) }
+    LaunchedEffect(unitId, version, retry) {
+        try { available = catalog.unit(unitId).application != null; failure = false }
+        catch (cancelled: kotlinx.coroutines.CancellationException) { throw cancelled }
+        catch (_: Exception) { failure = true }
+    }
+    if (available) TextButton(onClick = onOpen, enabled = !busy) { Text("Aplicar o que aprendi") }
+    if (failure) TextButton(onClick = { retry++ }, enabled = !busy) { Text("Tentar abrir aplicação da unidade") }
 }

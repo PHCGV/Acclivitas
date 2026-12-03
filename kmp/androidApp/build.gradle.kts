@@ -38,8 +38,8 @@ android {
         applicationId = "br.com.acclivitas.prototype"
         minSdk = 29
         targetSdk = 36
-        versionCode = 5
-        versionName = "0.0.4-ui"
+        versionCode = 6
+        versionName = "0.0.5-ui"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField("Boolean", "DEFAULT_NATIVE_MONITOR", "false")
     }

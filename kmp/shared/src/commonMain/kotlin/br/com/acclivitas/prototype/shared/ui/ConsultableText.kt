@@ -19,23 +19,17 @@ import br.com.pausa.core.StudyItem
 
 @Composable
 internal fun ConsultableText(item: StudyItem, field: String, text: String, enabled: Boolean,
-    onSelect: (LexicalHint) -> Unit, style: TextStyle = MaterialTheme.typography.bodyLarge) {
-    val spans = remember(item,field,text) { LexicalLookup.visible(item,field,text) }
-    var layout by remember(text) { mutableStateOf<TextLayoutResult?>(null) }
-    val color = LocalAcclivitasTokens.current.accent
-    val annotated = buildAnnotatedString {
-        append(text)
-        spans.forEach { addStyle(SpanStyle(color = color,textDecoration = TextDecoration.Underline),it.start,it.end) }
-    }
-    Text(annotated,style = style,fontFamily = curriculumFontFor(text),onTextLayout = {layout=it},
-        modifier = Modifier.pointerInput(spans,enabled) {
-            detectTapGestures(onTap = { position ->
-                if (enabled) layout?.getOffsetForPosition(position)?.let { offset ->
-                    spans.firstOrNull {offset in it.start until it.end}?.let {onSelect(it.hint)}
-                }
-            })
-        }.semantics {
-            if (enabled && spans.size == 1) onClick("Consultar ${spans.single().hint.surface}") {onSelect(spans.single().hint);true}
+    onSelect: (LexicalHint) -> Unit, style: TextStyle = MaterialTheme.typography.bodyLarge,
+    onConsult: ((LexicalHint, (String) -> Unit) -> Unit)? = null, fieldOffset: Int? = null) {
+    val spans = remember(item,field,text,fieldOffset) { LexicalLookup.visible(item,field,text,fieldOffset) }
+    val content = br.com.acclivitas.prototype.shared.data.MobileLessonText(text, spans.map {
+        br.com.acclivitas.prototype.shared.data.MobileWordSense(it.start, it.end, it.hint.surface, it.hint.translation)
+    })
+    MobileWordText(content, style = style, enabled = enabled, locale = item.locale,
+        onConsult = { word, reveal ->
+            spans.firstOrNull { it.start == word.start }?.hint?.let { hint ->
+                if (onConsult != null) onConsult(hint, reveal) else onSelect(hint)
+            }
         })
 }
 

@@ -2,6 +2,9 @@ package br.com.acclivitas.prototype
 
 import android.os.Looper
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.SemanticsNodeInteraction
+import androidx.compose.ui.test.isDisplayed
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
@@ -74,6 +77,17 @@ class CurriculumJourneyUiTest {
         return future.get(15, TimeUnit.SECONDS)
     }
 
+    private fun SemanticsNodeInteraction.scrollIfNeeded(): SemanticsNodeInteraction = if (isDisplayed()) this else performScrollTo()
+
+    private fun finishVocabularyCards() {
+        while (compose.onAllNodesWithText("Revelar tradução").fetchSemanticsNodes().isNotEmpty()) {
+            compose.onNodeWithText("Revelar tradução").performClick()
+            compose.waitForIdle()
+            compose.onNodeWithText("Seguir").performClick()
+            compose.waitForIdle()
+        }
+    }
+
     private fun waitFor(condition: () -> Boolean) {
         compose.waitUntil(15_000) { shadowOf(Looper.getMainLooper()).idle(); condition() }
         compose.waitForIdle()
@@ -104,19 +118,22 @@ class CurriculumJourneyUiTest {
             }
         }
         compose.onNodeWithText("Idiomas").performClick()
-        compose.onNodeWithText("Continuar lição").performScrollTo().performClick()
-        compose.onNodeWithText("Ganhar tempo").performScrollTo().performClick()
+        compose.onNodeWithText("Continuar lição").scrollIfNeeded().performClick()
+        compose.onNodeWithText("Começar").scrollIfNeeded().performClick()
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Palavras e expressões desta lição")).fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithText("Buongiorno / Buonasera · bom dia / boa tarde ou noite ao chegar").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Ver vocabulário completo").scrollIfNeeded().performClick()
+        compose.onNodeWithText("Buongiorno / Buonasera · bom dia / boa tarde ou noite ao chegar").scrollIfNeeded().assertIsDisplayed()
         captureNativeScreenshot(compose.activity, capture)
-        compose.onNodeWithText("Buongiorno, mi chiamo Luca. · Apresentação na aula").performScrollTo().assertIsDisplayed()
-        compose.onNodeWithText("Ir para a atividade").performScrollTo().performClick()
-        compose.onNodeWithText("Na rua, à noite", substring = true).performScrollTo().assertIsDisplayed()
+        finishVocabularyCards()
+        compose.onNodeWithText("Buongiorno, mi chiamo Luca.").scrollIfNeeded().assertIsDisplayed()
+        compose.onNodeWithText("Apresentação na aula").scrollIfNeeded().assertIsDisplayed()
+        compose.onNodeWithText("Ir para a atividade").scrollIfNeeded().performClick()
+        compose.onNodeWithText("Na rua, à noite", substring = true).scrollIfNeeded().assertIsDisplayed()
         captureNativeScreenshot(compose.activity, capture + "-practice")
-        compose.onNodeWithContentDescription("Opções da lição").performScrollTo().performClick()
+        compose.onNodeWithContentDescription("Opções da lição").scrollIfNeeded().performClick()
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Explicação da etapa")).fetchSemanticsNodes().isNotEmpty() }
         captureNativeScreenshot(compose.activity, capture + "-explanation", dialog = true)
-        compose.onNodeWithText("Buongiorno / Buonasera · bom dia / boa tarde ou noite ao chegar").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Buongiorno / Buonasera · bom dia / boa tarde ou noite ao chegar").scrollIfNeeded().assertIsDisplayed()
         compose.onNodeWithText("Voltar à prática").performClick()
         assertTrue(repo.state.value!!.sessions.isEmpty())
         assertTrue(repo.state.value!!.bonusGrants.isEmpty())
@@ -128,10 +145,10 @@ class CurriculumJourneyUiTest {
         compose.onNodeWithText("Japonês").performClick()
         waitFor { repo.state.value!!.settings.learningLanguage == "ja" }
         compose.onNodeWithText("Japonês · A1").assertIsDisplayed()
-        compose.onNodeWithText("Aprender escrita").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Aprender escrita").scrollIfNeeded().assertIsDisplayed()
         captureNativeScreenshot(compose.activity, "curriculum-ja-trail-390")
-        compose.onNodeWithText("Japonês · A1").performClick()
-        compose.onNodeWithText("Coreano").performClick()
+        compose.onNodeWithText("Japonês · A1").scrollIfNeeded().performClick()
+        compose.onNodeWithText("Coreano").scrollIfNeeded().performClick()
         waitFor { repo.state.value!!.settings.learningLanguage == "ko" }
         compose.onNodeWithText("Coreano · A1").assertIsDisplayed()
         captureNativeScreenshot(compose.activity, "curriculum-ko-trail-390")
@@ -176,10 +193,10 @@ class CurriculumJourneyUiTest {
                 }
                 repo.startStudy(br.com.acclivitas.prototype.shared.data.StartStudy(br.com.pausa.core.StudySource.Lesson(lessonId), useWrittenAlternatives = true))
             }
-            compose.onNodeWithText("Continuar lição").performScrollTo().performClick()
+            compose.onNodeWithText("Continuar lição").scrollIfNeeded().performClick()
         } else {
-            compose.onNodeWithText("Continuar lição").performScrollTo().performClick()
-            compose.onNodeWithText("Ganhar tempo").performScrollTo().performClick()
+            compose.onNodeWithText("Continuar lição").scrollIfNeeded().performClick()
+            compose.onNodeWithText("Começar").scrollIfNeeded().performClick()
             waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Preparação · sem nota ou bônus")).fetchSemanticsNodes().isNotEmpty() }
             assertNull(repo.state.value!!.activeSession)
             assertEquals(60_000L, repo.state.value!!.budget.remainingMs)
@@ -188,13 +205,16 @@ class CurriculumJourneyUiTest {
             captureNativeScreenshot(compose.activity, "catalog-$language-preparation-390")
             while (!state.complete) {
                 val entry = state.plan.entries[state.nextIndex]
-                if (entry.phase == "guided") compose.onNodeWithText("Ir para a atividade").performScrollTo().performClick()
+                if (entry.phase == "guided") {
+                    finishVocabularyCards()
+                    compose.onNodeWithText("Ir para a atividade").scrollIfNeeded().performClick()
+                }
                 val question = entry.question!!
-                compose.onNodeWithText(question.answer).performScrollTo().performClick()
-                compose.onNodeWithText("Conferir").performScrollTo().performClick()
+                compose.onNodeWithText(question.answer).scrollIfNeeded().performClick()
+                compose.onNodeWithText("Conferir").scrollIfNeeded().performClick()
                 val previous = state.nextIndex
                 waitFor { io { guided.load(profile, target).nextIndex } > previous }
-                compose.onNodeWithText("Continuar").performScrollTo().performClick()
+                compose.onNodeWithText("Continuar").scrollIfNeeded().performClick()
                 state = io { guided.load(profile, target) }
             }
         }
@@ -205,16 +225,16 @@ class CurriculumJourneyUiTest {
         captureNativeScreenshot(compose.activity, "catalog-$language-assessment-390")
         for ((index, item) in session.items.withIndex()) {
             if (item.kind == ExerciseKind.CHOICE) {
-                compose.onNodeWithText(item.options[item.correctIndex]).performScrollTo().performClick()
+                compose.onNodeWithText(item.options[item.correctIndex]).scrollIfNeeded().performClick()
             } else {
-                compose.onNodeWithText("Sua resposta").performScrollTo().performTextInput(item.accepted.first())
+                compose.onNodeWithText("Sua resposta").scrollIfNeeded().performTextInput(item.accepted.first())
             }
-            compose.onNodeWithText("Conferir resposta").performScrollTo().performClick()
+            compose.onNodeWithText("Conferir resposta").scrollIfNeeded().performClick()
             waitFor { repo.state.value!!.activeSession!!.answers.size == index + 1 }
             if (index == session.items.lastIndex) {
                 assertFalse(repo.state.value!!.activeSession!!.isResultReady)
-                compose.onNodeWithText("Ver resultado").performScrollTo().performClick()
-            } else compose.onNodeWithText("Próxima questão").performScrollTo().performClick()
+                compose.onNodeWithText("Ver resultado").scrollIfNeeded().performClick()
+            } else compose.onNodeWithText("Próxima questão").scrollIfNeeded().performClick()
             waitFor { repo.state.value!!.activeSession!!.feedbackAcknowledgedCount == index + 1 }
         }
         assertTrue(repo.state.value!!.activeSession!!.isResultReady)
@@ -225,27 +245,27 @@ class CurriculumJourneyUiTest {
 
     private fun completeWritingViaUi(language: String) {
         compose.onNodeWithText("Idiomas").performClick()
-        compose.onNodeWithText("Aprender escrita").performScrollTo().performClick()
+        compose.onNodeWithText("Aprender escrita").scrollIfNeeded().performClick()
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Da forma ao sentido")).fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithText("Continuar etapa").performScrollTo().performClick()
+        compose.onNodeWithText("Continuar etapa").scrollIfNeeded().performClick()
         val guided = repo.guidedLearning!!
         val target = GuidedTarget.Foundation(language)
         var state = io { guided.load(br.com.pausa.core.Profile.DEMO, target) }
         while (!state.complete) {
             val entry = state.plan.entries[state.nextIndex]
-            if (entry.phase == "guided") compose.onNodeWithText("Ir para a atividade").performScrollTo().performClick()
-            compose.onNodeWithText(entry.question!!.answer).performScrollTo().performClick()
-            compose.onNodeWithText("Conferir").performScrollTo().performClick()
+            if (entry.phase == "guided") compose.onNodeWithText("Ir para a atividade").scrollIfNeeded().performClick()
+            compose.onNodeWithText(entry.question!!.answer).scrollIfNeeded().performClick()
+            compose.onNodeWithText("Conferir").scrollIfNeeded().performClick()
             val previous = state.nextIndex
             waitFor { io { guided.load(br.com.pausa.core.Profile.DEMO, target).nextIndex } > previous }
-            compose.onNodeWithText("Continuar").performScrollTo().performClick()
+            compose.onNodeWithText("Continuar").scrollIfNeeded().performClick()
             state = io { guided.load(br.com.pausa.core.Profile.DEMO, target) }
         }
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Voltar à trilha")).fetchSemanticsNodes().isNotEmpty() }
         captureNativeScreenshot(compose.activity, "catalog-$language-writing-complete-390")
         assertTrue(repo.state.value!!.sessions.isEmpty())
         assertTrue(repo.state.value!!.bonusGrants.isEmpty())
-        compose.onNodeWithText("Voltar à trilha").performScrollTo().performClick()
+        compose.onNodeWithText("Voltar à trilha").scrollIfNeeded().performClick()
     }
 
     @Test fun allSevenLanguagesAndFourLevelsUseTheRealCompositionAndSurviveRecreation() {
@@ -253,7 +273,7 @@ class CurriculumJourneyUiTest {
         assertNotNull(repo.decks)
         compose.onNodeWithText("Idiomas").performClick()
         compose.onNodeWithText("Inglês · A1").performClick()
-        catalog.courses.forEach { compose.onNodeWithText(it.label).performScrollTo().assertIsDisplayed() }
+        catalog.courses.forEach { compose.onNodeWithText(it.label).scrollIfNeeded().assertIsDisplayed() }
         captureNativeScreenshot(compose.activity, "catalog-all-languages-selector-390", dialog = true)
         compose.onNodeWithText("Concluir").performClick()
         for (course in catalog.courses) {
@@ -261,13 +281,13 @@ class CurriculumJourneyUiTest {
                 val current = repo.state.value!!.settings
                 val label = catalog.courses.first { it.language == current.learningLanguage }.label
                 if (current.learningLanguage != course.language) {
-                    compose.onNodeWithText("$label · ${current.learningLevel}").performScrollTo().performClick()
-                    compose.onNodeWithText(course.label).performScrollTo().performClick()
+                    compose.onNodeWithText("$label · ${current.learningLevel}").scrollIfNeeded().performClick()
+                    compose.onNodeWithText(course.label).scrollIfNeeded().performClick()
                     waitFor { repo.state.value!!.settings.learningLanguage == course.language }
                 }
                 if (repo.state.value!!.settings.learningLevel != level) {
-                    compose.onNodeWithText("${course.label} · ${current.learningLevel}").performScrollTo().performClick()
-                    compose.onNodeWithText(level).performScrollTo().performClick()
+                    compose.onNodeWithText("${course.label} · ${current.learningLevel}").scrollIfNeeded().performClick()
+                    compose.onNodeWithText(level).scrollIfNeeded().performClick()
                 }
                 waitFor { repo.state.value!!.settings.learningLanguage == course.language && repo.state.value!!.settings.learningLevel == level }
                 compose.onNodeWithText("${course.label} · $level").assertIsDisplayed()
@@ -285,17 +305,18 @@ class CurriculumJourneyUiTest {
         io { repo.selectLearning("fr", "A1") }
         compose.onNodeWithText("Idiomas").performClick()
         val course = (repo.catalog as br.com.acclivitas.prototype.shared.data.CurriculumCatalog).courses.first { it.language == "fr" }
-        val title = course.units.first().title
         app.failUnits = true
-        compose.onNodeWithText(title).performScrollTo().performClick()
-        waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Conteúdo indisponível. Tente abrir novamente.")).fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithText("Conteúdo indisponível. Tente abrir novamente.").performScrollTo().assertIsDisplayed()
-        captureNativeScreenshot(compose.activity, "catalog-resource-error-390")
+        compose.onNodeWithContentDescription("Abrir Lição 1 · Unidade 1").scrollIfNeeded().performClick()
+        compose.onNodeWithText("Começar").performClick()
+        waitFor { compose.onAllNodesWithText("Conteúdo indisponível. Tente abrir novamente.").fetchSemanticsNodes().isNotEmpty() }
+        compose.onNodeWithText("Conteúdo indisponível. Tente abrir novamente.").assertIsDisplayed()
+        captureNativeScreenshot(compose.activity, "catalog-resource-error-390", dialog = true)
         app.failUnits = false
-        compose.onNodeWithText("Tentar abrir unidade").performScrollTo().performClick()
-        val objective = io { (repo.catalog as br.com.acclivitas.prototype.shared.data.CurriculumCatalog).unit(course.units.first().id).objective }
-        waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText(objective)).fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithText(objective).performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Tentar novamente").performClick()
+        val pending = io { repo.guidedLearning!!.pendingForLesson(br.com.pausa.core.Profile.DEMO, course.units.first().lessons.first().id) }!!
+        val title = pending.plan.entries[pending.nextIndex].title
+        waitFor { compose.onAllNodesWithText(title).fetchSemanticsNodes().isNotEmpty() }
+        compose.onNodeWithText(title).scrollIfNeeded().assertIsDisplayed()
         assertEquals("fr", repo.state.value!!.settings.learningLanguage)
         assertTrue(repo.state.value!!.sessions.isEmpty())
     }
@@ -306,14 +327,14 @@ class CurriculumJourneyUiTest {
         try {
             compose.activityRule.scenario.recreate()
             compose.onNodeWithText("Idiomas").performClick()
-            compose.onNodeWithText("Inglês · A1").performScrollTo().performClick()
+            compose.onNodeWithText("Inglês · A1").scrollIfNeeded().performClick()
             for (label in listOf("Inglês", "Espanhol", "Francês", "Italiano", "Alemão", "Japonês", "Coreano")) {
-                compose.onNodeWithText(label).performScrollTo().assertIsDisplayed()
+                compose.onNodeWithText(label).scrollIfNeeded().assertIsDisplayed()
             }
             captureNativeScreenshot(compose.activity, "catalog-selector-dark-font200-360", dialog = true)
-            compose.onNodeWithText("Coreano").performScrollTo().performClick()
+            compose.onNodeWithText("Coreano").scrollIfNeeded().performClick()
             waitFor { repo.state.value!!.settings.learningLanguage == "ko" }
-            compose.onNodeWithText("Aprender escrita").performScrollTo().assertIsDisplayed()
+            compose.onNodeWithText("Aprender escrita").scrollIfNeeded().assertIsDisplayed()
             captureNativeScreenshot(compose.activity, "catalog-ko-trail-dark-font200-360")
         } finally { org.robolectric.RuntimeEnvironment.setFontScale(1f) }
     }
@@ -355,18 +376,18 @@ class CurriculumJourneyUiTest {
         }
         val before = repo.state.value!!
         compose.onNodeWithText("Idiomas").performClick()
-        compose.onNodeWithText(ref.title).performScrollTo().performClick()
-        compose.onNodeWithText("Aplicar o que aprendi").performScrollTo().performClick()
+        waitFor { compose.onAllNodesWithText("Aplicar o que aprendi").fetchSemanticsNodes().isNotEmpty() }
+        compose.onNodeWithText("Aplicar o que aprendi").scrollIfNeeded().performClick()
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasSetTextAction()).fetchSemanticsNodes().isNotEmpty() }
-        compose.onNode(androidx.compose.ui.test.hasSetTextAction()).performScrollTo().performTextInput("My own introduction for this practice.")
-        compose.onAllNodes(androidx.compose.ui.test.isToggleable())[0].performScrollTo().performClick()
+        compose.onNode(androidx.compose.ui.test.hasSetTextAction()).scrollIfNeeded().performTextInput("My own introduction for this practice.")
+        compose.onAllNodes(androidx.compose.ui.test.isToggleable())[0].scrollIfNeeded().performClick()
         compose.activityRule.scenario.recreate()
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("My own introduction for this practice.")).fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithText("My own introduction for this practice.").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("My own introduction for this practice.").scrollIfNeeded().assertIsDisplayed()
         captureNativeScreenshot(compose.activity, capture)
-        compose.onNodeWithText("Salvar produção").performScrollTo().performClick()
+        compose.onNodeWithText("Salvar produção").scrollIfNeeded().performClick()
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Produção salva neste perfil.")).fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithText("Produção salva neste perfil.").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Produção salva neste perfil.").scrollIfNeeded().assertIsDisplayed()
         val saved = io { repo.guidedLearning!!.applications.load(br.com.pausa.core.Profile.DEMO, ref.id) }
         assertEquals(setOf(0), saved.response.checkedCriteria)
         assertEquals(before.budget, repo.state.value!!.budget)
@@ -379,28 +400,28 @@ class CurriculumJourneyUiTest {
         compose.onNodeWithText("Inglês · A1").performClick()
         compose.onNodeWithText("Japonês").performClick()
         waitFor { repo.state.value!!.settings.learningLanguage == "ja" }
-        compose.onNodeWithText("Aprender escrita").performScrollTo().performClick()
+        compose.onNodeWithText("Aprender escrita").scrollIfNeeded().performClick()
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Entender a escrita")).fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithText("Entender a escrita").assertIsDisplayed()
         captureNativeScreenshot(compose.activity, "curriculum-ja-writing-map-390")
-        compose.onNodeWithText("Continuar etapa").performScrollTo().performClick()
-        compose.onNodeWithText("ア").performScrollTo().performClick()
+        compose.onNodeWithText("Continuar etapa").scrollIfNeeded().performClick()
+        compose.onNode(androidx.compose.ui.test.hasText("ア") and androidx.compose.ui.test.hasClickAction()).scrollIfNeeded().performClick()
         val target = GuidedTarget.Foundation("ja")
         val profile = repo.state.value!!.budget.profile
         val guided = repo.guidedLearning!!
         val state = io { guided.load(profile, target) }
         assertEquals(0, state.nextIndex)
         assertNull(repo.state.value!!.activeSession)
-        compose.onNodeWithText("Ir para a atividade").performScrollTo().performClick()
+        compose.onNodeWithText("Ir para a atividade").scrollIfNeeded().performClick()
         val question = state.plan.entries.first().question!!
         val wrong = question.options.first { it != question.answer }
-        compose.onNodeWithText(wrong).performScrollTo().performClick()
-        compose.onNodeWithText("Conferir").performScrollTo().performClick()
+        compose.onNodeWithText(wrong).scrollIfNeeded().performClick()
+        compose.onNodeWithText("Conferir").scrollIfNeeded().performClick()
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Tentar novamente")).fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithText("Tentar novamente").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Tentar novamente").scrollIfNeeded().assertIsDisplayed()
         assertEquals(0, io { guided.load(profile, target).nextIndex })
-        compose.onNodeWithText(question.answer).performScrollTo().performClick()
-        compose.onNodeWithText("Tentar novamente").performScrollTo().performClick()
+        compose.onNodeWithText(question.answer).scrollIfNeeded().performClick()
+        compose.onNodeWithText("Tentar novamente").scrollIfNeeded().performClick()
         waitFor { io { guided.load(profile, target).nextIndex } == 1 }
         assertTrue(repo.state.value!!.sessions.isEmpty())
         assertTrue(repo.state.value!!.bonusGrants.isEmpty())
@@ -410,21 +431,21 @@ class CurriculumJourneyUiTest {
     @Test fun koreanTrailAndHangulBuilderMatchTheApprovedLearningPathWithoutScoring() {
         compose.onNodeWithText("Idiomas").performClick()
         compose.onNodeWithText("Inglês · A1").performClick()
-        compose.onNodeWithText("Coreano").performClick()
+        compose.onNodeWithText("Coreano").scrollIfNeeded().performClick()
         waitFor { repo.state.value!!.settings.learningLanguage == "ko" }
         compose.onNodeWithText("Coreano · A1").assertIsDisplayed()
-        compose.onNodeWithText("Seu caminho ganha forma.").assertIsDisplayed()
-        compose.onNodeWithText("Aprender escrita").assertIsDisplayed()
+        compose.onNodeWithText("Seu caminho").assertIsDisplayed()
+        compose.onNodeWithText("Aprender escrita").scrollIfNeeded().assertIsDisplayed()
         captureNativeScreenshot(compose.activity, "curriculum-ko-trail-e5-390")
-        compose.onNodeWithText("Continuar lição").performScrollTo().assertIsDisplayed()
-        compose.onNodeWithText("Revisar").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Continuar lição").scrollIfNeeded().assertIsDisplayed()
+        compose.onNodeWithText("Revisar").scrollIfNeeded().assertIsDisplayed()
 
-        compose.onNodeWithText("Aprender escrita").performScrollTo().performClick()
+        compose.onNodeWithText("Aprender escrita").scrollIfNeeded().performClick()
         waitFor { compose.onAllNodes(androidx.compose.ui.test.hasText("Da forma ao sentido")).fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithText("Da forma ao sentido").assertIsDisplayed()
-        compose.onNodeWithText("Continuar etapa").performScrollTo().performClick()
+        compose.onNodeWithText("Continuar etapa").scrollIfNeeded().performClick()
         compose.onNodeWithText("ㅎ + ㅏ → 하").assertIsDisplayed()
-        compose.onNodeWithText("ㅗ").performScrollTo().performClick()
+        compose.onNodeWithText("ㅗ").scrollIfNeeded().performClick()
         compose.onNodeWithText("ㅎ + ㅗ → 호").assertIsDisplayed()
         captureNativeScreenshot(compose.activity, "curriculum-ko-hangul-builder-e5-390")
 
@@ -434,7 +455,7 @@ class CurriculumJourneyUiTest {
     }
     private fun clickReady(text: String) {
         waitFor {compose.onAllNodes(androidx.compose.ui.test.hasText(text,substring=false) and isEnabled()).fetchSemanticsNodes().isNotEmpty()}
-        compose.onNodeWithText(text,substring=false).performScrollTo().performClick()
+        compose.onNodeWithText(text,substring=false).scrollIfNeeded().performClick()
     }
 
     private fun openLexicalLesson() {
@@ -459,7 +480,7 @@ class CurriculumJourneyUiTest {
         openLexicalLesson()
         clickReady("Maya")
         // The passage has one authored occurrence, exposing its semantic click action too.
-        val passage=compose.onNodeWithText("Hello. My name is Maya. Nice to meet you.").performScrollTo()
+        val passage=compose.onNodeWithText("Hello. My name is Maya. Nice to meet you.").scrollIfNeeded()
         val layouts=mutableListOf<androidx.compose.ui.text.TextLayoutResult>()
         passage.fetchSemanticsNode().config[androidx.compose.ui.semantics.SemanticsActions.GetTextLayoutResult].action!!.invoke(layouts)
         passage.performTouchInput { click(layouts.single().getBoundingBox(0).center) }
@@ -469,7 +490,9 @@ class CurriculumJourneyUiTest {
         val session=repo.state.value!!.activeSession!!
         assertEquals(br.com.pausa.core.StudyAnswer.Choice(3),session.currentDraft!!.answer)
         assertEquals("ASSISTED",io {repo.learningEvidence!!.sessionAssistance(session.id,session.currentItem!!.id)})
-        compose.onNodeWithText("Fechar",substring=false).performClick()
+        compose.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+        compose.waitForIdle()
+        compose.onNodeWithText("Olá", substring = false).assertDoesNotExist()
         clickReady("Conferir resposta")
         waitFor {repo.state.value!!.activeSession!!.answers.size==1}
         assertEquals(1,repo.state.value!!.activeSession!!.answers.size)
@@ -483,8 +506,8 @@ class CurriculumJourneyUiTest {
         waitFor {compose.onAllNodes(androidx.compose.ui.test.hasText("Resultados por habilidade")).fetchSemanticsNodes().isNotEmpty()}
         captureNativeScreenshot(compose.activity,"m0-m11-skills-empty")
         waitFor {compose.onAllNodes(androidx.compose.ui.test.hasText("Aprender e praticar")).fetchSemanticsNodes().isNotEmpty()}
-        compose.onAllNodes(androidx.compose.ui.test.hasText("Aprender e praticar"))[0].performScrollTo().performClick()
-        compose.onNodeWithText("Hello significa olá.",substring=true).performScrollTo().assertIsDisplayed()
+        compose.onAllNodes(androidx.compose.ui.test.hasText("Aprender e praticar"))[0].scrollIfNeeded().performClick()
+        compose.onNodeWithText("Hello significa olá.",substring=true).scrollIfNeeded().assertIsDisplayed()
         captureNativeScreenshot(compose.activity,"m0-m11-greeting-learn")
         clickReady("Aplicar sem ajuda")
         clickReady("Rever explicação")
@@ -528,8 +551,8 @@ class CurriculumJourneyUiTest {
             val p=io {repo.learningEvidence!!.available().first {it.plan.id==skillId}.plan}
             val label="Aprender e praticar: ${p.title}"
             waitFor {compose.onAllNodes(androidx.compose.ui.test.hasContentDescription(label) and isEnabled()).fetchSemanticsNodes().isNotEmpty()}
-            compose.onNodeWithContentDescription(label).performScrollTo().performClick()
-            compose.onNodeWithText(p.teaching,substring=false).performScrollTo().assertIsDisplayed()
+            compose.onNodeWithContentDescription(label).scrollIfNeeded().performClick()
+            compose.onNodeWithText(p.teaching,substring=false).scrollIfNeeded().assertIsDisplayed()
             captureNativeScreenshot(compose.activity,"m0-m11-$skillId-teaching")
             clickReady("Aplicar sem ajuda")
             val question=p.variants[0]
@@ -552,12 +575,12 @@ class CurriculumJourneyUiTest {
             clickReady("Minhas habilidades")
             val label="Aprender e praticar: Cumprimentar em uma conversa"
             waitFor {compose.onAllNodes(androidx.compose.ui.test.hasContentDescription(label) and isEnabled()).fetchSemanticsNodes().isNotEmpty()}
-            compose.onNodeWithContentDescription(label).performScrollTo().performClick()
+            compose.onNodeWithContentDescription(label).scrollIfNeeded().performClick()
             clickReady("Aplicar sem ajuda")
             clickReady("Cumprimentando")
             clickReady("Conferir aplicação")
             waitFor {compose.onAllNodes(androidx.compose.ui.test.hasText("Tentativa sem consulta",substring=false)).fetchSemanticsNodes().isNotEmpty()}
-            compose.onNodeWithText("Tentativa sem consulta",substring=false).performScrollTo().assertIsDisplayed()
+            compose.onNodeWithText("Tentativa sem consulta",substring=false).scrollIfNeeded().assertIsDisplayed()
             captureNativeScreenshot(compose.activity,"m0-m11-skills-dark-font200")
         } finally {org.robolectric.RuntimeEnvironment.setFontScale(1f)}
     }

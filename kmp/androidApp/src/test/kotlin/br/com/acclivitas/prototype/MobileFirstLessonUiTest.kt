@@ -409,7 +409,7 @@ class MobileFirstLessonUiTest {
                 }
                 MobileLessonPhase.REVIEW -> {
                     compose.onNodeWithContentDescription("Voltar").performClick()
-                    compose.onNodeWithText("CONTINUAR").performScrollTo().assertIsDisplayed()
+                    compose.onNodeWithText("REVISAR").performScrollTo().assertIsDisplayed()
                     compose.onNodeWithContentDescription("Abrir Seu primeiro contato").performScrollTo().performClick()
                     tap("Continuar")
                     compose.waitUntil(20000) { shadowOf(Looper.getMainLooper()).idle();

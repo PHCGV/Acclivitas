@@ -1,5 +1,11 @@
 # Limitações conhecidas e pendências · KMP
 
+## Expansão mobile dos sete cursos · 03/12/2026
+
+Interface comum EN/ES/FR/IT/DE/JA/KO, A1–B2: trilha, preparação autoral, feedback, revisão persistida e resultado com tempo confirmado. Pré-requisitos/fundamentos, snapshots v1, respostas iniciais e concessão única preservados. Crítica UX/Motion/Features/Design Critic integrada; JA/KO mostram pergunta, pista/glosa/leitura autorais e detalhes completos. **372 testes host aprovados**, zero falhas/erros/ignorados (54+54+161+103), mais7 Node. APKs debug/nativeDebug0.0.5-ui/código6 compilados, identidades/assinaturas/533 recursos por APK conferidos. Somente o debug foi copiado para entrega, fora dos arquivos versionados.
+
+Cobertura editorial permanece parcial:7 lições com vocabulário guiado e52 itens com consulta; contexto não foi convertido em tradução. Revisão humana, eficácia, voz/leitor/gesto físicos e Apple pendentes. Implementação validada sobre a base `9da353b5`, branch `refactor/kmp`, sem bases reais; commit e push autorizados posteriormente pelo usuário. [Escopo e evidências](MOBILE-CURRICULUM.md).
+
 Este documento registra o que já foi observado na execução local no Linux e o que permanece pendente após a consolidação E6 no host Android (29/11/2026).
 
 ## Piloto A1 com MiroFish · 01/12/2026

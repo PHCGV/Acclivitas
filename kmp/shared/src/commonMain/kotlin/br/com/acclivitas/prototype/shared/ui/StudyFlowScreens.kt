@@ -34,6 +34,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import br.com.acclivitas.prototype.shared.data.*
+import br.com.pausa.core.ExerciseKind
+import br.com.pausa.core.StudyRules
 import br.com.acclivitas.prototype.shared.data.PrototypeSampleCatalog
 import br.com.acclivitas.prototype.shared.data.ReturnOutcome
 import br.com.acclivitas.prototype.shared.data.StudyCatalog
@@ -62,6 +65,8 @@ internal fun SessionChoiceScreen(
     onChangeUseVoice: (Boolean) -> Unit = {},
     sourceTitle: String = if (source is StudySource.Review) "Revisar" else "Lição 1",
     balanceEligible: Boolean = true,
+    curriculumLesson: Boolean = false, courseId: String? = null, courseVersion: String? = null,
+    sourceDescription: String? = null,
 ) {
     val tokens = LocalAcclivitasTokens.current
     val budget = snapshot.budget
@@ -69,6 +74,43 @@ internal fun SessionChoiceScreen(
     val shortBonusLabel = formatShortGrantDuration(budget.profile.bonusMs)
     val longBonusLabel = formatGrantDuration(budget.profile.bonusMs)
     val isReview = source is StudySource.Review
+    var lastStartCountForBalance by rememberSaveable(source, originAppId) { mutableStateOf(true) }
+    fun start(countForBalance: Boolean) { lastStartCountForBalance = countForBalance; onStartStudy(countForBalance) }
+
+    if (curriculumLesson && source is StudySource.Lesson && courseId != null && courseVersion != null) {
+        MobileTooltipHost {
+            MobileLessonDialog(onDismissRequest = onBack, title = { Text(sourceTitle) }, text = {
+                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    sourceDescription?.let { Text(it, style = MaterialTheme.typography.bodyLarge) }
+                    Text("Aprenda com exemplos e depois pratique em cinco atividades.")
+                    if (actionError != null) {
+                        Text(actionError, color = tokens.error)
+                        androidx.compose.material3.TextButton(onClick = onRetryActionError ?: { start(lastStartCountForBalance) }, enabled = !busy) { Text("Tentar novamente") }
+                    }
+                    if (voiceAvailable) Row(Modifier.fillMaxWidth().toggleable(value = useVoice, enabled = !busy,
+                        role = Role.Checkbox, onValueChange = onChangeUseVoice), verticalAlignment = Alignment.CenterVertically) {
+                        Checkbox(checked = useVoice, onCheckedChange = null)
+                        Text("Usar áudio e microfone")
+                    } else Text("As atividades seguem por escrito, sem avaliação oral.", style = MaterialTheme.typography.bodySmall, color = tokens.muted)
+                }
+            }, confirmButton = {
+                androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    LessonRewardBadge(br.com.acclivitas.prototype.shared.presentation.curriculumRewardPreview(snapshot,
+                        source.id, courseId, courseVersion, originAppId))
+                    Button(onClick = { start(true) }, enabled = !busy) {
+                        Text(if (br.com.acclivitas.prototype.shared.presentation.curriculumResumableSession(snapshot,
+                                source.id, courseId, courseVersion, originAppId) != null) "Continuar" else "Começar")
+                    }
+                }
+            }, dismissButton = {
+                Row {
+                    androidx.compose.material3.TextButton(onClick = { start(false) }, enabled = !busy) { Text("Só estudar") }
+                    androidx.compose.material3.TextButton(onClick = onBack, enabled = !busy) { Text("Voltar") }
+                }
+            })
+        }
+        return
+    }
 
     SystemBackHandler(enabled = !busy, onBack = onBack)
 
@@ -272,7 +314,36 @@ internal fun StudyFlowScreen(
     backendLabel: String = "SIMULATED",
     preparationAlreadyCompleted: Boolean = false,
     learningEvidence: br.com.acclivitas.prototype.shared.data.LearningEvidenceRepository? = null,
+    onAdvanceCurriculum: ((Int) -> Unit)? = null,
+    onReviewCurriculum: ((Int, StudyAnswer) -> Unit)? = null,
+    onUseWrittenReview: ((Int) -> Unit)? = null,
 ) {
+    val mobile = session.preparation?.mobileProgress
+    val presentation = session.preparation?.mobilePresentation
+    if (mobile != null || presentation != null) {
+        val valid = runCatching {
+            checkNotNull(mobile)
+            checkNotNull(presentation)
+            val facts = MobileCurriculumFacts(
+                MobileCurriculumScope(session.id, session.profile.name, session.generation,
+                    checkNotNull(session.courseId), checkNotNull(session.courseVersion), checkNotNull(session.language),
+                    checkNotNull(session.sourceId), presentation.contentHash), session.items.map { it.id },
+                session.answers.map { it.itemId }, session.answers.filter { !it.correct }.map { it.itemId },
+                session.isCompleted, session.feedbackAcknowledgedCount,
+                session.items.filter { it.kind in listOf(ExerciseKind.SPEAK, ExerciseKind.LISTEN) && br.com.pausa.core.StudyRules.forWrittenStudy(it) != null }.map { it.id }.toSet())
+            MobileCurriculum.validate(presentation, mobile, facts,
+                ::curriculumSha256)
+            check(mobile.phase != MobileCurriculumPhase.QUESTION ||
+                session.answers.size == session.feedbackAcknowledgedCount)
+        }.isSuccess
+        if (!valid) {
+            PageScrollContainer {
+                Text("Não foi possível recuperar esta etapa. Seu histórico foi preservado.")
+                Button(onClick = onExitToHome) { Text("Voltar à trilha") }
+            }
+            return
+        }
+    }
     val matchedEntry = remember(session.id, session.sourceKind, session.sourceId, session.courseId, session.courseVersion, catalog) {
         resolveMatchingCatalogEntry(session, catalog)
     }
@@ -285,6 +356,8 @@ internal fun StudyFlowScreen(
         )
     }
     var showReviewAnswers by rememberSaveable(session.id) { mutableStateOf(false) }
+    val enteredBeforeResult = rememberSaveable(session.id) { !session.isResultReady }
+    var clockConsumed by rememberSaveable(session.id) { mutableStateOf(false) }
 
     LaunchedEffect(session.answers.size, session.currentDraft, session.isCompleted) {
         if (session.answers.isNotEmpty() || session.currentDraft != null || session.isCompleted) {
@@ -301,6 +374,26 @@ internal fun StudyFlowScreen(
     }
 
     when {
+        mobile?.phase in listOf(MobileCurriculumPhase.REVIEW,
+            MobileCurriculumPhase.REVIEW_FEEDBACK) -> {
+            val progress = requireNotNull(mobile)
+            val original = session.items.first { it.id == progress.reviewItemIds[progress.reviewIndex] }
+            val item = if (progress.reviewWrittenAlternative) LexicalLookup.rebase(original,
+                requireNotNull(StudyRules.forWrittenStudy(original))) else original
+            key(session.id, original.id, "review", progress.reviewWrittenAlternative) {
+                ActivityAndFeedbackScreen(session = session, item = item, displayIndex = session.items.indexOf(original),
+                    recordedAnswer = null, preparation = preparation, preparationUnavailableReason = preparationUnavailableReason,
+                    busy = busy, actionError = actionError, onRetryActionError = onRetryActionError,
+                    onDismissActionError = onDismissActionError, onSaveDraftSync = { _, _, _ -> true },
+                    onUseWrittenAlternative = { onUseWrittenReview?.invoke(progress.revision) },
+                    onSubmitAnswer = { _, _, answer -> onReviewCurriculum?.invoke(progress.revision, answer) },
+                    onAcknowledgeFeedback = { _, _ -> onAdvanceCurriculum?.invoke(progress.revision) },
+                    onExitToHome = onExitToHome,
+                    onLearningHelp = learningEvidence?.let { evidence -> { kind, lexicalId -> evidence.sessionHelp(session.id, original.id, kind, lexicalId) } },
+                    reviewing = true, reviewResult = progress.reviewCorrect,
+                    acknowledgementLabel = if (progress.reviewIndex == progress.reviewItemIds.lastIndex) "Ver resultado" else "Próxima revisão")
+            }
+        }
         session.isResultReady && showReviewAnswers -> {
             ReviewAnswersScreen(
                 session = session,
@@ -318,10 +411,12 @@ internal fun StudyFlowScreen(
                 onRetryActionError = onRetryActionError,
                 onDismissActionError = onDismissActionError,
                 onClaimReturn = { onClaimReturn(session.id) },
-                onOpenReviewAnswers = { showReviewAnswers = true },
+                onOpenReviewAnswers = { clockConsumed = true; showReviewAnswers = true },
                 onBackToHome = onExitToHome,
                 isSimulatedMonitor = isSimulatedMonitor,
                 backendLabel = backendLabel,
+                animateReward = enteredBeforeResult && !clockConsumed && session.grantedMs > 0,
+                onClockConsumed = { clockConsumed = true },
             )
         }
 
@@ -364,6 +459,7 @@ internal fun StudyFlowScreen(
                     onSubmitAnswer = onSubmitAnswer,
                     onAcknowledgeFeedback = onAcknowledgeFeedback,
                     onExitToHome = onExitToHome,
+                    acknowledgementLabel = if (mobile != null && session.isCompleted && session.answers.any { !it.correct }) "Rever questões" else null,
                 )
             }
         }

@@ -8,6 +8,7 @@ import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.input.pointer.PointerEventPass
@@ -31,22 +32,22 @@ import androidx.compose.ui.unit.*
 import androidx.compose.ui.window.*
 import br.com.acclivitas.prototype.shared.data.MobileLessonText
 
-internal data class MobileTooltip(val owner: Any, val key: Int, val title: String?, val meaning: String, val bounds: Rect)
+internal data class MobileTooltip(val owner: Any, val key: Int, val title: String?, val meaning: String, val bounds: Rect, val fragment: Int = 0)
 
 internal class MobileTooltipState {
     var active by mutableStateOf<MobileTooltip?>(null)
-    private val targets = mutableMapOf<Any, Map<Int, Rect>>()
-    fun register(owner: Any, bounds: Map<Int, Rect>, viewport: Rect) {
+    private val targets = mutableMapOf<Any, Map<Int, List<Rect>>>()
+    fun register(owner: Any, bounds: Map<Int, List<Rect>>, viewport: Rect) {
         targets[owner] = bounds
         val current = active?.takeIf { it.owner == owner } ?: return
-        val next = bounds[current.key]
+        val next = bounds[current.key]?.getOrNull(current.fragment)
         active = if (next == null || !next.overlaps(viewport)) null else current.copy(bounds = next)
     }
     fun remove(owner: Any) { targets.remove(owner); if (active?.owner == owner) active = null }
-    fun isTarget(position: Offset) = targets.values.any { words -> words.values.any { it.contains(position) } }
-    fun toggle(owner: Any, key: Int, title: String?, meaning: String) {
-        val bounds = targets[owner]?.get(key) ?: return
-        active = if (active?.owner == owner && active?.key == key) null else MobileTooltip(owner, key, title, meaning, bounds)
+    fun isTarget(position: Offset) = targets.values.any { words -> words.values.any { fragments -> fragments.any { it.contains(position) } } }
+    fun toggle(owner: Any, key: Int, title: String?, meaning: String, fragment: Int = 0) {
+        val bounds = targets[owner]?.get(key)?.getOrNull(fragment) ?: return
+        active = if (active?.owner == owner && active?.key == key) null else MobileTooltip(owner, key, title, meaning, bounds, fragment)
     }
 }
 private val LocalMobileTooltips = staticCompositionLocalOf { MobileTooltipState() }
@@ -93,19 +94,22 @@ internal fun MobileWordText(
     color: Color = LocalAcclivitasTokens.current.ink,
     highlightEnglish: Boolean = false, enabled: Boolean = true,
     textAlign: TextAlign? = null, emphasis: IntRange? = null,
+    locale: String? = "en-US",
+    onConsult: ((br.com.acclivitas.prototype.shared.data.MobileWordSense, (String) -> Unit) -> Unit)? = null,
 ) {
     val tokens = LocalAcclivitasTokens.current
     val tooltips = LocalMobileTooltips.current
+    val consultation by rememberUpdatedState(onConsult)
     val owner = remember(content) { Any() }
     val geometry = remember(content) { MobileWordGeometry() }
-    var wordBoxes by remember(content) { mutableStateOf<Map<Int, Rect>>(emptyMap()) }
+    var wordBoxes by remember(content) { mutableStateOf<Map<Int, List<Rect>>>(emptyMap()) }
     var focusedWord by remember(content) { mutableStateOf<Int?>(null) }
     val density = LocalDensity.current
     DisposableEffect(owner) { onDispose { tooltips.remove(owner) } }
-    val annotated = remember(content, color, highlightEnglish, tokens.accent, tokens.soft, emphasis) { buildAnnotatedString {
+    val annotated = remember(content, color, highlightEnglish, tokens.accent, tokens.soft, emphasis, locale) { buildAnnotatedString {
         append(content.text)
         content.words.forEach { word ->
-            addStyle(SpanStyle(localeList = LocaleList("en-US"), color = if (highlightEnglish) tokens.accent else color,
+            addStyle(SpanStyle(localeList = locale?.let { LocaleList(it) }, color = if (highlightEnglish) tokens.accent else color,
                 fontWeight = if (highlightEnglish) FontWeight.SemiBold else null,
                 textDecoration = TextDecoration.Underline), word.start, word.end)
 
@@ -120,9 +124,9 @@ internal fun MobileWordText(
         val measured = geometry.coordinates
         if (result != null && measured != null && measured.isAttached) {
             val offset = measured.positionInWindow()
-            val bounds = if (!enabled) emptyMap() else content.words.associate { word ->
-                val boxes = (word.start until word.end).map { result.getBoundingBox(it) }
-                word.start to Rect(boxes.minOf { it.left }, boxes.minOf { it.top }, boxes.maxOf { it.right }, boxes.maxOf { it.bottom }).translate(offset)
+            // An authorized lookup disables taps while it commits; keep its measured anchor for the reply.
+            val bounds = if (!enabled && onConsult == null) emptyMap() else content.words.associate { word ->
+                word.start to wordFragments(result, word.start, word.end).map { it.translate(offset) }
             }
             tooltips.register(owner, bounds, measured.findRootCoordinates().boundsInWindow())
         }
@@ -132,25 +136,31 @@ internal fun MobileWordText(
         registerGeometry()
     }
     Box(modifier) {
-        Text(annotated, style = style, color = color, textAlign = textAlign,
+        Text(annotated, style = style.copy(fontFamily = curriculumFontFor(content.text) ?: style.fontFamily), color = color, textAlign = textAlign,
             onTextLayout = { result ->
                 geometry.layout = result
                 wordBoxes = content.words.associate { word ->
-                    val boxes = (word.start until word.end).map { result.getBoundingBox(it) }
-                    word.start to Rect(boxes.minOf { it.left }, boxes.minOf { it.top }, boxes.maxOf { it.right }, boxes.maxOf { it.bottom })
+                    word.start to wordFragments(result, word.start, word.end)
                 }
             },
             modifier = Modifier.onGloballyPositioned { geometry.coordinates = it; registerGeometry() })
         if (enabled) Box(Modifier.matchParentSize()) {
             content.words.forEach { word ->
-                wordBoxes[word.start]?.let { bounds ->
+                wordBoxes[word.start]?.forEachIndexed { fragment, bounds ->
+                    val activate = {
+                        val reveal: (String) -> Unit = { meaning -> tooltips.toggle(owner, word.start, word.surface, meaning, fragment) }
+                        val authorize = consultation
+                        if (authorize != null) authorize(word, reveal) else reveal(word.meaning)
+                    }
+                    val interaction = if (fragment == 0) Modifier.clickable(role = Role.Button,
+                        onClickLabel = "Consultar ${word.surface}", onClick = activate)
+                        .semantics { contentDescription = "Consultar ${word.surface}" }
+                    else Modifier.pointerInput(owner, word.start, fragment) { detectTapGestures { activate() } }.clearAndSetSemantics { }
                     Box(Modifier.absoluteOffset { IntOffset(bounds.left.toInt(), bounds.top.toInt()) }
                         .size(with(density) { bounds.width.toDp() }, with(density) { bounds.height.toDp() })
                         .then(if (focusedWord == word.start) Modifier.border(1.dp, tokens.accent, RoundedCornerShape(3.dp)) else Modifier)
                         .onFocusChanged { if (it.isFocused) focusedWord = word.start else if (focusedWord == word.start) focusedWord = null }
-                        .clickable(role = Role.Button, onClickLabel = "Consultar ${word.surface}") {
-                            tooltips.toggle(owner, word.start, word.surface, word.meaning)
-                        }.semantics { contentDescription = "Consultar ${word.surface}" })
+                        .then(interaction))
                 }
             }
         }
@@ -163,9 +173,16 @@ internal fun TooltipControl(modifier: Modifier = Modifier, title: String?, meani
     val owner = remember { Any() }
     DisposableEffect(owner) { onDispose { state.remove(owner) } }
     content(modifier.onGloballyPositioned { coordinates ->
-        state.register(owner, mapOf(0 to coordinates.boundsInWindow()), coordinates.findRootCoordinates().boundsInWindow())
+        state.register(owner, mapOf(0 to listOf(coordinates.boundsInWindow())), coordinates.findRootCoordinates().boundsInWindow())
     }) { state.toggle(owner, 0, title, meaning) }
 }
+
+/** Separate line fragments prevent a wrapped expression from covering its neighbours. */
+private fun wordFragments(layout: TextLayoutResult, start: Int, end: Int): List<Rect> =
+    (start until end).groupBy { layout.getLineForOffset(it) }.values.map { offsets ->
+        val boxes = offsets.map { layout.getBoundingBox(it) }
+        Rect(boxes.minOf { it.left }, boxes.minOf { it.top }, boxes.maxOf { it.right }, boxes.maxOf { it.bottom })
+    }
 
 @Composable
 internal fun SmallWordBalloon(title: String?, meaning: String, anchor: IntRect? = null, onDismiss: () -> Unit) {

@@ -96,6 +96,7 @@ class RoomStudyRepository(
     }
 
     override suspend fun startStudy(request: StartStudy): StudySession {
+        require(!(request.integratedMobileLesson && request.curriculumMobilePresentation)) { "Escolha uma apresentação de estudo." }
         if (request.integratedMobileLesson) require(request.source == StudySource.Lesson(MobileFirstLesson.LESSON_ID)) {
             "A lição integrada está disponível somente no primeiro contato em inglês."
         }
@@ -110,6 +111,9 @@ class RoomStudyRepository(
         val freshReviewItems = reviewUnit?.let { curriculum!!.unit(it.id).lessons.flatMap { lesson -> lesson.items } }.orEmpty()
         val context = if (curriculum != null && request.source is StudySource.Lesson &&
             request.source.id != PrototypeSampleCatalog.DEFAULT_LESSON_ID) curriculum.lessonContext(request.source.id) else null
+        val mobilePresentation = if (request.curriculumMobilePresentation) {
+            MobileCurriculum.fromContext(requireNotNull(context) { "Apresentação disponível somente para lições do currículo." }, ::curriculumSha256)
+        } else null
         val profileBeforeLoad = state.value?.settings?.activeProfile
         val requirements = if (context != null && profileBeforeLoad != null) buildList {
             if (context.unit.level == "A1") add(guidedLearning!!.load(profileBeforeLoad, GuidedTarget.Foundation(context.course.language)))
@@ -118,7 +122,7 @@ class RoomStudyRepository(
         return inWriteTransaction { settings, budget ->
             if (context != null) {
                 check(profileBeforeLoad?.name == settings.activeProfile) { "O modo de estudo mudou. Tente novamente." }
-                if (!request.integratedMobileLesson) {
+                if (!request.integratedMobileLesson && !request.curriculumMobilePresentation) {
                     guidedLearning!!.requireReadyLocked(Profile.valueOf(settings.activeProfile), requirements, context)
                 }
             }
@@ -184,8 +188,12 @@ class RoomStudyRepository(
                 budget.rewardCount < 6
 
             val existingPending = dao.sessionsForProfile(settings.activeProfile).firstOrNull { saved ->
-                val mobile = saved.preparationJson?.let { json.decodeFromString<StudyPreparation>(it).mobileLesson }
-                val mobilePending = request.integratedMobileLesson && mobile?.version == 1 && mobile.phase != MobileLessonPhase.RESULT
+                val savedPreparation = saved.preparationJson?.let { json.decodeFromString<StudyPreparation>(it) }
+                val mobile = savedPreparation?.mobileLesson
+                val partialPresentation = (savedPreparation?.mobilePresentation == null) != (savedPreparation?.mobileProgress == null)
+                val mobilePending = partialPresentation || request.integratedMobileLesson && mobile?.version == 1 && mobile.phase != MobileLessonPhase.RESULT ||
+                    (savedPreparation?.mobilePresentation != null || savedPreparation?.mobileProgress != null) &&
+                    savedPreparation?.mobileProgress?.phase != MobileCurriculumPhase.RESULT
                 (saved.completedAtMs == null || mobilePending) &&
                     saved.generation == budget.generation &&
                     saved.sourceKind == sourceKind &&
@@ -194,23 +202,34 @@ class RoomStudyRepository(
                     saved.courseVersion == entry.courseVersion &&
                     (reviewCourse == null || decodeItems(saved.itemsSnapshotJson).all { it.id in reviewBankIds }) &&
                     (request.source == StudySource.Review || request.source is StudySource.Deck ||
+                        mobilePresentation != null && decodeItems(saved.itemsSnapshotJson).let { items ->
+                            items.map { it.id } == mobilePresentation.orderedItemIds && items.all {
+                                it.courseId == mobilePresentation.courseId && it.language == mobilePresentation.language
+                            }
+                        } ||
                         request.integratedMobileLesson && saved.preparationJson?.let {
                             json.decodeFromString<StudyPreparation>(it).mobileLesson?.version == 1
                         } == true || saved.itemsSnapshotJson == json.encodeToString(entry.items)) &&
                     (saved.preparationJson?.let { json.decodeFromString<StudyPreparation>(it).mobileLesson != null } == true) == request.integratedMobileLesson &&
                     saved.evaluationMode == entry.evaluationMode.name &&
                     saved.countForBalance == request.countForBalance &&
-                    (saved.rewardEligible == eligible || mobilePending) &&
+                    (saved.rewardEligible == eligible || mobilePending || request.curriculumMobilePresentation) &&
                     saved.originAppId == request.originAppId
             }
 
             if (existingPending != null) {
+                validateCurriculumSession(existingPending, existingPending.preparationJson?.let { json.decodeFromString<StudyPreparation>(it) },
+                    decodeItems(existingPending.itemsSnapshotJson), dao.answersForSession(existingPending.id))
                 dao.saveActiveSession(ActiveSessionEntity(profile = settings.activeProfile, sessionId = existingPending.id))
                 return@inWriteTransaction mapSession(
                     entity = existingPending,
                     answerEntities = dao.answersForSession(existingPending.id),
                     draftEntities = dao.draftsForSession(existingPending.id),
                 )
+            }
+
+            if (request.curriculumMobilePresentation) {
+                guidedLearning!!.requireReadyLocked(Profile.valueOf(settings.activeProfile), requirements, requireNotNull(context))
             }
 
             val ineligibleReason = when {
@@ -221,8 +240,18 @@ class RoomStudyRepository(
                 else -> null
             }
 
+            val newSessionId = ids.nextId()
+            val preparation = if (mobilePresentation != null) {
+                val scope = MobileCurriculumScope(newSessionId, settings.activeProfile, budget.generation,
+                    mobilePresentation.courseId, mobilePresentation.courseVersion, mobilePresentation.language,
+                    mobilePresentation.lessonId, mobilePresentation.contentHash)
+                val facts = MobileCurriculumFacts(scope, entry.items.map { it.id }, emptyList(), emptyList(), false, 0,
+                    entry.items.filter { it.kind in listOf(ExerciseKind.SPEAK, ExerciseKind.LISTEN) && br.com.pausa.core.StudyRules.forWrittenStudy(it) != null }.map { it.id }.toSet())
+                (entry.preparation ?: StudyPreparation(entry.title, mobilePresentation.objective, emptyList(), isSyntheticSample = false))
+                    .copy(mobilePresentation = mobilePresentation, mobileProgress = MobileCurriculum.start(mobilePresentation, facts, ::curriculumSha256))
+            } else entry.preparation
             val created = SessionEntity(
-                id = ids.nextId(),
+                id = newSessionId,
                 profile = settings.activeProfile,
                 generation = budget.generation,
                 sourceKind = sourceKind,
@@ -231,7 +260,7 @@ class RoomStudyRepository(
                 courseVersion = entry.courseVersion,
                 language = entry.language,
                 itemsSnapshotJson = json.encodeToString(entry.items),
-                preparationJson = entry.preparation?.let { json.encodeToString(it) },
+                preparationJson = preparation?.let { json.encodeToString(it) },
                 assistanceTracked = true,
                 itemCount = entry.items.size,
                 evaluationMode = entry.evaluationMode.name,
@@ -246,6 +275,66 @@ class RoomStudyRepository(
             mapSession(created, emptyList())
         }.first
     }
+
+    private suspend fun saveCurriculumTransition(session: SessionEntity, preparation: StudyPreparation,
+        transition: MobileCurriculumTransition): SessionEntity = session.copy(
+            feedbackAcknowledgedCount = transition.progress.acknowledgedCount,
+            preparationJson = json.encodeToString(preparation.copy(mobileProgress = transition.progress)),
+        ).also { dao.saveSession(it) }
+
+    override suspend fun advanceCurriculumLesson(sessionId: String, revision: Int): StudySession =
+        inWriteTransaction { settings, budget ->
+            val session = checkNotNull(dao.session(sessionId)) { "Sessão indisponível." }
+            check(session.profile == settings.activeProfile && session.generation == budget.generation) { "Esta sessão expirou." }
+            val preparation = json.decodeFromString<StudyPreparation>(checkNotNull(session.preparationJson))
+            val progress = checkNotNull(preparation.mobileProgress)
+            val answers = dao.answersForSession(sessionId)
+            if (progress.revision != revision) return@inWriteTransaction mapSession(session, answers, dao.draftsForSession(sessionId))
+            val transition = MobileCurriculum.reduce(checkNotNull(preparation.mobilePresentation), progress,
+                curriculumSessionFacts(session, preparation, decodeItems(session.itemsSnapshotJson), answers), revision,
+                MobileCurriculumCommand.Next, ::curriculumSha256)
+            mapSession(saveCurriculumTransition(session, preparation, transition), answers, dao.draftsForSession(sessionId))
+        }.first
+
+    override suspend fun reviewCurriculumAnswer(sessionId: String, revision: Int, answer: StudyAnswer): StudySession =
+        inWriteTransaction { settings, budget ->
+            val session = checkNotNull(dao.session(sessionId)) { "Sessão indisponível." }
+            check(session.profile == settings.activeProfile && session.generation == budget.generation) { "Esta sessão expirou." }
+            val preparation = json.decodeFromString<StudyPreparation>(checkNotNull(session.preparationJson))
+            val progress = checkNotNull(preparation.mobileProgress)
+            val answers = dao.answersForSession(sessionId)
+            if (progress.revision != revision) return@inWriteTransaction mapSession(session, answers, dao.draftsForSession(sessionId))
+            val items = decodeItems(session.itemsSnapshotJson)
+            val facts = curriculumSessionFacts(session, preparation, items, answers)
+            MobileCurriculum.validate(checkNotNull(preparation.mobilePresentation), progress, facts, ::curriculumSha256)
+            check(progress.phase == MobileCurriculumPhase.REVIEW) { "Abra a questão de revisão atual." }
+            val original = items.first { it.id == progress.reviewItemIds[progress.reviewIndex] }
+            val item = if (progress.reviewWrittenAlternative) LexicalLookup.rebase(original,
+                requireNotNull(StudyRules.forWrittenStudy(original)) { "Alternativa escrita indisponível." }) else original
+            validateAnswerCompatibility(EvaluationMode.VERIFIED, item, answer)
+            val transition = MobileCurriculum.reduce(preparation.mobilePresentation, progress, facts, revision,
+                MobileCurriculumCommand.ReviewRecorded(original.id, StudyRules.correct(item, answer)), ::curriculumSha256)
+            mapSession(saveCurriculumTransition(session, preparation, transition), answers, dao.draftsForSession(sessionId))
+        }.first
+
+    override suspend fun useCurriculumReviewWrittenAlternative(sessionId: String, revision: Int): StudySession =
+        inWriteTransaction { settings, budget ->
+            val session = checkNotNull(dao.session(sessionId)) { "Sessão indisponível." }
+            check(session.profile == settings.activeProfile && session.generation == budget.generation) { "Esta sessão expirou." }
+            val preparation = json.decodeFromString<StudyPreparation>(checkNotNull(session.preparationJson))
+            val progress = checkNotNull(preparation.mobileProgress)
+            val answers = dao.answersForSession(sessionId)
+            if (progress.revision != revision) return@inWriteTransaction mapSession(session, answers, dao.draftsForSession(sessionId))
+            val items = decodeItems(session.itemsSnapshotJson)
+            val facts = curriculumSessionFacts(session, preparation, items, answers)
+            MobileCurriculum.validate(checkNotNull(preparation.mobilePresentation), progress, facts, ::curriculumSha256)
+            check(progress.phase == MobileCurriculumPhase.REVIEW) { "Abra a questão de revisão atual." }
+            val itemId = progress.reviewItemIds[progress.reviewIndex]
+            requireNotNull(StudyRules.forWrittenStudy(items.first { it.id == itemId })) { "Alternativa escrita indisponível." }
+            val transition = MobileCurriculum.reduce(preparation.mobilePresentation, progress, facts, revision,
+                MobileCurriculumCommand.UseWrittenReview(itemId), ::curriculumSha256)
+            mapSession(saveCurriculumTransition(session, preparation, transition), answers, dao.draftsForSession(sessionId))
+        }.first
 
     override suspend fun advanceMobileLesson(sessionId: String, revision: Int, command: MobileLessonCommand): StudySession =
         inWriteTransaction { settings, budget ->
@@ -323,6 +412,7 @@ class RoomStudyRepository(
         val items = decodeItems(session.itemsSnapshotJson)
         val current = items.getOrNull(answers.size)
         check(current?.id == itemId) { "A alternativa escrita só se aplica à atividade atual." }
+        requireCurriculumQuestion(session, session.preparationJson?.let { json.decodeFromString<StudyPreparation>(it) }, items, answers)
         val alternative = LexicalLookup.rebase(current!!, requireNotNull(StudyRules.forWrittenStudy(current)) { "Alternativa escrita indisponível para esta atividade." })
         val changed = session.copy(itemsSnapshotJson = json.encodeToString(items.map { if (it.id == itemId) alternative else it }))
         dao.saveSession(changed)
@@ -354,6 +444,7 @@ class RoomStudyRepository(
             "Rascunho só pode ser salvo para a atividade atual."
         }
 
+        requireCurriculumQuestion(session, session.preparationJson?.let { json.decodeFromString<StudyPreparation>(it) }, items, existingAnswers)
         if (answer == null || (answer is StudyAnswer.Text && answer.value.isEmpty())) {
             dao.deleteDraft(sessionId, itemId)
         } else {
@@ -422,6 +513,11 @@ class RoomStudyRepository(
         val position = existingAnswers.size
         val preparation = session.preparationJson?.let { json.decodeFromString<StudyPreparation>(it) }
         preparation?.mobileLesson?.let { check(it.phase == MobileLessonPhase.QUESTION) { "Conclua o exemplo antes de responder." } }
+        preparation?.mobileProgress?.let {
+            check(it.phase == MobileCurriculumPhase.QUESTION) { "Leia a correção antes de responder à próxima questão." }
+            MobileCurriculum.validate(checkNotNull(preparation.mobilePresentation), it,
+                curriculumSessionFacts(session, preparation, items, existingAnswers), ::curriculumSha256)
+        }
         val currentItem = items.getOrNull(position)
         check(currentItem != null && currentItem.id == itemId) {
             "Responda à atividade atual na sequência da sessão."
@@ -457,7 +553,13 @@ class RoomStudyRepository(
         } else {
             feedbackSession
         }
-        mapSession(finalized, allAnswers, dao.draftsForSession(sessionId))
+        val updated = preparation?.mobileProgress?.let { progress ->
+            val transition = MobileCurriculum.reduce(checkNotNull(preparation.mobilePresentation), progress,
+                curriculumSessionFacts(finalized, preparation, items, allAnswers), progress.revision,
+                MobileCurriculumCommand.AnswerRecorded, ::curriculumSha256)
+            saveCurriculumTransition(finalized, preparation, transition)
+        } ?: finalized
+        mapSession(updated, allAnswers, dao.draftsForSession(sessionId))
     }.first
 
     override suspend fun acknowledgeFeedback(
@@ -471,6 +573,15 @@ class RoomStudyRepository(
         val answers = dao.answersForSession(sessionId)
         val answered = checkNotNull(answers.firstOrNull { it.itemId == itemId }) {
             "Responda à atividade antes de confirmar o feedback."
+        }
+        val preparation = session.preparationJson?.let { json.decodeFromString<StudyPreparation>(it) }
+        preparation?.mobileProgress?.let { progress ->
+            if (answered.position < session.feedbackAcknowledgedCount) return@inWriteTransaction mapSession(session, answers, dao.draftsForSession(sessionId))
+            check(progress.phase == MobileCurriculumPhase.FEEDBACK && answers.last().itemId == itemId) { "Confirme a correção atual." }
+            val transition = MobileCurriculum.reduce(checkNotNull(preparation.mobilePresentation), progress,
+                curriculumSessionFacts(session, preparation, decodeItems(session.itemsSnapshotJson), answers), progress.revision,
+                MobileCurriculumCommand.Next, ::curriculumSha256)
+            return@inWriteTransaction mapSession(saveCurriculumTransition(session, preparation, transition), answers, dao.draftsForSession(sessionId))
         }
         val targetAckCount = maxOf(session.feedbackAcknowledgedCount, answered.position + 1)
         val updated = if (targetAckCount != session.feedbackAcknowledgedCount) {

@@ -187,7 +187,7 @@ internal fun MobileFirstLessonScreen(
                 }
                 MobileLessonPhase.FEEDBACK, MobileLessonPhase.REVIEW_FEEDBACK -> {
                     val correct = if (reviewing) progress.reviewCorrect == true else session.lastAnswer?.correct == true
-                    MobileLessonFeedbackPanel(item, correct, reviewing, "${session.id}:feedback:${progress.revision}")
+                    MobileLessonFeedbackPanel(item, correct, reviewing, "${session.id}:feedback:${progress.revision}", reviewScheduled = true)
                 }
                 MobileLessonPhase.SKIPPED -> {
                     LivaArtwork(LivaPose.GUIDE, Modifier.size(140.dp).align(Alignment.CenterHorizontally))

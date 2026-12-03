@@ -20,9 +20,13 @@ object LexicalLookup {
     }
 
     /** Positions into a displayed substring of an authored field (presentation can split the prompt). */
-    fun visible(item: StudyItem, field: String, displayed: String): List<VisibleLexicalHint> {
+    fun visible(item: StudyItem, field: String, displayed: String, fieldOffset: Int? = null): List<VisibleLexicalHint> {
         val raw = field(item, field) ?: return emptyList()
-        val offset = raw.indexOf(displayed).takeIf { displayed.isNotEmpty() && it >= 0 } ?: return emptyList()
+        if (displayed.isEmpty()) return emptyList()
+        val offset = fieldOffset ?: raw.indexOf(displayed).takeIf {
+            it >= 0 && it == raw.lastIndexOf(displayed)
+        } ?: return emptyList()
+        if (offset < 0 || offset + displayed.length > raw.length || raw.substring(offset, offset + displayed.length) != displayed) return emptyList()
         return item.lexicalHints.mapNotNull { resolve(item, it.id) }.filter {
             it.field == field && it.start >= offset && it.end <= offset + displayed.length
         }.map { VisibleLexicalHint(it, it.start - offset, it.end - offset) }

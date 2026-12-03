@@ -235,7 +235,8 @@ fun App(
                     SOURCE_DECK -> StudySource.Deck(checkNotNull(pendingDeckId))
                     else -> StudySource.Lesson(pendingLessonId)
                 }
-                val started = repository.startStudy(StartStudy(source, countForBalance, pendingOriginAppId, useWrittenAlternatives = curriculum != null && !(useVoice && voiceAvailable)))
+                val started = repository.startStudy(StartStudy(source, countForBalance, pendingOriginAppId, useWrittenAlternatives = curriculum != null && !(useVoice && voiceAvailable),
+                    curriculumMobilePresentation = curriculum != null && source is StudySource.Lesson && source.id != PrototypeSampleCatalog.DEFAULT_LESSON_ID))
                 pendingOriginAppId = null
                 lastClaimOutcome = null
                 activeSessionId = started.id
@@ -545,6 +546,8 @@ fun App(
                     else -> StudySource.Lesson(pendingLessonId)
                 }
                 val selectedDeck = decks.firstOrNull { it.id == pendingDeckId }.takeIf { selectedSource is StudySource.Deck }
+                val selectedCourse = curriculum?.courses?.firstOrNull { course -> course.units.any { unit -> unit.lessons.any { it.id == pendingLessonId } } }
+                val selectedUnit = selectedCourse?.units?.firstOrNull { unit -> unit.lessons.any { it.id == pendingLessonId } }
                 val lessonTitle = curriculum?.courses?.asSequence()
                     ?.flatMap { it.units.asSequence() }
                     ?.flatMap { it.lessons.asSequence() }
@@ -573,6 +576,9 @@ fun App(
                     source = selectedSource,
                     sourceTitle = selectedDeck?.name ?: if (selectedSource is StudySource.Review) "Revisar" else lessonTitle,
                     balanceEligible = selectedSource !is StudySource.Deck || (selectedDeck?.mode == br.com.pausa.core.EvaluationMode.VERIFIED && selectedDeck.itemCount >= 5),
+                    curriculumLesson = selectedSource is StudySource.Lesson && selectedCourse != null,
+                    courseId = selectedCourse?.id, courseVersion = selectedCourse?.version,
+                    sourceDescription = selectedUnit?.title,
                     writtenAlternatives = curriculum != null,
                     voiceAvailable = voiceAvailable, useVoice = useVoice,
                     onChangeUseVoice = { useVoice = it },
@@ -595,7 +601,11 @@ fun App(
                         } },
                         onExit = { selectedTabName = ShellTab.IDIOMAS.name; route = ROUTE_SHELL },
                     ) else StudyFlowScreen(
-                        learningEvidence = repository.learningEvidence,                        session = displayedSession,
+                        learningEvidence = repository.learningEvidence,
+                        onAdvanceCurriculum = { revision -> runCommand { repository.advanceCurriculumLesson(displayedSession.id, revision) } },
+                        onReviewCurriculum = { revision, answer -> runCommand { repository.reviewCurriculumAnswer(displayedSession.id, revision, answer) } },
+                        onUseWrittenReview = { revision -> runCommand { repository.useCurriculumReviewWrittenAlternative(displayedSession.id, revision) } },
+                        session = displayedSession,
                         catalog = catalog,
                         busy = busy,
                         actionError = displayedBannerError,
@@ -657,7 +667,7 @@ fun App(
                         onExitToHome = {
                             actionError = null
                             retryFailedCommand = null
-                            selectedTabName = ShellTab.HOJE.name
+                            selectedTabName = if (curriculum?.courses?.any { it.id == displayedSession.courseId } == true) ShellTab.IDIOMAS.name else ShellTab.HOJE.name
                             route = ROUTE_SHELL
                         },
                         isSimulatedMonitor = currentSnapshot.isSimulatedMonitor,

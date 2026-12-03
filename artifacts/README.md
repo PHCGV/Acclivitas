@@ -4,10 +4,10 @@ Esta árvore mantém somente uma entrega KMP e o último release Android nativo 
 
 | Implementação | Arquivo | Pacote Android | Versão / código |
 | --- | --- | --- | --- |
-| KMP, entrega de feedback bilíngue | [acclivitas-kmp-0.0.4-ui.apk](acclivitas-kmp-0.0.4-ui.apk) | `br.com.acclivitas.prototype` | `0.0.4-ui` / `5` |
+| KMP, experiência mobile nos sete cursos | [acclivitas-kmp-0.0.5-ui.apk](acclivitas-kmp-0.0.5-ui.apk) | `br.com.acclivitas.prototype` | `0.0.5-ui` / `6` |
 | Android nativo, release anterior ao KMP | [acclivitas-nativo-0.0.01-code10-release.apk](acclivitas-nativo-0.0.01-code10-release.apk) | `br.com.pausa` | `0.0.01` / `10` |
 
-O APK KMP é o instalador já entregue ao usuário na rodada de feedback bilíngue. O nativo foi copiado de `legacy/android/app/build/outputs/apk/release/app-release.apk`. Ambos foram preservados byte a byte, com identidade lida do manifesto e assinatura verificada. Não foram recompilados nesta seleção. O número `0.0.01` é o nome apresentado pelo release nativo; seu código Android `10` é posterior ao código `8` do antigo `0.8.0`.
+O APK KMP é o instalador entregue na expansão mobile dos sete cursos, com372 testes host aprovados. [Escopo e limites](../kmp/docs/MOBILE-CURRICULUM.md). O nativo foi copiado de `legacy/android/app/build/outputs/apk/release/app-release.apk`. Ambos foram preservados byte a byte, com identidade lida do manifesto e assinatura verificada. Nesta seleção, o KMP foi copiado do APK conferido da entrega0.0.5-ui; o nativo permanece inalterado. O número `0.0.01` é o nome apresentado pelo release nativo; seu código Android `10` é posterior ao código `8` do antigo `0.8.0`.
 
 Os pacotes têm identidades diferentes: o KMP não é uma atualização instalável sobre o app nativo. A leitura de versão e a verificação de assinatura não comprovam funcionamento em aparelho nem migração de dados entre os dois apps.
 
@@ -25,7 +25,7 @@ git lfs install --local
 git lfs pull
 ```
 
-As regras estão em `../.gitattributes` e abrangem somente estes dois arquivos. O ajuste foi aplicado ao commit local ainda não publicado, preservando os commits anteriores e as árvores de fontes KMP/nativas. [Limites de arquivos do GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
+As regras estão em `../.gitattributes` e abrangem somente estes dois arquivos. A seleção atual substitui somente o instalador KMP anterior; o release nativo e o histórico de fontes/instaladores permanecem preservados. [Limites de arquivos do GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
 
 Os APKs antigos e os ZIPs duplicados de distribuição de código-fonte do app foram retirados do versionamento desta árvore. Arquivos locais existentes foram conservados. Os fontes completos continuam em `../kmp/` e `../legacy/`; os pacotes antigos seguem no histórico Git. Esta seleção não reescreve o histórico anterior nem reduz automaticamente o tamanho dos objetos antigos do repositório.
 

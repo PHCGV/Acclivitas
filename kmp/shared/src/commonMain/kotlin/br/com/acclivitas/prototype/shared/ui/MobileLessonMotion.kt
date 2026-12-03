@@ -29,6 +29,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import br.com.acclivitas.prototype.shared.data.MobileLessonLexicon
+import br.com.acclivitas.prototype.shared.data.MobileLessonText
 import br.com.acclivitas.prototype.shared.data.MobileWord
 import br.com.acclivitas.prototype.shared.presentation.LivaMotionRuntime
 import br.com.acclivitas.prototype.shared.resources.Res
@@ -47,9 +48,21 @@ private fun Modifier.motionVisibility(onVisible: (Boolean) -> Unit): Modifier = 
 }
 
 @Composable
-internal fun MobileFlipCard(word: MobileWord, revealed: Boolean, flipping: Boolean, enabled: Boolean,
-    onReveal: () -> Unit, onFlipFinished: () -> Unit) {
+internal fun MobileFlipCard(
+    word: MobileWord,
+    revealed: Boolean,
+    flipping: Boolean,
+    enabled: Boolean,
+    onReveal: () -> Unit,
+    onFlipFinished: () -> Unit,
+    front: MobileLessonText? = null,
+    locale: String? = "en-US",
+    readingAid: String? = null,
+) {
     val tokens = LocalAcclivitasTokens.current
+    val face = remember(word.text, front, locale) {
+        front ?: if (locale == "en-US") MobileLessonLexicon.english(word.text) else MobileLessonText(word.text)
+    }
     val composition by mobileComposition("card-turn")
     val motion by LivaMotionRuntime.state.collectAsState()
     var visible by remember { mutableStateOf(false) }
@@ -80,30 +93,54 @@ internal fun MobileFlipCard(word: MobileWord, revealed: Boolean, flipping: Boole
             Column(Modifier.fillMaxWidth().padding(28.dp).heightIn(min = 220.dp),
                 verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
                 // One readable native face throughout; translation still waits for settlement.
-                MobileWordText(MobileLessonLexicon.english(word.text),
+                MobileWordText(face,
                     style = MaterialTheme.typography.headlineLarge.copy(fontSize = 36.sp, fontWeight = FontWeight.Bold),
-                    color = tokens.accent, textAlign = TextAlign.Center, enabled = enabled && !flipping)
+                    color = tokens.accent, textAlign = TextAlign.Center, enabled = enabled && !flipping,
+                    locale = locale)
+                if (revealed && !flipping && !readingAid.isNullOrBlank()) {
+                    val support = "Leitura de apoio: $readingAid"
+                    Spacer(Modifier.height(8.dp))
+                    Text(support, style = MaterialTheme.typography.bodyMedium,
+                        fontFamily = curriculumFontFor(support), color = tokens.muted, textAlign = TextAlign.Center)
+                }
                 Spacer(Modifier.height(24.dp))
                 if (revealed && !flipping) Text(word.translation, style = MaterialTheme.typography.headlineSmall,
-                    textAlign = TextAlign.Center, modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
+                    fontFamily = curriculumFontFor(word.translation), textAlign = TextAlign.Center,
+                    modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
                 else if (!flipping) Text("Toque para descobrir", color = tokens.muted, textAlign = TextAlign.Center)
             }
         }
     }
 }
 
+/** Reports the playback decision before moving, including a decision to stay still. */
 @Composable
-internal fun MobileRewardClock(eventKey: String, animateOnce: Boolean, modifier: Modifier = Modifier.size(36.dp)) {
+internal fun MobileRewardClock(
+    eventKey: String,
+    animateOnce: Boolean,
+    modifier: Modifier = Modifier.size(36.dp),
+    onPlaybackConsumed: ((String) -> Unit)? = null,
+) {
     val composition by mobileComposition("reward-clock")
     val motion by LivaMotionRuntime.state.collectAsState()
     var visible by remember { mutableStateOf<Boolean?>(null) }
-    var played by rememberSaveable(eventKey) { mutableStateOf(!animateOnce) }
+    var consumed by rememberSaveable(eventKey) { mutableStateOf(false) }
+    val playbackConsumed by rememberUpdatedState(onPlaybackConsumed)
     val progress = remember(eventKey) { Animatable(1f) }
     val allowed = motion.permitsAnimation(visible == true)
+    // animateOnce is admission for this event. A parent marking it consumed must not restart the effect.
     LaunchedEffect(eventKey, allowed, visible, composition) {
-        if (visible == null || composition == null) return@LaunchedEffect
-        if (played || !allowed) { played = true; progress.snapTo(1f); return@LaunchedEffect }
-        played = true
+        if (consumed) {
+            progress.snapTo(1f)
+            return@LaunchedEffect
+        }
+        if (animateOnce && visible == null) return@LaunchedEffect
+
+        val shouldAnimate = animateOnce && allowed && composition != null
+        consumed = true
+        playbackConsumed?.invoke(eventKey)
+        if (!shouldAnimate) return@LaunchedEffect
+
         progress.snapTo(0f)
         // Advance the authored Lottie timeline at 1x; keyframes provide easing.
         progress.animateTo(1f, tween(1000, easing = LinearEasing))

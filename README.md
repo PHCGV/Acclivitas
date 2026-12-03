@@ -2,7 +2,7 @@
 
 Implementação ativa: **[Kotlin Multiplatform e Compose Multiplatform](kmp/README.md)**, na branch `refactor/kmp`. Os aplicativos anteriores em Kotlin Android e Swift foram preservados em **[legacy/](legacy/README.md)**. Documentos, protótipo HTML, design, bancada, ferramentas e demais pastas mantêm seus locais. O histórico abaixo descreve as entregas de cada frente; a separação não declara paridade nem validação Apple.
 
-Instaladores preservados nesta versão: [KMP 0.0.4-ui, código 5](artifacts/acclivitas-kmp-0.0.4-ui.apk) e [último release nativo disponível, 0.0.01, código 10](artifacts/acclivitas-nativo-0.0.01-code10-release.apk). [Identidades, hashes e limites](artifacts/README.md). Os demais APKs e ZIPs de distribuição do app foram retirados desta árvore; as versões anteriores continuam no histórico Git.
+Instaladores preservados nesta versão: [KMP 0.0.5-ui, código 6](artifacts/acclivitas-kmp-0.0.5-ui.apk) e [último release nativo disponível, 0.0.01, código 10](artifacts/acclivitas-nativo-0.0.01-code10-release.apk). [Identidades, hashes e limites](artifacts/README.md). Os demais APKs e ZIPs de distribuição do app foram retirados desta árvore; as versões anteriores continuam no histórico Git.
 
 ## Documentação histórica do Android nativo
 

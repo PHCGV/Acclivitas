@@ -20,6 +20,8 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.widthIn
@@ -32,6 +34,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -334,6 +337,7 @@ internal fun ActionErrorBanner(
 
 @Composable
 internal fun StudyBlueSurfaceScaffold(
+    mobileLayout: Boolean = false,
     actionError: String? = null,
     onRetryActionError: (() -> Unit)? = null,
     onDismissActionError: (() -> Unit)? = null,
@@ -343,6 +347,22 @@ internal fun StudyBlueSurfaceScaffold(
 ) {
     val tokens = LocalAcclivitasTokens.current
     val scrollState = rememberScrollState()
+    if (mobileLayout) {
+        Scaffold(containerColor = tokens.paper, bottomBar = {
+            if (footerContent != null) Surface(color = tokens.paper, shadowElevation = 8.dp) {
+                Column(Modifier.fillMaxWidth().navigationBarsPadding().imePadding().padding(horizontal = 20.dp, vertical = 12.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp), content = footerContent)
+            }
+        }) { padding ->
+            Column(Modifier.fillMaxSize().padding(padding).statusBarsPadding().verticalScroll(scrollState)
+                .padding(horizontal = 20.dp, vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(20.dp)) {
+                topContent()
+                if (actionError != null && onDismissActionError != null) ActionErrorBanner(actionError, onRetryActionError, onDismissActionError)
+                bottomContent()
+            }
+        }
+        return
+    }
     var topHeightPx by remember { mutableIntStateOf(0) }
     val density = LocalDensity.current
     BoxWithConstraints(

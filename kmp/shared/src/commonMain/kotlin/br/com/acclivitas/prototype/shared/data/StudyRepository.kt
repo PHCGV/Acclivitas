@@ -36,6 +36,15 @@ interface StudyRepository {
     suspend fun reviewMobileAnswer(sessionId: String, revision: Int, answer: StudyAnswer): StudySession =
         throw UnsupportedOperationException("Lição integrada indisponível.")
 
+    suspend fun advanceCurriculumLesson(sessionId: String, revision: Int): StudySession =
+        throw UnsupportedOperationException("Revisão da lição indisponível.")
+
+    suspend fun reviewCurriculumAnswer(sessionId: String, revision: Int, answer: StudyAnswer): StudySession =
+        throw UnsupportedOperationException("Revisão da lição indisponível.")
+
+    suspend fun useCurriculumReviewWrittenAlternative(sessionId: String, revision: Int): StudySession =
+        throw UnsupportedOperationException("Alternativa escrita de revisão indisponível.")
+
     suspend fun saveDraft(sessionId: String, itemId: String, answer: StudyAnswer?): StudySession
 
     suspend fun submitAnswer(sessionId: String, itemId: String, answer: StudyAnswer): StudySession

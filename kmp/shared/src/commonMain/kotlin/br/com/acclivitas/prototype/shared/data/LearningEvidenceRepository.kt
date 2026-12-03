@@ -26,6 +26,8 @@ class LearningEvidenceRepository(
         val items = json.decodeFromString<List<StudyItem>>(session.itemsSnapshotJson)
         val item = checkNotNull(items.firstOrNull { it.id == itemId }) { "Atividade indisponível." }
         val answered = answers.any { it.itemId == itemId }
+        if (!answered) requireCurriculumQuestion(session,
+            session.preparationJson?.let { json.decodeFromString<StudyPreparation>(it) }, items, answers)
         check(answered || (session.completedAtMs == null && items.getOrNull(answers.size)?.id == itemId)) { "Consulte somente a atividade atual." }
         val text = when (kind) {
             LearningHelp.WORD -> checkNotNull(LexicalLookup.resolve(item, lexicalId)) { "Tradução ainda não disponível para este trecho." }.translation

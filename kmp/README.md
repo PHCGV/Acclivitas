@@ -2,7 +2,7 @@
 
 ## Estado atual · 03/12/2026
 
-Implementação ativa na branch `refactor/kmp`, com o feedback bilíngue da primeira lição entregue no protótipo Android `0.0.4-ui` (código 5). Os apps originais foram preservados em [`../legacy/`](../legacy/README.md); documentos e fontes de design/autoria continuam nos locais anteriores. `androidApp/` e `iosApp/` são as entradas de plataforma deste KMP.
+Implementação ativa na branch `refactor/kmp`, com a experiência mobile expandida aos sete cursos e níveis A1–B2, no protótipo Android `0.0.5-ui` (código 6). A apresentação é comum; exemplos bilíngues e consulta dependem da cobertura editorial de cada item. Os apps originais foram preservados em [`../legacy/`](../legacy/README.md); documentos e fontes de design/autoria continuam nos locais anteriores. `androidApp/` e `iosApp/` são as entradas de plataforma deste KMP.
 
 O Gradle usa somente os módulos internos `:core`, `:shared` e `:androidApp`. A regeneração do currículo usa fontes de `../design/` e `../legacy/android/`, pelos scripts em `../tools/`; os recursos necessários ao aplicativo já estão empacotados em `shared/`. O teste de importação Anki usa a amostra pública de `../samples/`.
 
@@ -12,7 +12,7 @@ Verificações a partir da raiz do repositório:
 node tools/build-kmp-curriculum.cjs --check
 node tools/build-kmp-competency-candidates.cjs --check
 node --test kmp/tests/*.cjs
-./kmp/gradlew -p kmp :core:jvmTest :shared:jvmTest :androidApp:testDebugUnitTest :androidApp:assembleDebug :androidApp:assembleNativeDebug --console=plain
+./kmp/gradlew -p kmp :core:jvmTest :core:testAndroidHostTest :shared:jvmTest :androidApp:testDebugUnitTest :androidApp:assembleDebug :androidApp:assembleNativeDebug --console=plain
 ```
 
 Consulte [o registro da separação](docs/REPOSITORY-ISOLATION.md) para o escopo do commit e a verificação desta reorganização. Os registros abaixo descrevem a migração por etapa e conservam seus números históricos. Testes no host, build Android, uso em aparelho e qualificação Apple têm aceites distintos.

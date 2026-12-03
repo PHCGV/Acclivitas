@@ -72,6 +72,8 @@ data class StudyPreparation(
     val notes: List<String>,
     val isSyntheticSample: Boolean = true,
     val mobileLesson: MobileLessonProgress? = null,
+    val mobilePresentation: MobileCurriculumPresentation? = null,
+    val mobileProgress: MobileCurriculumProgress? = null,
 )
 
 data class StudyCatalogEntry(
@@ -100,6 +102,7 @@ data class StartStudy(
     val originAppId: String? = null,
     val useWrittenAlternatives: Boolean = false,
     val integratedMobileLesson: Boolean = false,
+    val curriculumMobilePresentation: Boolean = false,
 )
 
 data class RecordedAnswer(
@@ -150,7 +153,9 @@ data class StudySession(
     val isCompleted: Boolean get() = completedAtMs != null
     val awaitingFinalFeedbackAck: Boolean get() = isCompleted && feedbackAcknowledgedCount < items.size
     val isResultReady: Boolean get() = isCompleted && feedbackAcknowledgedCount >= items.size &&
-        (preparation?.mobileLesson == null || preparation.mobileLesson.phase == MobileLessonPhase.RESULT)
+        (preparation?.mobileLesson == null || preparation.mobileLesson.phase == MobileLessonPhase.RESULT) &&
+        ((preparation?.mobilePresentation == null) == (preparation?.mobileProgress == null)) &&
+        (preparation?.mobileProgress == null || preparation.mobileProgress.phase == MobileCurriculumPhase.RESULT)
     val currentItem: StudyItem? get() = items.getOrNull(answers.size)
     val lastAnswer: RecordedAnswer? get() = answers.lastOrNull()
     val lastAnsweredItem: StudyItem? get() = lastAnswer?.let { answer -> items.getOrNull(answer.position) }

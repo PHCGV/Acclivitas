@@ -15,8 +15,22 @@ fun mobileResumableSession(snapshot: StudySnapshot, lessonId: String, courseVers
 
 /** Presentation only: opening the lesson never reserves or grants time. */
 fun mobileRewardPreview(snapshot: StudySnapshot, lessonId: String, courseVersion: String? = null): MobileRewardPreview {
+    return rewardPreview(snapshot, mobileResumableSession(snapshot, lessonId, courseVersion))
+}
+
+fun curriculumResumableSession(snapshot: StudySnapshot, lessonId: String, courseId: String,
+    courseVersion: String, originAppId: String? = null): StudySession? = snapshot.sessions.firstOrNull {
+    it.sourceKind == "LESSON" && it.sourceId == lessonId && it.courseId == courseId && it.courseVersion == courseVersion &&
+        !it.isResultReady && it.profile == snapshot.budget.profile && it.generation == snapshot.budget.generation &&
+        it.countForBalance && it.originAppId == originAppId
+}
+
+fun curriculumRewardPreview(snapshot: StudySnapshot, lessonId: String, courseId: String,
+    courseVersion: String, originAppId: String? = null): MobileRewardPreview = rewardPreview(snapshot,
+        curriculumResumableSession(snapshot, lessonId, courseId, courseVersion, originAppId))
+
+private fun rewardPreview(snapshot: StudySnapshot, pending: StudySession?): MobileRewardPreview {
     val budget = snapshot.budget
-    val pending = mobileResumableSession(snapshot, lessonId, courseVersion)
     if (pending != null && pending.grantedMs > 0) return MobileRewardPreview(pending.grantedMs, true,
         "Tempo já conquistado nesta lição. Continue a revisão; ela não concede outro bônus.")
     if (pending?.isCompleted == true) return MobileRewardPreview(0, false,

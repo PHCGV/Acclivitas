@@ -42,8 +42,12 @@ internal fun ResultScreen(
     onBackToHome: () -> Unit,
     isSimulatedMonitor: Boolean = true,
     backendLabel: String = "SIMULATED",
+    animateReward: Boolean = false, onClockConsumed: ((String) -> Unit)? = null,
 ) {
     val tokens = LocalAcclivitasTokens.current
+    val mobile = session.sourceKind in listOf("LESSON", "REVIEW") && br.com.pausa.core.StudyCourse.entries.any { it.id == session.courseId }
+    val topInk = if (mobile) tokens.ink else tokens.studyOnBlue
+    val topMuted = if (mobile) tokens.muted else tokens.studyBlueSoft
     val fontScale = LocalDensity.current.fontScale
     val score = session.score ?: 0
     val total = session.items.size
@@ -57,6 +61,7 @@ internal fun ResultScreen(
     SystemBackHandler(enabled = !busy, onBack = onBackToHome)
 
     StudyBlueSurfaceScaffold(
+        mobileLayout = mobile,
         actionError = actionError,
         onRetryActionError = onRetryActionError,
         onDismissActionError = onDismissActionError,
@@ -65,7 +70,7 @@ internal fun ResultScreen(
                 text = "Sessão concluída",
                 style = MaterialTheme.typography.labelLarge,
                 fontWeight = FontWeight(650),
-                color = tokens.studyOnBlue,
+                color = topInk,
             )
             Row(
                 modifier = Modifier
@@ -87,12 +92,12 @@ internal fun ResultScreen(
                         } else {
                             MaterialTheme.typography.displayLarge
                         },
-                        color = tokens.studyOnBlue,
+                        color = topInk,
                     )
                     Text(
                         text = if (selfRated) "cards lembrados" else "acertos",
                         style = MaterialTheme.typography.labelLarge,
-                        color = tokens.studyBlueSoft,
+                        color = topMuted,
                     )
                 }
             }
@@ -116,10 +121,9 @@ internal fun ResultScreen(
                         modifier = Modifier.size(36.dp),
                     ) {
                         Box(contentAlignment = Alignment.Center) {
-                            ClockGlyph(
-                                color = if (session.grantedMs > 0L) tokens.reward else tokens.muted,
-                                modifier = Modifier.size(20.dp),
-                            )
+                            if (session.grantedMs > 0L) MobileRewardClock("${session.id}:${session.grantedMs}", animateReward,
+                                Modifier.size(36.dp), onPlaybackConsumed = onClockConsumed)
+                            else ClockGlyph(color = tokens.muted, modifier = Modifier.size(20.dp))
                         }
                     }
                     Column(
@@ -224,7 +228,7 @@ internal fun ResultScreen(
                     modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
                 ) {
                     Text(
-                        text = "Voltar para Hoje",
+                        text = if (mobile) "Voltar à trilha" else "Voltar para Hoje",
                         style = MaterialTheme.typography.labelLarge,
                     )
                 }
@@ -240,7 +244,7 @@ internal fun ResultScreen(
                     ) {
                         ArrowRightGlyph(color = tokens.onAccent, modifier = Modifier.size(18.dp))
                         Text(
-                            text = "Voltar para Hoje",
+                            text = if (mobile) "Voltar à trilha" else "Voltar para Hoje",
                             style = MaterialTheme.typography.labelLarge,
                         )
                     }
