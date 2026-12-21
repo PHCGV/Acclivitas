@@ -20,6 +20,10 @@ enum class CandidateTaskStage { GUIDED, RECOVERY, APPLICATION, REVIEW }
 
 @Serializable
 data class CandidateReview(
+    val kind: String,
+    val observedIntervalRequired: Boolean,
+    val intermediateExposureMustBeReported: Boolean,
+    val sameSemanticFamilyIsIntentional: Boolean,
     val requestedDelayDays: Int,
     val newResearchForm: Boolean,
     val changesExistingScheduler: Boolean,
@@ -32,6 +36,8 @@ data class CandidatePrompt(
     val objectiveIds: List<String>,
     val stage: CandidateTaskStage,
     val format: CandidateTaskFormat,
+    val mode: String,
+    val evidence: JsonObject,
     val plannedModality: CandidateModality,
     val effectiveModality: CandidateModality,
     val knowledgeUsedIds: List<String>,
@@ -84,6 +90,8 @@ data class CandidateSynthesis(
     val promptPt: String,
     val scenarioPt: String,
     val criteria: List<String>,
+    val model: List<CandidateBlock>,
+    val exposures: List<JsonObject>,
 )
 
 @Serializable
@@ -122,6 +130,7 @@ internal data class CandidateTaskResource(val initial: CandidatePrompt, val supp
 
 @Serializable
 internal data class CandidateUnitResource(
+    val routes: List<JsonObject>,
     val candidateVersion: String,
     val contentHash: String,
     val unitId: String,
@@ -143,6 +152,7 @@ internal data class CandidateUnitResource(
 
 /** Candidate content has its own identity and is never a StudyCatalogEntry. */
 class CompetencyCandidateUnit internal constructor(private val data: CandidateUnitResource) {
+    val routes get() = data.routes
     val unitId get() = data.unitId
     val language get() = data.language
     val candidateVersion get() = data.candidateVersion

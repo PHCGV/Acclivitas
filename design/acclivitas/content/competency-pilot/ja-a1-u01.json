@@ -1,7 +1,7 @@
 {
   "candidateSchemaVersion": 1,
   "candidateId": "acclivitas-ja-a1-u01-public-candidate-v1",
-  "candidateVersion": "2026-12-02.ja-v1",
+  "candidateVersion": "2026-12-21.ja-v007-editorial-1",
   "status": "CANDIDATE_SOURCE_STAGED",
   "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
   "language": "ja",
@@ -2700,13 +2700,13 @@
     },
     {
       "id": "JA00.support.topic.hint",
-      "textPt": "Localize は depois de わたし no modelo.",
+      "textPt": "Localize a partícula que aparece logo após o pronome de quem fala no trecho.",
       "role": "PISTA",
       "forModality": "READING"
     },
     {
       "id": "JA00.support.topic.procedure",
-      "textPt": "1. Separe わたしは do nome + です. 2. Relacione は ao tema quanto a mim. 3. Não generalize a leitura fora do contexto.",
+      "textPt": "1. Separe o bloco inicial de tema do bloco de nome e fechamento polido. 2. Recupere a função ensinada da partícula que liga quem fala ao restante da frase. 3. Não generalize a leitura desse sinal fora desse contexto.",
       "role": "PROCEDIMENTO",
       "forModality": "READING"
     },
@@ -2750,13 +2750,13 @@
     },
     {
       "id": "JA00.support.small.hint",
-      "textPt": "Observe tamanho de ょ e っ na expressão.",
+      "textPt": "Compare a altura e a largura de cada sinal da expressão para identificar os que aparecem reduzidos.",
       "role": "PISTA",
       "forModality": "READING"
     },
     {
       "id": "JA00.support.small.procedure",
-      "textPt": "1. Compare ちょっと com sinais grandes. 2. Localize ょ combinado e っ pequeno. 3. Selecione a análise gráfica ensinada.",
+      "textPt": "1. Compare o tamanho relativo dos kana lado a lado, sem confundir formas reduzidas com sinais grandes. 2. Verifique quais posições pedem sinal pequeno combinado ou de pausa. 3. Selecione a grafia ou análise gráfica ensinada.",
       "role": "PROCEDIMENTO",
       "forModality": "READING"
     },
@@ -2818,6 +2818,18 @@
         "effect": "SOLUTION",
         "level": 0,
         "familyId": "JA00.copy-input"
+      }
+    },
+    {
+      "id": "JA05.support.single-reading.example",
+      "textJa": "おはようございます。／こんばんは。",
+      "explanationPt": "Exemplo paralelo de leitura situacional já estudada: expressões japonesas de cumprimento se distinguem pela ocasião (manhã vs. noite), não por palavras isoladas. Aplique o mesmo raciocínio à expressão de despedida ou reencontro da sua tarefa.",
+      "role": "PARALLEL_EXAMPLE",
+      "exposure": {
+        "intent": "EXAMPLE",
+        "effect": "SOLUTION",
+        "level": 0,
+        "familyId": "JA01.opening"
       }
     }
   ],
@@ -3346,7 +3358,7 @@
       },
       "response": {
         "options": [
-          "Os dois em hiragana.",
+          "Os dois trechos aparecem em hiragana.",
           "リー em katakana; です em hiragana."
         ],
         "correctIndex": 1,
@@ -4937,7 +4949,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "ょ combina com ち; っ é o pequeno sinal da consoante seguinte."
+          "ょ combina com ち; っ é sinal pequeno de pausa."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -4985,13 +4997,13 @@
           "affectedFamilyIds": [
             "JA00.small-kana"
           ],
-          "solutionText": "ょ combina com ち; っ é o pequeno sinal da consoante seguinte.",
+          "solutionText": "ょ combina com ち; っ é sinal pequeno de pausa.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "ょ combina com ち; っ é o pequeno sinal da consoante seguinte.",
+        "solutionText": "ょ combina com ち; っ é sinal pequeno de pausa.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -5015,9 +5027,9 @@
       },
       "response": {
         "options": [
-          "ー prolonga a vogal do último sinal.",
-          "ょ combina com ち; っ é o pequeno sinal da consoante seguinte.",
-          "よ e つ são os sinais grandes do texto."
+          "ー prolonga a vogal do último sinal da palavra.",
+          "ょ combina com ち; っ é sinal pequeno de pausa.",
+          "よ e つ aparecem como sinais grandes no trecho."
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -5162,8 +5174,8 @@
       },
       "response": {
         "options": [
-          "Separar dois nomes.",
-          "Marcar pergunta.",
+          "Separar dois nomes próprios.",
+          "Marcar uma pergunta polida.",
           "Prolongar a vogal anterior."
         ],
         "correctIndex": 2,
@@ -6276,8 +6288,8 @@
       "response": {
         "options": [
           "Noite, ao chegar",
-          "Manhã",
-          "Amanhã"
+          "Manhã, ao chegar",
+          "Reencontro amanhã"
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -7440,9 +7452,9 @@
       },
       "response": {
         "options": [
-          "Até amanhã",
+          "Despedida que marca encontro amanhã",
           "Fechamento cortês da apresentação",
-          "Pergunta de nome"
+          "Pergunta educada pelo nome da pessoa"
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -7584,8 +7596,8 @@
       },
       "response": {
         "options": [
-          "Despedida; quem fala é Maria; pergunta bem-estar.",
-          "Primeiro encontro; não informa nome; marca amanhã.",
+          "Despedida de expediente; quem fala é Maria e pergunta bem-estar.",
+          "Primeiro encontro; a pessoa não informa nome e marca amanhã.",
           "Primeiro encontro; quem fala é Lucas; fecha com cortesia."
         ],
         "correctIndex": 2,
@@ -7898,8 +7910,8 @@
       "response": {
         "options": [
           "Primeiro encontro; Lee se apresenta e fecha com cortesia.",
-          "Maria se apresenta; não há fechamento.",
-          "É despedida de expediente; Lucas fala."
+          "Primeiro encontro; Maria se apresenta, mas não há fechamento.",
+          "Despedida de expediente; Lucas encerra a conversa sem nome."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -8208,9 +8220,9 @@
       },
       "response": {
         "options": [
-          "Sem apresentação; pergunta nome e bem-estar.",
+          "Não há apresentação; a pessoa pergunta nome e bem-estar.",
           "Primeiro encontro; Ana se apresenta; fechamento cortês.",
-          "Primeiro encontro; Maria fala; despedida amanhã."
+          "Primeiro encontro; Maria fala e marca despedida amanhã."
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -8723,7 +8735,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Lee se apresenta sem さん; a outra pessoa usa さん para Lee."
+          "Lee se apresenta sem さん; a outra usa さん para Lee."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -8771,13 +8783,13 @@
           "affectedFamilyIds": [
             "JA03.name-exchange"
           ],
-          "solutionText": "Lee se apresenta sem さん; a outra pessoa usa さん para Lee.",
+          "solutionText": "Lee se apresenta sem さん; a outra usa さん para Lee.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Lee se apresenta sem さん; a outra pessoa usa さん para Lee.",
+        "solutionText": "Lee se apresenta sem さん; a outra usa さん para Lee.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -8801,9 +8813,9 @@
       },
       "response": {
         "options": [
-          "さん substitui o nome das duas pessoas.",
-          "Lee se apresenta sem さん; a outra pessoa usa さん para Lee.",
-          "Lee deve acrescentar さん ao próprio nome."
+          "さん substitui o nome próprio das duas pessoas no diálogo.",
+          "Lee se apresenta sem さん; a outra usa さん para Lee.",
+          "Lee deve acrescentar さん ao próprio nome ao se apresentar."
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -8867,7 +8879,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Pergunta nome; Maria responde; a outra pessoa pede confirmação usando さん para Maria."
+          "Pergunta nome; Maria responde; a outra pede confirmação com さん para Maria."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -8915,13 +8927,13 @@
           "affectedFamilyIds": [
             "JA03.name-exchange"
           ],
-          "solutionText": "Pergunta nome; Maria responde; a outra pessoa pede confirmação usando さん para Maria.",
+          "solutionText": "Pergunta nome; Maria responde; a outra pede confirmação com さん para Maria.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Pergunta nome; Maria responde; a outra pessoa pede confirmação usando さん para Maria.",
+        "solutionText": "Pergunta nome; Maria responde; a outra pede confirmação com さん para Maria.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -8945,9 +8957,9 @@
       },
       "response": {
         "options": [
-          "Maria pergunta nome; a outra se apresenta como Mariaさん; não há confirmação.",
-          "Pergunta bem-estar; Maria marca amanhã.",
-          "Pergunta nome; Maria responde; a outra pessoa pede confirmação usando さん para Maria."
+          "Maria pergunta o nome; a outra se apresenta como Mariaさん e não há confirmação.",
+          "Uma pessoa pergunta bem-estar; Maria responde e marca reencontro para amanhã.",
+          "Pergunta nome; Maria responde; a outra pede confirmação com さん para Maria."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",
@@ -8996,17 +9008,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: primeira personagem pergunta; segunda é ルカス (Lucas); primeira pede confirmação do nome da segunda.",
-      "promptPt": "Escreva os três turnos com pergunta curta, apresentação e さん/ね adequados.",
+      "promptPt": "Escreva os três turnos com pergunta curta, apresentação e さん/ね adequados. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva os três turnos com pergunta curta, apresentação e さん/ね adequados.",
+        "intentPt": "Escreva os três turnos com pergunta curta, apresentação e さん/ね adequados. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "おなまえは？—ルカスです。—ルカスさんですね。"
+          "おなまえは？—ルカスです。—ルカスさんですね。",
+          "おなまえは？\nルカスです。\nルカスさんですね。"
         ],
         "negativeCases": [
           {
@@ -9036,7 +9049,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -9080,13 +9093,13 @@
           "affectedFamilyIds": [
             "JA03.name-exchange"
           ],
-          "solutionText": "おなまえは？—ルカスです。—ルカスさんですね。",
+          "solutionText": "おなまえは？\nルカスです。\nルカスさんですね。",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "おなまえは？—ルカスです。—ルカスさんですね。",
+        "solutionText": "おなまえは？\nルカスです。\nルカスさんですね。",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -9179,7 +9192,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Maria pergunta; Lee se apresenta; Maria pede confirmação respeitosa do nome Lee."
+          "Maria pergunta; Lee se apresenta; Maria confirma o nome Lee com respeito."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -9227,13 +9240,13 @@
           "affectedFamilyIds": [
             "JA03.name-exchange"
           ],
-          "solutionText": "Maria pergunta; Lee se apresenta; Maria pede confirmação respeitosa do nome Lee.",
+          "solutionText": "Maria pergunta; Lee se apresenta; Maria confirma o nome Lee com respeito.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Maria pergunta; Lee se apresenta; Maria pede confirmação respeitosa do nome Lee.",
+        "solutionText": "Maria pergunta; Lee se apresenta; Maria confirma o nome Lee com respeito.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -9257,9 +9270,9 @@
       },
       "response": {
         "options": [
-          "Maria pergunta; Lee se apresenta; Maria pede confirmação respeitosa do nome Lee.",
+          "Maria pergunta; Lee se apresenta; Maria confirma o nome Lee com respeito.",
           "Lee pergunta; Maria se apresenta; さん refere-se ao próprio nome de Maria.",
-          "A última frase confirma sem pergunta o nome de quem a escreveu."
+          "A última frase confirma sem pergunta o nome de quem escreveu a mensagem."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -9308,17 +9321,18 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Duas personagens fictícias: マリア pergunta o nome de リー; リー responde; マリア pede confirmação do nome de リー.",
-      "promptPt": "Escreva somente os três turnos pedidos, sem rótulos ou dados reais.",
+      "promptPt": "Escreva somente os três turnos pedidos, sem rótulos ou dados reais. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva somente os três turnos pedidos, sem rótulos ou dados reais.",
+        "intentPt": "Escreva somente os três turnos pedidos, sem rótulos ou dados reais. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "おなまえは？—リーです。—リーさんですね。"
+          "おなまえは？—リーです。—リーさんですね。",
+          "おなまえは？\nリーです。\nリーさんですね。"
         ],
         "negativeCases": [
           {
@@ -9341,7 +9355,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -9385,13 +9399,13 @@
           "affectedFamilyIds": [
             "JA03.name-exchange"
           ],
-          "solutionText": "おなまえは？—リーです。—リーさんですね。",
+          "solutionText": "おなまえは？\nリーです。\nリーさんですね。",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "おなまえは？—リーです。—リーさんですね。",
+        "solutionText": "おなまえは？\nリーです。\nリーさんですね。",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -9484,7 +9498,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Pergunta nome; Ana se apresenta sem さん; outra pessoa pede confirmação com さん/ね."
+          "Pergunta nome; Ana se apresenta sem さん; a outra pede confirmação com さん/ね."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -9532,13 +9546,13 @@
           "affectedFamilyIds": [
             "JA03.name-exchange"
           ],
-          "solutionText": "Pergunta nome; Ana se apresenta sem さん; outra pessoa pede confirmação com さん/ね.",
+          "solutionText": "Pergunta nome; Ana se apresenta sem さん; a outra pede confirmação com さん/ね.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Pergunta nome; Ana se apresenta sem さん; outra pessoa pede confirmação com さん/ね.",
+        "solutionText": "Pergunta nome; Ana se apresenta sem さん; a outra pede confirmação com さん/ね.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -9562,9 +9576,9 @@
       },
       "response": {
         "options": [
-          "ね confirma definitivamente o nome de quem perguntou.",
-          "Pergunta nome; Ana se apresenta sem さん; outra pessoa pede confirmação com さん/ね.",
-          "Ana acrescenta さん ao próprio nome e pergunta horário."
+          "ね confirma definitivamente o nome de quem fez a primeira pergunta no diálogo.",
+          "Pergunta nome; Ana se apresenta sem さん; a outra pede confirmação com さん/ね.",
+          "Ana acrescenta さん ao próprio nome na resposta e depois pergunta o horário."
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -9622,17 +9636,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: pergunta de nome; resposta de アナ; pedido de confirmação por quem perguntou.",
-      "promptPt": "Recupere os três turnos com pessoa e tratamento corretos.",
+      "promptPt": "Recupere os três turnos com pessoa e tratamento corretos. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Recupere os três turnos com pessoa e tratamento corretos.",
+        "intentPt": "Recupere os três turnos com pessoa e tratamento corretos. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "おなまえは？—アナです。—アナさんですね。"
+          "おなまえは？—アナです。—アナさんですね。",
+          "おなまえは？\nアナです。\nアナさんですね。"
         ],
         "negativeCases": [
           {
@@ -9655,7 +9670,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -9699,13 +9714,13 @@
           "affectedFamilyIds": [
             "JA03.name-exchange"
           ],
-          "solutionText": "おなまえは？—アナです。—アナさんですね。",
+          "solutionText": "おなまえは？\nアナです。\nアナさんですね。",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "おなまえは？—アナです。—アナさんですね。",
+        "solutionText": "おなまえは？\nアナです。\nアナさんですね。",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -10352,17 +10367,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: マリア pergunta a リー; リー está bem e devolve a pergunta a マリア.",
-      "promptPt": "Escreva pergunta e resposta com estado e devolução.",
+      "promptPt": "Escreva pergunta e resposta com estado e devolução. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva pergunta e resposta com estado e devolução.",
+        "intentPt": "Escreva pergunta e resposta com estado e devolução. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "おげんきですか。—はい、げんきです。マリアさんは？"
+          "おげんきですか。—はい、げんきです。マリアさんは？",
+          "おげんきですか。\nはい、げんきです。マリアさんは？"
         ],
         "negativeCases": [
           {
@@ -10385,7 +10401,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -10429,13 +10445,13 @@
           "affectedFamilyIds": [
             "JA04.wellbeing"
           ],
-          "solutionText": "おげんきですか。—はい、げんきです。マリアさんは？",
+          "solutionText": "おげんきですか。\nはい、げんきです。マリアさんは？",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "おげんきですか。—はい、げんきです。マリアさんは？",
+        "solutionText": "おげんきですか。\nはい、げんきです。マリアさんは？",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -10531,7 +10547,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Lucas pergunta; Ana está mais ou menos, um pouco com sono, e devolve a Lucas."
+          "Lucas pergunta; Ana está mais ou menos, com sono, e devolve a Lucas."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -10579,13 +10595,13 @@
           "affectedFamilyIds": [
             "JA04.wellbeing"
           ],
-          "solutionText": "Lucas pergunta; Ana está mais ou menos, um pouco com sono, e devolve a Lucas.",
+          "solutionText": "Lucas pergunta; Ana está mais ou menos, com sono, e devolve a Lucas.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Lucas pergunta; Ana está mais ou menos, um pouco com sono, e devolve a Lucas.",
+        "solutionText": "Lucas pergunta; Ana está mais ou menos, com sono, e devolve a Lucas.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -10609,9 +10625,9 @@
       },
       "response": {
         "options": [
-          "Ana pergunta; Lucas está bem e devolve a Ana.",
-          "Lucas pergunta nome; Ana confirma identidade e marca amanhã.",
-          "Lucas pergunta; Ana está mais ou menos, um pouco com sono, e devolve a Lucas."
+          "Ana pergunta bem-estar; Lucas responde que está bem e devolve a pergunta.",
+          "Lucas pergunta o nome; Ana confirma a própria identidade e marca amanhã.",
+          "Lucas pergunta; Ana está mais ou menos, com sono, e devolve a Lucas."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",
@@ -10663,17 +10679,18 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro fictício: ルカス pergunta a アナ; アナ está mais ou menos e um pouco com sono; devolve a ルカス.",
-      "promptPt": "Escreva os dois turnos preservando estado, grau e pessoa da devolução.",
+      "promptPt": "Escreva os dois turnos preservando estado, grau e pessoa da devolução. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva os dois turnos preservando estado, grau e pessoa da devolução.",
+        "intentPt": "Escreva os dois turnos preservando estado, grau e pessoa da devolução. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "おげんきですか。—まあまあです。ちょっとねむいです。ルカスさんは？"
+          "おげんきですか。—まあまあです。ちょっとねむいです。ルカスさんは？",
+          "おげんきですか。\nまあまあです。ちょっとねむいです。ルカスさんは？"
         ],
         "negativeCases": [
           {
@@ -10703,7 +10720,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -10747,13 +10764,13 @@
           "affectedFamilyIds": [
             "JA04.wellbeing"
           ],
-          "solutionText": "おげんきですか。—まあまあです。ちょっとねむいです。ルカスさんは？",
+          "solutionText": "おげんきですか。\nまあまあです。ちょっとねむいです。ルカスさんは？",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "おげんきですか。—まあまあです。ちょっとねむいです。ルカスさんは？",
+        "solutionText": "おげんきですか。\nまあまあです。ちょっとねむいです。ルカスさんは？",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -10990,17 +11007,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: マリア pergunta a リー; リー está mais ou menos e um pouco com sono, e devolve a マリア.",
-      "promptPt": "Recupere os dois turnos com os três atos pedidos.",
+      "promptPt": "Recupere os dois turnos com os três atos pedidos. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Recupere os dois turnos com os três atos pedidos.",
+        "intentPt": "Recupere os dois turnos com os três atos pedidos. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "おげんきですか。—まあまあです。ちょっとねむいです。マリアさんは？"
+          "おげんきですか。—まあまあです。ちょっとねむいです。マリアさんは？",
+          "おげんきですか。\nまあまあです。ちょっとねむいです。マリアさんは？"
         ],
         "negativeCases": [
           {
@@ -11023,7 +11041,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -11067,13 +11085,13 @@
           "affectedFamilyIds": [
             "JA04.wellbeing"
           ],
-          "solutionText": "おげんきですか。—まあまあです。ちょっとねむいです。マリアさんは？",
+          "solutionText": "おげんきですか。\nまあまあです。ちょっとねむいです。マリアさんは？",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "おげんきですか。—まあまあです。ちょっとねむいです。マリアさんは？",
+        "solutionText": "おげんきですか。\nまあまあです。ちょっとねむいです。マリアさんは？",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -11195,14 +11213,14 @@
         },
         {
           "level": 3,
-          "contentRef": "JA05.support.reading.example",
+          "contentRef": "JA05.support.single-reading.example",
           "intent": "SUPPORT",
           "effect": "FAMILY_SPECIFIC",
           "affectedFamilyIds": [
             "JA05.work-close"
           ],
           "additionalExposure": {
-            "familyId": "JA05.contrast-close",
+            "familyId": "JA01.opening",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
           }
@@ -11331,14 +11349,14 @@
         },
         {
           "level": 3,
-          "contentRef": "JA05.support.reading.example",
+          "contentRef": "JA05.support.single-reading.example",
           "intent": "SUPPORT",
           "effect": "FAMILY_SPECIFIC",
           "affectedFamilyIds": [
             "JA05.work-close"
           ],
           "additionalExposure": {
-            "familyId": "JA05.contrast-close",
+            "familyId": "JA01.opening",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
           }
@@ -11467,14 +11485,14 @@
         },
         {
           "level": 3,
-          "contentRef": "JA05.support.reading.example",
+          "contentRef": "JA05.support.single-reading.example",
           "intent": "SUPPORT",
           "effect": "FAMILY_SPECIFIC",
           "affectedFamilyIds": [
             "JA05.bedtime"
           ],
           "additionalExposure": {
-            "familyId": "JA05.contrast-close",
+            "familyId": "JA01.opening",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
           }
@@ -11710,17 +11728,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Duas encenações: 1) fim de expediente na padaria entre colegas, reencontro amanhã; 2) despedida antes de dormir.",
-      "promptPt": "Escreva duas mensagens na ordem, usando a fórmula completa de expediente e a despedida antes de dormir.",
+      "promptPt": "Escreva duas mensagens na ordem, usando a fórmula completa de expediente e a despedida antes de dormir. Escreva uma mensagem por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva duas mensagens na ordem, usando a fórmula completa de expediente e a despedida antes de dormir.",
+        "intentPt": "Escreva duas mensagens na ordem, usando a fórmula completa de expediente e a despedida antes de dormir. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "おつかれさまでした。またあした。／おやすみなさい。"
+          "おつかれさまでした。またあした。／おやすみなさい。",
+          "おつかれさまでした。またあした。\nおやすみなさい。"
         ],
         "negativeCases": [
           {
@@ -11750,7 +11769,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -11794,13 +11813,13 @@
           "affectedFamilyIds": [
             "JA05.contrast-close"
           ],
-          "solutionText": "おつかれさまでした。またあした。／おやすみなさい。",
+          "solutionText": "おつかれさまでした。またあした。\nおやすみなさい。",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "おつかれさまでした。またあした。／おやすみなさい。",
+        "solutionText": "おつかれさまでした。またあした。\nおやすみなさい。",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -11892,7 +11911,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Primeira antes de dormir; segunda fim de expediente com reencontro amanhã."
+          "Primeira antes de dormir; segunda fim de expediente com amanhã."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -11940,13 +11959,13 @@
           "affectedFamilyIds": [
             "JA05.contrast-close"
           ],
-          "solutionText": "Primeira antes de dormir; segunda fim de expediente com reencontro amanhã.",
+          "solutionText": "Primeira antes de dormir; segunda fim de expediente com amanhã.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Primeira antes de dormir; segunda fim de expediente com reencontro amanhã.",
+        "solutionText": "Primeira antes de dormir; segunda fim de expediente com amanhã.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -11970,9 +11989,9 @@
       },
       "response": {
         "options": [
-          "Primeira chegada à noite; segunda primeiro encontro.",
-          "Primeira expediente amanhã; segunda antes de dormir sem data.",
-          "Primeira antes de dormir; segunda fim de expediente com reencontro amanhã."
+          "Primeira marca chegada à noite; segunda marca primeiro encontro cortês.",
+          "Primeira marca expediente amanhã; segunda despede-se antes de dormir.",
+          "Primeira antes de dormir; segunda fim de expediente com amanhã."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",
@@ -12020,17 +12039,18 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro fictício: primeira mensagem antes de dormir; segunda, na encenação de fim de expediente de padaria entre colegas com reencontro amanhã.",
-      "promptPt": "Escreva as duas mensagens nessa ordem, com fórmula completa de expediente.",
+      "promptPt": "Escreva as duas mensagens nessa ordem, com fórmula completa de expediente. Escreva uma mensagem por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva as duas mensagens nessa ordem, com fórmula completa de expediente.",
+        "intentPt": "Escreva as duas mensagens nessa ordem, com fórmula completa de expediente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "おやすみなさい。／おつかれさまでした。またあした。"
+          "おやすみなさい。／おつかれさまでした。またあした。",
+          "おやすみなさい。\nおつかれさまでした。またあした。"
         ],
         "negativeCases": [
           {
@@ -12053,7 +12073,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -12097,13 +12117,13 @@
           "affectedFamilyIds": [
             "JA05.contrast-close"
           ],
-          "solutionText": "おやすみなさい。／おつかれさまでした。またあした。",
+          "solutionText": "おやすみなさい。\nおつかれさまでした。またあした。",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "おやすみなさい。／おつかれさまでした。またあした。",
+        "solutionText": "おやすみなさい。\nおつかれさまでした。またあした。",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12195,7 +12215,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Fim de expediente com amanhã; depois, despedida antes de dormir."
+          "Fim de expediente com amanhã; depois, antes de dormir."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -12243,13 +12263,13 @@
           "affectedFamilyIds": [
             "JA05.contrast-close"
           ],
-          "solutionText": "Fim de expediente com amanhã; depois, despedida antes de dormir.",
+          "solutionText": "Fim de expediente com amanhã; depois, antes de dormir.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Fim de expediente com amanhã; depois, despedida antes de dormir.",
+        "solutionText": "Fim de expediente com amanhã; depois, antes de dormir.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12273,8 +12293,8 @@
       },
       "response": {
         "options": [
-          "Fim de expediente com amanhã; depois, despedida antes de dormir.",
-          "Chegada de manhã; depois, expediente sem data.",
+          "Fim de expediente com amanhã; depois, antes de dormir.",
+          "Chegada de manhã; depois, fim de expediente sem data.",
           "Apresentação com nome; depois, pergunta de bem-estar."
         ],
         "correctIndex": 0,
@@ -12331,18 +12351,19 @@
       "plannedModality": "WRITING",
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
-      "scenarioPt": "Duas mensagens fictícias: fim de expediente entre colegas com reencontro amanhã; depois, antes de dormir.",
-      "promptPt": "Recupere as duas mensagens na ordem, com fórmula completa de expediente.",
+      "scenarioPt": "Duas mensagens fictícias. Primeiro, encene o fim do expediente na padaria com colegas que se reencontram amanhã. Depois, despeça-se antes de dormir.",
+      "promptPt": "Recupere as duas mensagens na ordem, com fórmula completa de expediente. Escreva uma mensagem por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Recupere as duas mensagens na ordem, com fórmula completa de expediente.",
+        "intentPt": "Recupere as duas mensagens na ordem, com fórmula completa de expediente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "おつかれさまでした。またあした。／おやすみなさい。"
+          "おつかれさまでした。またあした。／おやすみなさい。",
+          "おつかれさまでした。またあした。\nおやすみなさい。"
         ],
         "negativeCases": [
           {
@@ -12365,7 +12386,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -12409,13 +12430,13 @@
           "affectedFamilyIds": [
             "JA05.contrast-close"
           ],
-          "solutionText": "おつかれさまでした。またあした。／おやすみなさい。",
+          "solutionText": "おつかれさまでした。またあした。\nおやすみなさい。",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "おつかれさまでした。またあした。／おやすみなさい。",
+        "solutionText": "おつかれさまでした。またあした。\nおやすみなさい。",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12653,7 +12674,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Primeiro encontro; Maria e Lee se apresentam e Lee retribui a cortesia."
+          "Primeiro encontro; Maria e Lee se apresentam e Lee retribui."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -12701,13 +12722,13 @@
           "affectedFamilyIds": [
             "JA06.reciprocal-contact"
           ],
-          "solutionText": "Primeiro encontro; Maria e Lee se apresentam e Lee retribui a cortesia.",
+          "solutionText": "Primeiro encontro; Maria e Lee se apresentam e Lee retribui.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Primeiro encontro; Maria e Lee se apresentam e Lee retribui a cortesia.",
+        "solutionText": "Primeiro encontro; Maria e Lee se apresentam e Lee retribui.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12731,9 +12752,9 @@
       },
       "response": {
         "options": [
-          "Só Maria se apresenta; Lee se despede.",
-          "É pergunta de bem-estar sem apresentação.",
-          "Primeiro encontro; Maria e Lee se apresentam e Lee retribui a cortesia."
+          "Só Maria se apresenta no primeiro turno; Lee apenas se despede no fim.",
+          "É uma pergunta de bem-estar entre colegas, sem apresentação de nomes.",
+          "Primeiro encontro; Maria e Lee se apresentam e Lee retribui."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",
@@ -12798,7 +12819,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Lucas e Ana se apresentam; Ana retribui a cortesia no segundo turno."
+          "Lucas e Ana se apresentam; Ana retribui a cortesia."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -12846,13 +12867,13 @@
           "affectedFamilyIds": [
             "JA06.reciprocal-contact"
           ],
-          "solutionText": "Lucas e Ana se apresentam; Ana retribui a cortesia no segundo turno.",
+          "solutionText": "Lucas e Ana se apresentam; Ana retribui a cortesia.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Lucas e Ana se apresentam; Ana retribui a cortesia no segundo turno.",
+        "solutionText": "Lucas e Ana se apresentam; Ana retribui a cortesia.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12876,9 +12897,9 @@
       },
       "response": {
         "options": [
-          "Lucas e Ana se apresentam; Ana retribui a cortesia no segundo turno.",
-          "Ana fala primeiro; Lucas marca amanhã.",
-          "Os dois apenas perguntam bem-estar."
+          "Lucas e Ana se apresentam; Ana retribui a cortesia.",
+          "Ana fala primeiro, apresenta-se e Lucas marca amanhã.",
+          "Os dois colegas apenas perguntam como o outro está."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -12928,17 +12949,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: マリア abre contato diurno e se apresenta com fórmula completa; リー se apresenta; マリア retribui a cortesia final.",
-      "promptPt": "Escreva os três turnos pedidos: chegada/apresentação de Maria, apresentação de Lee e resposta recíproca de Maria.",
+      "promptPt": "Escreva os três turnos pedidos: chegada/apresentação de Maria, apresentação de Lee e resposta recíproca de Maria. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva os três turnos pedidos: chegada/apresentação de Maria, apresentação de Lee e resposta recíproca de Maria.",
+        "intentPt": "Escreva os três turnos pedidos: chegada/apresentação de Maria, apresentação de Lee e resposta recíproca de Maria. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar os nomes/turnos fictícios; não copiar o nome do emissor quando a resposta é de outra personagem.",
         "negationPt": "Preservar afirmação/negação. Forma negativa não coberta permanece UNASSESSED, sem aprovação por mera presença de expressão conhecida.",
         "registerPt": "Aplicar ocasião, primeiro encontro e さん para outra pessoa conforme contexto explícito. Não presumir emprego ou parentesco reais."
       },
       "authorOnly": {
         "authorizedForms": [
-          "こんにちは。はじめまして、マリアです。よろしくおねがいします。—はじめまして、リーです。よろしくおねがいします。—こちらこそ、よろしくおねがいします。"
+          "こんにちは。はじめまして、マリアです。よろしくおねがいします。—はじめまして、リーです。よろしくおねがいします。—こちらこそ、よろしくおねがいします。",
+          "こんにちは。はじめまして、マリアです。よろしくおねがいします。\nはじめまして、リーです。よろしくおねがいします。\nこちらこそ、よろしくおねがいします。"
         ],
         "negativeCases": [
           {
@@ -12961,7 +12983,7 @@
             "reasonPt": "Resposta comprometida só em romaji não permite aferir a escrita japonesa pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -13005,13 +13027,13 @@
           "affectedFamilyIds": [
             "JA06.reciprocal-contact"
           ],
-          "solutionText": "こんにちは。はじめまして、マリアです。よろしくおねがいします。—はじめまして、リーです。よろしくおねがいします。—こちらこそ、よろしくおねがいします。",
+          "solutionText": "こんにちは。はじめまして、マリアです。よろしくおねがいします。\nはじめまして、リーです。よろしくおねがいします。\nこちらこそ、よろしくおねがいします。",
           "solutionLanguage": "ja"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "こんにちは。はじめまして、マリアです。よろしくおねがいします。—はじめまして、リーです。よろしくおねがいします。—こちらこそ、よろしくおねがいします。",
+        "solutionText": "こんにちは。はじめまして、マリアです。よろしくおねがいします。\nはじめまして、リーです。よろしくおねがいします。\nこちらこそ、よろしくおねがいします。",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -13418,7 +13440,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Primeiro encontro; Maria se apresenta no segundo turno e retribui."
+          "Primeiro encontro; Maria se apresenta no 2º turno e retribui."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -13466,13 +13488,13 @@
           "affectedFamilyIds": [
             "JA06.reciprocal-contact"
           ],
-          "solutionText": "Primeiro encontro; Maria se apresenta no segundo turno e retribui.",
+          "solutionText": "Primeiro encontro; Maria se apresenta no 2º turno e retribui.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Primeiro encontro; Maria se apresenta no segundo turno e retribui.",
+        "solutionText": "Primeiro encontro; Maria se apresenta no 2º turno e retribui.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -13496,9 +13518,9 @@
       },
       "response": {
         "options": [
-          "Ana se apresenta no segundo turno e pergunta nome.",
-          "Despedida de expediente sem apresentação.",
-          "Primeiro encontro; Maria se apresenta no segundo turno e retribui."
+          "Ana se apresenta no segundo turno e pergunta o nome de quem falou.",
+          "É uma despedida de fim de expediente, sem apresentação de nomes.",
+          "Primeiro encontro; Maria se apresenta no 2º turno e retribui."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",

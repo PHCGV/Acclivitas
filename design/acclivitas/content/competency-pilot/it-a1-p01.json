@@ -1,7 +1,7 @@
 {
   "candidateSchemaVersion": 1,
   "candidateId": "acclivitas-it-a1-p01-public-candidate-v1",
-  "candidateVersion": "2026-12-02.it-ux-v1",
+  "candidateVersion": "2026-12-21.it-v007-editorial-1",
   "status": "CANDIDATE_SOURCE_STAGED",
   "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
   "language": "it",
@@ -1405,8 +1405,8 @@
     },
     {
       "id": "IT01.close-write.example",
-      "textIt": "Arrivederci.",
-      "explanationPt": "Arrivederci encerra sem fixar outro dia. Se o pedido exigir amanhã, é preciso a outra expressão ensinada.",
+      "textIt": "Ciao. / Arrivederci.",
+      "explanationPt": "Em despedida informal entre colegas sem fixar outro dia, tanto Ciao quanto Arrivederci cumprem o pedido no repertório ensinado. Se o pedido exigir amanhã, usa-se A domani.",
       "role": "EXEMPLO",
       "exposure": {
         "intent": "EXAMPLE",
@@ -1928,7 +1928,7 @@
     },
     {
       "id": "IT08.thanks-write.procedure",
-      "textPt": "1. Identifique que o ato é agradecer. 2. Use Grazie ou Grazie mille conforme o pedido. 3. Não substitua por pedido ou despedida.",
+      "textPt": "1. Identifique se o pedido pede agradecimento simples ou intensificado. 2. Recupere a expressão de gratidão ensinada correspondente ao grau pedido. 3. Não substitua por pedido de item ou despedida.",
       "role": "PROCEDIMENTO"
     },
     {
@@ -2007,6 +2007,30 @@
         "effect": "SOLUTION",
         "level": 0,
         "familyId": "IT08.information-reading"
+      }
+    },
+    {
+      "id": "IT01.schedule-compare.example",
+      "textIt": "A: Buongiorno.\nB: Buonasera.",
+      "explanationPt": "Exemplo paralelo de como comparar um par A/B: identifique qual linha contém a marca temporal pedida (manhã ou noite) antes de escolher A, B ou ambas. Na sua questão, aplique a mesma leitura verificando qual linha marca reencontro no dia seguinte.",
+      "role": "PARALLEL_EXAMPLE",
+      "exposure": {
+        "intent": "EXAMPLE",
+        "effect": "SOLUTION",
+        "level": 0,
+        "familyId": "IT01.day-opening"
+      }
+    },
+    {
+      "id": "IT06.profile-age.example",
+      "textIt": "Mi chiamo Marco. Ho vent'anni.",
+      "explanationPt": "Exemplo paralelo com outro valor do repertório ensinado: vent'anni informa 20 anos e pertence ao nome da mesma linha. Na sua tarefa, associe cada nome à idade da própria linha, mantendo a ordem pedida.",
+      "role": "PARALLEL_EXAMPLE",
+      "exposure": {
+        "intent": "EXAMPLE",
+        "effect": "SOLUTION",
+        "level": 0,
+        "familyId": "IT06.age-reading"
       }
     }
   ],
@@ -2774,7 +2798,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Fechamento sem dia específico; não afirma que A domani seja erro fora desta condição."
       },
       "supportLevels": [
@@ -2812,7 +2836,7 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Arrivederci.",
+          "textPt": "Respostas possíveis no repertório ensinado: Ciao. (despedida informal entre colegas, sem marcar dia) ou Arrivederci. (despedida educada sem marcar dia).",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
@@ -2821,7 +2845,7 @@
         }
       ],
       "feedback": {
-        "textPt": "Arrivederci encerra sem fixar outro dia. Se o pedido exigir amanhã, é preciso a outra expressão ensinada. Consulta após envio não muda a primeira resposta.",
+        "textPt": "Em conversa informal entre colegas sem fixar outro dia, tanto Ciao quanto Arrivederci cumprem o pedido no repertório ensinado. Se o pedido exigir amanhã, usa-se A domani. Consulta após envio não muda a primeira resposta.",
         "solutionText": "Arrivederci.",
         "solutionLanguage": "it",
         "exposure": {
@@ -3068,14 +3092,14 @@
         },
         {
           "level": 3,
-          "contentRef": "IT01.tomorrow-read.example",
+          "contentRef": "IT01.schedule-compare.example",
           "intent": "SUPPORT",
           "effect": "FAMILY_SPECIFIC",
           "affectedFamilyIds": [
             "IT01.schedule-aware-closing"
           ],
           "additionalExposure": {
-            "familyId": "IT01.tomorrow-closing",
+            "familyId": "IT01.day-opening",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
           }
@@ -3186,7 +3210,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Escolha produtiva de fechamento sem dia; não certifica todas as despedidas ou transferência inédita."
       },
       "supportLevels": [
@@ -3228,7 +3252,7 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Arrivederci.",
+          "textPt": "Respostas possíveis no repertório ensinado: Ciao. (despedida informal entre colegas, sem marcar dia) ou Arrivederci. (despedida educada sem marcar dia).",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
@@ -3237,7 +3261,7 @@
         }
       ],
       "feedback": {
-        "textPt": "Arrivederci encerra sem fixar outro dia. Se o pedido exigir amanhã, é preciso a outra expressão ensinada. Consulta após envio não muda a primeira resposta.",
+        "textPt": "Em mensagem informal a uma colega sem fixar outro dia, tanto Ciao quanto Arrivederci cumprem o pedido no repertório ensinado. Se o pedido exigir amanhã, usa-se A domani. Consulta após envio não muda a primeira resposta.",
         "solutionText": "Arrivederci.",
         "solutionLanguage": "it",
         "exposure": {
@@ -3302,7 +3326,8 @@
       "authorOnly": {
         "authorizedForms": [
           "A domani.",
-          "A domani!"
+          "A domani!",
+          "A domani"
         ],
         "negativeCases": [
           {
@@ -3327,7 +3352,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Fechamento condicionado ao reencontro amanhã. Mesma família contextual de escolha de encerramento, não segunda novidade."
       },
       "supportLevels": [
@@ -3443,7 +3468,8 @@
       "authorOnly": {
         "authorizedForms": [
           "Buongiorno.",
-          "Buongiorno!"
+          "Buongiorno!",
+          "Buongiorno"
         ],
         "negativeCases": [
           {
@@ -3461,7 +3487,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito de abertura matinal; não retenção de todos os cumprimentos."
       },
       "supportLevels": [
@@ -3635,14 +3661,14 @@
         },
         {
           "level": 3,
-          "contentRef": "IT01.tomorrow-read.example",
+          "contentRef": "IT01.schedule-compare.example",
           "intent": "SUPPORT",
           "effect": "FAMILY_SPECIFIC",
           "affectedFamilyIds": [
             "IT01.schedule-aware-closing"
           ],
           "additionalExposure": {
-            "familyId": "IT01.tomorrow-closing",
+            "familyId": "IT01.day-opening",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
           }
@@ -3739,7 +3765,8 @@
       "authorOnly": {
         "authorizedForms": [
           "A domani.",
-          "A domani!"
+          "A domani!",
+          "A domani"
         ],
         "negativeCases": [
           {
@@ -3757,7 +3784,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito de A domani, com condição temporal explícita."
       },
       "supportLevels": [
@@ -4180,7 +4207,10 @@
         "authorizedForms": [
           "Mi chiamo Elena.",
           "Sono Elena.",
-          "Io sono Elena."
+          "Io sono Elena.",
+          "Mi chiamo Elena",
+          "Sono Elena",
+          "Io sono Elena"
         ],
         "negativeCases": [
           {
@@ -4198,7 +4228,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção da função de apresentar Elena; usar uma forma não demonstra todas as alternativas."
       },
       "supportLevels": [
@@ -4236,12 +4266,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Mi chiamo Elena.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT02.name-introduction"
-          ]
+          ],
+          "solutionText": "Mi chiamo Elena.\nSono Elena.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -4317,7 +4349,10 @@
         "authorizedForms": [
           "Mi chiamo Luca.",
           "Sono Luca.",
-          "Io sono Luca."
+          "Io sono Luca.",
+          "Mi chiamo Luca",
+          "Sono Luca",
+          "Io sono Luca"
         ],
         "negativeCases": [
           {
@@ -4342,7 +4377,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Completar apenas o ato de apresentar nome numa mensagem iniciada. Não certifica transferência inédita."
       },
       "supportLevels": [
@@ -4380,12 +4415,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Mi chiamo Luca.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT02.complete-name-slot"
-          ]
+          ],
+          "solutionText": "Mi chiamo Luca.\nSono Luca.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -4615,7 +4652,10 @@
         "authorizedForms": [
           "Mi chiamo Omar.",
           "Sono Omar.",
-          "Io sono Omar."
+          "Io sono Omar.",
+          "Mi chiamo Omar",
+          "Sono Omar",
+          "Io sono Omar"
         ],
         "negativeCases": [
           {
@@ -4633,7 +4673,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito da função de apresentação, não prova de todas as formulações."
       },
       "supportLevels": [
@@ -4671,12 +4711,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Mi chiamo Omar.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT02.name-introduction"
-          ]
+          ],
+          "solutionText": "Mi chiamo Omar.\nSono Omar.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -5451,7 +5493,10 @@
         "authorizedForms": [
           "Mi chiamo Chiara.",
           "Sono Chiara.",
-          "Io sono Chiara."
+          "Io sono Chiara.",
+          "Mi chiamo Chiara",
+          "Sono Chiara",
+          "Io sono Chiara"
         ],
         "negativeCases": [
           {
@@ -5476,7 +5521,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Resposta escrita a pergunta formal; não produção da própria pergunta, nem novo domínio de todas as formas."
       },
       "supportLevels": [
@@ -5514,12 +5559,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Mi chiamo Chiara.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT03.adjust-name-exchange"
-          ]
+          ],
+          "solutionText": "Mi chiamo Chiara.\nSono Chiara.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -5732,7 +5779,10 @@
         "authorizedForms": [
           "Mi chiamo Nico.",
           "Sono Nico.",
-          "Io sono Nico."
+          "Io sono Nico.",
+          "Mi chiamo Nico",
+          "Sono Nico",
+          "Io sono Nico"
         ],
         "negativeCases": [
           {
@@ -5750,7 +5800,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito da resposta a pergunta de nome, mesma família comunicativa."
       },
       "supportLevels": [
@@ -5788,12 +5838,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Mi chiamo Nico.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT03.adjust-name-exchange"
-          ]
+          ],
+          "solutionText": "Mi chiamo Nico.\nSono Nico.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -6450,7 +6502,10 @@
         "authorizedForms": [
           "Sono di Torino.",
           "Io sono di Torino.",
-          "Vengo da Torino."
+          "Vengo da Torino.",
+          "Sono di Torino",
+          "Io sono di Torino",
+          "Vengo da Torino"
         ],
         "negativeCases": [
           {
@@ -6468,7 +6523,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Origem de cidade na escrita; uma forma válida não prova todas as construções alternativas."
       },
       "supportLevels": [
@@ -6506,12 +6561,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Sono di Torino.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT04.origin-model"
-          ]
+          ],
+          "solutionText": "Sono di Torino.\nVengo da Torino.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -7003,7 +7060,11 @@
       "authorOnly": {
         "authorizedForms": [
           "Sono di Belo Horizonte.",
-          "Vengo da Belo Horizonte."
+          "Vengo da Belo Horizonte.",
+          "Io sono di Belo Horizonte.",
+          "Sono di Belo Horizonte",
+          "Vengo da Belo Horizonte",
+          "Io sono di Belo Horizonte"
         ],
         "negativeCases": [
           {
@@ -7028,7 +7089,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Resposta escrita sobre origem de cidade após pergunta conhecida, não certificação de preposições de qualquer lugar."
       },
       "supportLevels": [
@@ -7066,12 +7127,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Sono di Belo Horizonte.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT04.origin-exchange"
-          ]
+          ],
+          "solutionText": "Sono di Belo Horizonte.\nVengo da Belo Horizonte.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -7436,7 +7499,11 @@
       "authorOnly": {
         "authorizedForms": [
           "Sono di Recife.",
-          "Vengo da Recife."
+          "Vengo da Recife.",
+          "Io sono di Recife.",
+          "Sono di Recife",
+          "Vengo da Recife",
+          "Io sono di Recife"
         ],
         "negativeCases": [
           {
@@ -7454,7 +7521,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito de origem por cidade fornecida, sem dado pessoal real."
       },
       "supportLevels": [
@@ -7492,12 +7559,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Sono di Recife.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT04.origin-exchange"
-          ]
+          ],
+          "solutionText": "Sono di Recife.\nVengo da Recife.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -7726,7 +7795,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Abito a Porto Alegre.",
-          "Io abito a Porto Alegre."
+          "Io abito a Porto Alegre.",
+          "Abito a Porto Alegre",
+          "Io abito a Porto Alegre"
         ],
         "negativeCases": [
           {
@@ -7751,7 +7822,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção escrita de moradia na construção ensinada; outra construção fica não aferida."
       },
       "supportLevels": [
@@ -7789,7 +7860,7 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Abito a Porto Alegre.",
+          "textPt": "Uma resposta possível: Abito a Porto Alegre. O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
@@ -8016,7 +8087,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Abito a Bologna.",
-          "Io abito a Bologna."
+          "Io abito a Bologna.",
+          "Abito a Bologna",
+          "Io abito a Bologna"
         ],
         "negativeCases": [
           {
@@ -8041,7 +8114,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção da informação de moradia a partir de ficha com lugares distintos; não uso de todo o repertório de cidades."
       },
       "supportLevels": [
@@ -8083,7 +8156,7 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Abito a Bologna.",
+          "textPt": "Uma resposta possível: Abito a Bologna. O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
@@ -8317,7 +8390,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Abito a Napoli.",
-          "Io abito a Napoli."
+          "Io abito a Napoli.",
+          "Abito a Napoli",
+          "Io abito a Napoli"
         ],
         "negativeCases": [
           {
@@ -8335,7 +8410,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito da moradia; não endereço pessoal real."
       },
       "supportLevels": [
@@ -8373,7 +8448,7 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Abito a Napoli.",
+          "textPt": "Uma resposta possível: Abito a Napoli. O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
@@ -8904,7 +8979,13 @@
       "authorOnly": {
         "authorizedForms": [
           "Ho ventidue anni.",
-          "Ho 22 anni."
+          "Ho 22 anni.",
+          "Io ho ventidue anni.",
+          "Io ho 22 anni.",
+          "Ho ventidue anni",
+          "Ho 22 anni",
+          "Io ho ventidue anni",
+          "Io ho 22 anni"
         ],
         "negativeCases": [
           {
@@ -8929,7 +9010,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção da expressão de idade com valor 22; usar dígitos não prova escrita de ventidue."
       },
       "supportLevels": [
@@ -8967,12 +9048,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Ho ventidue anni.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT06.age-model"
-          ]
+          ],
+          "solutionText": "Ho ventidue anni.\nHo 22 anni.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -9041,7 +9124,17 @@
       "authorOnly": {
         "authorizedForms": [
           "Ho trent'anni.",
-          "Ho 30 anni."
+          "Ho 30 anni.",
+          "Ho trenta anni.",
+          "Io ho trent'anni.",
+          "Io ho trenta anni.",
+          "Io ho 30 anni.",
+          "Ho trent'anni",
+          "Ho 30 anni",
+          "Ho trenta anni",
+          "Io ho trent'anni",
+          "Io ho trenta anni",
+          "Io ho 30 anni"
         ],
         "negativeCases": [
           {
@@ -9059,7 +9152,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção da idade 30; dígitos e formas por extenso têm evidência distinta de escrita do numeral."
       },
       "supportLevels": [
@@ -9097,12 +9190,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Ho trent'anni.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT06.age-model"
-          ]
+          ],
+          "solutionText": "Ho trent'anni.\nHo 30 anni.\nHo trenta anni.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -9226,7 +9321,7 @@
         },
         {
           "level": 3,
-          "contentRef": "IT06.age-read.example",
+          "contentRef": "IT06.profile-age.example",
           "intent": "SUPPORT",
           "effect": "FAMILY_SPECIFIC",
           "affectedFamilyIds": [
@@ -9325,7 +9420,17 @@
       "authorOnly": {
         "authorizedForms": [
           "Ho vent'anni.",
-          "Ho 20 anni."
+          "Ho 20 anni.",
+          "Ho venti anni.",
+          "Io ho vent'anni.",
+          "Io ho venti anni.",
+          "Io ho 20 anni.",
+          "Ho vent'anni",
+          "Ho 20 anni",
+          "Ho venti anni",
+          "Io ho vent'anni",
+          "Io ho venti anni",
+          "Io ho 20 anni"
         ],
         "negativeCases": [
           {
@@ -9350,7 +9455,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção da idade de ficha, separada de moradia; não prova toda numeração italiana."
       },
       "supportLevels": [
@@ -9388,12 +9493,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Ho vent'anni.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT06.profile-age-attribution"
-          ]
+          ],
+          "solutionText": "Ho vent'anni.\nHo 20 anni.\nHo venti anni.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -9518,7 +9625,7 @@
         },
         {
           "level": 3,
-          "contentRef": "IT06.age-read.example",
+          "contentRef": "IT06.profile-age.example",
           "intent": "SUPPORT",
           "effect": "FAMILY_SPECIFIC",
           "affectedFamilyIds": [
@@ -9624,7 +9731,17 @@
       "authorOnly": {
         "authorizedForms": [
           "Ho vent'anni.",
-          "Ho 20 anni."
+          "Ho 20 anni.",
+          "Ho venti anni.",
+          "Io ho vent'anni.",
+          "Io ho venti anni.",
+          "Io ho 20 anni.",
+          "Ho vent'anni",
+          "Ho 20 anni",
+          "Ho venti anni",
+          "Io ho vent'anni",
+          "Io ho venti anni",
+          "Io ho 20 anni"
         ],
         "negativeCases": [
           {
@@ -9642,7 +9759,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito do valor 20; não generalização de todos os números."
       },
       "supportLevels": [
@@ -9680,12 +9797,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Ho vent'anni.",
+          "textPt": "Respostas possíveis no repertório ensinado: O pronome Io é opcional nessas construções.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT06.age-model"
-          ]
+          ],
+          "solutionText": "Ho vent'anni.\nHo 20 anni.\nHo venti anni.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -10217,7 +10336,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Parlo portoghese e inglese.",
-          "Parlo inglese e portoghese."
+          "Parlo inglese e portoghese.",
+          "Parlo portoghese e inglese",
+          "Parlo inglese e portoghese"
         ],
         "negativeCases": [
           {
@@ -10235,7 +10356,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção de declaração de português/inglês; não capacidade oral nem todos os rótulos de idioma."
       },
       "supportLevels": [
@@ -10273,12 +10394,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Parlo portoghese e inglese.",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT07.language-model"
-          ]
+          ],
+          "solutionText": "Parlo portoghese e inglese.\nParlo inglese e portoghese.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -10504,7 +10627,10 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Parlo spagnolo e un po' di italiano."
+          "Parlo spagnolo e un po' di italiano.",
+          "Parlo spagnolo e un po' d'italiano.",
+          "Parlo spagnolo e un po' di italiano",
+          "Parlo spagnolo e un po' d'italiano"
         ],
         "negativeCases": [
           {
@@ -10529,7 +10655,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção limitada que preserva o repertório e a qualificação; não verifica domínio oral."
       },
       "supportLevels": [
@@ -10567,12 +10693,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Parlo spagnolo e un po' di italiano.",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT07.language-profile-completion"
-          ]
+          ],
+          "solutionText": "Parlo spagnolo e un po' di italiano.\nParlo spagnolo e un po' d'italiano.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -10805,7 +10933,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Parlo inglese e tedesco.",
-          "Parlo tedesco e inglese."
+          "Parlo tedesco e inglese.",
+          "Parlo inglese e tedesco",
+          "Parlo tedesco e inglese"
         ],
         "negativeCases": [
           {
@@ -10823,7 +10953,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito de rótulos de inglês/alemão; outras alternativas não são erro automático."
       },
       "supportLevels": [
@@ -10861,12 +10991,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Parlo inglese e tedesco.",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT07.language-model"
-          ]
+          ],
+          "solutionText": "Parlo inglese e tedesco.\nParlo tedesco e inglese.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -11101,7 +11233,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Uma água mineral."
+          "Água mineral."
         ],
         "negativeCases": [
           {
@@ -11164,7 +11296,7 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Uma água mineral.",
+          "textPt": "Uma resposta possível: Água mineral.",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
@@ -11174,7 +11306,7 @@
       ],
       "feedback": {
         "textPt": "O pedido é de uma água mineral, com por favor. Consulta após envio não muda a primeira resposta.",
-        "solutionText": "Uma água mineral.",
+        "solutionText": "Água mineral.",
         "solutionLanguage": "pt-BR",
         "exposure": {
           "intent": "FEEDBACK",
@@ -11193,7 +11325,7 @@
       "response": {
         "options": [
           "Um bilhete.",
-          "Uma água mineral.",
+          "Água mineral.",
           "Um café."
         ],
         "correctIndex": 1,
@@ -11848,7 +11980,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Un caffè, per favore.",
-          "Vorrei un caffè, per favore."
+          "Vorrei un caffè, per favore.",
+          "Un caffè, per favore",
+          "Vorrei un caffè, per favore"
         ],
         "negativeCases": [
           {
@@ -11873,7 +12007,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção do pedido específico de café com por favor explícito; não regra de que Vorrei sem per favore seja sempre descortês."
       },
       "supportLevels": [
@@ -11911,12 +12045,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Un caffè, per favore.",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT08.request-model"
-          ]
+          ],
+          "solutionText": "Un caffè, per favore.\nVorrei un caffè, per favore.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -11988,7 +12124,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Vorrei un'acqua minerale, per favore.",
-          "Un'acqua minerale, per favore."
+          "Un'acqua minerale, per favore.",
+          "Vorrei un'acqua minerale, per favore",
+          "Un'acqua minerale, per favore"
         ],
         "negativeCases": [
           {
@@ -12006,7 +12144,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Produção de pedido de água mineral na expressão ensinada, com condição de cortesia visível."
       },
       "supportLevels": [
@@ -12044,12 +12182,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Vorrei un'acqua minerale, per favore.",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT08.request-model"
-          ]
+          ],
+          "solutionText": "Vorrei un'acqua minerale, per favore.\nUn'acqua minerale, per favore.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -12183,12 +12323,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Scusi, dov'è la stazione, per favore?",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT08.information-request"
-          ]
+          ],
+          "solutionText": "Scusi, dov'è la stazione, per favore?\nScusi. Dov'è la stazione, per favore?",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -12523,7 +12665,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Vorrei un biglietto, per favore.",
-          "Un biglietto, per favore."
+          "Un biglietto, per favore.",
+          "Vorrei un biglietto, per favore",
+          "Un biglietto, per favore"
         ],
         "negativeCases": [
           {
@@ -12548,7 +12692,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Pedido escrito de ingresso em serviço familiar com léxico ensinado; não prova conversação ou desempenho real de compra."
       },
       "supportLevels": [
@@ -12586,12 +12730,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Vorrei un biglietto, per favore.",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT08.complete-service-exchange"
-          ]
+          ],
+          "solutionText": "Vorrei un biglietto, per favore.\nUn biglietto, per favore.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -12812,7 +12958,8 @@
       "authorOnly": {
         "authorizedForms": [
           "Prego.",
-          "Prego!"
+          "Prego!",
+          "Prego"
         ],
         "negativeCases": [
           {
@@ -12830,7 +12977,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Escolha produtiva do próximo ato em troca de cortesia; solução curta já ensinada não é automaticamente transferência inédita."
       },
       "supportLevels": [
@@ -12950,7 +13097,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Vorrei un'acqua minerale, per favore.",
-          "Un'acqua minerale, per favore."
+          "Un'acqua minerale, per favore.",
+          "Vorrei un'acqua minerale, per favore",
+          "Un'acqua minerale, per favore"
         ],
         "negativeCases": [
           {
@@ -12968,7 +13117,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito de pedido de água; não retenção de todos os objetos ou atendimento oral."
       },
       "supportLevels": [
@@ -13006,12 +13155,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Vorrei un'acqua minerale, per favore.",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT08.complete-service-exchange"
-          ]
+          ],
+          "solutionText": "Vorrei un'acqua minerale, per favore.\nUn'acqua minerale, per favore.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -13151,12 +13302,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Scusi, dov'è la stazione, per favore?",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT08.complete-service-exchange"
-          ]
+          ],
+          "solutionText": "Scusi, dov'è la stazione, per favore?\nScusi. Dov'è la stazione, per favore?",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {
@@ -13238,7 +13391,8 @@
       "authorOnly": {
         "authorizedForms": [
           "Prego.",
-          "Prego!"
+          "Prego!",
+          "Prego"
         ],
         "negativeCases": [
           {
@@ -13256,7 +13410,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno da resposta ao agradecimento no contexto do recorte."
       },
       "supportLevels": [
@@ -13380,7 +13534,9 @@
         "authorizedForms": [
           "Grazie.",
           "Grazie!",
-          "Grazie mille."
+          "Grazie mille.",
+          "Grazie",
+          "Grazie mille"
         ],
         "negativeCases": [
           {
@@ -13398,7 +13554,7 @@
             "reasonPt": "Fora do conjunto candidato delimitado; requer revisão, não erro automático por ausência na lista."
           }
         ],
-        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático.",
+        "scopePt": "Casos limitados de autoria candidata, não um avaliador livre. Resposta fora dos casos revisados: UNASSESSED. Parafrasear uma opção em entrada externa não cria outra opção nem um erro automático. Ponto final ou exclamação no fim podem ser omitidos quando o sentido e o registro não mudarem.",
         "responseEvidencePolicyPt": "Retorno escrito da função de agradecer; não exige uma intensidade não pedida."
       },
       "supportLevels": [
@@ -13436,12 +13592,14 @@
         },
         {
           "level": 4,
-          "textPt": "Uma resposta possível: Grazie.",
+          "textPt": "Respostas possíveis no repertório ensinado:",
           "intent": "SOLUTION",
           "effect": "SOLUTION",
           "affectedFamilyIds": [
             "IT08.gratitude"
-          ]
+          ],
+          "solutionText": "Grazie.\nGrazie mille.",
+          "solutionLanguage": "it"
         }
       ],
       "feedback": {

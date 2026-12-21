@@ -60,6 +60,7 @@ class RoomStudyRepository(
     private val clock: StudyClock = defaultStudyClock(),
     private val ids: IdGenerator = defaultIdGenerator(),
     private val backendKind: MonitorBackendKind = MonitorBackendKind.SIMULATED,
+    private val beforeNormalRenewal: suspend (String) -> Unit = {},
 ) : StudyRepository {
 
     override val decks = (catalog as? br.com.acclivitas.prototype.shared.decks.LocalStudyCatalog)?.decks
@@ -1426,6 +1427,7 @@ class RoomStudyRepository(
         val current = row.toCore()
         val renewed = current.forDay(clock.today().toString(), ids.nextId())
         if (renewed != current) {
+            beforeNormalRenewal(current.generation)
             dao.saveBudget(BudgetEntity.from(renewed))
             bumpNativePolicyRevisionLocked()
         }

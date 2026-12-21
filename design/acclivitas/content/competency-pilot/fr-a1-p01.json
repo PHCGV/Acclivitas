@@ -1,7 +1,7 @@
 {
   "candidateSchemaVersion": 1,
   "candidateId": "acclivitas-fr-a1-p01-public-candidate-v1",
-  "candidateVersion": "2026-12-02.fr-v1",
+  "candidateVersion": "2026-12-21.fr-v007-editorial-1",
   "status": "CANDIDATE_HTML_PREVIEW",
   "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
   "language": "fr",
@@ -1816,6 +1816,18 @@
       "textPt": "1. Localize a expressão de pedido, agradecimento ou pergunta. 2. Recupere o significado do item. 3. Compare as opções com a fala.",
       "role": "PROCEDIMENTO",
       "forModality": "READING"
+    },
+    {
+      "id": "FR02.reply-parallel.example",
+      "textFr": "Bonjour, je m'appelle Paul.",
+      "explanationPt": "Paul apresenta o próprio nome em primeira pessoa com Je m'appelle. Na sua resposta, substitua pelo nome da personagem pedida no enunciado.",
+      "role": "PARALLEL_EXAMPLE",
+      "exposure": {
+        "intent": "EXAMPLE",
+        "effect": "SOLUTION",
+        "level": 0,
+        "familyId": "FR02.self-name"
+      }
     }
   ],
   "tasks": [
@@ -2070,7 +2082,8 @@
         "stimulus",
         "response"
       ],
-      "authorOnlyInitiallyHidden": true
+      "authorOnlyInitiallyHidden": true,
+      "componentScopePt": "Seleção de despedida informal em francês nas opções; leitura restrita às alternativas, sem estímulo textual externo nem prova de escrita livre."
     },
     {
       "id": "FR01-G-tomorrow",
@@ -3113,7 +3126,7 @@
         },
         {
           "level": 3,
-          "contentRef": "FR02.example",
+          "contentRef": "FR02.reply-parallel.example",
           "intent": "SUPPORT",
           "effect": "FAMILY_SPECIFIC",
           "affectedFamilyIds": [
@@ -3373,7 +3386,7 @@
           "level": 3,
           "contentRef": "FR03.register-support.example",
           "intent": "SUPPORT",
-          "effect": "FAMILY_SPECIFIC",
+          "effect": "SOLUTION",
           "affectedFamilyIds": [
             "FR03.question-register-recognition"
           ],
@@ -3381,7 +3394,10 @@
             "familyId": "FR03.formal-name-pair",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
-          }
+          },
+          "explicitSolutionRevealRequired": true,
+          "actionLabelPt": "Ver exemplo que revela a solução",
+          "preRevealNoticePt": "Neste item de escolha, o exemplo já exibe a fórmula com vous. Você pode voltar à resposta sem abrir."
         },
         {
           "level": 4,
@@ -3432,7 +3448,8 @@
         "stimulus",
         "response"
       ],
-      "authorOnlyInitiallyHidden": true
+      "authorOnlyInitiallyHidden": true,
+      "componentScopePt": "Seleção da pergunta de nome com vous nas opções; leitura restrita às alternativas, sem estímulo textual externo nem prova de escrita livre."
     },
     {
       "id": "FR03-R",
@@ -3591,17 +3608,18 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro fictício: uma personagem pergunta com vous formal singular; a outra se chama Claire.",
-      "promptPt": "Escreva as duas falas: pergunta de nome com vous e resposta de Claire em primeira pessoa. Não use seu nome real.",
+      "promptPt": "Escreva as duas falas: pergunta de nome com vous e resposta de Claire em primeira pessoa. Não use seu nome real. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida.",
+        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar emissor, interlocutor e identidade fictícia.",
         "negationPt": "Conservar o sentido afirmativo/negativo pedido; não aceitar por mera presença de uma palavra.",
         "registerPt": "Só impor horário, registro ou forma regional quando o requisito estiver explícito; variante diferente não é erro automático."
       },
       "authorOnly": {
         "authorizedForms": [
-          "Comment vous appelez-vous ? — Je m'appelle Claire."
+          "Comment vous appelez-vous ? — Je m'appelle Claire.",
+          "Comment vous appelez-vous ?\nJe m'appelle Claire."
         ],
         "negativeCases": [
           {
@@ -3633,7 +3651,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Atribuir apenas os conhecimentos e a modalidade efetivamente observados nesta tarefa; uma escolha não comprova produção."
       },
       "supportLevels": [
@@ -3677,13 +3695,13 @@
           "affectedFamilyIds": [
             "FR03.formal-name-pair"
           ],
-          "solutionText": "Comment vous appelez-vous ? — Je m'appelle Claire.",
+          "solutionText": "Comment vous appelez-vous ?\nJe m'appelle Claire.",
           "solutionLanguage": "fr"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Comment vous appelez-vous ? — Je m'appelle Claire.",
+        "solutionText": "Comment vous appelez-vous ?\nJe m'appelle Claire.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -3742,17 +3760,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Outro roteiro conserva vous formal singular; a resposta é de Julien.",
-      "promptPt": "Recupere as duas falas com tratamento e nome dados.",
+      "promptPt": "Recupere as duas falas com tratamento e nome dados. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida.",
+        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar emissor, interlocutor e identidade fictícia.",
         "negationPt": "Conservar o sentido afirmativo/negativo pedido; não aceitar por mera presença de uma palavra.",
         "registerPt": "Só impor horário, registro ou forma regional quando o requisito estiver explícito; variante diferente não é erro automático."
       },
       "authorOnly": {
         "authorizedForms": [
-          "Comment vous appelez-vous ? — Je m'appelle Julien."
+          "Comment vous appelez-vous ? — Je m'appelle Julien.",
+          "Comment vous appelez-vous ?\nJe m'appelle Julien."
         ],
         "negativeCases": [
           {
@@ -3770,7 +3789,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Atribuir apenas os conhecimentos e a modalidade efetivamente observados nesta tarefa; uma escolha não comprova produção."
       },
       "supportLevels": [
@@ -3814,13 +3833,13 @@
           "affectedFamilyIds": [
             "FR03.formal-name-pair"
           ],
-          "solutionText": "Comment vous appelez-vous ? — Je m'appelle Julien.",
+          "solutionText": "Comment vous appelez-vous ?\nJe m'appelle Julien.",
           "solutionLanguage": "fr"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Comment vous appelez-vous ? — Je m'appelle Julien.",
+        "solutionText": "Comment vous appelez-vous ?\nJe m'appelle Julien.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -4195,7 +4214,7 @@
           "level": 3,
           "contentRef": "FR04.exchange-support.example",
           "intent": "SUPPORT",
-          "effect": "FAMILY_SPECIFIC",
+          "effect": "SOLUTION",
           "affectedFamilyIds": [
             "FR04.origin-question"
           ],
@@ -4203,7 +4222,10 @@
             "familyId": "FR04.city-country-exchange",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
-          }
+          },
+          "explicitSolutionRevealRequired": true,
+          "actionLabelPt": "Ver exemplo que revela a solução",
+          "preRevealNoticePt": "Neste item curto, o exemplo já inclui a pergunta de origem com tu. Você pode voltar à resposta sem abrir."
         },
         {
           "level": 4,
@@ -4277,10 +4299,10 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro fictício: pergunta de origem com tu; resposta com cidade Montréal e país Canada.",
-      "promptPt": "Escreva pergunta e resposta em francês, informando cidade e país da ficha, sem dados seus.",
+      "promptPt": "Escreva pergunta e resposta em francês, informando cidade e país da ficha, sem dados seus. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida.",
+        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar emissor, interlocutor e identidade fictícia.",
         "negationPt": "Conservar o sentido afirmativo/negativo pedido; não aceitar por mera presença de uma palavra.",
         "registerPt": "Só impor horário, registro ou forma regional quando o requisito estiver explícito; variante diferente não é erro automático."
@@ -4288,7 +4310,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Tu viens d'où ? — Je viens de Montréal, au Canada.",
-          "D'où viens-tu ? — Je viens de Montréal, au Canada."
+          "D'où viens-tu ? — Je viens de Montréal, au Canada.",
+          "Tu viens d'où ?\nJe viens de Montréal, au Canada.",
+          "D'où viens-tu ?\nJe viens de Montréal, au Canada."
         ],
         "negativeCases": [
           {
@@ -4320,7 +4344,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Atribuir apenas os conhecimentos e a modalidade efetivamente observados nesta tarefa; uma escolha não comprova produção."
       },
       "supportLevels": [
@@ -4364,13 +4388,13 @@
           "affectedFamilyIds": [
             "FR04.city-country-exchange"
           ],
-          "solutionText": "Tu viens d'où ? — Je viens de Montréal, au Canada.",
+          "solutionText": "Tu viens d'où ?\nJe viens de Montréal, au Canada.",
           "solutionLanguage": "fr"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Tu viens d'où ? — Je viens de Montréal, au Canada.",
+        "solutionText": "Tu viens d'où ?\nJe viens de Montréal, au Canada.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -4433,10 +4457,10 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: resposta com cidade Dakar e país Sénégal, pergunta com tu.",
-      "promptPt": "Recupere as duas falas preservando cidade e país.",
+      "promptPt": "Recupere as duas falas preservando cidade e país. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida.",
+        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar emissor, interlocutor e identidade fictícia.",
         "negationPt": "Conservar o sentido afirmativo/negativo pedido; não aceitar por mera presença de uma palavra.",
         "registerPt": "Só impor horário, registro ou forma regional quando o requisito estiver explícito; variante diferente não é erro automático."
@@ -4444,7 +4468,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Tu viens d'où ? — Je viens de Dakar, au Sénégal.",
-          "D'où viens-tu ? — Je viens de Dakar, au Sénégal."
+          "D'où viens-tu ? — Je viens de Dakar, au Sénégal.",
+          "Tu viens d'où ?\nJe viens de Dakar, au Sénégal.",
+          "D'où viens-tu ?\nJe viens de Dakar, au Sénégal."
         ],
         "negativeCases": [
           {
@@ -4462,7 +4488,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Atribuir apenas os conhecimentos e a modalidade efetivamente observados nesta tarefa; uma escolha não comprova produção."
       },
       "supportLevels": [
@@ -4506,13 +4532,13 @@
           "affectedFamilyIds": [
             "FR04.city-country-exchange"
           ],
-          "solutionText": "Tu viens d'où ? — Je viens de Dakar, au Sénégal.",
+          "solutionText": "Tu viens d'où ?\nJe viens de Dakar, au Sénégal.",
           "solutionLanguage": "fr"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Tu viens d'où ? — Je viens de Dakar, au Sénégal.",
+        "solutionText": "Tu viens d'où ?\nJe viens de Dakar, au Sénégal.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -7681,8 +7707,8 @@
       "response": {
         "options": [
           "Responde a agradecimento",
-          "Pede água",
-          "Pergunta origem"
+          "Pede uma água mineral",
+          "Pergunta uma localização"
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -8571,10 +8597,10 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro fictício com tratamento familiar tu e nome fornecido.",
-      "promptPt": "Escreva pergunta e resposta de nome com tu; a resposta é da personagem Paul.",
+      "promptPt": "Escreva pergunta e resposta de nome com tu; a resposta é da personagem Paul. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida.",
+        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar emissor, interlocutor e identidade fictícia.",
         "negationPt": "Conservar o sentido afirmativo/negativo pedido; não aceitar por mera presença de uma palavra.",
         "registerPt": "Só impor horário, registro ou forma regional quando o requisito estiver explícito; variante diferente não é erro automático."
@@ -8582,7 +8608,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Comment tu t'appelles ? — Je m'appelle Paul.",
-          "Comment t'appelles-tu ? — Je m'appelle Paul."
+          "Comment t'appelles-tu ? — Je m'appelle Paul.",
+          "Comment tu t'appelles ?\nJe m'appelle Paul.",
+          "Comment t'appelles-tu ?\nJe m'appelle Paul."
         ],
         "negativeCases": [
           {
@@ -8600,7 +8628,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Atribuir apenas os conhecimentos e a modalidade efetivamente observados nesta tarefa; uma escolha não comprova produção."
       },
       "supportLevels": [
@@ -8644,13 +8672,13 @@
           "affectedFamilyIds": [
             "FR03.informal-name-pair"
           ],
-          "solutionText": "Comment tu t'appelles ? — Je m'appelle Paul.",
+          "solutionText": "Comment tu t'appelles ?\nJe m'appelle Paul.",
           "solutionLanguage": "fr"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Comment tu t'appelles ? — Je m'appelle Paul.",
+        "solutionText": "Comment tu t'appelles ?\nJe m'appelle Paul.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -8710,10 +8738,10 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício com tratamento familiar tu e nome fornecido.",
-      "promptPt": "Escreva pergunta e resposta de nome com tu; a resposta é da personagem Claire.",
+      "promptPt": "Escreva pergunta e resposta de nome com tu; a resposta é da personagem Claire. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida.",
+        "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Preservar emissor, interlocutor e identidade fictícia.",
         "negationPt": "Conservar o sentido afirmativo/negativo pedido; não aceitar por mera presença de uma palavra.",
         "registerPt": "Só impor horário, registro ou forma regional quando o requisito estiver explícito; variante diferente não é erro automático."
@@ -8721,7 +8749,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Comment tu t'appelles ? — Je m'appelle Claire.",
-          "Comment t'appelles-tu ? — Je m'appelle Claire."
+          "Comment t'appelles-tu ? — Je m'appelle Claire.",
+          "Comment tu t'appelles ?\nJe m'appelle Claire.",
+          "Comment t'appelles-tu ?\nJe m'appelle Claire."
         ],
         "negativeCases": [
           {
@@ -8739,7 +8769,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Atribuir apenas os conhecimentos e a modalidade efetivamente observados nesta tarefa; uma escolha não comprova produção."
       },
       "supportLevels": [
@@ -8783,13 +8813,13 @@
           "affectedFamilyIds": [
             "FR03.informal-name-pair"
           ],
-          "solutionText": "Comment tu t'appelles ? — Je m'appelle Claire.",
+          "solutionText": "Comment tu t'appelles ?\nJe m'appelle Claire.",
           "solutionLanguage": "fr"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Comment tu t'appelles ? — Je m'appelle Claire.",
+        "solutionText": "Comment tu t'appelles ?\nJe m'appelle Claire.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -8993,10 +9023,10 @@
       "plannedModality": "WRITING",
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
-      "scenarioPt": "Leia a fala recebida pela personagem.",
-      "promptPt": "Responda em francês ao agradecimento com a fórmula estudada.",
+      "scenarioPt": "Na revisão, leia o agradecimento intenso recebido pela personagem fictícia.",
+      "promptPt": "Responda em francês ao agradecimento com a fórmula cortês estudada.",
       "stimulus": {
-        "textFr": "Merci !",
+        "textFr": "Merci beaucoup !",
         "intent": "STIMULUS",
         "effect": "NONE",
         "level": 0
@@ -9280,8 +9310,8 @@
       "plannedModality": "WRITING",
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
-      "scenarioPt": "Uma personagem precisa perguntar pela estação. O pedido exige vous.",
-      "promptPt": "Escreva em francês a abordagem cortês e a pergunta pela estação com vous.",
+      "scenarioPt": "Numa chegada fictícia à cidade, a personagem precisa chamar a atenção de alguém com cortesia (vous) e perguntar onde fica a estação.",
+      "promptPt": "Escreva em francês a abordagem cortês e a pergunta pela estação usando vous e por favor.",
       "stimulus": null,
       "rubric": {
         "intentPt": "Realizar a ação pedida, não apenas produzir uma frase isolada válida.",

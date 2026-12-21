@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "language": "en",
+      "resource": "en.json",
+      "unitId": "en-a1-01",
+      "candidateVersion": "2026-12-02.en-v3-ux-addenda",
+      "contentHash": "81f0a9ce1d0f6ad3c7fc88e2b8f232903ca460d6dafac74a2bf11de67fb90b1b",
+      "sha256": "a147dab98580cd19a50716df0305a1ba3cc078762537cd61ec32cd50fff2f2e8",
+      "rewordedOptions": {
+        "EN01-G": {
+          "Informar nome e papel": "EN01-G:opt:76eae0e2deff",
+          "Encerrar contato": "EN01-G:opt:bc04f2e5dbaa"
+        },
+        "EN03-G-classmate": {
+          "vizinho": "EN03-G-classmate:opt:c86f9fc1ac47",
+          "guia": "EN03-G-classmate:opt:506715976b33",
+          "assistente": "EN03-G-classmate:opt:d3085f2fa9a2"
+        },
+        "EN03-V": {
+          "Vizinho": "EN03-V:opt:4f709fed96c9",
+          "Guia": "EN03-V:opt:8f3fd7666ad8",
+          "Assistente": "EN03-V:opt:5f23d8ad469a"
+        }
+      }
+    },
+    {
+      "language": "es",
+      "resource": "es.json",
+      "unitId": "es-a1-01",
+      "candidateVersion": "2026-12-02.es-v3-ux-addenda",
+      "contentHash": "103c9d65f4c717c02637bf30824b9ee0522f0a941b7d92647e80146c5eee3a98",
+      "sha256": "a5866e943e0ec29d265503f2debaa422c9fd7fc609f0a85f0c3c1791fe96f421",
+      "rewordedOptions": {
+        "ES03-R": {
+          "Rafael fala com Elena.": "ES03-R:opt:2adb1b2e34a0",
+          "Elena fala com Rafael.": "ES03-R:opt:0798cb01d95d",
+          "Rafael fala; o nome do destinatário não foi informado.": "ES03-R:opt:a65ffb69685d"
+        },
+        "ES04-R": {
+          "Camila informa o nome e declara origem no Chile.": "ES04-R:opt:111d8677057f",
+          "Chile é o nome de quem fala.": "ES04-R:opt:a01c070b3353",
+          "Camila declara origem no México.": "ES04-R:opt:10301347a05a"
+        }
+      }
+    },
+    {
+      "language": "fr",
+      "resource": "fr.json",
+      "unitId": "fr-a1-p01",
+      "candidateVersion": "2026-12-02.fr-v1",
+      "contentHash": "fcbd9f239307fcd3278de7a5222f19db37bb038a8990c30c8077402972a73b20",
+      "sha256": "3905068a2400ff7cc1d2d40f68a2ff7e3f375015a9e50f04acec0863b0e194c4",
+      "rewordedOptions": {
+        "FR08-G-thanks": {
+          "Pede água": "opt-72337c770b9bd2317e35",
+          "Pergunta origem": "opt-074d5c5d7bbfb9cabfb2"
+        }
+      }
+    },
+    {
+      "language": "it",
+      "resource": "it.json",
+      "unitId": "it-a1-p01",
+      "candidateVersion": "2026-12-02.it-ux-v1",
+      "contentHash": "feda4ff21837445a81478e1e62e6a5556079a866dbb1eb3eba18f8bf893e01c4",
+      "sha256": "646b319627b1ad5283f42cdafffb56458f08cd0bd9696cecb41384f290eb3202",
+      "rewordedOptions": {
+        "IT08-G-water": {
+          "Uma água mineral.": "IT08-G-water:opt:e85100af56c3"
+        }
+      }
+    },
+    {
+      "language": "de",
+      "resource": "de.json",
+      "unitId": "de-a1-u01",
+      "candidateVersion": "2026-12-02.de-v1",
+      "contentHash": "a2b73b1ff9be92cce1c1e2e92e51ac962cf3b8362b051deb81940e03dd877ed5",
+      "sha256": "08b269f697bc46483346be72cf61674a1fea70ce3555e9afc5c7c7cf9db08db8",
+      "rewordedOptions": {
+        "DE01-G-hallo": {
+          "Despedida formal": "opt-dcf7ef3d71fe95434ec5",
+          "Desejo ao sair à noite": "opt-796e73d37d4b8cc83257"
+        },
+        "DE05-A-read": {
+          "Mia pergunta formalmente; Tim está mais ou menos, um pouco cansado, e devolve formalmente.": "opt-050f8ab3ce22ad0e5412",
+          "Tim pergunta formalmente; Mia informa estar muito bem e não devolve.": "opt-b0c1da5b3eb455c53c65",
+          "Mia pergunta o nome; Tim dá nome e se despede.": "opt-9be7cd4b61fae8ca1682"
+        },
+        "DE06-A-read": {
+          "Despedida neutra/formal; até segunda-feira; desejo de boa continuação da noite.": "opt-bf90cfdb55c9cdc3bc13",
+          "Despedida informal; até amanhã; pergunta de bem-estar.": "opt-58725f434c9a25d29c15",
+          "Chegada noturna; sem reencontro; apresentação de nome.": "opt-e680186950af1f59c51a"
+        },
+        "DE07-A-read": {
+          "Frau Berger foi confirmada apenas porque apareceu na pergunta; a resposta é despedida.": "opt-9e24aa9a909dbccde821",
+          "A pergunta já informa com certeza quem respondeu; não há apresentação.": "opt-9b07bf852fcd1b1c9637",
+          "O nome declarado é Mia Braun; a identidade sugerida na pergunta não foi confirmada; há cortesia de apresentação.": "opt-cb009ff250d8702faf01"
+        },
+        "DE07-V-read": {
+          "A pessoa se apresenta como Tim e expressa prazer; não confirma Jonas Weber.": "opt-e390b0672ccdf312830e",
+          "Confirma ser Jonas Weber e não se apresenta.": "opt-ca9aeba5462da20c490c",
+          "Não informa nome e apenas se despede.": "opt-b10ee73822ea1360f976"
+        }
+      }
+    },
+    {
+      "language": "ja",
+      "resource": "ja.json",
+      "unitId": "ja-a1-u01",
+      "candidateVersion": "2026-12-02.ja-v1",
+      "contentHash": "b77ffde0f210e18bc353d350723ee6ed3f8087cd42b0868dd3b88af4d1fb37ae",
+      "sha256": "a2a857aac4359c7cf847372676aa3d2294306201425401d065467f47ddb082e4",
+      "rewordedOptions": {
+        "JA00-V-script": {
+          "Os dois em hiragana.": "opt-94434de2cb556fd53734"
+        },
+        "JA00-V-small": {
+          "ー prolonga a vogal do último sinal.": "opt-2e41559772890bafc7f0",
+          "ょ combina com ち; っ é o pequeno sinal da consoante seguinte.": "opt-a61ed1e82e49e0a1d041",
+          "よ e つ são os sinais grandes do texto.": "opt-6391fdda031232062157"
+        },
+        "JA00-G-long": {
+          "Separar dois nomes.": "opt-c55b0ef2dbf7c9c68b0e",
+          "Marcar pergunta.": "opt-9c1fbce5acfbb0b50588"
+        },
+        "JA01-R-read": {
+          "Manhã": "opt-c93ff521a0e25e885dd8",
+          "Amanhã": "opt-b682b35b49dca6d63558"
+        },
+        "JA02-G-close": {
+          "Até amanhã": "opt-921e19d8e204c058c818",
+          "Pergunta de nome": "opt-a21a17193c8eeda71166"
+        },
+        "JA02-R-read": {
+          "Despedida; quem fala é Maria; pergunta bem-estar.": "opt-32a8ecf7249edb3d3cce",
+          "Primeiro encontro; não informa nome; marca amanhã.": "opt-9b14be34ad64563bb862"
+        },
+        "JA02-A-read": {
+          "Maria se apresenta; não há fechamento.": "opt-26d86ec7c75feab7a79e",
+          "É despedida de expediente; Lucas fala.": "opt-e3ee517ad26f0a946f23"
+        },
+        "JA02-V-read": {
+          "Sem apresentação; pergunta nome e bem-estar.": "opt-ca3ad19b44b26f0f1e3b",
+          "Primeiro encontro; Maria fala; despedida amanhã.": "opt-9f20a48db783c9a66620"
+        },
+        "JA03-G-san": {
+          "さん substitui o nome das duas pessoas.": "opt-bef04f8df8722d07f06c",
+          "Lee se apresenta sem さん; a outra pessoa usa さん para Lee.": "opt-6a0a75e1f81f18ca321b",
+          "Lee deve acrescentar さん ao próprio nome.": "opt-423a9930ee94009b6746"
+        },
+        "JA03-R-read": {
+          "Maria pergunta nome; a outra se apresenta como Mariaさん; não há confirmação.": "opt-862ea761f51f500ef0e0",
+          "Pergunta bem-estar; Maria marca amanhã.": "opt-f4f691dd6f5816dbf420",
+          "Pergunta nome; Maria responde; a outra pessoa pede confirmação usando さん para Maria.": "opt-f1c9f224a1c4b326e59f"
+        },
+        "JA03-A-read": {
+          "Maria pergunta; Lee se apresenta; Maria pede confirmação respeitosa do nome Lee.": "opt-edace718a176be91b6b5",
+          "A última frase confirma sem pergunta o nome de quem a escreveu.": "opt-ae3a0aac28a0f6885014"
+        },
+        "JA03-V-read": {
+          "ね confirma definitivamente o nome de quem perguntou.": "opt-494c8b299fe20ecec72e",
+          "Pergunta nome; Ana se apresenta sem さん; outra pessoa pede confirmação com さん/ね.": "opt-79b6967b8217cbb43cd7",
+          "Ana acrescenta さん ao próprio nome e pergunta horário.": "opt-b394147bc8406c9349de"
+        },
+        "JA04-A-read": {
+          "Ana pergunta; Lucas está bem e devolve a Ana.": "opt-3252a087040a4c704d39",
+          "Lucas pergunta nome; Ana confirma identidade e marca amanhã.": "opt-60fdad3898b467d97dd2",
+          "Lucas pergunta; Ana está mais ou menos, um pouco com sono, e devolve a Lucas.": "opt-be2458b3cc14f52b5777"
+        },
+        "JA05-A-read": {
+          "Primeira chegada à noite; segunda primeiro encontro.": "opt-59dce0cf976b92efda1b",
+          "Primeira expediente amanhã; segunda antes de dormir sem data.": "opt-26425557f880af7fed14",
+          "Primeira antes de dormir; segunda fim de expediente com reencontro amanhã.": "opt-9f828def57c74bffbc64"
+        },
+        "JA05-V-read": {
+          "Fim de expediente com amanhã; depois, despedida antes de dormir.": "opt-a57e1b32e99fc2961d5b",
+          "Chegada de manhã; depois, expediente sem data.": "opt-dd70ea394674acefe921"
+        },
+        "JA06-G-contact": {
+          "Só Maria se apresenta; Lee se despede.": "opt-67e8ad15ad4546430886",
+          "É pergunta de bem-estar sem apresentação.": "opt-cc0b0efb0c553cea82fe",
+          "Primeiro encontro; Maria e Lee se apresentam e Lee retribui a cortesia.": "opt-b2ddf0b8d3fe4263c0ec"
+        },
+        "JA06-R-read": {
+          "Lucas e Ana se apresentam; Ana retribui a cortesia no segundo turno.": "opt-92d8f89edfe594a00131",
+          "Ana fala primeiro; Lucas marca amanhã.": "opt-140ee74a70b3375cfd74",
+          "Os dois apenas perguntam bem-estar.": "opt-3dad69a752aef19f4c30"
+        },
+        "JA06-V-read": {
+          "Ana se apresenta no segundo turno e pergunta nome.": "opt-c111702f4937a063ca39",
+          "Despedida de expediente sem apresentação.": "opt-744b59d1922ad3c7dfa2",
+          "Primeiro encontro; Maria se apresenta no segundo turno e retribui.": "opt-17b0165b2ac2bd2690f4"
+        }
+      }
+    },
+    {
+      "language": "ko",
+      "resource": "ko.json",
+      "unitId": "ko-a1-u01",
+      "candidateVersion": "2026-12-02.ko-v1",
+      "contentHash": "ede921b9bc31d77da3166dd2e3929a3a145f41b732fc75be6d102576b0128dbc",
+      "sha256": "f27c4649e1a0bc3fc73e79ec724e10845298e848836a8e7ee08842085c22ced8",
+      "rewordedOptions": {
+        "KO00-A-placement": {
+          "ㅏ embaixo; ㄴ à direita.": "opt-a0ac4c1794dc2ca2ede5",
+          "Não há vogal no bloco.": "opt-749d1719dc8fd1a52547"
+        },
+        "KO00-V-placement": {
+          "ㅜ abaixo de ㅈ; ㄴ final embaixo do conjunto.": "opt-84fcf4829f844ed44bdf",
+          "ㅜ à direita; não há final.": "opt-e0465b26924b71e499fd",
+          "ㄴ é a vogal.": "opt-83ed7d6774958b6aac18"
+        },
+        "KO00-G-ieung": {
+          "Vogal à direita.": "opt-f8ad93f671283ab34984",
+          "Final com valor ng.": "opt-237f47aa25f95c25ca77"
+        },
+        "KO00-A-ieung": {
+          "ㅇ inicial; ㄴ é a consoante final.": "opt-83c73034cdd964c6e010",
+          "ㅇ final; ㄴ inicial.": "opt-9905dfb9c82ee12ac2ef",
+          "ㅇ é a vogal.": "opt-a384126a1ed7c1d4e400"
+        },
+        "KO00-V-ieung": {
+          "Vogal horizontal.": "opt-e31067cda397de8d92ea",
+          "Consoante final com valor ng na regra ensinada.": "opt-ed1e9358bbb99d918fd6",
+          "Inicial mudo.": "opt-5e644afeb3945b1b2708"
+        },
+        "KO01-G-hello": {
+          "Agradece": "opt-b49fcca7633d488682c0",
+          "Marca amanhã": "opt-fd27d6da56fab4838763"
+        },
+        "KO02-G-ssi": {
+          "Elena se apresenta sem 씨; a outra pessoa usa 씨 para Elena.": "opt-49cc89697d1b7deb9389",
+          "Elena precisa usar 씨 no próprio nome.": "opt-e9b68b9c937cee7c87fd",
+          "씨 é o nome de quem fala primeiro.": "opt-6569f87ae8101c707517"
+        },
+        "KO02-A-read": {
+          "Quem fala apenas agradece e se despede.": "opt-2102fb3382014a57a9f2",
+          "씨 deve ser acrescentado ao próprio nome de quem se apresenta.": "opt-ec92985c0b4ac8a7bae1",
+          "No segundo turno Elena se apresenta e expressa prazer ao chamar Marcos com 씨.": "opt-00ec389887d76b631f69"
+        },
+        "KO03-G-thanks": {
+          "Marca amanhã": "opt-489df2a063a1770115d5",
+          "Pergunta nome": "opt-a2fa9d96c824aa3d2f5e"
+        },
+        "KO04-R-read": {
+          "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã.": "opt-65351111da90c8c0f9d1",
+          "Os dois ficam e o reencontro não é informado.": "opt-0ac78e0a000884d06a96",
+          "Quem sai usa a fórmula dirigida a quem sai; não há amanhã.": "opt-f2f5029c577afa43334e"
+        },
+        "KO04-A-read": {
+          "Quem sai usa a fórmula dirigida a quem sai; não há amanhã.": "opt-2186c9045d4c4be53fd0",
+          "Elena sai e Marcos fica; a despedida preserva os papéis e marca amanhã.": "opt-2b3e5ff09f6f91bb628d",
+          "Os dois ficam e o reencontro não é informado.": "opt-6ea1356a9d5675cf0c94"
+        },
+        "KO04-V-read": {
+          "Os dois ficam e o reencontro não é informado.": "opt-7fc58cb5a5ca624f2bc5",
+          "Quem sai usa a fórmula dirigida a quem sai; não há amanhã.": "opt-0d9037da75da87e7c4c3",
+          "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã.": "opt-2b88f78a40a8a2deb5a2"
+        },
+        "KO05-G-yes": {
+          "Confirma a identificação Lucas.": "opt-9d023a610f81e5caee30",
+          "Nega ser Lucas.": "opt-d6db4950462508a0ea0a",
+          "Apenas agradece.": "opt-391adb3482927f56eaee"
+        },
+        "KO05-A-read": {
+          "Primeira confirma Lucas; segunda nega Ana e informa papel estudante, sem dar nome.": "opt-668004495908a2b45143",
+          "As duas respostas negam os nomes e não informam identidade.": "opt-24f295031b4a72304224",
+          "Uma pergunta, sem resposta, sempre prova o nome.": "opt-4c874f14c4db7dcd9666"
+        },
+        "KO06-G-ending": {
+          "A escolha depende da profissão.": "opt-a2d0693116170c5ba30c",
+          "예요 só pode aparecer em pergunta.": "opt-d05b6bf2ebd1ec8f69d0",
+          "박서준 tem ㄴ final; 엘레나 termina sem consoante final.": "opt-2f411a58fe58be1d19d4"
+        },
+        "KO06-G-contact": {
+          "Os dois cumprimentam e se apresentam; Elena expressa prazer no segundo turno.": "opt-e4fe172d7a51d10bb877",
+          "Só a primeira pessoa se apresenta; a segunda se despede.": "opt-be5ee624e92377648308",
+          "É um diálogo de agradecimento sem nomes.": "opt-8e60702a8e09165e8db5"
+        },
+        "KO06-R-read": {
+          "O segundo turno agradece e não apresenta nome.": "opt-b6b7679976266dacd538",
+          "박서준 usa 이에요 por ㄴ final; 엘레나 usa 예요 sem consoante final e responde com prazer.": "opt-033051474dbef865c517",
+          "As terminações dependem de quem é mais velho.": "opt-7600632f629b24923c46"
+        },
+        "KO06-A-read": {
+          "As terminações dependem de quem é mais velho.": "opt-906bb3d1536f3bfef6df",
+          "O segundo turno agradece e não apresenta nome.": "opt-aa3e00ed2043dc0af401",
+          "김민준 usa 이에요 por ㄴ final; 아나 usa 예요 sem consoante final e responde com prazer.": "opt-d315b5d0ba374c375b40"
+        },
+        "KO06-V-read": {
+          "박서준 usa 이에요 por ㄴ final; 소피아 usa 예요 sem consoante final e responde com prazer.": "opt-81490bc0a8764b94f505",
+          "As terminações dependem de quem é mais velho.": "opt-434e569332a1b9c33578",
+          "O segundo turno agradece e não apresenta nome.": "opt-3722533eca72f3a01bc3"
+        }
+      }
+    }
+  ]
+}

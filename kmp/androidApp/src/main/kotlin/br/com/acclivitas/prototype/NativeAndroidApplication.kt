@@ -54,6 +54,9 @@ open class NativeAndroidApplication : Application() {
             database = database,
             catalog = LocalStudyCatalog(PackagedCurriculumCatalog(), RoomDeckRepository(database)),
             backendKind = selectedBackend(),
+            beforeNormalRenewal = { generation ->
+                br.com.acclivitas.prototype.shared.data.recordLegacyNormalPracticeGeneration(this, generation)
+            },
         )
 
     protected open fun createAppearanceStore(): AppearancePreferencesStore =

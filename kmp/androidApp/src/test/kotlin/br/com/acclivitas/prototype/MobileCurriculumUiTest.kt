@@ -1,9 +1,12 @@
 package br.com.acclivitas.prototype
 
 import android.os.Looper
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import kotlinx.coroutines.*
+import org.json.JSONObject
 import org.junit.*
 import org.junit.Assert.*
 import org.junit.runner.RunWith
@@ -53,6 +56,411 @@ class MobileCurriculumUiTest {
                 if (level == "A1") captureNativeScreenshot(compose.activity, "mobile-curriculum-${language.code}-trail")
             }
         }
+    }
+
+    @Test fun freePracticeOpensInEveryA1Course() {
+        app.getSharedPreferences("free-practice-v1", 0).edit().clear().commit()
+        tap("Idiomas")
+        for (code in listOf("en", "es", "fr", "it", "de", "ja", "ko")) {
+            io { repo.selectLearning(code, "A1") }
+            compose.waitForIdle()
+            tap("Estudo livre · sem nota ou minutos")
+            compose.waitUntil(20_000) {
+                shadowOf(Looper.getMainLooper()).idle()
+                compose.onAllNodesWithText("Etapa 1 de ", substring = true).fetchSemanticsNodes().isNotEmpty()
+            }
+            compose.waitForIdle()
+            captureNativeScreenshot(compose.activity, "free-practice-$code", dialog = true)
+            tap("Sair")
+        }
+    }
+
+    @Test fun freePracticeReopensWithoutTouchingAssessedSessions() {
+        app.getSharedPreferences("free-practice-v1", 0).edit().clear().commit()
+        io { repo.changeProfile(br.com.pausa.core.Profile.NORMAL) }
+        io { repo.selectLearning("en", "A1") }
+        tap("Idiomas")
+        val before = requireNotNull(repo.state.value)
+        fun openPractice() {
+            tap("Estudo livre · sem nota ou minutos")
+            compose.waitUntil(20_000) {
+                shadowOf(Looper.getMainLooper()).idle()
+                compose.onAllNodesWithText("Etapa ", substring = true).fetchSemanticsNodes().isNotEmpty()
+            }
+        }
+        openPractice()
+        tap("Continuar prática")
+        tap("Continuar prática")
+        captureNativeScreenshot(compose.activity, "free-practice-question", dialog = true)
+        tap("Preciso de ajuda")
+        tap("Iniciar contato com cumprimento neutro")
+        tap("Sair")
+        app.testClock.advanceDays(7)
+        val renewed = io { repo.refresh() }
+        assertNotEquals(before.budget.generation, renewed.budget.generation)
+        compose.waitForIdle()
+        openPractice()
+        compose.onNodeWithText("Iniciar contato com cumprimento neutro").assertIsSelected()
+        compose.onNodeWithText("Pista").assertExists()
+        tap("Registrar resposta")
+        tap("Sair")
+        openPractice()
+        compose.onNodeWithText("Sua primeira resposta").assertExists()
+        compose.onNodeWithText("Registrar resposta").assertDoesNotExist()
+        tap("Sair")
+        val after = requireNotNull(repo.state.value)
+        assertEquals(renewed.budget, after.budget)
+        assertEquals(before.sessions, after.sessions)
+        assertEquals(before.completions, after.completions)
+    }
+
+    @Test fun upgradesKnown006DiaryWithoutMixingProfiles() {
+        val prefs = app.getSharedPreferences("free-practice-v1", 0)
+        prefs.edit().clear().commit()
+        io { repo.changeProfile(br.com.pausa.core.Profile.NORMAL) }
+        io { repo.selectLearning("en", "A1") }
+        val generation = requireNotNull(repo.state.value).budget.generation
+        val oldIdentity = "en-a1-01|2026-12-02.en-v3-ux-addenda|81f0a9ce1d0f6ad3c7fc88e2b8f232903ca460d6dafac74a2bf11de67fb90b1b"
+        val key = java.security.MessageDigest.getInstance("SHA-256")
+            .digest("NORMAL:$generation|$oldIdentity".toByteArray())
+            .joinToString("") { "%02x".format(it) }
+        val legacy = """{"position":2,"attempts":{"EN01-G":{"draft":"Informar nome e papel","presentedAt":1}}}"""
+        assertTrue(prefs.edit().putString(key, legacy).commit())
+        // First access after upgrade happens after the old budget generation was replaced.
+        app.testClock.advanceDays(1)
+        val renewed = io { repo.refresh() }
+        assertNotEquals(generation, renewed.budget.generation)
+        tap("Idiomas")
+        fun openPractice() {
+            tap("Estudo livre · sem nota ou minutos")
+            compose.waitUntil(20_000) {
+                shadowOf(Looper.getMainLooper()).idle()
+                compose.onAllNodesWithText("Etapa ", substring = true).fetchSemanticsNodes().isNotEmpty()
+            }
+        }
+        openPractice()
+        compose.onNodeWithText("Informar nome próprio e papel do colega").assertIsSelected()
+        tap("Sair")
+        assertEquals(legacy, prefs.getString(key, null))
+        app.testClock.advanceDays(7)
+        io { repo.refresh() }
+        compose.waitForIdle()
+        openPractice()
+        compose.onNodeWithText("Informar nome próprio e papel do colega").assertIsSelected()
+        tap("Sair")
+        io { repo.changeProfile(br.com.pausa.core.Profile.DEMO) }
+        compose.waitForIdle()
+        openPractice()
+        compose.onNodeWithText("Etapa 1 de ", substring = true).assertExists()
+        tap("Sair")
+    }
+
+    @Test fun editorialUpgradeCopiesAllFive007DiariesAndKeepsNewEdits() {
+        val prefs = app.getSharedPreferences("free-practice-v1", 0)
+        assertTrue(prefs.edit().clear().commit())
+        io { repo.changeProfile(br.com.pausa.core.Profile.NORMAL) }
+        tap("Idiomas")
+        val before = requireNotNull(repo.state.value)
+        for (language in listOf("fr", "it", "de", "ja", "ko")) {
+            val migration = editorialDiaryMigration(language)
+            val sourceKey = migration.key("NORMAL", "source")
+            val targetKey = migration.key("NORMAL", "target")
+            val unit = candidateAsset("competency-candidates/$language.json")
+            val draft = when (language) {
+                "ja" -> "こんにちは"
+                "ko" -> "안녕하세요"
+                else -> "Rascunho fictício"
+            }
+            val (journal, activeId) = editorialDraft(unit, draft)
+            val original = journal.toString()
+            assertTrue(prefs.edit().putString(sourceKey, original).commit())
+            io { repo.selectLearning(language, "A1") }
+            openEditorialPractice()
+            assertEquals(language, original, prefs.getString(targetKey, null))
+            compose.onNodeWithText(draft).assertExists()
+            tap("Sair")
+
+            // A later durable write in the new journal wins on re-open.
+            journal.getJSONObject("attempts").getJSONObject(activeId).put("draft", "$draft!")
+            val edited = journal.toString()
+            assertTrue(prefs.edit().putString(targetKey, edited).commit())
+            openEditorialPractice()
+            compose.onNodeWithText("$draft!").assertExists()
+            tap("Sair")
+            assertEquals(edited, prefs.getString(targetKey, null))
+            assertEquals(original, prefs.getString(sourceKey, null))
+        }
+        val after = requireNotNull(repo.state.value)
+        assertEquals(before.sessions, after.sessions)
+        assertEquals(before.completions, after.completions)
+        assertEquals(before.budget, after.budget)
+    }
+
+    @Test fun editorialUpgradeKeepsDemoGenerationAndNormalSeparate() {
+        val prefs = app.getSharedPreferences("free-practice-v1", 0)
+        assertTrue(prefs.edit().clear().commit())
+        io { repo.changeProfile(br.com.pausa.core.Profile.DEMO) }
+        io { repo.selectLearning("it", "A1") }
+        val generation = requireNotNull(repo.state.value).budget.generation
+        val migration = editorialDiaryMigration("it")
+        val unit = candidateAsset("competency-candidates/it.json")
+        val currentDemo = editorialDraft(unit, "Demonstração atual").first.toString()
+        val earlierDemo = editorialDraft(unit, "Demonstração anterior").first.toString()
+        val normal = editorialDraft(unit, "Normal fictício").first.toString()
+        val sourceDemo = migration.key("DEMO:$generation", "source")
+        val sourceEarlier = migration.key("DEMO:geracao-anterior", "source")
+        val targetDemo = migration.key("DEMO:$generation", "target")
+        val targetNormal = migration.key("NORMAL", "target")
+        assertTrue(prefs.edit().putString(sourceDemo, currentDemo).putString(sourceEarlier, earlierDemo)
+            .putString(migration.key("NORMAL", "source"), normal).commit())
+        tap("Idiomas")
+        openEditorialPractice()
+        compose.onNodeWithText("Demonstração atual").assertExists()
+        assertEquals(currentDemo, prefs.getString(targetDemo, null))
+        assertFalse(prefs.contains(targetNormal))
+        assertFalse(prefs.contains(migration.key("DEMO:geracao-anterior", "target")))
+        tap("Sair")
+
+        io { repo.changeProfile(br.com.pausa.core.Profile.NORMAL) }
+        openEditorialPractice()
+        compose.onNodeWithText("Normal fictício").assertExists()
+        assertEquals(normal, prefs.getString(targetNormal, null))
+        assertEquals(currentDemo, prefs.getString(sourceDemo, null))
+        assertEquals(earlierDemo, prefs.getString(sourceEarlier, null))
+        tap("Sair")
+    }
+
+    @Test fun editorialUpgradeKeepsReviewWindowAndFirstAnswer() {
+        val prefs = app.getSharedPreferences("free-practice-v1", 0)
+        assertTrue(prefs.edit().clear().commit())
+        io { repo.changeProfile(br.com.pausa.core.Profile.NORMAL) }
+        io { repo.selectLearning("fr", "A1") }
+        val unit = candidateAsset("competency-candidates/fr.json")
+        val (journal, _) = editorialDraft(unit, "Réponse fictive", atSynthesis = true)
+        val attempts = journal.getJSONObject("attempts")
+        val time = System.currentTimeMillis() - 8 * 86_400_000L
+        val review = unit.getJSONArray("reviewIds").getString(0)
+        val synthesis = unit.getJSONObject("synthesis").getString("id")
+        val opened = time + 7 * 86_400_000L
+        attempts.getJSONObject(synthesis).put("presentedAt", time - 1)
+            .put("answeredAt", time).put("initial", "Synthèse fictive")
+        attempts.put(review, JSONObject().put("draft", "Réponse inchangée").put("initial", "Réponse inchangée")
+            .put("presentedAt", opened).put("answeredAt", opened + 1).put("hint", 4).put("revealed", true))
+        journal.put("position", unit.getJSONArray("sequence").length() + 1)
+            .put("extra", review).put("intermediateStudy", "Não").put("reviewOpenedAt", opened)
+        val migration = editorialDiaryMigration("fr")
+        val source = migration.key("NORMAL", "source")
+        val destination = migration.key("NORMAL", "target")
+        val raw = journal.toString()
+        assertTrue(prefs.edit().putString(source, raw).commit())
+        tap("Idiomas")
+        openEditorialPractice()
+        compose.onNodeWithText("Sua primeira resposta").assertExists()
+        compose.onNodeWithText("Réponse inchangée").assertExists()
+        assertEquals(raw, prefs.getString(source, null))
+        assertEquals(raw, prefs.getString(destination, null))
+        tap("Sair")
+    }
+
+    @Test fun editorialUpgradeDoesNotReplaceUnreadable007DiaryOrAnExistingTarget() {
+        val prefs = app.getSharedPreferences("free-practice-v1", 0)
+        assertTrue(prefs.edit().clear().commit())
+        io { repo.changeProfile(br.com.pausa.core.Profile.NORMAL) }
+        io { repo.selectLearning("de", "A1") }
+        val migration = editorialDiaryMigration("de")
+        val source = migration.key("NORMAL", "source")
+        val target = migration.key("NORMAL", "target")
+        val unreadable = "{diário incompleto"
+        assertTrue(prefs.edit().putString(source, unreadable).commit())
+        tap("Idiomas")
+        openEditorialPractice()
+        compose.onNodeWithText("O registro anterior foi preservado.", substring = true).assertExists()
+        assertEquals(unreadable, prefs.getString(source, null))
+        assertFalse(prefs.contains(target))
+        tap("Sair")
+        val unit = candidateAsset("competency-candidates/de.json")
+        val current = editorialDraft(unit, "Rascunho atual").first.toString()
+        assertTrue(prefs.edit().putString(target, current).commit())
+        openEditorialPractice()
+        compose.onNodeWithText("Rascunho atual").assertExists()
+        assertEquals(current, prefs.getString(target, null))
+        assertEquals(unreadable, prefs.getString(source, null))
+        tap("Sair")
+    }
+
+    private fun openEditorialPractice() {
+        compose.waitForIdle()
+        tap("Estudo livre · sem nota ou minutos")
+        compose.waitUntil(20_000) {
+            shadowOf(Looper.getMainLooper()).idle()
+            listOf("A1 · Prática experimental sem nota ou minutos", "Não foi possível abrir a unidade", "Escolha o progresso")
+                .any { compose.onAllNodesWithText(it, substring = true).fetchSemanticsNodes().isNotEmpty() }
+        }
+    }
+
+    private fun candidateAsset(path: String): JSONObject {
+        val asset = "composeResources/br.com.acclivitas.prototype.shared.resources/files/$path"
+        return JSONObject(app.assets.open(asset).bufferedReader().use { it.readText() })
+    }
+
+    private fun editorialDiaryMigration(language: String): JSONObject {
+        val entries = candidateAsset("practice-migration/0.0.7.json").getJSONArray("units")
+        return (0 until entries.length()).map(entries::getJSONObject).single { it.getString("language") == language }
+    }
+
+    private fun JSONObject.key(scope: String, side: String): String {
+        val identity = getJSONObject(side)
+        val input = listOf(scope, getString("unitId"), identity.getString("candidateVersion"),
+            identity.getString("contentHash")).joinToString("|")
+        return "v2:" + java.security.MessageDigest.getInstance("SHA-256").digest(input.toByteArray())
+            .joinToString("") { "%02x".format(it) }
+    }
+
+    private fun editorialDraft(unit: JSONObject, draft: String, atSynthesis: Boolean = false): Pair<JSONObject, String> {
+        val attempts = JSONObject()
+        val choices = JSONObject()
+        val groups = unit.getJSONArray("alternativeRouteGroups")
+        val sequence = unit.getJSONArray("sequence")
+        val tasks = unit.getJSONObject("tasks")
+        val position = if (atSynthesis) sequence.length() else (0 until sequence.length()).first {
+            tasks.optJSONObject(sequence.getString(it))?.getJSONObject("initial")?.getString("format") == "SHORT"
+        }
+        for (index in 0 until groups.length()) {
+            val group = groups.getJSONObject(index)
+            val default = group.getString("defaultTaskId")
+            val members = group.getJSONArray("taskIds")
+            if ((0..position.coerceAtMost(sequence.length() - 1)).any { sequence.getString(it) == default }) {
+                choices.put(default, (0 until members.length()).map(members::getString).first { it != default })
+            }
+        }
+        for (index in 0 until position) {
+            val slot = sequence.getString(index)
+            val id = choices.optString(slot, slot)
+            val prompt = tasks.optJSONObject(id)?.getJSONObject("initial") ?: continue
+            val original = prompt.optJSONArray("options")?.getString(0) ?: "Primeira resposta fictícia"
+            attempts.put(id, JSONObject().put("draft", original).put("initial", original)
+                .put("presentedAt", 1).put("answeredAt", 2).put("assistedBefore", true))
+        }
+        val slot = if (atSynthesis) unit.getJSONObject("synthesis").getString("id") else sequence.getString(position)
+        val active = choices.optString(slot, slot)
+        attempts.put(active, JSONObject().put("draft", draft).put("presentedAt", 3)
+            .put("selectionStart", 0).put("selectionEnd", draft.length).put("hint", 2).put("assistedBefore", true))
+        return JSONObject().put("position", position).put("attempts", attempts).put("choices", choices) to active
+    }
+
+    @Config(qualifiers = "pt-rBR-w320dp-h640dp-night")
+    @Test fun freePracticeJapaneseAndKoreanStayReachableAtDoubleTextOnASmallScreen() {
+        app.getSharedPreferences("free-practice-v1", 0).edit().clear().commit()
+        org.robolectric.RuntimeEnvironment.setFontScale(2f)
+        tap("Idiomas")
+        for (code in listOf("ja", "ko")) {
+            io { repo.selectLearning(code, "A1") }
+            compose.waitForIdle()
+            tap("Estudo livre · sem nota ou minutos")
+            compose.waitUntil(20_000) {
+                shadowOf(Looper.getMainLooper()).idle()
+                compose.onAllNodesWithText("Etapa 1 de ", substring = true).fetchSemanticsNodes().isNotEmpty()
+            }
+            compose.waitForIdle()
+            compose.onNodeWithText("Sair").assertIsDisplayed()
+            compose.onNodeWithText("Continuar prática").performScrollTo().assertIsDisplayed()
+            captureNativeScreenshot(compose.activity, "free-practice-320-font200-$code", dialog = true)
+            tap("Sair")
+        }
+    }
+
+    @Test fun freePracticeFocusFollowsTheStudentAndChoiceIsExposedAsOneRadioGroup() {
+        app.getSharedPreferences("free-practice-v1", 0).edit().clear().commit()
+        io { repo.selectLearning("en", "A1") }
+        tap("Idiomas")
+        fun openPractice() {
+            tap("Estudo livre · sem nota ou minutos")
+            compose.waitUntil(20_000) {
+                shadowOf(Looper.getMainLooper()).idle()
+                compose.onAllNodesWithText("Etapa ", substring = true).fetchSemanticsNodes().isNotEmpty()
+            }
+            compose.waitForIdle()
+        }
+        openPractice()
+        compose.onNode(isFocused() and hasText("Iniciar contato", substring = true)).assertExists()
+        tap("Continuar prática")
+        tap("Continuar prática")
+        compose.onNode(isFocused() and hasText("Qual função", substring = true)).assertExists()
+        compose.onAllNodes(SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.RadioButton)).assertCountEquals(3)
+        val options = listOf("Iniciar contato com cumprimento neutro", "Informar nome próprio e papel do colega", "Encerrar contato ao final da conversa")
+        tap(options[1])
+        compose.onNodeWithText(options[1]).assertIsSelected()
+        compose.onNodeWithText(options[0]).assertIsNotSelected()
+        tap(options[0])
+        compose.onNodeWithText(options[0]).assertIsSelected()
+        compose.onNodeWithText(options[1]).assertIsNotSelected()
+        tap("Preciso de ajuda")
+        compose.onNode(isFocused() and hasText("Pista")).assertExists()
+        tap("Sair")
+        openPractice()
+        // Ao reabrir, o foco volta ao enunciado e não à orientação já aberta.
+        compose.onNode(isFocused() and hasText("Qual função", substring = true)).assertExists()
+        compose.onNodeWithText(options[0]).assertIsSelected()
+        tap("Registrar resposta")
+        compose.onNodeWithText("Sua primeira resposta").assertIsFocused()
+        tap("Sair")
+    }
+
+    @Test fun freePracticeReviewAndPreviewBackStayWithinTheJournal() {
+        val prefs = app.getSharedPreferences("free-practice-v1", 0)
+        prefs.edit().clear().commit()
+        io { repo.changeProfile(br.com.pausa.core.Profile.NORMAL) }
+        io { repo.selectLearning("en", "A1") }
+        val asset = "composeResources/br.com.acclivitas.prototype.shared.resources/files/competency-candidates/en.json"
+        val unit = org.json.JSONObject(app.assets.open(asset).bufferedReader().use { it.readText() })
+        val identity = listOf("unitId", "candidateVersion", "contentHash").joinToString("|") { unit.getString(it) }
+        val key = "v2:" + java.security.MessageDigest.getInstance("SHA-256")
+            .digest("NORMAL|$identity".toByteArray()).joinToString("") { "%02x".format(it) }
+        val attempts = org.json.JSONObject()
+        val sequence = unit.getJSONArray("sequence")
+        val tasks = unit.getJSONObject("tasks")
+        val anchor = System.currentTimeMillis() - 8 * 86_400_000L
+        fun answered(id: String) {
+            attempts.put(id, org.json.JSONObject().put("draft", "Exemplo")
+                .put("initial", "Exemplo").put("presentedAt", anchor - 1).put("answeredAt", anchor))
+        }
+        val choices = org.json.JSONObject()
+        val groups = unit.getJSONArray("alternativeRouteGroups")
+        for (index in 0 until groups.length()) {
+            val id = groups.getJSONObject(index).getString("defaultTaskId")
+            choices.put(id, id)
+        }
+        for (index in 0 until sequence.length()) {
+            val id = sequence.getString(index)
+            if (tasks.has(id)) answered(id)
+        }
+        answered(unit.getJSONObject("synthesis").getString("id"))
+        val journal = org.json.JSONObject().put("position", sequence.length() + 1)
+            .put("choices", choices).put("attempts", attempts)
+        assertTrue(prefs.edit().putString(key, journal.toString()).commit())
+        tap("Idiomas")
+        tap("Estudo livre · sem nota ou minutos")
+        compose.waitUntil(20_000) {
+            shadowOf(Looper.getMainLooper()).idle()
+            compose.onAllNodesWithText("Resumo da prática").fetchSemanticsNodes().isNotEmpty()
+        }
+        tap("Prévia de compartilhamento")
+        compose.onNodeWithText("Escolher aplicativo").assertExists()
+        fun back() {
+            compose.activity.runOnUiThread {
+                org.robolectric.shadows.ShadowDialog.getLatestDialog().onBackPressed()
+            }
+            compose.waitForIdle()
+        }
+        back()
+        compose.onNodeWithText("Escolher aplicativo").assertDoesNotExist()
+        tap("Prefiro não informar")
+        val first = compose.onAllNodesWithText("Revisar 1 ·", substring = true)[0]
+        first.performScrollTo().performClick()
+        compose.onNodeWithText("Voltar ao resumo").assertExists()
+        back()
+        compose.onNodeWithText("Resumo da prática").assertExists()
+        tap("Sair")
     }
 
     @Test fun englishFeedbackUsesTheCommonPanel() = feedback("en")

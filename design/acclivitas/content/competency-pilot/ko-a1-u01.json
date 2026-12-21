@@ -1,7 +1,7 @@
 {
   "candidateSchemaVersion": 1,
   "candidateId": "acclivitas-ko-a1-u01-public-candidate-v1",
-  "candidateVersion": "2026-12-02.ko-v1",
+  "candidateVersion": "2026-12-21.ko-v007-editorial-1",
   "status": "CANDIDATE_NOT_INTEGRATED",
   "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
   "language": "ko",
@@ -2066,8 +2066,8 @@
     },
     {
       "id": "KO00-G-placement.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 가, a vogal vertical ㅏ fica à direita da consoante ㄱ. Aplique a mesma regra de posição ao bloco do enunciado.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2075,7 +2075,7 @@
         "level": 0,
         "familyId": "KO00.placement"
       },
-      "textPt": "À direita de ㅎ."
+      "textKo": "가"
     },
     {
       "id": "KO00-R-placement.support.hint",
@@ -2091,8 +2091,8 @@
     },
     {
       "id": "KO00-R-placement.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 고, a vogal horizontal ㅗ fica abaixo da consoante ㄱ. Observe o mesmo eixo no bloco da tarefa.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2100,7 +2100,7 @@
         "level": 0,
         "familyId": "KO00.placement"
       },
-      "textPt": "Abaixo de ㅇ."
+      "textKo": "고"
     },
     {
       "id": "KO00-A-placement.support.hint",
@@ -2116,8 +2116,8 @@
     },
     {
       "id": "KO00-A-placement.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 안, a vogal vertical ㅏ fica à direita de ㅇ e a consoante final ㄴ fecha o bloco embaixo.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2125,7 +2125,7 @@
         "level": 0,
         "familyId": "KO00.placement"
       },
-      "textPt": "ㅏ à direita; ㄴ final embaixo."
+      "textKo": "안"
     },
     {
       "id": "KO00-V-placement.support.hint",
@@ -2141,8 +2141,8 @@
     },
     {
       "id": "KO00-V-placement.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 문, a vogal horizontal ㅜ fica abaixo da inicial ㅁ e a consoante final ㄴ fecha o conjunto embaixo.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2150,7 +2150,7 @@
         "level": 0,
         "familyId": "KO00.placement"
       },
-      "textPt": "ㅜ abaixo de ㅈ; ㄴ final embaixo do conjunto."
+      "textKo": "문"
     },
     {
       "id": "KO00-G-final.support.hint",
@@ -2166,8 +2166,8 @@
     },
     {
       "id": "KO00-G-final.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 박, o jamo que fecha a parte de baixo do bloco é ㄱ (consoante final). Procure a posição equivalente no seu bloco.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2175,7 +2175,7 @@
         "level": 0,
         "familyId": "KO00.final"
       },
-      "textKo": "ㄴ"
+      "textKo": "박"
     },
     {
       "id": "KO00-R-final.support.hint",
@@ -2191,8 +2191,8 @@
     },
     {
       "id": "KO00-R-final.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: 아 tem apenas inicial e vogal, enquanto 안 acrescenta a consoante final ㄴ na base do bloco.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2200,7 +2200,7 @@
         "level": 0,
         "familyId": "KO00.final"
       },
-      "textKo": "한"
+      "textKo": "아／안"
     },
     {
       "id": "KO00-A-final.support.hint",
@@ -2216,8 +2216,8 @@
     },
     {
       "id": "KO00-A-final.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: de 아 para 안, o bloco ganha a consoante final ㄴ embaixo, mantendo a mesma inicial e vogal.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2225,7 +2225,7 @@
         "level": 0,
         "familyId": "KO00.final"
       },
-      "textPt": "Acrescenta ㄴ como consoante final."
+      "textKo": "아 → 안"
     },
     {
       "id": "KO00-V-final.support.hint",
@@ -2241,8 +2241,8 @@
     },
     {
       "id": "KO00-V-final.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 감, a consoante final que fecha o bloco na base é ㅁ. Identifique o jamo na mesma posição do seu bloco.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2250,7 +2250,7 @@
         "level": 0,
         "familyId": "KO00.final"
       },
-      "textKo": "ㄴ"
+      "textKo": "감"
     },
     {
       "id": "KO00-G-ieung.support.hint",
@@ -2266,8 +2266,8 @@
     },
     {
       "id": "KO00-G-ieung.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 오, ㅇ ocupa a posição inicial antes da vogal ㅗ e funciona como inicial mudo.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2275,7 +2275,7 @@
         "level": 0,
         "familyId": "KO00.ieung"
       },
-      "textPt": "Inicial mudo neste bloco."
+      "textKo": "오"
     },
     {
       "id": "KO00-R-ieung.support.hint",
@@ -2291,8 +2291,8 @@
     },
     {
       "id": "KO00-R-ieung.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 영, o primeiro ㅇ (em cima) é inicial mudo e o segundo ㅇ (na base) é final com valor ng.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2300,7 +2300,7 @@
         "level": 0,
         "familyId": "KO00.ieung"
       },
-      "textPt": "ㅇ inicial mudo e ㅇ final com valor ng."
+      "textKo": "영"
     },
     {
       "id": "KO00-A-ieung.support.hint",
@@ -2316,8 +2316,8 @@
     },
     {
       "id": "KO00-A-ieung.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 은, ㅇ ocupa a posição inicial (mudo) e outra consoante (ㄴ) aparece como final na base.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2325,7 +2325,7 @@
         "level": 0,
         "familyId": "KO00.ieung"
       },
-      "textPt": "ㅇ inicial; ㄴ é a consoante final."
+      "textKo": "은"
     },
     {
       "id": "KO00-V-ieung.support.hint",
@@ -2341,8 +2341,8 @@
     },
     {
       "id": "KO00-V-ieung.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 방, ㅇ aparece apenas na base do bloco, funcionando como consoante final com valor ng.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2350,7 +2350,7 @@
         "level": 0,
         "familyId": "KO00.ieung"
       },
-      "textPt": "Consoante final com valor ng na regra ensinada."
+      "textKo": "방"
     },
     {
       "id": "KO00-G-combinations.support.hint",
@@ -2366,8 +2366,8 @@
     },
     {
       "id": "KO00-G-combinations.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 쓰, o sinal dobrado ㅆ ocupa a posição inicial acima da vogal ㅡ; observe a duplicação gráfica na inicial.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2375,7 +2375,7 @@
         "level": 0,
         "familyId": "KO00.combinations"
       },
-      "textKo": "ㅆ"
+      "textKo": "쓰"
     },
     {
       "id": "KO00-R-combinations.support.hint",
@@ -2391,8 +2391,8 @@
     },
     {
       "id": "KO00-R-combinations.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 봐, a vogal composta ㅘ combina duas vogais básicas (ㅗ + ㅏ) ao redor da consoante inicial.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2400,7 +2400,7 @@
         "level": 0,
         "familyId": "KO00.combinations"
       },
-      "textKo": "ㅝ"
+      "textKo": "봐"
     },
     {
       "id": "KO00-A-combinations.support.hint",
@@ -2416,8 +2416,8 @@
     },
     {
       "id": "KO00-A-combinations.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: ㅘ reúne as vogais básicas ㅗ e ㅏ numa única vogal composta.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2425,7 +2425,7 @@
         "level": 0,
         "familyId": "KO00.combinations"
       },
-      "textPt": "ㅝ reúne ㅜ e ㅓ."
+      "textKo": "ㅗ + ㅏ → ㅘ"
     },
     {
       "id": "KO00-V-combinations.support.hint",
@@ -2441,8 +2441,8 @@
     },
     {
       "id": "KO00-V-combinations.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em 뭐, a vogal composta ㅝ é formada pela combinação de ㅜ e ㅓ.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2450,7 +2450,7 @@
         "level": 0,
         "familyId": "KO00.combinations"
       },
-      "textPt": "ㅗ e ㅏ."
+      "textKo": "뭐"
     },
     {
       "id": "KO00-G-assemble.support.hint",
@@ -2466,8 +2466,8 @@
     },
     {
       "id": "KO00-G-assemble.support.example",
-      "explanationPt": "Este exemplo resolve o bloco solicitado nesta prática guiada.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: juntando a consoante inicial ㅎ com a vogal vertical ㅏ à direita, forma-se o bloco 하.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2475,7 +2475,7 @@
         "level": 0,
         "familyId": "KO00.assembly"
       },
-      "textKo": "ㅇ + ㅏ → 아"
+      "textKo": "ㅎ + ㅏ → 하"
     },
     {
       "id": "KO00-R-assemble.support.hint",
@@ -2566,8 +2566,8 @@
     },
     {
       "id": "KO00-G-copy.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo de montagem no teclado coreano: digite inicial, vogal e final em sequência para compor um bloco único (안), como fará no bloco do enunciado.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2575,7 +2575,7 @@
         "level": 0,
         "familyId": "KO00.copy"
       },
-      "textKo": "한"
+      "textKo": "ㅇ + ㅏ + ㄴ → 안"
     },
     {
       "id": "KO01-G-hello.support.hint",
@@ -2591,8 +2591,8 @@
     },
     {
       "id": "KO01-G-hello.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo de função no mesmo objetivo: 이름이 뭐예요? realiza o ato de perguntar o nome, distinto do cumprimento inicial.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2600,7 +2600,7 @@
         "level": 0,
         "familyId": "KO01.contact-opening"
       },
-      "textPt": "Cumprimenta com cortesia"
+      "textKo": "이름이 뭐예요?"
     },
     {
       "id": "KO01-G-question.support.hint",
@@ -2616,8 +2616,8 @@
     },
     {
       "id": "KO01-G-question.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo de função no mesmo objetivo: 안녕하세요. realiza o cumprimento cortês, sem perguntar nome.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2625,7 +2625,7 @@
         "level": 0,
         "familyId": "KO01.contact-opening"
       },
-      "textPt": "Pergunta o nome"
+      "textKo": "안녕하세요."
     },
     {
       "id": "KO01-R-read.support.hint",
@@ -2641,8 +2641,8 @@
     },
     {
       "id": "KO01-R-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: uma frase isolada como 안녕하세요. realiza apenas o cumprimento; quando há uma segunda frase interrogativa no recorte, confira o ato adicional.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2650,7 +2650,7 @@
         "level": 0,
         "familyId": "KO01.contact-opening"
       },
-      "textPt": "Há cumprimento e pergunta de nome."
+      "textKo": "안녕하세요."
     },
     {
       "id": "KO01-R-write.support.hint",
@@ -2666,8 +2666,8 @@
     },
     {
       "id": "KO01-R-write.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo estrutural paralelo: separe o cumprimento da pergunta com pontuação e espaço, mantendo a ordem pedida no enunciado.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2675,7 +2675,7 @@
         "level": 0,
         "familyId": "KO01.contact-opening"
       },
-      "textKo": "안녕하세요. 이름이 뭐예요?"
+      "textPt": "Estrutura em duas frases: [cumprimento cortês]. [pergunta de nome]?"
     },
     {
       "id": "KO01-A-read.support.hint",
@@ -2691,8 +2691,8 @@
     },
     {
       "id": "KO01-A-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: em turnos numerados, identifique o ato de cada frase separadamente (como a pergunta de nome) antes de combinar a descrição.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2700,7 +2700,7 @@
         "level": 0,
         "familyId": "KO01.contact-opening"
       },
-      "textPt": "Há cumprimento e pergunta de nome."
+      "textKo": "이름이 뭐예요?"
     },
     {
       "id": "KO01-A-write.support.hint",
@@ -2716,8 +2716,8 @@
     },
     {
       "id": "KO01-A-write.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo estrutural paralelo: ao receber uma saudação inicial, sua resposta reúne a retribuição do cumprimento e a pergunta de nome em duas frases.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2725,7 +2725,7 @@
         "level": 0,
         "familyId": "KO01.contact-opening"
       },
-      "textKo": "안녕하세요. 이름이 뭐예요?"
+      "textPt": "Troca paralela em dois atos: retribuir saudação + perguntar o nome."
     },
     {
       "id": "KO01-V-read.support.hint",
@@ -2741,8 +2741,8 @@
     },
     {
       "id": "KO01-V-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: a saudação cortês mantém sua função de cumprimento mesmo com pontuação de pergunta em contato inicial; confira a função de cada frase.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2750,7 +2750,7 @@
         "level": 0,
         "familyId": "KO01.contact-opening"
       },
-      "textPt": "Há cumprimento e pergunta de nome."
+      "textKo": "안녕하세요."
     },
     {
       "id": "KO01-V-write.support.hint",
@@ -2766,8 +2766,8 @@
     },
     {
       "id": "KO01-V-write.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo estrutural paralelo: inicie com o cumprimento polido estudado e siga com a pergunta de nome, sem incluir dados pessoais reais.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2775,7 +2775,7 @@
         "level": 0,
         "familyId": "KO01.contact-opening"
       },
-      "textKo": "안녕하세요. 이름이 뭐예요?"
+      "textPt": "Abertura de mensagem escrita: [saudação cortês]. [pergunta de nome]?"
     },
     {
       "id": "KO02-G-name.support.hint",
@@ -2791,8 +2791,8 @@
     },
     {
       "id": "KO02-G-name.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: entre 저는 (tema eu) e 예요 (terminação), o trecho 소피아 identifica o nome de quem fala.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2800,7 +2800,7 @@
         "level": 0,
         "familyId": "KO02.introduction"
       },
-      "textKo": "마르코스"
+      "textKo": "저는 소피아예요."
     },
     {
       "id": "KO02-G-response.support.hint",
@@ -2816,8 +2816,8 @@
     },
     {
       "id": "KO02-G-response.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo de contraste: 저는 아나예요. apresenta o próprio nome, função diferente da expressão cortês que responde ao conhecer alguém.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2825,7 +2825,7 @@
         "level": 0,
         "familyId": "KO02.introduction"
       },
-      "textPt": "Prazer em conhecer"
+      "textKo": "저는 아나예요."
     },
     {
       "id": "KO02-G-ssi.support.hint",
@@ -2841,8 +2841,8 @@
     },
     {
       "id": "KO02-G-ssi.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: Lucas se apresenta sem 씨 no próprio nome; a outra pessoa usa 씨 após o nome de Lucas ao responder.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2850,7 +2850,7 @@
         "level": 0,
         "familyId": "KO02.introduction"
       },
-      "textPt": "Elena se apresenta sem 씨; a outra pessoa usa 씨 para Elena."
+      "textKo": "1: 저는 루카스예요.\n2: 반가워요, 루카스 씨."
     },
     {
       "id": "KO02-R-read.support.hint",
@@ -2866,8 +2866,8 @@
     },
     {
       "id": "KO02-R-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: Ana se apresenta em primeira pessoa e a outra pessoa responde com cortesia usando 씨 para Ana.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2875,7 +2875,7 @@
         "level": 0,
         "familyId": "KO02.introduction"
       },
-      "textPt": "Elena se apresenta; outra pessoa expressa prazer e usa 씨 para Elena."
+      "textKo": "저는 아나예요. — 반가워요, 아나 씨."
     },
     {
       "id": "KO02-R-write.support.hint",
@@ -2916,8 +2916,8 @@
     },
     {
       "id": "KO02-A-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: no segundo turno, Sofia apresenta o próprio nome e expressa prazer dirigindo-se a Lucas com 씨.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2925,7 +2925,7 @@
         "level": 0,
         "familyId": "KO02.introduction"
       },
-      "textPt": "No segundo turno Elena se apresenta e expressa prazer ao chamar Marcos com 씨."
+      "textKo": "1: 저는 루카스예요.\n2: 저는 소피아예요. 반가워요, 루카스 씨."
     },
     {
       "id": "KO02-A-write.support.hint",
@@ -2966,8 +2966,8 @@
     },
     {
       "id": "KO02-V-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: no segundo turno, Marcos se apresenta e usa 씨 para se dirigir a Elena.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -2975,7 +2975,7 @@
         "level": 0,
         "familyId": "KO02.introduction"
       },
-      "textPt": "No segundo turno Sofia se apresenta e usa 씨 para Ana."
+      "textKo": "1: 저는 엘레나예요.\n2: 저는 마르코스예요. 반가워요, 엘레나 씨."
     },
     {
       "id": "KO02-V-write.support.hint",
@@ -3016,8 +3016,8 @@
     },
     {
       "id": "KO03-G-thanks.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: 감사합니다! também expressa agradecimento polido no repertório ensinado.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3025,7 +3025,7 @@
         "level": 0,
         "familyId": "KO03.thanks"
       },
-      "textPt": "Agradece com polidez"
+      "textKo": "감사합니다!"
     },
     {
       "id": "KO03-G-reply.support.hint",
@@ -3041,8 +3041,8 @@
     },
     {
       "id": "KO03-G-reply.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: depois de 고맙습니다., a segunda fala responde ao agradecimento com cortesia nesse contexto.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3050,7 +3050,7 @@
         "level": 0,
         "familyId": "KO03.thanks"
       },
-      "textPt": "Responde ao agradecimento com cortesia"
+      "textKo": "고맙습니다. — 아니에요."
     },
     {
       "id": "KO03-R-read.support.hint",
@@ -3066,8 +3066,8 @@
     },
     {
       "id": "KO03-R-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: a primeira fala agradece com polidez e a segunda responde de forma cortês ao agradecimento.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3075,7 +3075,7 @@
         "level": 0,
         "familyId": "KO03.thanks"
       },
-      "textPt": "Primeira fala agradece; segunda responde não há de quê."
+      "textKo": "고맙습니다. — 아니에요."
     },
     {
       "id": "KO03-R-write.support.hint",
@@ -3091,8 +3091,8 @@
     },
     {
       "id": "KO03-R-write.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo com a outra forma polida ensinada: o primeiro turno agradece e o segundo responde ao agradecimento com 아니에요.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3100,7 +3100,7 @@
         "level": 0,
         "familyId": "KO03.thanks"
       },
-      "textKo": "감사합니다! — 아니에요."
+      "textKo": "고맙습니다. — 아니에요."
     },
     {
       "id": "KO03-A-read.support.hint",
@@ -3116,8 +3116,8 @@
     },
     {
       "id": "KO03-A-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: Ana oferece café, Sofia agradece e Ana responde ao agradecimento com cortesia.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3125,7 +3125,7 @@
         "level": 0,
         "familyId": "KO03.thanks"
       },
-      "textPt": "Marcos agradece a oferta; Elena responde com cortesia."
+      "textKo": "아나: 여기 커피요.\n소피아: 감사합니다!\n아나: 아니에요."
     },
     {
       "id": "KO03-A-write.support.hint",
@@ -3141,8 +3141,8 @@
     },
     {
       "id": "KO03-A-write.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo com a outra fórmula de agradecimento ensinada seguida da resposta cortês 아니에요.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3166,8 +3166,8 @@
     },
     {
       "id": "KO03-V-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: primeira fala agradece com polidez; segunda responde ao agradecimento com cortesia.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3175,7 +3175,7 @@
         "level": 0,
         "familyId": "KO03.thanks"
       },
-      "textPt": "Primeira fala agradece; segunda responde com cortesia nesse contexto."
+      "textKo": "감사합니다! — 아니에요."
     },
     {
       "id": "KO03-V-write.support.hint",
@@ -3191,8 +3191,8 @@
     },
     {
       "id": "KO03-V-write.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo de dois turnos: agradecimento polido no primeiro turno e resposta cortês ao agradecimento no segundo.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3200,7 +3200,7 @@
         "level": 0,
         "familyId": "KO03.thanks"
       },
-      "textKo": "감사합니다! — 아니에요."
+      "textKo": "고맙습니다. — 아니에요."
     },
     {
       "id": "KO04-G-leaver.support.hint",
@@ -3216,8 +3216,8 @@
     },
     {
       "id": "KO04-G-leaver.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo de contraste: 안녕히 계세요. é dita por quem sai a quem fica; confira qual destinatário corresponde à fórmula do seu enunciado.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3225,7 +3225,7 @@
         "level": 0,
         "familyId": "KO04.departure-roles"
       },
-      "textPt": "A quem está saindo"
+      "textKo": "안녕히 계세요."
     },
     {
       "id": "KO04-G-stayer.support.hint",
@@ -3241,8 +3241,8 @@
     },
     {
       "id": "KO04-G-stayer.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo de contraste: 안녕히 가세요. é dita por quem fica a quem sai; compare os papéis com a expressão da tarefa.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3250,7 +3250,7 @@
         "level": 0,
         "familyId": "KO04.departure-roles"
       },
-      "textPt": "Quem sai fala a quem fica."
+      "textKo": "안녕히 가세요."
     },
     {
       "id": "KO04-G-tomorrow.support.hint",
@@ -3266,8 +3266,8 @@
     },
     {
       "id": "KO04-G-tomorrow.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo de contraste: 안녕히 가세요. despede-se sem indicar dia de reencontro; verifique qual marca temporal aparece na fala da tarefa.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3275,7 +3275,7 @@
         "level": 0,
         "familyId": "KO04.departure-roles"
       },
-      "textPt": "Amanhã"
+      "textKo": "안녕히 가세요."
     },
     {
       "id": "KO04-R-read.support.hint",
@@ -3291,8 +3291,8 @@
     },
     {
       "id": "KO04-R-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: Sofia sai e Lucas fica; Lucas (quem fica) usa 안녕히 가세요 e Sofia (quem sai) usa 안녕히 계세요 com reencontro amanhã.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3300,7 +3300,7 @@
         "level": 0,
         "familyId": "KO04.departure-roles"
       },
-      "textPt": "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã."
+      "textKo": "소피아가 나가요. 루카스는 남아요.\n루카스: 안녕히 가세요.\n소피아: 안녕히 계세요. 내일 봐요."
     },
     {
       "id": "KO04-R-write.support.hint",
@@ -3316,8 +3316,8 @@
     },
     {
       "id": "KO04-R-write.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo de atribuição de papéis: quem fica dirige 안녕히 가세요 a quem sai; quem sai dirige 안녕히 계세요 a quem fica.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3325,7 +3325,7 @@
         "level": 0,
         "familyId": "KO04.departure-roles"
       },
-      "textKo": "안녕히 가세요. — 안녕히 계세요. 내일 봐요."
+      "textKo": "소피아(남음): 안녕히 가세요. — 루카스(나감): 안녕히 계세요. 내일 봐요."
     },
     {
       "id": "KO04-A-read.support.hint",
@@ -3341,8 +3341,8 @@
     },
     {
       "id": "KO04-A-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: Ana sai e Sofia fica; cada fala segue o papel do destinatário e inclui amanhã.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3350,7 +3350,7 @@
         "level": 0,
         "familyId": "KO04.departure-roles"
       },
-      "textPt": "Elena sai e Marcos fica; a despedida preserva os papéis e marca amanhã."
+      "textKo": "아나가 나가요. 소피아는 남아요.\n소피아: 안녕히 가세요.\n아나: 안녕히 계세요. 내일 봐요."
     },
     {
       "id": "KO04-A-write.support.hint",
@@ -3366,8 +3366,8 @@
     },
     {
       "id": "KO04-A-write.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo com quem sai falando primeiro: comece pela fórmula dirigida a quem fica (com amanhã) e siga pela fórmula dirigida a quem sai.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3375,7 +3375,7 @@
         "level": 0,
         "familyId": "KO04.departure-roles"
       },
-      "textKo": "안녕히 계세요. 내일 봐요. — 안녕히 가세요."
+      "textKo": "아나(나감): 안녕히 계세요. 내일 봐요. — 루카스(남음): 안녕히 가세요."
     },
     {
       "id": "KO04-V-read.support.hint",
@@ -3391,8 +3391,8 @@
     },
     {
       "id": "KO04-V-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo com quem sai falando primeiro: Lucas (quem sai) dirige 안녕히 계세요 a Marcos (quem fica), e Marcos responde 안녕히 가세요.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3400,7 +3400,7 @@
         "level": 0,
         "familyId": "KO04.departure-roles"
       },
-      "textPt": "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã."
+      "textKo": "루카스가 나가요. 마르코스는 남아요.\n루카스: 안녕히 계세요. 내일 봐요.\n마르코스: 안녕히 가세요."
     },
     {
       "id": "KO04-V-write.support.hint",
@@ -3416,8 +3416,8 @@
     },
     {
       "id": "KO04-V-write.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo com ordem invertida: primeiro quem sai fala a quem fica (incluindo amanhã); depois quem fica se despede de quem sai.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3425,7 +3425,7 @@
         "level": 0,
         "familyId": "KO04.departure-roles"
       },
-      "textKo": "안녕히 가세요. — 안녕히 계세요. 내일 봐요."
+      "textKo": "마르코스(나감): 안녕히 계세요. 내일 봐요. — 엘레나(남음): 안녕히 가세요."
     },
     {
       "id": "KO05-G-yes.support.hint",
@@ -3441,8 +3441,8 @@
     },
     {
       "id": "KO05-G-yes.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: 네 confirma a identidade perguntada e repete o nome correspondente.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3450,7 +3450,7 @@
         "level": 0,
         "familyId": "KO05.identity-repair"
       },
-      "textPt": "Confirma a identificação Lucas."
+      "textKo": "엘레나 씨예요? — 네, 엘레나예요."
     },
     {
       "id": "KO05-G-no.support.hint",
@@ -3466,8 +3466,8 @@
     },
     {
       "id": "KO05-G-no.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: 아니요 nega o nome perguntado (Marcos) e 저는 루카스예요 informa a identidade real (Lucas).",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3475,7 +3475,7 @@
         "level": 0,
         "familyId": "KO05.identity-repair"
       },
-      "textPt": "Nega Ana; informa Sofia."
+      "textKo": "마르코스 씨예요? — 아니요, 저는 루카스예요."
     },
     {
       "id": "KO05-R-read.support.hint",
@@ -3491,8 +3491,8 @@
     },
     {
       "id": "KO05-R-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: a primeira troca confirma Marcos com 네; a segunda nega Elena com 아니요 e informa Ana.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3500,7 +3500,7 @@
         "level": 0,
         "familyId": "KO05.identity-repair"
       },
-      "textPt": "Primeira confirma Lucas; segunda nega Ana e informa Sofia."
+      "textKo": "1: 마르코스 씨예요? — 네, 마르코스예요.\n2: 엘레나 씨예요? — 아니요, 저는 아나예요."
     },
     {
       "id": "KO05-R-write.support.hint",
@@ -3541,8 +3541,8 @@
     },
     {
       "id": "KO05-A-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: a primeira confirma Ana; a segunda nega Marcos e informa o papel estudante (학생) sem dar outro nome.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3550,7 +3550,7 @@
         "level": 0,
         "familyId": "KO05.identity-repair"
       },
-      "textPt": "Primeira confirma Lucas; segunda nega Ana e informa papel estudante, sem dar nome."
+      "textKo": "1: 아나 씨예요? — 네, 아나예요.\n2: 마르코스 씨예요? — 아니요, 저는 학생이에요."
     },
     {
       "id": "KO05-A-write.support.hint",
@@ -3591,8 +3591,8 @@
     },
     {
       "id": "KO05-V-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: a primeira confirma Ana; a segunda nega Marcos e informa Elena.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3600,7 +3600,7 @@
         "level": 0,
         "familyId": "KO05.identity-repair"
       },
-      "textPt": "Primeira confirma Elena; segunda nega Lucas e informa Sofia."
+      "textKo": "1: 아나 씨예요? — 네, 아나예요.\n2: 마르코스 씨예요? — 아니요, 저는 엘레나예요."
     },
     {
       "id": "KO05-V-write.support.hint",
@@ -3641,8 +3641,8 @@
     },
     {
       "id": "KO06-G-ending.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: 김민준 termina com consoante final ㄴ e recebe 이에요; 소피아 termina em vogal e recebe 예요.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3650,7 +3650,7 @@
         "level": 0,
         "familyId": "KO06.contact-ending"
       },
-      "textPt": "박서준 tem ㄴ final; 엘레나 termina sem consoante final."
+      "textKo": "김민준이에요. / 소피아예요."
     },
     {
       "id": "KO06-G-contact.support.hint",
@@ -3666,8 +3666,8 @@
     },
     {
       "id": "KO06-G-contact.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: ambas as personagens cumprimentam e se apresentam; a segunda acrescenta prazer em conhecer.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3675,7 +3675,7 @@
         "level": 0,
         "familyId": "KO06.contact-ending"
       },
-      "textPt": "Os dois cumprimentam e se apresentam; Elena expressa prazer no segundo turno."
+      "textKo": "1: 안녕하세요. 저는 김민준이에요.\n2: 안녕하세요. 저는 소피아예요. 반가워요."
     },
     {
       "id": "KO06-R-read.support.hint",
@@ -3691,8 +3691,8 @@
     },
     {
       "id": "KO06-R-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: 김민준 recebe 이에요 pelo final ㄴ; 마르코스 termina em vogal, recebe 예요 e acrescenta 반가워요.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3700,7 +3700,7 @@
         "level": 0,
         "familyId": "KO06.contact-ending"
       },
-      "textPt": "박서준 usa 이에요 por ㄴ final; 엘레나 usa 예요 sem consoante final e responde com prazer."
+      "textKo": "안녕하세요. 저는 김민준이에요. — 안녕하세요. 저는 마르코스예요. 반가워요."
     },
     {
       "id": "KO06-R-write.support.hint",
@@ -3741,8 +3741,8 @@
     },
     {
       "id": "KO06-A-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: 박서준 recebe 이에요 pelo final ㄴ; 루카스 termina em vogal, recebe 예요 e responde com prazer.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3750,7 +3750,7 @@
         "level": 0,
         "familyId": "KO06.contact-ending"
       },
-      "textPt": "김민준 usa 이에요 por ㄴ final; 아나 usa 예요 sem consoante final e responde com prazer."
+      "textKo": "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 루카스예요. 반가워요."
     },
     {
       "id": "KO06-A-write.support.hint",
@@ -3766,7 +3766,7 @@
     },
     {
       "id": "KO06-A-write.support.example",
-      "explanationPt": "Outros nomes fornecidos: um termina com consoante final e o outro sem final. Aplique a condição ao nome da sua ficha.",
+      "explanationPt": "Outros nomes fornecidos (distintos das demais tarefas): 박서준 termina com consoante final ㄴ e 마르코스 termina sem final. Aplique a condição aos nomes da sua ficha.",
       "role": "PARALLEL_EXAMPLE",
       "forModality": "WRITING",
       "exposure": {
@@ -3775,7 +3775,7 @@
         "level": 0,
         "familyId": "KO06.contact-ending"
       },
-      "textKo": "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 엘레나예요. 반가워요."
+      "textKo": "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 마르코스예요. 반가워요."
     },
     {
       "id": "KO06-V-read.support.hint",
@@ -3791,8 +3791,8 @@
     },
     {
       "id": "KO06-V-read.support.example",
-      "explanationPt": "A resolução deste item aplica as condições do pedido. Consulte-a sabendo que mostra uma resposta possível desta tarefa.",
-      "role": "CURRENT_ITEM_SOLUTION_EXAMPLE",
+      "explanationPt": "Exemplo paralelo: 김민준 recebe 이에요 pelo final ㄴ; 엘레나 termina em vogal, recebe 예요 e responde com prazer.",
+      "role": "PARALLEL_EXAMPLE",
       "forModality": "READING",
       "exposure": {
         "intent": "EXAMPLE",
@@ -3800,7 +3800,7 @@
         "level": 0,
         "familyId": "KO06.contact-ending"
       },
-      "textPt": "박서준 usa 이에요 por ㄴ final; 소피아 usa 예요 sem consoante final e responde com prazer."
+      "textKo": "안녕하세요. 저는 김민준이에요. — 안녕하세요. 저는 엘레나예요. 반가워요."
     },
     {
       "id": "KO06-V-write.support.hint",
@@ -3911,8 +3911,8 @@
             "familyId": "KO00.placement"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -4060,8 +4060,8 @@
             "familyId": "KO00.placement"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -4209,8 +4209,8 @@
             "familyId": "KO00.placement"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -4254,8 +4254,8 @@
       },
       "response": {
         "options": [
-          "ㅏ embaixo; ㄴ à direita.",
-          "Não há vogal no bloco.",
+          "ㅏ embaixo de ㅎ; ㄴ à direita.",
+          "Não há vogal vertical no bloco.",
           "ㅏ à direita; ㄴ final embaixo."
         ],
         "correctIndex": 2,
@@ -4313,7 +4313,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "ㅜ abaixo de ㅈ; ㄴ final embaixo do conjunto."
+          "ㅜ abaixo de ㅈ; ㄴ final na base."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -4358,8 +4358,8 @@
             "familyId": "KO00.placement"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -4370,7 +4370,7 @@
           "affectedFamilyIds": [
             "KO00.placement"
           ],
-          "solutionText": "ㅜ abaixo de ㅈ; ㄴ final embaixo do conjunto.",
+          "solutionText": "ㅜ abaixo de ㅈ; ㄴ final na base.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -4379,7 +4379,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "ㅜ abaixo de ㅈ; ㄴ final embaixo do conjunto.",
+        "solutionText": "ㅜ abaixo de ㅈ; ㄴ final na base.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -4403,9 +4403,9 @@
       },
       "response": {
         "options": [
-          "ㅜ abaixo de ㅈ; ㄴ final embaixo do conjunto.",
-          "ㅜ à direita; não há final.",
-          "ㄴ é a vogal."
+          "ㅜ abaixo de ㅈ; ㄴ final na base.",
+          "ㅜ à direita de ㅈ; bloco sem final.",
+          "ㄴ como vogal horizontal; ㅈ na base."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -4516,8 +4516,8 @@
             "familyId": "KO00.final"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -4665,8 +4665,8 @@
             "familyId": "KO00.final"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -4812,8 +4812,8 @@
             "familyId": "KO00.final"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -4961,8 +4961,8 @@
             "familyId": "KO00.final"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -5119,8 +5119,8 @@
             "familyId": "KO00.ieung"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -5164,9 +5164,9 @@
       },
       "response": {
         "options": [
-          "Vogal à direita.",
+          "Vogal escrita à direita do bloco.",
           "Inicial mudo neste bloco.",
-          "Final com valor ng."
+          "Consoante final com som ng."
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -5268,8 +5268,8 @@
             "familyId": "KO00.ieung"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -5372,7 +5372,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "ㅇ inicial; ㄴ é a consoante final."
+          "ㅇ é inicial; ㄴ é consoante final."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -5417,8 +5417,8 @@
             "familyId": "KO00.ieung"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -5429,7 +5429,7 @@
           "affectedFamilyIds": [
             "KO00.ieung"
           ],
-          "solutionText": "ㅇ inicial; ㄴ é a consoante final.",
+          "solutionText": "ㅇ é inicial; ㄴ é consoante final.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -5438,7 +5438,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "ㅇ inicial; ㄴ é a consoante final.",
+        "solutionText": "ㅇ é inicial; ㄴ é consoante final.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -5462,9 +5462,9 @@
       },
       "response": {
         "options": [
-          "ㅇ inicial; ㄴ é a consoante final.",
-          "ㅇ final; ㄴ inicial.",
-          "ㅇ é a vogal."
+          "ㅇ é inicial; ㄴ é consoante final.",
+          "ㅇ é consoante final; ㄴ é inicial.",
+          "ㅇ é a vogal central; ㄴ é inicial."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -5521,7 +5521,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Consoante final com valor ng na regra ensinada."
+          "Consoante final com som ng neste bloco."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -5566,8 +5566,8 @@
             "familyId": "KO00.ieung"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -5578,7 +5578,7 @@
           "affectedFamilyIds": [
             "KO00.ieung"
           ],
-          "solutionText": "Consoante final com valor ng na regra ensinada.",
+          "solutionText": "Consoante final com som ng neste bloco.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -5587,7 +5587,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Consoante final com valor ng na regra ensinada.",
+        "solutionText": "Consoante final com som ng neste bloco.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -5611,9 +5611,9 @@
       },
       "response": {
         "options": [
-          "Vogal horizontal.",
-          "Consoante final com valor ng na regra ensinada.",
-          "Inicial mudo."
+          "Vogal horizontal usada no centro do bloco.",
+          "Consoante final com som ng neste bloco.",
+          "Consoante inicial muda antes da vogal."
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -5724,8 +5724,8 @@
             "familyId": "KO00.combinations"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -5871,8 +5871,8 @@
             "familyId": "KO00.combinations"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -6020,8 +6020,8 @@
             "familyId": "KO00.combinations"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -6169,8 +6169,8 @@
             "familyId": "KO00.combinations"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -6356,8 +6356,8 @@
             "familyId": "KO00.assembly"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -7080,8 +7080,8 @@
             "familyId": "KO00.copy"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -7236,8 +7236,8 @@
             "familyId": "KO01.contact-opening"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -7281,8 +7281,8 @@
       },
       "response": {
         "options": [
-          "Agradece",
-          "Marca amanhã",
+          "Agradece ao receber ajuda",
+          "Marca encontro para amanhã",
           "Cumprimenta com cortesia"
         ],
         "correctIndex": 2,
@@ -7386,8 +7386,8 @@
             "familyId": "KO01.contact-opening"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -7538,8 +7538,8 @@
             "familyId": "KO01.contact-opening"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -7711,8 +7711,8 @@
             "familyId": "KO01.contact-opening"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -7869,8 +7869,8 @@
             "familyId": "KO01.contact-opening"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -7960,9 +7960,14 @@
       "plannedModality": "WRITING",
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
-      "scenarioPt": "Uma personagem inicia um contato cortês fictício, sem informar dados reais.",
-      "promptPt": "Escreva cumprimento e pergunta de nome em duas frases, nessa ordem.",
-      "stimulus": null,
+      "scenarioPt": "Roteiro fictício: a outra personagem acabou de cumprimentar você ao chegar (veja a fala). Retribua o cumprimento cortês e pergunte o nome dela, sem dados pessoais reais.",
+      "promptPt": "Escreva sua resposta em coreano: retribua o cumprimento e pergunte o nome em duas frases, nessa ordem.",
+      "stimulus": {
+        "textKo": "안녕하세요.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
       "rubric": {
         "intentPt": "Escreva cumprimento e pergunta de nome em duas frases, nessa ordem.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
@@ -8042,8 +8047,8 @@
             "familyId": "KO01.contact-opening"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -8200,8 +8205,8 @@
             "familyId": "KO01.contact-opening"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -8300,8 +8305,8 @@
       "plannedModality": "WRITING",
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
-      "scenarioPt": "Uma personagem inicia um contato cortês fictício, sem informar dados reais.",
-      "promptPt": "Escreva cumprimento e pergunta de nome em duas frases, nessa ordem.",
+      "scenarioPt": "Roteiro fictício de revisão: você escreve a abertura de uma mensagem de boas-vindas a um colega recém-chegado ao grupo de estudo, sem usar dados reais.",
+      "promptPt": "Abra a mensagem em coreano com cumprimento cortês e pergunta de nome, nessa ordem.",
       "stimulus": null,
       "rubric": {
         "intentPt": "Escreva cumprimento e pergunta de nome em duas frases, nessa ordem.",
@@ -8382,8 +8387,8 @@
             "familyId": "KO01.contact-opening"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -8550,8 +8555,8 @@
             "familyId": "KO02.introduction"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -8703,8 +8708,8 @@
             "familyId": "KO02.introduction"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -8811,7 +8816,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Elena se apresenta sem 씨; a outra pessoa usa 씨 para Elena."
+          "Elena se apresenta sem 씨; a outra usa 씨 para Elena."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -8856,8 +8861,8 @@
             "familyId": "KO02.introduction"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -8868,7 +8873,7 @@
           "affectedFamilyIds": [
             "KO02.introduction"
           ],
-          "solutionText": "Elena se apresenta sem 씨; a outra pessoa usa 씨 para Elena.",
+          "solutionText": "Elena se apresenta sem 씨; a outra usa 씨 para Elena.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -8877,7 +8882,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Elena se apresenta sem 씨; a outra pessoa usa 씨 para Elena.",
+        "solutionText": "Elena se apresenta sem 씨; a outra usa 씨 para Elena.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -8901,9 +8906,9 @@
       },
       "response": {
         "options": [
-          "Elena se apresenta sem 씨; a outra pessoa usa 씨 para Elena.",
-          "Elena precisa usar 씨 no próprio nome.",
-          "씨 é o nome de quem fala primeiro."
+          "Elena se apresenta sem 씨; a outra usa 씨 para Elena.",
+          "Elena deve usar 씨 no próprio nome ao se apresentar.",
+          "씨 substitui o nome de quem fala na primeira frase."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -9013,8 +9018,8 @@
             "familyId": "KO02.introduction"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -9110,17 +9115,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro: 엘레나 se apresenta; outra personagem responde à apresentação chamando 엘레나 com o tratamento ensinado.",
-      "promptPt": "Componha somente os turnos/atos pedidos com os nomes fictícios e espaços naturais.",
+      "promptPt": "Componha somente os turnos/atos pedidos com os nomes fictícios e espaços naturais. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Componha somente os turnos/atos pedidos com os nomes fictícios e espaços naturais.",
+        "intentPt": "Componha somente os turnos/atos pedidos com os nomes fictícios e espaços naturais. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "저는 엘레나예요. — 반가워요, 엘레나 씨."
+          "저는 엘레나예요. — 반가워요, 엘레나 씨.",
+          "저는 엘레나예요.\n반가워요, 엘레나 씨."
         ],
         "negativeCases": [
           {
@@ -9143,7 +9149,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "PARALLEL_CASE",
@@ -9203,7 +9209,7 @@
           "affectedFamilyIds": [
             "KO02.introduction"
           ],
-          "solutionText": "저는 엘레나예요. — 반가워요, 엘레나 씨.",
+          "solutionText": "저는 엘레나예요.\n반가워요, 엘레나 씨.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -9212,7 +9218,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "저는 엘레나예요. — 반가워요, 엘레나 씨.",
+        "solutionText": "저는 엘레나예요.\n반가워요, 엘레나 씨.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -9312,7 +9318,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "No segundo turno Elena se apresenta e expressa prazer ao chamar Marcos com 씨."
+          "No segundo turno, Elena se apresenta e chama Marcos com 씨 e cortesia."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -9357,8 +9363,8 @@
             "familyId": "KO02.introduction"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -9369,7 +9375,7 @@
           "affectedFamilyIds": [
             "KO02.introduction"
           ],
-          "solutionText": "No segundo turno Elena se apresenta e expressa prazer ao chamar Marcos com 씨.",
+          "solutionText": "No segundo turno, Elena se apresenta e chama Marcos com 씨 e cortesia.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -9378,7 +9384,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "No segundo turno Elena se apresenta e expressa prazer ao chamar Marcos com 씨.",
+        "solutionText": "No segundo turno, Elena se apresenta e chama Marcos com 씨 e cortesia.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -9402,9 +9408,9 @@
       },
       "response": {
         "options": [
-          "Quem fala apenas agradece e se despede.",
-          "씨 deve ser acrescentado ao próprio nome de quem se apresenta.",
-          "No segundo turno Elena se apresenta e expressa prazer ao chamar Marcos com 씨."
+          "No segundo turno, Elena apenas agradece e se despede sem apresentar nome.",
+          "Elena acrescenta 씨 ao próprio nome ao responder à apresentação de Marcos.",
+          "No segundo turno, Elena se apresenta e chama Marcos com 씨 e cortesia."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",
@@ -9702,8 +9708,8 @@
             "familyId": "KO02.introduction"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -9831,7 +9837,7 @@
         ],
         "unassessedExamples": [
           {
-            "response": "제 이름은 엘레나입니다.",
+            "response": "제 이름은 소피아입니다. 반가워요, 아나 씨.",
             "decision": "UNASSESSED",
             "reasonPt": "Outra construção apropriada pode existir; fora deste conjunto é UNASSESSED."
           },
@@ -10059,8 +10065,8 @@
             "familyId": "KO03.thanks"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -10104,9 +10110,9 @@
       },
       "response": {
         "options": [
-          "Marca amanhã",
+          "Marca reencontro amanhã",
           "Agradece com polidez",
-          "Pergunta nome"
+          "Pergunta o nome da pessoa"
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -10210,8 +10216,8 @@
             "familyId": "KO03.thanks"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -10364,8 +10370,8 @@
             "familyId": "KO03.thanks"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -10457,10 +10463,10 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: uma pessoa recebe café e agradece; a outra responde ao agradecimento. Não é necessário nomear a bebida.",
-      "promptPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto.",
+      "promptPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto.",
+        "intentPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
@@ -10468,7 +10474,9 @@
       "authorOnly": {
         "authorizedForms": [
           "감사합니다! — 아니에요.",
-          "고맙습니다. — 아니에요."
+          "고맙습니다. — 아니에요.",
+          "감사합니다!\n아니에요.",
+          "고맙습니다.\n아니에요."
         ],
         "negativeCases": [
           {
@@ -10491,7 +10499,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "CURRENT_ITEM_SOLUTION",
@@ -10544,8 +10552,8 @@
             "familyId": "KO03.thanks"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -10556,7 +10564,7 @@
           "affectedFamilyIds": [
             "KO03.thanks"
           ],
-          "solutionText": "감사합니다! — 아니에요.",
+          "solutionText": "감사합니다!\n아니에요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -10565,7 +10573,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "감사합니다! — 아니에요.",
+        "solutionText": "감사합니다!\n아니에요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -10704,8 +10712,8 @@
             "familyId": "KO03.thanks"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -10796,19 +10804,26 @@
       "plannedModality": "WRITING",
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
-      "scenarioPt": "Roteiro fictício: uma pessoa recebe café e agradece; a outra responde ao agradecimento. Não é necessário nomear a bebida.",
-      "promptPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto.",
-      "stimulus": null,
+      "scenarioPt": "Roteiro fictício: Elena oferece café (veja a fala). Escreva primeiro o agradecimento polido de Marcos e depois a resposta cortês de Elena.",
+      "promptPt": "Escreva os dois turnos seguintes: agradecimento polido e resposta cortês do contexto. Escreva uma fala por linha.",
+      "stimulus": {
+        "textKo": "엘레나: 여기 커피요.",
+        "intent": "STIMULUS",
+        "effect": "NONE",
+        "level": 0
+      },
       "rubric": {
-        "intentPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto.",
+        "intentPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
+          "고맙습니다. — 아니에요.",
           "감사합니다! — 아니에요.",
-          "고맙습니다. — 아니에요."
+          "고맙습니다.\n아니에요.",
+          "감사합니다!\n아니에요."
         ],
         "negativeCases": [
           {
@@ -10831,7 +10846,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "CURRENT_ITEM_SOLUTION",
@@ -10884,8 +10899,8 @@
             "familyId": "KO03.thanks"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -10896,7 +10911,7 @@
           "affectedFamilyIds": [
             "KO03.thanks"
           ],
-          "solutionText": "감사합니다! — 아니에요.",
+          "solutionText": "고맙습니다.\n아니에요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -10905,7 +10920,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "감사합니다! — 아니에요.",
+        "solutionText": "고맙습니다.\n아니에요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -11044,8 +11059,8 @@
             "familyId": "KO03.thanks"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -11145,11 +11160,11 @@
       "plannedModality": "WRITING",
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
-      "scenarioPt": "Roteiro fictício: uma pessoa recebe café e agradece; a outra responde ao agradecimento. Não é necessário nomear a bebida.",
-      "promptPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto.",
+      "scenarioPt": "Roteiro fictício de revisão: numa oficina de estudo, uma personagem recebe ajuda com uma ficha e agradece com polidez; a colega responde ao agradecimento.",
+      "promptPt": "Escreva os dois turnos em coreano: agradecimento polido e resposta cortês ao agradecimento. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto.",
+        "intentPt": "Escreva os dois turnos: agradecimento polido e resposta cortês do contexto. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
@@ -11157,7 +11172,9 @@
       "authorOnly": {
         "authorizedForms": [
           "감사합니다! — 아니에요.",
-          "고맙습니다. — 아니에요."
+          "고맙습니다. — 아니에요.",
+          "감사합니다!\n아니에요.",
+          "고맙습니다.\n아니에요."
         ],
         "negativeCases": [
           {
@@ -11180,7 +11197,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "CURRENT_ITEM_SOLUTION",
@@ -11233,8 +11250,8 @@
             "familyId": "KO03.thanks"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -11245,7 +11262,7 @@
           "affectedFamilyIds": [
             "KO03.thanks"
           ],
-          "solutionText": "감사합니다! — 아니에요.",
+          "solutionText": "감사합니다!\n아니에요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -11254,7 +11271,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "감사합니다! — 아니에요.",
+        "solutionText": "감사합니다!\n아니에요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -11400,8 +11417,8 @@
             "familyId": "KO04.departure-roles"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -11552,8 +11569,8 @@
             "familyId": "KO04.departure-roles"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -11704,8 +11721,8 @@
             "familyId": "KO04.departure-roles"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -11813,7 +11830,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã."
+          "Marcos sai e Elena fica; a despedida segue os papéis e marca amanhã."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -11858,8 +11875,8 @@
             "familyId": "KO04.departure-roles"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -11870,7 +11887,7 @@
           "affectedFamilyIds": [
             "KO04.departure-roles"
           ],
-          "solutionText": "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã.",
+          "solutionText": "Marcos sai e Elena fica; a despedida segue os papéis e marca amanhã.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -11879,7 +11896,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã.",
+        "solutionText": "Marcos sai e Elena fica; a despedida segue os papéis e marca amanhã.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -11903,9 +11920,9 @@
       },
       "response": {
         "options": [
-          "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã.",
-          "Os dois ficam e o reencontro não é informado.",
-          "Quem sai usa a fórmula dirigida a quem sai; não há amanhã."
+          "Marcos sai e Elena fica; a despedida segue os papéis e marca amanhã.",
+          "Os dois ficam na sala e o diálogo não informa nenhum dia de encontro.",
+          "Quem sai usa a fórmula dirigida a quem sai; não há menção a amanhã."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -11952,17 +11969,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: Marcos sai e Elena fica. Escreva primeiro por Elena, depois por Marcos (inclua amanhã).",
-      "promptPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário.",
+      "promptPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário.",
+        "intentPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "안녕히 가세요. — 안녕히 계세요. 내일 봐요."
+          "안녕히 가세요. — 안녕히 계세요. 내일 봐요.",
+          "안녕히 가세요.\n안녕히 계세요. 내일 봐요."
         ],
         "negativeCases": [
           {
@@ -11985,7 +12003,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "CURRENT_ITEM_SOLUTION",
@@ -12033,8 +12051,8 @@
             "familyId": "KO04.departure-roles"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -12045,7 +12063,7 @@
           "affectedFamilyIds": [
             "KO04.departure-roles"
           ],
-          "solutionText": "안녕히 가세요. — 안녕히 계세요. 내일 봐요.",
+          "solutionText": "안녕히 가세요.\n안녕히 계세요. 내일 봐요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -12054,7 +12072,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "안녕히 가세요. — 안녕히 계세요. 내일 봐요.",
+        "solutionText": "안녕히 가세요.\n안녕히 계세요. 내일 봐요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12148,7 +12166,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Elena sai e Marcos fica; a despedida preserva os papéis e marca amanhã."
+          "Elena sai e Marcos fica; a despedida segue os papéis e marca amanhã."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -12193,8 +12211,8 @@
             "familyId": "KO04.departure-roles"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -12205,7 +12223,7 @@
           "affectedFamilyIds": [
             "KO04.departure-roles"
           ],
-          "solutionText": "Elena sai e Marcos fica; a despedida preserva os papéis e marca amanhã.",
+          "solutionText": "Elena sai e Marcos fica; a despedida segue os papéis e marca amanhã.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -12214,7 +12232,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Elena sai e Marcos fica; a despedida preserva os papéis e marca amanhã.",
+        "solutionText": "Elena sai e Marcos fica; a despedida segue os papéis e marca amanhã.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12238,9 +12256,9 @@
       },
       "response": {
         "options": [
-          "Quem sai usa a fórmula dirigida a quem sai; não há amanhã.",
-          "Elena sai e Marcos fica; a despedida preserva os papéis e marca amanhã.",
-          "Os dois ficam e o reencontro não é informado."
+          "Quem sai usa a fórmula dirigida a quem sai; não há menção a amanhã.",
+          "Elena sai e Marcos fica; a despedida segue os papéis e marca amanhã.",
+          "Os dois ficam na sala e o diálogo não informa nenhum dia de encontro."
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -12287,17 +12305,18 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro fictício: Elena sai e Marcos fica. Escreva primeiro por Elena (inclua amanhã), depois por Marcos.",
-      "promptPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário.",
+      "promptPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário.",
+        "intentPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "안녕히 계세요. 내일 봐요. — 안녕히 가세요."
+          "안녕히 계세요. 내일 봐요. — 안녕히 가세요.",
+          "안녕히 계세요. 내일 봐요.\n안녕히 가세요."
         ],
         "negativeCases": [
           {
@@ -12320,7 +12339,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "CURRENT_ITEM_SOLUTION",
@@ -12368,8 +12387,8 @@
             "familyId": "KO04.departure-roles"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -12380,7 +12399,7 @@
           "affectedFamilyIds": [
             "KO04.departure-roles"
           ],
-          "solutionText": "안녕히 계세요. 내일 봐요. — 안녕히 가세요.",
+          "solutionText": "안녕히 계세요. 내일 봐요.\n안녕히 가세요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -12389,7 +12408,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "안녕히 계세요. 내일 봐요. — 안녕히 가세요.",
+        "solutionText": "안녕히 계세요. 내일 봐요.\n안녕히 가세요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12467,10 +12486,10 @@
       "plannedModality": "READING",
       "effectiveModality": "READING",
       "mode": "REVIEW",
-      "scenarioPt": "Leia as descrições e as falas em coreano, sem tradução dos papéis.",
-      "promptPt": "Qual descrição conserva papéis e reencontro?",
+      "scenarioPt": "Na revisão, leia as descrições e as falas em coreano com papéis e ordem invertidos, sem tradução.",
+      "promptPt": "Qual descrição conserva quem sai, quem fica, a ordem das falas e o reencontro?",
       "stimulus": {
-        "textKo": "마르코스가 나가요. 엘레나는 남아요.\n엘레나: 안녕히 가세요.\n마르코스: 안녕히 계세요. 내일 봐요.",
+        "textKo": "소피아가 나가요. 아나는 남아요.\n소피아: 안녕히 계세요. 내일 봐요.\n아나: 안녕히 가세요.",
         "intent": "STIMULUS",
         "effect": "NONE",
         "level": 0
@@ -12483,7 +12502,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã."
+          "Sofia sai e Ana fica; quem sai fala primeiro e marca amanhã."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -12528,8 +12547,8 @@
             "familyId": "KO04.departure-roles"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -12540,7 +12559,7 @@
           "affectedFamilyIds": [
             "KO04.departure-roles"
           ],
-          "solutionText": "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã.",
+          "solutionText": "Sofia sai e Ana fica; quem sai fala primeiro e marca amanhã.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -12549,7 +12568,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã.",
+        "solutionText": "Sofia sai e Ana fica; quem sai fala primeiro e marca amanhã.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12573,9 +12592,9 @@
       },
       "response": {
         "options": [
-          "Os dois ficam e o reencontro não é informado.",
-          "Quem sai usa a fórmula dirigida a quem sai; não há amanhã.",
-          "Marcos sai e Elena fica; a despedida preserva os papéis e marca amanhã."
+          "As duas ficam na sala e o diálogo não informa nenhum dia de reencontro.",
+          "Quem sai usa a fórmula dirigida a quem sai e não menciona encontro amanhã.",
+          "Sofia sai e Ana fica; quem sai fala primeiro e marca amanhã."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",
@@ -12630,18 +12649,19 @@
       "plannedModality": "WRITING",
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
-      "scenarioPt": "Roteiro fictício: Marcos sai e Elena fica. Escreva primeiro por Elena, depois por Marcos (inclua amanhã).",
-      "promptPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário.",
+      "scenarioPt": "Roteiro fictício de revisão: Ana sai da oficina e Sofia fica na sala. Escreva primeiro a fala de Ana (quem sai, incluindo amanhã) e depois a resposta de Sofia (quem fica).",
+      "promptPt": "Escreva as duas falas na ordem pedida (primeiro quem sai, depois quem fica), usando a fórmula correspondente a cada destinatário. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário.",
+        "intentPt": "Escreva as falas na ordem pedida usando a fórmula correspondente ao destinatário. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "안녕히 가세요. — 안녕히 계세요. 내일 봐요."
+          "안녕히 계세요. 내일 봐요. — 안녕히 가세요.",
+          "안녕히 계세요. 내일 봐요.\n안녕히 가세요."
         ],
         "negativeCases": [
           {
@@ -12664,7 +12684,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "CURRENT_ITEM_SOLUTION",
@@ -12712,8 +12732,8 @@
             "familyId": "KO04.departure-roles"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -12724,7 +12744,7 @@
           "affectedFamilyIds": [
             "KO04.departure-roles"
           ],
-          "solutionText": "안녕히 가세요. — 안녕히 계세요. 내일 봐요.",
+          "solutionText": "안녕히 계세요. 내일 봐요.\n안녕히 가세요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -12733,7 +12753,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "안녕히 가세요. — 안녕히 계세요. 내일 봐요.",
+        "solutionText": "안녕히 계세요. 내일 봐요.\n안녕히 가세요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12837,7 +12857,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Confirma a identificação Lucas."
+          "Confirma a identidade Lucas."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -12882,8 +12902,8 @@
             "familyId": "KO05.identity-repair"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -12894,7 +12914,7 @@
           "affectedFamilyIds": [
             "KO05.identity-repair"
           ],
-          "solutionText": "Confirma a identificação Lucas.",
+          "solutionText": "Confirma a identidade Lucas.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -12903,7 +12923,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Confirma a identificação Lucas.",
+        "solutionText": "Confirma a identidade Lucas.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -12927,9 +12947,9 @@
       },
       "response": {
         "options": [
-          "Confirma a identificação Lucas.",
-          "Nega ser Lucas.",
-          "Apenas agradece."
+          "Confirma a identidade Lucas.",
+          "Nega que a pessoa seja Lucas.",
+          "Apenas agradece sem confirmar."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -13037,8 +13057,8 @@
             "familyId": "KO05.identity-repair"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -13194,8 +13214,8 @@
             "familyId": "KO05.identity-repair"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -13291,17 +13311,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Duas respostas independentes: 1) ficha 마르코스 recebe pergunta 마르코스 씨예요?; 2) ficha 소피아 recebe pergunta 아나 씨예요?.",
-      "promptPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas.",
+      "promptPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas. Escreva uma mensagem por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas.",
+        "intentPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "네, 저는 마르코스예요.／아니요, 저는 소피아예요."
+          "네, 저는 마르코스예요.／아니요, 저는 소피아예요.",
+          "네, 저는 마르코스예요.\n아니요, 저는 소피아예요."
         ],
         "negativeCases": [
           {
@@ -13324,7 +13345,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "PARALLEL_CASE",
@@ -13384,7 +13405,7 @@
           "affectedFamilyIds": [
             "KO05.identity-repair"
           ],
-          "solutionText": "네, 저는 마르코스예요.／아니요, 저는 소피아예요.",
+          "solutionText": "네, 저는 마르코스예요.\n아니요, 저는 소피아예요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -13393,7 +13414,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "네, 저는 마르코스예요.／아니요, 저는 소피아예요.",
+        "solutionText": "네, 저는 마르코스예요.\n아니요, 저는 소피아예요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -13495,7 +13516,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Primeira confirma Lucas; segunda nega Ana e informa papel estudante, sem dar nome."
+          "Primeira confirma Lucas; segunda nega Ana e informa papel estudante."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -13540,8 +13561,8 @@
             "familyId": "KO05.identity-repair"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -13552,7 +13573,7 @@
           "affectedFamilyIds": [
             "KO05.identity-repair"
           ],
-          "solutionText": "Primeira confirma Lucas; segunda nega Ana e informa papel estudante, sem dar nome.",
+          "solutionText": "Primeira confirma Lucas; segunda nega Ana e informa papel estudante.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -13561,7 +13582,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Primeira confirma Lucas; segunda nega Ana e informa papel estudante, sem dar nome.",
+        "solutionText": "Primeira confirma Lucas; segunda nega Ana e informa papel estudante.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -13585,9 +13606,9 @@
       },
       "response": {
         "options": [
-          "Primeira confirma Lucas; segunda nega Ana e informa papel estudante, sem dar nome.",
-          "As duas respostas negam os nomes e não informam identidade.",
-          "Uma pergunta, sem resposta, sempre prova o nome."
+          "Primeira confirma Lucas; segunda nega Ana e informa papel estudante.",
+          "As duas respostas negam os nomes sugeridos e não informam identidade.",
+          "Uma pergunta isolada, sem resposta, já confirma o nome mencionado."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -13637,17 +13658,18 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Duas respostas independentes: 1) ficha 엘레나 recebe pergunta 엘레나 씨예요?; 2) ficha 마르코스 recebe pergunta 루카스 씨예요?.",
-      "promptPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas.",
+      "promptPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas. Escreva uma mensagem por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas.",
+        "intentPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "네, 저는 엘레나예요.／아니요, 저는 마르코스예요."
+          "네, 저는 엘레나예요.／아니요, 저는 마르코스예요.",
+          "네, 저는 엘레나예요.\n아니요, 저는 마르코스예요."
         ],
         "negativeCases": [
           {
@@ -13660,7 +13682,7 @@
         ],
         "unassessedExamples": [
           {
-            "response": "아니에요. 저는 소피아예요.",
+            "response": "네, 저는 엘레나예요.\n아니에요. 저는 마르코스예요.",
             "decision": "UNASSESSED",
             "reasonPt": "Construção potencialmente apropriada fora da resposta curta delimitada; não é erro automático."
           },
@@ -13670,7 +13692,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "PARALLEL_CASE",
@@ -13730,7 +13752,7 @@
           "affectedFamilyIds": [
             "KO05.identity-repair"
           ],
-          "solutionText": "네, 저는 엘레나예요.／아니요, 저는 마르코스예요.",
+          "solutionText": "네, 저는 엘레나예요.\n아니요, 저는 마르코스예요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -13739,7 +13761,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "네, 저는 엘레나예요.／아니요, 저는 마르코스예요.",
+        "solutionText": "네, 저는 엘레나예요.\n아니요, 저는 마르코스예요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -13886,8 +13908,8 @@
             "familyId": "KO05.identity-repair"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -13992,17 +14014,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Duas respostas independentes: 1) ficha 아나 recebe pergunta 아나 씨예요?; 2) ficha 소피아 recebe pergunta 엘레나 씨예요?.",
-      "promptPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas.",
+      "promptPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas. Escreva uma mensagem por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas.",
+        "intentPt": "Escreva as duas respostas com sim/não e os nomes corretos; não responda pelas perguntas. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "네, 저는 아나예요.／아니요, 저는 소피아예요."
+          "네, 저는 아나예요.／아니요, 저는 소피아예요.",
+          "네, 저는 아나예요.\n아니요, 저는 소피아예요."
         ],
         "negativeCases": [
           {
@@ -14025,7 +14048,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "PARALLEL_CASE",
@@ -14085,7 +14108,7 @@
           "affectedFamilyIds": [
             "KO05.identity-repair"
           ],
-          "solutionText": "네, 저는 아나예요.／아니요, 저는 소피아예요.",
+          "solutionText": "네, 저는 아나예요.\n아니요, 저는 소피아예요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -14094,7 +14117,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "네, 저는 아나예요.／아니요, 저는 소피아예요.",
+        "solutionText": "네, 저는 아나예요.\n아니요, 저는 소피아예요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -14203,7 +14226,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "박서준 tem ㄴ final; 엘레나 termina sem consoante final."
+          "박서준 tem ㄴ final; 엘레나 termina sem final."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -14248,8 +14271,8 @@
             "familyId": "KO06.contact-ending"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -14260,7 +14283,7 @@
           "affectedFamilyIds": [
             "KO06.contact-ending"
           ],
-          "solutionText": "박서준 tem ㄴ final; 엘레나 termina sem consoante final.",
+          "solutionText": "박서준 tem ㄴ final; 엘레나 termina sem final.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -14269,7 +14292,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "박서준 tem ㄴ final; 엘레나 termina sem consoante final.",
+        "solutionText": "박서준 tem ㄴ final; 엘레나 termina sem final.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -14293,9 +14316,9 @@
       },
       "response": {
         "options": [
-          "A escolha depende da profissão.",
-          "예요 só pode aparecer em pergunta.",
-          "박서준 tem ㄴ final; 엘레나 termina sem consoante final."
+          "A escolha da terminação depende da profissão da pessoa.",
+          "예요 só aparece em perguntas, nunca em apresentações.",
+          "박서준 tem ㄴ final; 엘레나 termina sem final."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",
@@ -14358,7 +14381,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Os dois cumprimentam e se apresentam; Elena expressa prazer no segundo turno."
+          "Os dois cumprimentam e se apresentam; Elena expressa prazer."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -14403,8 +14426,8 @@
             "familyId": "KO06.contact-ending"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -14415,7 +14438,7 @@
           "affectedFamilyIds": [
             "KO06.contact-ending"
           ],
-          "solutionText": "Os dois cumprimentam e se apresentam; Elena expressa prazer no segundo turno.",
+          "solutionText": "Os dois cumprimentam e se apresentam; Elena expressa prazer.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -14424,7 +14447,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Os dois cumprimentam e se apresentam; Elena expressa prazer no segundo turno.",
+        "solutionText": "Os dois cumprimentam e se apresentam; Elena expressa prazer.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -14448,9 +14471,9 @@
       },
       "response": {
         "options": [
-          "Os dois cumprimentam e se apresentam; Elena expressa prazer no segundo turno.",
-          "Só a primeira pessoa se apresenta; a segunda se despede.",
-          "É um diálogo de agradecimento sem nomes."
+          "Os dois cumprimentam e se apresentam; Elena expressa prazer.",
+          "Só a primeira pessoa se apresenta; a segunda apenas se despede.",
+          "É um diálogo curto de agradecimento e despedida, sem nomes."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -14515,7 +14538,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "박서준 usa 이에요 por ㄴ final; 엘레나 usa 예요 sem consoante final e responde com prazer."
+          "박서준 usa 이에요 (ㄴ final); 엘레나 usa 예요 e expressa prazer."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -14560,8 +14583,8 @@
             "familyId": "KO06.contact-ending"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -14572,7 +14595,7 @@
           "affectedFamilyIds": [
             "KO06.contact-ending"
           ],
-          "solutionText": "박서준 usa 이에요 por ㄴ final; 엘레나 usa 예요 sem consoante final e responde com prazer.",
+          "solutionText": "박서준 usa 이에요 (ㄴ final); 엘레나 usa 예요 e expressa prazer.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -14581,7 +14604,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "박서준 usa 이에요 por ㄴ final; 엘레나 usa 예요 sem consoante final e responde com prazer.",
+        "solutionText": "박서준 usa 이에요 (ㄴ final); 엘레나 usa 예요 e expressa prazer.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -14605,9 +14628,9 @@
       },
       "response": {
         "options": [
-          "O segundo turno agradece e não apresenta nome.",
-          "박서준 usa 이에요 por ㄴ final; 엘레나 usa 예요 sem consoante final e responde com prazer.",
-          "As terminações dependem de quem é mais velho."
+          "O segundo turno apenas agradece o encontro e não apresenta nenhum nome.",
+          "박서준 usa 이에요 (ㄴ final); 엘레나 usa 예요 e expressa prazer.",
+          "As terminações 이에요 e 예요 dependem de quem é mais velho no diálogo."
         ],
         "correctIndex": 1,
         "outputLanguage": "pt-BR",
@@ -14657,17 +14680,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: primeira personagem 박서준; segunda 엘레나. As duas cumprimentam e se apresentam; a segunda responde com prazer.",
-      "promptPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos.",
+      "promptPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos.",
+        "intentPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 엘레나예요. 반가워요."
+          "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 엘레나예요. 반가워요.",
+          "안녕하세요. 저는 박서준이에요.\n안녕하세요. 저는 엘레나예요. 반가워요."
         ],
         "negativeCases": [
           {
@@ -14690,7 +14714,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "PARALLEL_CASE",
@@ -14750,7 +14774,7 @@
           "affectedFamilyIds": [
             "KO06.contact-ending"
           ],
-          "solutionText": "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 엘레나예요. 반가워요.",
+          "solutionText": "안녕하세요. 저는 박서준이에요.\n안녕하세요. 저는 엘레나예요. 반가워요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -14759,7 +14783,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 엘레나예요. 반가워요.",
+        "solutionText": "안녕하세요. 저는 박서준이에요.\n안녕하세요. 저는 엘레나예요. 반가워요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -14860,7 +14884,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "김민준 usa 이에요 por ㄴ final; 아나 usa 예요 sem consoante final e responde com prazer."
+          "김민준 usa 이에요 (ㄴ final); 아나 usa 예요 e expressa prazer."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -14905,8 +14929,8 @@
             "familyId": "KO06.contact-ending"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -14917,7 +14941,7 @@
           "affectedFamilyIds": [
             "KO06.contact-ending"
           ],
-          "solutionText": "김민준 usa 이에요 por ㄴ final; 아나 usa 예요 sem consoante final e responde com prazer.",
+          "solutionText": "김민준 usa 이에요 (ㄴ final); 아나 usa 예요 e expressa prazer.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -14926,7 +14950,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "김민준 usa 이에요 por ㄴ final; 아나 usa 예요 sem consoante final e responde com prazer.",
+        "solutionText": "김민준 usa 이에요 (ㄴ final); 아나 usa 예요 e expressa prazer.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -14950,9 +14974,9 @@
       },
       "response": {
         "options": [
-          "As terminações dependem de quem é mais velho.",
-          "O segundo turno agradece e não apresenta nome.",
-          "김민준 usa 이에요 por ㄴ final; 아나 usa 예요 sem consoante final e responde com prazer."
+          "As terminações 이에요 e 예요 dependem de quem é mais velho no diálogo.",
+          "O segundo turno apenas agradece o encontro e não apresenta nenhum nome.",
+          "김민준 usa 이에요 (ㄴ final); 아나 usa 예요 e expressa prazer."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",
@@ -15002,17 +15026,18 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro fictício: primeira personagem 김민준; segunda 아나. As duas cumprimentam e se apresentam; a segunda responde com prazer.",
-      "promptPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos.",
+      "promptPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos.",
+        "intentPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "안녕하세요. 저는 김민준이에요. — 안녕하세요. 저는 아나예요. 반가워요."
+          "안녕하세요. 저는 김민준이에요. — 안녕하세요. 저는 아나예요. 반가워요.",
+          "안녕하세요. 저는 김민준이에요.\n안녕하세요. 저는 아나예요. 반가워요."
         ],
         "negativeCases": [
           {
@@ -15035,7 +15060,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "PARALLEL_CASE",
@@ -15084,7 +15109,7 @@
           },
           "demonstrationRelation": "PARALLEL_CASE",
           "actionLabelPt": "Ver outro caso resolvido",
-          "preRevealNoticePt": "O exemplo usa outro caso; a consulta será registrada como apoio específico.",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": false
         },
         {
@@ -15095,7 +15120,7 @@
           "affectedFamilyIds": [
             "KO06.contact-ending"
           ],
-          "solutionText": "안녕하세요. 저는 김민준이에요. — 안녕하세요. 저는 아나예요. 반가워요.",
+          "solutionText": "안녕하세요. 저는 김민준이에요.\n안녕하세요. 저는 아나예요. 반가워요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -15104,7 +15129,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "안녕하세요. 저는 김민준이에요. — 안녕하세요. 저는 아나예요. 반가워요.",
+        "solutionText": "안녕하세요. 저는 김민준이에요.\n안녕하세요. 저는 아나예요. 반가워요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -15205,7 +15230,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "박서준 usa 이에요 por ㄴ final; 소피아 usa 예요 sem consoante final e responde com prazer."
+          "박서준 usa 이에요 (ㄴ final); 소피아 usa 예요 e expressa prazer."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -15250,8 +15275,8 @@
             "familyId": "KO06.contact-ending"
           },
           "demonstrationRelation": "CURRENT_ITEM_SOLUTION",
-          "actionLabelPt": "Ver exemplo resolvido deste item",
-          "preRevealNoticePt": "Este exemplo mostra uma resposta possível desta tarefa. Ao abrir, a solução ficará registrada como vista.",
+          "actionLabelPt": "Ver outro caso resolvido",
+          "preRevealNoticePt": "O exemplo usa outro caso da mesma regra; a consulta será registrada como apoio específico.",
           "explicitSolutionRevealRequired": true
         },
         {
@@ -15262,7 +15287,7 @@
           "affectedFamilyIds": [
             "KO06.contact-ending"
           ],
-          "solutionText": "박서준 usa 이에요 por ㄴ final; 소피아 usa 예요 sem consoante final e responde com prazer.",
+          "solutionText": "박서준 usa 이에요 (ㄴ final); 소피아 usa 예요 e expressa prazer.",
           "solutionLanguage": "pt-BR",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -15271,7 +15296,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "박서준 usa 이에요 por ㄴ final; 소피아 usa 예요 sem consoante final e responde com prazer.",
+        "solutionText": "박서준 usa 이에요 (ㄴ final); 소피아 usa 예요 e expressa prazer.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -15295,9 +15320,9 @@
       },
       "response": {
         "options": [
-          "박서준 usa 이에요 por ㄴ final; 소피아 usa 예요 sem consoante final e responde com prazer.",
-          "As terminações dependem de quem é mais velho.",
-          "O segundo turno agradece e não apresenta nome."
+          "박서준 usa 이에요 (ㄴ final); 소피아 usa 예요 e expressa prazer.",
+          "As terminações 이에요 e 예요 dependem de quem é mais velho no diálogo.",
+          "O segundo turno apenas agradece o encontro e não apresenta nenhum nome."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -15356,17 +15381,18 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: primeira personagem 박서준; segunda 소피아. As duas cumprimentam e se apresentam; a segunda responde com prazer.",
-      "promptPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos.",
+      "promptPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos.",
+        "intentPt": "Componha os dois turnos com os nomes dados, escolha de terminação e atos pedidos. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar sim/não e a identidade correta. 아니에요 em contexto não coberto fica UNASSESSED; não generalizar pela presença de palavras.",
         "registerPt": "Usar fórmulas corteses e tratamento da outra pessoa conforme pedido, sem presumir idade, emprego ou nome real."
       },
       "authorOnly": {
         "authorizedForms": [
-          "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 소피아예요. 반가워요."
+          "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 소피아예요. 반가워요.",
+          "안녕하세요. 저는 박서준이에요.\n안녕하세요. 저는 소피아예요. 반가워요."
         ],
         "negativeCases": [
           {
@@ -15389,7 +15415,7 @@
             "reasonPt": "Romanização comprometida não permite aferir a escrita em Hangul pedida; não é erro de pronúncia."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta.",
         "levelThreeReview": {
           "relation": "PARALLEL_CASE",
@@ -15449,7 +15475,7 @@
           "affectedFamilyIds": [
             "KO06.contact-ending"
           ],
-          "solutionText": "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 소피아예요. 반가워요.",
+          "solutionText": "안녕하세요. 저는 박서준이에요.\n안녕하세요. 저는 소피아예요. 반가워요.",
           "solutionLanguage": "ko",
           "actionLabelPt": "Ver solução deste item",
           "preRevealNoticePt": "Ao abrir, a solução desta tarefa ficará registrada como vista.",
@@ -15458,7 +15484,7 @@
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "안녕하세요. 저는 박서준이에요. — 안녕하세요. 저는 소피아예요. 반가워요.",
+        "solutionText": "안녕하세요. 저는 박서준이에요.\n안녕하세요. 저는 소피아예요. 반가워요.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -17941,7 +17967,16 @@
       },
       {
         "taskId": "KO01-A-write",
-        "visibleJamoIds": [],
+        "visibleJamoIds": [
+          "jamo-3134",
+          "jamo-3145",
+          "jamo-3147",
+          "jamo-314E",
+          "jamo-314F",
+          "jamo-3154",
+          "jamo-3155",
+          "jamo-315B"
+        ],
         "operationResourceIds": [
           "hangul-spacing"
         ],
@@ -18322,7 +18357,20 @@
       },
       {
         "taskId": "KO03-A-write",
-        "visibleJamoIds": [],
+        "visibleJamoIds": [
+          "jamo-3131",
+          "jamo-3134",
+          "jamo-3139",
+          "jamo-3147",
+          "jamo-314B",
+          "jamo-314D",
+          "jamo-314F",
+          "jamo-3153",
+          "jamo-3154",
+          "jamo-3155",
+          "jamo-315B",
+          "jamo-3163"
+        ],
         "operationResourceIds": [],
         "legacyEntryIdsRequired": [],
         "allHangulMasteryRequired": false,
@@ -18516,7 +18564,7 @@
           "jamo-3142",
           "jamo-3145",
           "jamo-3147",
-          "jamo-314B",
+          "jamo-314D",
           "jamo-314E",
           "jamo-314F",
           "jamo-3150",

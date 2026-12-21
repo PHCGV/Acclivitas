@@ -1,7 +1,7 @@
 {
   "candidateSchemaVersion": 1,
   "candidateId": "acclivitas-en-a1-01-public-candidate-v1",
-  "candidateVersion": "2026-12-02.en-v3-ux-addenda",
+  "candidateVersion": "2026-12-21.en-v007-ux",
   "status": "CANDIDATE_HTML_PREVIEW",
   "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
   "language": "en",
@@ -888,8 +888,8 @@
       "response": {
         "options": [
           "Iniciar contato com cumprimento neutro",
-          "Informar nome e papel",
-          "Encerrar contato"
+          "Informar nome próprio e papel do colega",
+          "Encerrar contato ao final da conversa"
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -2162,9 +2162,9 @@
       },
       "response": {
         "options": [
-          "vizinho",
-          "guia",
-          "assistente",
+          "vizinho (mora perto)",
+          "guia da visita",
+          "assistente da atividade",
           "colega da mesma turma"
         ],
         "correctIndex": 3,
@@ -3160,9 +3160,9 @@
       "response": {
         "options": [
           "Colega da mesma turma",
-          "Vizinho",
-          "Guia",
-          "Assistente"
+          "Vizinho (mora perto)",
+          "Guia da visita",
+          "Assistente da atividade"
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -3469,7 +3469,8 @@
         "stimulus",
         "response"
       ],
-      "authorOnlyInitiallyHidden": true
+      "authorOnlyInitiallyHidden": true,
+      "componentScopePt": "Seleção de despedida em inglês nas opções; leitura restrita às alternativas, sem estímulo textual externo nem prova de escrita livre."
     },
     {
       "id": "EN04-R",
@@ -3850,7 +3851,7 @@
           "level": 3,
           "contentRef": "EN04.example",
           "intent": "SUPPORT",
-          "effect": "FAMILY_SPECIFIC",
+          "effect": "SOLUTION",
           "affectedFamilyIds": [
             "EN04.reciprocal-closure"
           ],
@@ -3859,7 +3860,10 @@
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
           },
-          "responseAction": "WRITE"
+          "responseAction": "WRITE",
+          "explicitSolutionRevealRequired": true,
+          "actionLabelPt": "Ver exemplo que revela a solução",
+          "preRevealNoticePt": "Neste item curto, o exemplo já traz uma despedida válida (Bye). Você pode voltar à resposta sem abrir."
         },
         {
           "level": 4,
@@ -3996,7 +4000,7 @@
           "level": 3,
           "contentRef": "EN04.example",
           "intent": "SUPPORT",
-          "effect": "FAMILY_SPECIFIC",
+          "effect": "SOLUTION",
           "affectedFamilyIds": [
             "EN04.reciprocal-closure"
           ],
@@ -4005,7 +4009,10 @@
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
           },
-          "responseAction": "WRITE"
+          "responseAction": "WRITE",
+          "explicitSolutionRevealRequired": true,
+          "actionLabelPt": "Ver exemplo que revela a solução",
+          "preRevealNoticePt": "Neste item curto, o exemplo já traz uma despedida válida (Bye). Você pode voltar à resposta sem abrir."
         },
         {
           "level": 4,

@@ -1,7 +1,7 @@
 {
   "candidateSchemaVersion": 1,
   "candidateId": "acclivitas-de-a1-u01-public-candidate-v1",
-  "candidateVersion": "2026-12-02.de-v1",
+  "candidateVersion": "2026-12-21.de-v007-editorial-1",
   "status": "CANDIDATE_SOURCE_STAGED",
   "editorialStatus": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
   "language": "de",
@@ -2056,7 +2056,7 @@
     },
     {
       "id": "DE.support.departure-read.procedure",
-      "textPt": "1. Leia os trechos. 2. Procure bis para a indicação de reencontro. 3. Separe Guten Abend de Schönen Abend noch. 4. Compare só os atos solicitados.",
+      "textPt": "1. Leia os trechos em alemão. 2. Identifique se há marcador de reencontro e qual dia ou período aparece. 3. Diferencie cumprimento de chegada à noite de desejo de boa continuação ao sair. 4. Compare só os atos solicitados.",
       "role": "PROCEDIMENTO",
       "forModality": "READING"
     },
@@ -2147,6 +2147,18 @@
         "familyId": "DE07.identity-confirmation"
       },
       "forModality": "WRITING"
+    },
+    {
+      "id": "DE.support.opening-pair.example",
+      "textDe": "Guten Tag.",
+      "explanationPt": "Exemplo paralelo com outro período ensinado: Guten Tag marca cumprimento durante o dia. Na sua tarefa, identifique o período de cada uma das duas chegadas mantendo a ordem 1 e 2.",
+      "role": "PARALLEL_EXAMPLE",
+      "exposure": {
+        "intent": "EXAMPLE",
+        "effect": "SOLUTION",
+        "level": 0,
+        "familyId": "DE01.single-opening"
+      }
     }
   ],
   "tasks": [
@@ -2654,8 +2666,8 @@
       "response": {
         "options": [
           "Abertura sem horário expresso",
-          "Despedida formal",
-          "Desejo ao sair à noite"
+          "Despedida formal com tratamento",
+          "Desejo ao sair no fim da noite"
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -3002,7 +3014,7 @@
         },
         {
           "level": 3,
-          "contentRef": "DE.support.opening-read.example",
+          "contentRef": "DE.support.opening-pair.example",
           "intent": "SUPPORT",
           "effect": "FAMILY_SPECIFIC",
           "affectedFamilyIds": [
@@ -3096,10 +3108,10 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro fictício: primeira chegada às 8h, segunda às 20h. Cada fala precisa indicar seu período.",
-      "promptPt": "Escreva os dois cumprimentos em ordem, sem apresentação de nome.",
+      "promptPt": "Escreva os dois cumprimentos em ordem, sem apresentação de nome. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva os dois cumprimentos em ordem, sem apresentação de nome.",
+        "intentPt": "Escreva os dois cumprimentos em ordem, sem apresentação de nome. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
@@ -3107,7 +3119,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Guten Morgen. Guten Abend.",
-          "Guten Morgen! Guten Abend!"
+          "Guten Morgen! Guten Abend!",
+          "Guten Morgen.\nGuten Abend.",
+          "Guten Morgen!\nGuten Abend!"
         ],
         "negativeCases": [
           {
@@ -3132,7 +3146,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -3176,13 +3190,13 @@
           "affectedFamilyIds": [
             "DE01.multiple-arrivals"
           ],
-          "solutionText": "Guten Morgen. Guten Abend.",
+          "solutionText": "Guten Morgen.\nGuten Abend.",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Guten Morgen. Guten Abend.",
+        "solutionText": "Guten Morgen.\nGuten Abend.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -4739,10 +4753,10 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: primeira personagem pergunta com du; segunda se chama Ana.",
-      "promptPt": "Escreva pergunta e resposta de nome em dois turnos.",
+      "promptPt": "Escreva pergunta e resposta de nome em dois turnos. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva pergunta e resposta de nome em dois turnos.",
+        "intentPt": "Escreva pergunta e resposta de nome em dois turnos. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
@@ -4751,7 +4765,10 @@
         "authorizedForms": [
           "Wie heißt du? — Ich heiße Ana.",
           "Wie heißt du? — Mein Name ist Ana.",
-          "Wie heißt du? — Ich bin Ana."
+          "Wie heißt du? — Ich bin Ana.",
+          "Wie heißt du?\nIch heiße Ana.",
+          "Wie heißt du?\nMein Name ist Ana.",
+          "Wie heißt du?\nIch bin Ana."
         ],
         "negativeCases": [
           {
@@ -4776,7 +4793,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -4820,13 +4837,13 @@
           "affectedFamilyIds": [
             "DE03.name-exchange"
           ],
-          "solutionText": "Wie heißt du? — Ich heiße Ana.",
+          "solutionText": "Wie heißt du?\nIch heiße Ana.",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Wie heißt du? — Ich heiße Ana.",
+        "solutionText": "Wie heißt du?\nIch heiße Ana.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -5013,10 +5030,10 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Uma mensagem precisa virar diálogo. A primeira personagem pergunta com du e a segunda é Mia.",
-      "promptPt": "Escreva as duas falas, sem repetir o nome de quem pergunta na resposta.",
+      "promptPt": "Escreva as duas falas, sem repetir o nome de quem pergunta na resposta. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva as duas falas, sem repetir o nome de quem pergunta na resposta.",
+        "intentPt": "Escreva as duas falas, sem repetir o nome de quem pergunta na resposta. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
@@ -5025,7 +5042,10 @@
         "authorizedForms": [
           "Wie heißt du? — Ich heiße Mia.",
           "Wie heißt du? — Ich bin Mia.",
-          "Wie heißt du? — Mein Name ist Mia."
+          "Wie heißt du? — Mein Name ist Mia.",
+          "Wie heißt du?\nIch heiße Mia.",
+          "Wie heißt du?\nIch bin Mia.",
+          "Wie heißt du?\nMein Name ist Mia."
         ],
         "negativeCases": [
           {
@@ -5043,7 +5063,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -5087,13 +5107,13 @@
           "affectedFamilyIds": [
             "DE03.name-exchange"
           ],
-          "solutionText": "Wie heißt du? — Ich heiße Mia.",
+          "solutionText": "Wie heißt du?\nIch heiße Mia.",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Wie heißt du? — Ich heiße Mia.",
+        "solutionText": "Wie heißt du?\nIch heiße Mia.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -5288,10 +5308,10 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Dois turnos fictícios, tratamento du; quem responde é Tim.",
-      "promptPt": "Recupere pergunta e resposta de nome.",
+      "promptPt": "Recupere pergunta e resposta de nome. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Recupere pergunta e resposta de nome.",
+        "intentPt": "Recupere pergunta e resposta de nome. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
@@ -5299,7 +5319,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Wie heißt du? — Ich heiße Tim.",
-          "Wie heißt du? — Ich bin Tim."
+          "Wie heißt du? — Ich bin Tim.",
+          "Wie heißt du?\nIch heiße Tim.",
+          "Wie heißt du?\nIch bin Tim."
         ],
         "negativeCases": [
           {
@@ -5317,7 +5339,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -5361,13 +5383,13 @@
           "affectedFamilyIds": [
             "DE03.name-exchange"
           ],
-          "solutionText": "Wie heißt du? — Ich heiße Tim.",
+          "solutionText": "Wie heißt du?\nIch heiße Tim.",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Wie heißt du? — Ich heiße Tim.",
+        "solutionText": "Wie heißt du?\nIch heiße Tim.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -6007,7 +6029,7 @@
           "level": 3,
           "contentRef": "DE.support.register-read.example",
           "intent": "SUPPORT",
-          "effect": "FAMILY_SPECIFIC",
+          "effect": "SOLUTION",
           "affectedFamilyIds": [
             "DE04.two-addressees"
           ],
@@ -6015,7 +6037,10 @@
             "familyId": "DE04.register-recognition",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
-          }
+          },
+          "explicitSolutionRevealRequired": true,
+          "actionLabelPt": "Ver exemplo que revela a solução",
+          "preRevealNoticePt": "Neste contraste binário (Sie/du), o exemplo já identifica um dos tratamentos do par. Você pode voltar à resposta sem abrir."
         },
         {
           "level": 4,
@@ -6100,10 +6125,10 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro: na primeira mensagem, a ficha pede Sie; na segunda, du.",
-      "promptPt": "Escreva uma pergunta de nome para cada mensagem, na ordem dada.",
+      "promptPt": "Escreva uma pergunta de nome para cada mensagem, na ordem dada. Escreva uma mensagem por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva uma pergunta de nome para cada mensagem, na ordem dada.",
+        "intentPt": "Escreva uma pergunta de nome para cada mensagem, na ordem dada. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
@@ -6111,7 +6136,8 @@
       "authorOnly": {
         "authorizedForms": [
           "Wie heißen Sie? Wie heißt du?",
-          "Wie heißen Sie? — Wie heißt du?"
+          "Wie heißen Sie? — Wie heißt du?",
+          "Wie heißen Sie?\nWie heißt du?"
         ],
         "negativeCases": [
           {
@@ -6136,7 +6162,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -6162,7 +6188,7 @@
           "level": 3,
           "contentRef": "DE.support.register-write.example",
           "intent": "SUPPORT",
-          "effect": "FAMILY_SPECIFIC",
+          "effect": "SOLUTION",
           "affectedFamilyIds": [
             "DE04.two-addressees"
           ],
@@ -6170,7 +6196,10 @@
             "familyId": "DE04.register-recognition",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
-          }
+          },
+          "explicitSolutionRevealRequired": true,
+          "actionLabelPt": "Ver exemplo que revela a solução",
+          "preRevealNoticePt": "Neste item curto, o exemplo já traz uma das duas perguntas pedidas (com du). Você pode voltar à resposta sem abrir."
         },
         {
           "level": 4,
@@ -6180,13 +6209,13 @@
           "affectedFamilyIds": [
             "DE04.two-addressees"
           ],
-          "solutionText": "Wie heißen Sie? Wie heißt du?",
+          "solutionText": "Wie heißen Sie?\nWie heißt du?",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Wie heißen Sie? Wie heißt du?",
+        "solutionText": "Wie heißen Sie?\nWie heißt du?",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -6290,7 +6319,7 @@
           "level": 3,
           "contentRef": "DE.support.register-read.example",
           "intent": "SUPPORT",
-          "effect": "FAMILY_SPECIFIC",
+          "effect": "SOLUTION",
           "affectedFamilyIds": [
             "DE04.two-addressees"
           ],
@@ -6298,7 +6327,10 @@
             "familyId": "DE04.register-recognition",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
-          }
+          },
+          "explicitSolutionRevealRequired": true,
+          "actionLabelPt": "Ver exemplo que revela a solução",
+          "preRevealNoticePt": "Neste contraste binário (Sie/du), o exemplo já identifica um dos tratamentos do par. Você pode voltar à resposta sem abrir."
         },
         {
           "level": 4,
@@ -6387,10 +6419,10 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro fictício: primeira mensagem du; segunda Sie.",
-      "promptPt": "Recupere as duas perguntas de nome na ordem informada.",
+      "promptPt": "Recupere as duas perguntas de nome na ordem informada. Escreva uma mensagem por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Recupere as duas perguntas de nome na ordem informada.",
+        "intentPt": "Recupere as duas perguntas de nome na ordem informada. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
@@ -6398,7 +6430,8 @@
       "authorOnly": {
         "authorizedForms": [
           "Wie heißt du? Wie heißen Sie?",
-          "Wie heißt du? — Wie heißen Sie?"
+          "Wie heißt du? — Wie heißen Sie?",
+          "Wie heißt du?\nWie heißen Sie?"
         ],
         "negativeCases": [
           {
@@ -6416,7 +6449,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -6442,7 +6475,7 @@
           "level": 3,
           "contentRef": "DE.support.register-write.example",
           "intent": "SUPPORT",
-          "effect": "FAMILY_SPECIFIC",
+          "effect": "SOLUTION",
           "affectedFamilyIds": [
             "DE04.two-addressees"
           ],
@@ -6450,7 +6483,10 @@
             "familyId": "DE04.register-recognition",
             "effect": "SOLUTION",
             "intent": "EXAMPLE"
-          }
+          },
+          "explicitSolutionRevealRequired": true,
+          "actionLabelPt": "Ver exemplo que revela a solução",
+          "preRevealNoticePt": "Neste item curto, o exemplo já traz uma das duas perguntas pedidas (com du). Você pode voltar à resposta sem abrir."
         },
         {
           "level": 4,
@@ -6460,13 +6496,13 @@
           "affectedFamilyIds": [
             "DE04.two-addressees"
           ],
-          "solutionText": "Wie heißt du? Wie heißen Sie?",
+          "solutionText": "Wie heißt du?\nWie heißen Sie?",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Wie heißt du? Wie heißen Sie?",
+        "solutionText": "Wie heißt du?\nWie heißen Sie?",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -7069,10 +7105,10 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Dois turnos fictícios, tratamento du; quem responde está bem e devolve a pergunta.",
-      "promptPt": "Escreva pergunta, resposta do estado e devolução informal.",
+      "promptPt": "Escreva pergunta, resposta do estado e devolução informal. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva pergunta, resposta do estado e devolução informal.",
+        "intentPt": "Escreva pergunta, resposta do estado e devolução informal. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
@@ -7080,7 +7116,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Wie geht's dir? — Danke, gut. Und dir?",
-          "Wie geht es dir? — Danke, gut. Und dir?"
+          "Wie geht es dir? — Danke, gut. Und dir?",
+          "Wie geht's dir?\nDanke, gut. Und dir?",
+          "Wie geht es dir?\nDanke, gut. Und dir?"
         ],
         "negativeCases": [
           {
@@ -7105,7 +7143,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -7149,13 +7187,13 @@
           "affectedFamilyIds": [
             "DE05.wellbeing-exchange"
           ],
-          "solutionText": "Wie geht's dir? — Danke, gut. Und dir?",
+          "solutionText": "Wie geht's dir?\nDanke, gut. Und dir?",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Wie geht's dir? — Danke, gut. Und dir?",
+        "solutionText": "Wie geht's dir?\nDanke, gut. Und dir?",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -7231,7 +7269,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Mia pergunta formalmente; Tim está mais ou menos, um pouco cansado, e devolve formalmente."
+          "Mia pergunta formalmente; Tim está mais ou menos, um pouco cansado, e devolve."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -7279,13 +7317,13 @@
           "affectedFamilyIds": [
             "DE05.wellbeing-exchange"
           ],
-          "solutionText": "Mia pergunta formalmente; Tim está mais ou menos, um pouco cansado, e devolve formalmente.",
+          "solutionText": "Mia pergunta formalmente; Tim está mais ou menos, um pouco cansado, e devolve.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Mia pergunta formalmente; Tim está mais ou menos, um pouco cansado, e devolve formalmente.",
+        "solutionText": "Mia pergunta formalmente; Tim está mais ou menos, um pouco cansado, e devolve.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -7304,9 +7342,9 @@
       },
       "response": {
         "options": [
-          "Mia pergunta formalmente; Tim está mais ou menos, um pouco cansado, e devolve formalmente.",
-          "Tim pergunta formalmente; Mia informa estar muito bem e não devolve.",
-          "Mia pergunta o nome; Tim dá nome e se despede."
+          "Mia pergunta formalmente; Tim está mais ou menos, um pouco cansado, e devolve.",
+          "Tim pergunta formalmente; Mia informa estar muito bem e não devolve a pergunta.",
+          "Mia pergunta o nome com Sie; Tim informa o nome e encerra o contato sem devolver."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -7356,17 +7394,18 @@
       "effectiveModality": "WRITING",
       "mode": "APPLICATION",
       "scenarioPt": "Roteiro fictício com Sie: uma personagem pergunta; a outra está mais ou menos e um pouco cansada, e devolve a pergunta.",
-      "promptPt": "Escreva a pergunta formal e a resposta com estado, grau e devolução formal.",
+      "promptPt": "Escreva a pergunta formal e a resposta com estado, grau e devolução formal. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva a pergunta formal e a resposta com estado, grau e devolução formal.",
+        "intentPt": "Escreva a pergunta formal e a resposta com estado, grau e devolução formal. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
       },
       "authorOnly": {
         "authorizedForms": [
-          "Wie geht es Ihnen? — Es geht. Ich bin ein bisschen müde. Und Ihnen?"
+          "Wie geht es Ihnen? — Es geht. Ich bin ein bisschen müde. Und Ihnen?",
+          "Wie geht es Ihnen?\nEs geht. Ich bin ein bisschen müde. Und Ihnen?"
         ],
         "negativeCases": [
           {
@@ -7391,7 +7430,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -7435,13 +7474,13 @@
           "affectedFamilyIds": [
             "DE05.wellbeing-exchange"
           ],
-          "solutionText": "Wie geht es Ihnen? — Es geht. Ich bin ein bisschen müde. Und Ihnen?",
+          "solutionText": "Wie geht es Ihnen?\nEs geht. Ich bin ein bisschen müde. Und Ihnen?",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Wie geht es Ihnen? — Es geht. Ich bin ein bisschen müde. Und Ihnen?",
+        "solutionText": "Wie geht es Ihnen?\nEs geht. Ich bin ein bisschen müde. Und Ihnen?",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -7651,10 +7690,10 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Dois turnos fictícios com du: quem responde está muito bem e devolve a pergunta.",
-      "promptPt": "Recupere pergunta, resposta e devolução com du.",
+      "promptPt": "Recupere pergunta, resposta e devolução com du. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Recupere pergunta, resposta e devolução com du.",
+        "intentPt": "Recupere pergunta, resposta e devolução com du. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
@@ -7662,7 +7701,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Wie geht's dir? — Super, danke! Und dir?",
-          "Wie geht es dir? — Super, danke! Und dir?"
+          "Wie geht es dir? — Super, danke! Und dir?",
+          "Wie geht's dir?\nSuper, danke! Und dir?",
+          "Wie geht es dir?\nSuper, danke! Und dir?"
         ],
         "negativeCases": [
           {
@@ -7680,7 +7721,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -7724,13 +7765,13 @@
           "affectedFamilyIds": [
             "DE05.wellbeing-exchange"
           ],
-          "solutionText": "Wie geht's dir? — Super, danke! Und dir?",
+          "solutionText": "Wie geht's dir?\nSuper, danke! Und dir?",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Wie geht's dir? — Super, danke! Und dir?",
+        "solutionText": "Wie geht's dir?\nSuper, danke! Und dir?",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -7895,7 +7936,8 @@
         "stimulus",
         "response"
       ],
-      "authorOnlyInitiallyHidden": true
+      "authorOnlyInitiallyHidden": true,
+      "componentScopePt": "Seleção da fórmula de despedida com Sie nas opções; leitura restrita às alternativas, sem estímulo textual externo nem prova de escrita livre."
     },
     {
       "id": "DE06-G-tomorrow",
@@ -8621,7 +8663,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "Despedida neutra/formal; até segunda-feira; desejo de boa continuação da noite."
+          "Despedida formal; até segunda-feira; desejo de boa noite."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -8669,13 +8711,13 @@
           "affectedFamilyIds": [
             "DE06.farewell-time-wish"
           ],
-          "solutionText": "Despedida neutra/formal; até segunda-feira; desejo de boa continuação da noite.",
+          "solutionText": "Despedida formal; até segunda-feira; desejo de boa noite.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Despedida neutra/formal; até segunda-feira; desejo de boa continuação da noite.",
+        "solutionText": "Despedida formal; até segunda-feira; desejo de boa noite.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -8694,9 +8736,9 @@
       },
       "response": {
         "options": [
-          "Despedida neutra/formal; até segunda-feira; desejo de boa continuação da noite.",
-          "Despedida informal; até amanhã; pergunta de bem-estar.",
-          "Chegada noturna; sem reencontro; apresentação de nome."
+          "Despedida formal; até segunda-feira; desejo de boa noite.",
+          "Despedida informal; até amanhã; pergunta sobre bem-estar.",
+          "Chegada noturna; sem dia de reencontro; apresentação de nome."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",
@@ -9599,10 +9641,10 @@
       "effectiveModality": "WRITING",
       "mode": "REVIEW",
       "scenarioPt": "Roteiro com Sie: Paula abre contato durante o dia, informa nome e pergunta se a outra pessoa é Jonas Weber; ele confirma e expressa prazer em conhecer.",
-      "promptPt": "Escreva as duas falas com cumprimento diurno, nome, pergunta de identificação e confirmação/cortesia.",
+      "promptPt": "Escreva as duas falas com cumprimento diurno, nome, pergunta de identificação e confirmação/cortesia. Escreva uma fala por linha.",
       "stimulus": null,
       "rubric": {
-        "intentPt": "Escreva as duas falas com cumprimento diurno, nome, pergunta de identificação e confirmação/cortesia.",
+        "intentPt": "Escreva as duas falas com cumprimento diurno, nome, pergunta de identificação e confirmação/cortesia. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "personPt": "Falar somente pela personagem ou pelos turnos solicitados. Nome chamado não substitui o nome de quem se apresenta.",
         "negationPt": "Preservar afirmação/negação. Se uma negação não estiver coberta pelo conjunto, UNASSESSED; não aprovar pela presença de palavras em frase negada.",
         "registerPt": "Aplicar du/Sie, horário e reencontro somente quando informados no pedido. Não inferir tratamento por idade, emprego ou parentesco."
@@ -9610,7 +9652,9 @@
       "authorOnly": {
         "authorizedForms": [
           "Guten Tag. Ich heiße Paula. Sind Sie Jonas Weber? — Ja, genau. Freut mich!",
-          "Guten Tag. Mein Name ist Paula. Sind Sie Jonas Weber? — Ja, genau. Freut mich!"
+          "Guten Tag. Mein Name ist Paula. Sind Sie Jonas Weber? — Ja, genau. Freut mich!",
+          "Guten Tag. Ich heiße Paula. Sind Sie Jonas Weber?\nJa, genau. Freut mich!",
+          "Guten Tag. Mein Name ist Paula. Sind Sie Jonas Weber?\nJa, genau. Freut mich!"
         ],
         "negativeCases": [
           {
@@ -9628,7 +9672,7 @@
             "reasonPt": "Forma potencialmente válida fora do conjunto delimitado: requer revisão, não rejeição automática."
           }
         ],
-        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente.",
+        "scopePt": "Casos editoriais candidatos, não exaustivos. Fora das formas/casos revisados, UNASSESSED. Não inferir erro de ausência em uma lista nem de variante regional diferente. Aceite uma fala ou mensagem por linha. Espaço ou separador simples também são válidos quando a ordem fica clara. Aceite variação de pontuação final se o sentido e a função da fala forem preservados.",
         "responseEvidencePolicyPt": "Crédito somente aos alvos, expressões e modalidade efetivamente observados; não certificar todas as formas ensinadas por uma resposta."
       },
       "supportLevels": [
@@ -9672,13 +9716,13 @@
           "affectedFamilyIds": [
             "DE07.identity-confirmation"
           ],
-          "solutionText": "Guten Tag. Ich heiße Paula. Sind Sie Jonas Weber? — Ja, genau. Freut mich!",
+          "solutionText": "Guten Tag. Ich heiße Paula. Sind Sie Jonas Weber?\nJa, genau. Freut mich!",
           "solutionLanguage": "de"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "Guten Tag. Ich heiße Paula. Sind Sie Jonas Weber? — Ja, genau. Freut mich!",
+        "solutionText": "Guten Tag. Ich heiße Paula. Sind Sie Jonas Weber?\nJa, genau. Freut mich!",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -9757,7 +9801,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "O nome declarado é Mia Braun; a identidade sugerida na pergunta não foi confirmada; há cortesia de apresentação."
+          "Mia Braun informa seu nome com cortesia; Frau Berger não foi confirmada."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -9805,13 +9849,13 @@
           "affectedFamilyIds": [
             "DE07.prompted-contact"
           ],
-          "solutionText": "O nome declarado é Mia Braun; a identidade sugerida na pergunta não foi confirmada; há cortesia de apresentação.",
+          "solutionText": "Mia Braun informa seu nome com cortesia; Frau Berger não foi confirmada.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "O nome declarado é Mia Braun; a identidade sugerida na pergunta não foi confirmada; há cortesia de apresentação.",
+        "solutionText": "Mia Braun informa seu nome com cortesia; Frau Berger não foi confirmada.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -9830,9 +9874,9 @@
       },
       "response": {
         "options": [
-          "Frau Berger foi confirmada apenas porque apareceu na pergunta; a resposta é despedida.",
-          "A pergunta já informa com certeza quem respondeu; não há apresentação.",
-          "O nome declarado é Mia Braun; a identidade sugerida na pergunta não foi confirmada; há cortesia de apresentação."
+          "Frau Berger foi confirmada apenas por aparecer na pergunta; a resposta é uma despedida.",
+          "A pergunta já confirma com certeza quem respondeu; o segundo turno não apresenta nome.",
+          "Mia Braun informa seu nome com cortesia; Frau Berger não foi confirmada."
         ],
         "correctIndex": 2,
         "outputLanguage": "pt-BR",
@@ -10067,7 +10111,7 @@
       },
       "authorOnly": {
         "authorizedForms": [
-          "A pessoa se apresenta como Tim e expressa prazer; não confirma Jonas Weber."
+          "Apresenta-se como Tim com prazer; não confirma Jonas Weber."
         ],
         "negativeCases": [],
         "unassessedExamples": [],
@@ -10115,13 +10159,13 @@
           "affectedFamilyIds": [
             "DE07.prompted-contact"
           ],
-          "solutionText": "A pessoa se apresenta como Tim e expressa prazer; não confirma Jonas Weber.",
+          "solutionText": "Apresenta-se como Tim com prazer; não confirma Jonas Weber.",
           "solutionLanguage": "pt-BR"
         }
       ],
       "feedback": {
         "textPt": "Confira o pedido e os fatos visíveis, preservando pessoa, sentido e variante recebida. A consulta posterior não modifica a primeira resposta.",
-        "solutionText": "A pessoa se apresenta como Tim e expressa prazer; não confirma Jonas Weber.",
+        "solutionText": "Apresenta-se como Tim com prazer; não confirma Jonas Weber.",
         "exposure": {
           "intent": "FEEDBACK",
           "effect": "SOLUTION",
@@ -10140,9 +10184,9 @@
       },
       "response": {
         "options": [
-          "A pessoa se apresenta como Tim e expressa prazer; não confirma Jonas Weber.",
-          "Confirma ser Jonas Weber e não se apresenta.",
-          "Não informa nome e apenas se despede."
+          "Apresenta-se como Tim com prazer; não confirma Jonas Weber.",
+          "Confirma ser Jonas Weber e não faz nenhuma apresentação.",
+          "Não informa o próprio nome e apenas encerra com despedida."
         ],
         "correctIndex": 0,
         "outputLanguage": "pt-BR",

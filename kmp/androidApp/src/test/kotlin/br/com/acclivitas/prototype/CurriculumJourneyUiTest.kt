@@ -48,7 +48,10 @@ class CurriculumTestApplication : TestApplication() {
         }
         return br.com.acclivitas.prototype.shared.data.RoomStudyRepository(database,
             br.com.acclivitas.prototype.shared.decks.LocalStudyCatalog(content,
-                br.com.acclivitas.prototype.shared.decks.RoomDeckRepository(database)), testClock)
+                br.com.acclivitas.prototype.shared.decks.RoomDeckRepository(database)), testClock,
+            beforeNormalRenewal = { generation ->
+                br.com.acclivitas.prototype.shared.data.recordLegacyNormalPracticeGeneration(this, generation)
+            })
     }
 }
 

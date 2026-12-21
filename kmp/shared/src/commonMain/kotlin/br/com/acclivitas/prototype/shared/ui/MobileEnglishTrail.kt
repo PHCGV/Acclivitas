@@ -63,6 +63,17 @@ internal fun MobileCurriculumTrail(
             modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
             Text(if (course.language in listOf("ja", "ko")) "Aprender escrita" else "Explorar fundamentos")
         }
+        if (level == "A1") {
+            val profile = snapshot.budget.profile
+            val legacyGenerations = buildList {
+                add(snapshot.budget.generation)
+                snapshot.sessions.filter { it.profile == profile }.sortedByDescending { it.createdAtMs }
+                    .forEach { add(it.generation) }
+                snapshot.bonusGrants.filter { it.profile == profile }.sortedByDescending { it.grantedAtMs }
+                    .forEach { add(it.generation) }
+            }.distinct()
+            FreePracticeEntry(course.language, course.label, catalog, !busy, profile.name, legacyGenerations)
+        }
         course.units.filter { it.level == level }.forEachIndexed { unitIndex, unit ->
             Text("UNIDADE ${unitIndex + 1}", style = MaterialTheme.typography.labelMedium, color = tokens.accent)
             Text(unit.title, style = MaterialTheme.typography.headlineSmall)
